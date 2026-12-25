@@ -1,6 +1,6 @@
 {
   "track_id": "class_9_maths",
-  "exported_at": "2026-12-25T18:34:37+00:00",
+  "exported_at": "2026-12-25T20:25:53+00:00",
   "stats": {
     "top_channels": 9,
     "similar_channels": 16,
@@ -14,14 +14,271 @@
     "comments_total": 6386,
     "comment_categories": {
       "missing_or_request": 2112,
-      "liked": 3440,
-      "both": 429,
+      "liked": 3434,
+      "both": 435,
       "other": 405
     },
     "transcripts_ok": 96,
     "transcripts_no_captions": 32,
     "transcripts_error": 0,
     "total_transcript_est_tokens": 2137981
+  },
+  "subtag_breakdown": {
+    "track_id": "class_9_maths",
+    "total_request_comments": 2547,
+    "untagged_request_comments": 1508,
+    "subtags": {
+      "concept_confusion": 376,
+      "missing_example_or_pyq": 198,
+      "next_part": 169,
+      "notes_pdf_request": 160,
+      "mistake_or_error": 119,
+      "quality_issue": 37,
+      "syllabus_mismatch": 33,
+      "pacing_too_fast": 3,
+      "pacing_too_slow": 1
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_9_maths",
+    "total_videos": 128,
+    "mapped_videos": 103,
+    "unmapped_videos": 25,
+    "multi_chapter_videos": 26,
+    "chapters": [
+      {
+        "chapter_slug": "number_systems",
+        "videos": 24,
+        "captions_ok": 15,
+        "no_captions": 9,
+        "total_views": 51928399,
+        "avg_views_per_day": 2373.2,
+        "request_comments": 337,
+        "top_subtags": {
+          "concept_confusion": 78,
+          "missing_example_or_pyq": 49,
+          "mistake_or_error": 27,
+          "notes_pdf_request": 18
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "triangles",
+        "videos": 29,
+        "captions_ok": 18,
+        "no_captions": 11,
+        "total_views": 45848010,
+        "avg_views_per_day": 1736.0,
+        "request_comments": 438,
+        "top_subtags": {
+          "concept_confusion": 78,
+          "missing_example_or_pyq": 41,
+          "notes_pdf_request": 30,
+          "mistake_or_error": 24
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "polynomials",
+        "videos": 28,
+        "captions_ok": 18,
+        "no_captions": 10,
+        "total_views": 39641303,
+        "avg_views_per_day": 2463.4,
+        "request_comments": 376,
+        "top_subtags": {
+          "concept_confusion": 70,
+          "missing_example_or_pyq": 50,
+          "notes_pdf_request": 29,
+          "mistake_or_error": 24
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "quadrilaterals",
+        "videos": 23,
+        "captions_ok": 12,
+        "no_captions": 11,
+        "total_views": 31525439,
+        "avg_views_per_day": 2386.3,
+        "request_comments": 342,
+        "top_subtags": {
+          "concept_confusion": 49,
+          "missing_example_or_pyq": 32,
+          "notes_pdf_request": 23,
+          "next_part": 21
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "lines_and_angles",
+        "videos": 22,
+        "captions_ok": 13,
+        "no_captions": 9,
+        "total_views": 27987982,
+        "avg_views_per_day": 1390.2,
+        "request_comments": 279,
+        "top_subtags": {
+          "concept_confusion": 60,
+          "missing_example_or_pyq": 34,
+          "mistake_or_error": 21,
+          "notes_pdf_request": 21
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "coordinate_geometry",
+        "videos": 27,
+        "captions_ok": 14,
+        "no_captions": 13,
+        "total_views": 26999629,
+        "avg_views_per_day": 2285.1,
+        "request_comments": 445,
+        "top_subtags": {
+          "concept_confusion": 77,
+          "missing_example_or_pyq": 41,
+          "next_part": 34,
+          "notes_pdf_request": 28
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "circles",
+        "videos": 17,
+        "captions_ok": 9,
+        "no_captions": 8,
+        "total_views": 21743790,
+        "avg_views_per_day": 1412.2,
+        "request_comments": 223,
+        "top_subtags": {
+          "concept_confusion": 47,
+          "missing_example_or_pyq": 24,
+          "mistake_or_error": 16,
+          "notes_pdf_request": 16
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "linear_equations_two_variables",
+        "videos": 21,
+        "captions_ok": 11,
+        "no_captions": 10,
+        "total_views": 19485390,
+        "avg_views_per_day": 1163.1,
+        "request_comments": 243,
+        "top_subtags": {
+          "concept_confusion": 52,
+          "missing_example_or_pyq": 27,
+          "notes_pdf_request": 21,
+          "mistake_or_error": 14
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "euclids_geometry",
+        "videos": 17,
+        "captions_ok": 8,
+        "no_captions": 9,
+        "total_views": 14403024,
+        "avg_views_per_day": 1190.4,
+        "request_comments": 193,
+        "top_subtags": {
+          "concept_confusion": 35,
+          "missing_example_or_pyq": 25,
+          "notes_pdf_request": 15,
+          "mistake_or_error": 11
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "surface_areas_volumes",
+        "videos": 18,
+        "captions_ok": 10,
+        "no_captions": 8,
+        "total_views": 13050356,
+        "avg_views_per_day": 1091.3,
+        "request_comments": 300,
+        "top_subtags": {
+          "missing_example_or_pyq": 47,
+          "concept_confusion": 43,
+          "mistake_or_error": 27,
+          "notes_pdf_request": 19
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "herons_formula",
+        "videos": 14,
+        "captions_ok": 8,
+        "no_captions": 6,
+        "total_views": 11173728,
+        "avg_views_per_day": 1053.1,
+        "request_comments": 202,
+        "top_subtags": {
+          "concept_confusion": 27,
+          "missing_example_or_pyq": 18,
+          "mistake_or_error": 17,
+          "notes_pdf_request": 17
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "statistics",
+        "videos": 10,
+        "captions_ok": 4,
+        "no_captions": 6,
+        "total_views": 10257246,
+        "avg_views_per_day": 1597.1,
+        "request_comments": 187,
+        "top_subtags": {
+          "concept_confusion": 24,
+          "mistake_or_error": 14,
+          "missing_example_or_pyq": 13,
+          "notes_pdf_request": 11
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      }
+    ]
   },
   "top_channels": [
     {
@@ -269,9 +526,19 @@
       "title": "Number System Class 9 in One Shot 🔥 | Class 9 Maths Chapter 1 Complete Lecture | Shobhit Nirwan",
       "published_at": "2024-05-13T13:00:08Z",
       "duration_sec": 7364,
+      "duration_bucket": "1h+",
       "view_count": 14555404,
+      "views_per_day": 15221.9,
       "like_count": 317959,
       "comment_count": 36035,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IMnSIaPcqiE/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 27,
@@ -413,9 +680,20 @@
       "title": "Polynomials Class 9 in One Shot 🔥 | Class 9 Maths Chapter 2 Complete Lecture | Shobhit Nirwan",
       "published_at": "2024-05-31T12:30:06Z",
       "duration_sec": 9980,
+      "duration_bucket": "1h+",
       "view_count": 12521320,
+      "views_per_day": 13345.6,
       "like_count": 271361,
       "comment_count": 31531,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/4VHrvMutJQw/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems",
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 32,
@@ -593,9 +871,19 @@
       "title": "Circles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 9 Complete Lecture | Shobhit Nirwan",
       "published_at": "2023-12-29T13:00:10Z",
       "duration_sec": 11402,
+      "duration_bucket": "1h+",
       "view_count": 11449502,
+      "views_per_day": 10482.8,
       "like_count": 190260,
       "comment_count": 32617,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mCWjZ5q58u8/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 24,
@@ -899,9 +1187,20 @@
       "title": "Quadrilaterals Class 9 in One Shot 🔥 | Class 9 Maths Chapter 8 Complete Lecture | Shobhit Nirwan",
       "published_at": "2023-10-13T15:08:26Z",
       "duration_sec": 10349,
+      "duration_bucket": "1h+",
       "view_count": 10455706,
+      "views_per_day": 8943.2,
       "like_count": 206787,
       "comment_count": 23002,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/STrfPXdTzUA/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 33,
@@ -1152,9 +1451,19 @@
       "title": "Triangles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 7 Complete Lecture | Shobhit Nirwan",
       "published_at": "2023-09-06T12:47:00Z",
       "duration_sec": 7925,
+      "duration_bucket": "1h+",
       "view_count": 9890867,
+      "views_per_day": 8199.9,
       "like_count": 218326,
       "comment_count": 23959,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wIeiqvdVCJI/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 20,
@@ -1306,9 +1615,19 @@
       "title": "Lines and Angles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 6 Complete Lecture | Shobhit Nirwan",
       "published_at": "2023-09-01T13:46:29Z",
       "duration_sec": 9441,
+      "duration_bucket": "1h+",
       "view_count": 9293985,
+      "views_per_day": 7673.5,
       "like_count": 224607,
       "comment_count": 31204,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nEYldznpZmk/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 25,
@@ -1558,9 +1877,19 @@
       "title": "Number System ONE SHOT | Full Chapter | Class 9th Maths | Chapter 1",
       "published_at": "2024-09-02",
       "duration_sec": 14362,
+      "duration_bucket": "1h+",
       "view_count": 6618395,
+      "views_per_day": 7834.6,
       "like_count": 144481,
       "comment_count": 20000,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mvJNnu5cLVQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
       "comment_buckets": {
         "both": 9,
         "liked": 24,
@@ -1729,9 +2058,19 @@
       "title": "Linear Equations In 2 Variables Class 9 in One Shot 🔥 | Class 9 Maths Chapter 4 Complete Lecture",
       "published_at": "2024-07-10T12:30:06Z",
       "duration_sec": 3716,
+      "duration_bucket": "1h+",
       "view_count": 4878021,
+      "views_per_day": 5430.7,
       "like_count": 135903,
       "comment_count": 13346,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/rnudiJxVXxM/hqdefault.jpg",
+      "chapter_slugs": [
+        "linear_equations_two_variables"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 31,
@@ -1820,12 +2159,22 @@
       "title": "Coordinate Geometry Class 9 in 12 Minutes 🔥 | Class 9 Maths Chapter 3 Complete Lecture",
       "published_at": "2024-09-06T14:15:07Z",
       "duration_sec": 776,
+      "duration_bucket": "5-15m",
       "view_count": 4759347,
+      "views_per_day": 5664.8,
       "like_count": 122358,
       "comment_count": 23614,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3MIZUl6bWxY/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
-        "both": 3,
-        "liked": 24,
+        "both": 4,
+        "liked": 23,
         "missing_or_request": 15,
         "other": 8
       },
@@ -1866,9 +2215,19 @@
       "title": "Orienting Yourself: The Use of Coordinates Class 9 ONE SHOT 🔥 | New Syllabus 2026-27 | Ritik Mishra",
       "published_at": "2026-05-22",
       "duration_sec": 12259,
+      "duration_bucket": "1h+",
       "view_count": 4356050,
+      "views_per_day": 20003.9,
       "like_count": 60867,
       "comment_count": 8600,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/OnqWT7P74ek/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry",
+        "quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 22,
@@ -2019,9 +2378,19 @@
       "title": "Introduction to Euclid's Geometry Class 9 in One Shot 🔥 | Class 9 Maths Chapter 5 Complete Lecture",
       "published_at": "2024-07-18T13:30:08Z",
       "duration_sec": 4030,
+      "duration_bucket": "1h+",
       "view_count": 4033642,
+      "views_per_day": 4531.2,
       "like_count": 103447,
       "comment_count": 11124,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mxeXcTjQiuM/hqdefault.jpg",
+      "chapter_slugs": [
+        "euclids_geometry"
+      ],
       "comment_buckets": {
         "liked": 27,
         "missing_or_request": 17,
@@ -2109,9 +2478,19 @@
       "title": "Heron's Formula Class 9 in One Shot 🔥 | Class 9 Maths Chapter 10 Complete Lecture",
       "published_at": "2024-09-17T13:00:07Z",
       "duration_sec": 3102,
+      "duration_bucket": "30-60m",
       "view_count": 3950829,
+      "views_per_day": 4764.5,
       "like_count": 105805,
       "comment_count": 13839,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xovtUr4TN6Y/hqdefault.jpg",
+      "chapter_slugs": [
+        "herons_formula"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 23,
@@ -2191,9 +2570,19 @@
       "title": "Complete Polynomials in ONE SHOT🚀 | Full Chapter Class 9th | Chapter 2",
       "published_at": "2024-09-26",
       "duration_sec": 12470,
+      "duration_bucket": "1h+",
       "view_count": 3423697,
+      "views_per_day": 4171.4,
       "like_count": 71867,
       "comment_count": 5800,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/piVBy9DRPOw/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 34,
@@ -2326,9 +2715,21 @@
       "title": "Circles ONE SHOT | Full Chapter | Class 9 Maths | Chapter 10",
       "published_at": "2024-11-27",
       "duration_sec": 14007,
+      "duration_bucket": "1h+",
       "view_count": 3378177,
+      "views_per_day": 4452.2,
       "like_count": 90229,
       "comment_count": 8500,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wey1enBKFt0/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "quadrilaterals",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 24,
@@ -2579,9 +2980,18 @@
       "title": "Polynomials Class 9 in ONE SHOT || Chapter 2 Maths || Ritik Mishra",
       "published_at": "2025-09-12",
       "duration_sec": 10136,
+      "duration_bucket": "1h+",
       "view_count": 3220611,
+      "views_per_day": 6855.9,
       "like_count": 88124,
       "comment_count": 6000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/WiteEH5a0Eg/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 36,
@@ -2750,9 +3160,19 @@
       "title": "STATISTICS ONE SHOT | Full Chapter | Class 9 Maths | Chapter 14",
       "published_at": "2024-12-12",
       "duration_sec": 4414,
+      "duration_bucket": "1h+",
       "view_count": 3198793,
+      "views_per_day": 4300.8,
       "like_count": 114771,
       "comment_count": 5000,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ol-y2HO18Kg/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 21,
@@ -2850,9 +3270,21 @@
       "title": "Class 9th- Complete Maths Marathon 🔥 | Surface Area & Vol | Lines & Angles | Triangles | Coordinate",
       "published_at": "2024-02-11T20:17:44Z",
       "duration_sec": 19483,
+      "duration_bucket": "1h+",
       "view_count": 3189572,
+      "views_per_day": 3043.7,
       "like_count": 76059,
       "comment_count": 9184,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/uYlo5hB_5_s/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry",
+        "lines_and_angles",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 35,
@@ -2904,9 +3336,16 @@
       "title": "I’m Up and Down and Round and Round Class 9 in One Shot🔥| Class 9 Maths Chapter 5 New NCERT",
       "published_at": "2026-09-08T20:28:15Z",
       "duration_sec": 23927,
+      "duration_bucket": "1h+",
       "view_count": 3167544,
+      "views_per_day": 29355.0,
       "like_count": 39175,
       "comment_count": 5991,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Kk4zbDI8MG4/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 37,
@@ -3291,9 +3730,18 @@
       "title": "Introduction to Linear Polynomials Class 9 Chapter 2 ONE SHOT🔥 | New Syllabus 2026-27 | Ritik Mishra",
       "published_at": "2026-07-26",
       "duration_sec": 17147,
+      "duration_bucket": "1h+",
       "view_count": 3013273,
+      "views_per_day": 19725.5,
       "like_count": 19594,
       "comment_count": 3300,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/PMHIMby88KQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 37,
@@ -3489,9 +3937,19 @@
       "title": "SURFACE AREAS AND VOLUMES ONE SHOT | Full Chapter | Class 9 Maths | Chapter 11",
       "published_at": "2025-01-15",
       "duration_sec": 5397,
+      "duration_bucket": "1h+",
       "view_count": 2926213,
+      "views_per_day": 4122.8,
       "like_count": 86172,
       "comment_count": 5800,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CqkDFwAZlC4/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "liked": 23,
         "missing_or_request": 6,
@@ -3570,9 +4028,19 @@
       "title": "Triangles ONE SHOT | Full Chapter | Class 9 Maths | Chapter 7",
       "published_at": "2024-10-30",
       "duration_sec": 10086,
+      "duration_bucket": "1h+",
       "view_count": 2711473,
+      "views_per_day": 3446.4,
       "like_count": 81002,
       "comment_count": 4500,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JchrIviEP-k/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 33,
@@ -3669,12 +4137,21 @@
       "title": "Number System Class 9 in ONE SHOT || Chapter 1 Maths || Ritik Mishra",
       "published_at": "2025-08-20",
       "duration_sec": 11298,
+      "duration_bucket": "1h+",
       "view_count": 2706344,
+      "views_per_day": 5492.2,
       "like_count": 78456,
       "comment_count": 5500,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9Z1xEW3-T14/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
       "comment_buckets": {
-        "both": 10,
-        "liked": 27,
+        "both": 11,
+        "liked": 26,
         "missing_or_request": 13
       },
       "transcript": {
@@ -3867,9 +4344,19 @@
       "title": "Linear Equations in 2 Variables ONE SHOT | Full Chapter | Class 9 Maths | Chapter 3",
       "published_at": "2024-10-04",
       "duration_sec": 3802,
+      "duration_bucket": "1h+",
       "view_count": 2633499,
+      "views_per_day": 3240.2,
       "like_count": 128925,
       "comment_count": 4200,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/WgwGkAxG1OM/hqdefault.jpg",
+      "chapter_slugs": [
+        "linear_equations_two_variables"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 36,
@@ -3957,9 +4444,21 @@
       "title": "Class 9th- Complete Maths Marathon🔥 | Number System | Polynomials | Linear Eq in 2 Variable | Stats",
       "published_at": "2024-02-13T21:34:12Z",
       "duration_sec": 21076,
+      "duration_bucket": "1h+",
       "view_count": 2599485,
+      "views_per_day": 2485.5,
       "like_count": 61480,
       "comment_count": 6994,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kMS7rHamtlc/hqdefault.jpg",
+      "chapter_slugs": [
+        "linear_equations_two_variables",
+        "number_systems",
+        "polynomials",
+        "statistics"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 34,
@@ -4029,12 +4528,19 @@
       "title": "Predicting What Comes Next: Exploring Sequences & Progressions One Shot 🔥| 9th Maths Ch-8 New NCERT",
       "published_at": "2026-09-11T18:51:15Z",
       "duration_sec": 18275,
+      "duration_bucket": "1h+",
       "view_count": 2578549,
+      "views_per_day": 24564.1,
       "like_count": 31747,
       "comment_count": 4932,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/g3MbdXuTdR0/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
-        "both": 8,
-        "liked": 32,
+        "both": 9,
+        "liked": 31,
         "missing_or_request": 10
       },
       "transcript": {
@@ -4335,9 +4841,14 @@
       "title": "Class 9th TOPPER's TIME TABLE 🔥 | Follow This To Score 95% in Class 9th @ShobhitNirwan17",
       "published_at": "2023-05-19T13:16:07Z",
       "duration_sec": 1034,
+      "duration_bucket": "15-30m",
       "view_count": 2457623,
+      "views_per_day": 1867.2,
       "like_count": 91519,
       "comment_count": 7309,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/QqXVzmnx9ak/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 7,
         "liked": 18,
@@ -4380,9 +4891,19 @@
       "title": "Heron's Formula Class 9 in ONE SHOT | Full Chapter | Class 9 Maths Chapter 10",
       "published_at": "2024-11-29",
       "duration_sec": 4463,
+      "duration_bucket": "1h+",
       "view_count": 2435766,
+      "views_per_day": 3218.7,
       "like_count": 89284,
       "comment_count": 4200,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2atWZWjUJ6I/hqdefault.jpg",
+      "chapter_slugs": [
+        "herons_formula"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 22,
@@ -4444,9 +4965,20 @@
       "title": "Lines and Angles ONE SHOT | Full Chapter | Class 9 Maths | Chapter 6",
       "published_at": "2024-10-26",
       "duration_sec": 12408,
+      "duration_bucket": "1h+",
       "view_count": 2405814,
+      "views_per_day": 3042.4,
       "like_count": 101445,
       "comment_count": 4800,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ab85MNomGrk/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 25,
@@ -4660,9 +5192,18 @@
       "title": "Introduction to Euclid’s Geometry in ONE SHOT 🔥 | Class 9 Maths Chapter 5 | Ritik Mishra",
       "published_at": "2025-11-04",
       "duration_sec": 5303,
+      "duration_bucket": "1h+",
       "view_count": 2403676,
+      "views_per_day": 5767.5,
       "like_count": 59014,
       "comment_count": 7800,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/so8Jhy1m1D0/hqdefault.jpg",
+      "chapter_slugs": [
+        "euclids_geometry"
+      ],
       "comment_buckets": {
         "liked": 3,
         "missing_or_request": 8,
@@ -4885,9 +5426,19 @@
       "title": "Complete Coordinate Geometry in ONE SHOT🚀 | Full Chapter Class 9th | Chapter 3",
       "published_at": "2024-09-22",
       "duration_sec": 2200,
+      "duration_bucket": "30-60m",
       "view_count": 2380840,
+      "views_per_day": 2886.7,
       "like_count": 101062,
       "comment_count": 3500,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CEF-IN3HMgk/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 22,
@@ -4949,9 +5500,18 @@
       "title": "Coordinate Geometry Class 9 in ONE SHOT || Chapter 3 Maths || Ritik Mishra",
       "published_at": "2025-09-30",
       "duration_sec": 2580,
+      "duration_bucket": "30-60m",
       "view_count": 2181941,
+      "views_per_day": 4829.9,
       "like_count": 54114,
       "comment_count": 3200,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/XwNKoPg_8mo/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 37,
@@ -5192,9 +5752,18 @@
       "title": "Quadrilaterals Class 9 in ONE SHOT🔥 || Maths Chapter 8 || Ritik Mishra",
       "published_at": "2025-12-28",
       "duration_sec": 11876,
+      "duration_bucket": "1h+",
       "view_count": 2105961,
+      "views_per_day": 5805.4,
       "like_count": 36144,
       "comment_count": 3400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_2kf1Xh15CU/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 29,
@@ -5390,9 +5959,16 @@
       "title": "Class - 9th Ex - 8.1 Q1, Q2, Q3, Q4, Q5, Q6, Q7 (Quadrilaterals) Maths New NCERT CBSE @GREENBoard",
       "published_at": "2024-09-26",
       "duration_sec": 3438,
+      "duration_bucket": "30-60m",
       "view_count": 2013849,
+      "views_per_day": 2453.6,
       "like_count": 24006,
       "comment_count": 2300,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/3EJr11lHVG8/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 28,
@@ -5472,9 +6048,18 @@
       "title": "Class 9 Ex 6.1 Q1 to Q6 || Lines and Angles ||  NEW NCERT || MKR @GREENBoard",
       "published_at": "2024-01-13",
       "duration_sec": 2351,
+      "duration_bucket": "30-60m",
       "view_count": 2011206,
+      "views_per_day": 1866.1,
       "like_count": 28181,
       "comment_count": 3300,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Hlg8szqyRbo/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 44,
@@ -5571,9 +6156,18 @@
       "title": "Class 9 Maths, Ex 2.3, Q1 to Q5 || Chapter 2 (Polynomials) || NCERT || MKR",
       "published_at": "2024-07-10",
       "duration_sec": 5236,
+      "duration_bucket": "1h+",
       "view_count": 1973636,
+      "views_per_day": 2196.0,
       "like_count": 22267,
       "comment_count": 3100,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/d2uE9Dq5cqQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 46,
@@ -5733,9 +6327,18 @@
       "title": "Triangles Class 9 in ONE SHOT🔥 || Chapter 7 Maths || Ritik Mishra",
       "published_at": "2025-12-17",
       "duration_sec": 8757,
+      "duration_bucket": "1h+",
       "view_count": 1894842,
+      "views_per_day": 5069.7,
       "like_count": 34049,
       "comment_count": 2600,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/m3Qj5FT74LM/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 24,
@@ -6039,9 +6642,19 @@
       "title": "Quadrilaterals ONE SHOT | Full Chapter | Class 9 Maths | Chapter 8",
       "published_at": "2024-11-22",
       "duration_sec": 13899,
+      "duration_bucket": "1h+",
       "view_count": 1861442,
+      "views_per_day": 2437.2,
       "like_count": 48013,
       "comment_count": 4400,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CHiwsOrCaOA/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 25,
@@ -6228,9 +6841,18 @@
       "title": "Class 9 Maths, Ex 1.4, Q1 to Q5 || Chapter 1 (Number system) || NEW NCERT || MKR",
       "published_at": "2023-05-19",
       "duration_sec": 1848,
+      "duration_bucket": "30-60m",
       "view_count": 1833402,
+      "views_per_day": 1392.4,
       "like_count": 24718,
       "comment_count": 2500,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iEGxWjpNHG4/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 39,
@@ -6318,9 +6940,18 @@
       "title": "Lines and Angles in ONE SHOT 🔥 | Class 9 Maths Chapter 6 | Ritik Mishra",
       "published_at": "2025-12-09",
       "duration_sec": 9482,
+      "duration_bucket": "1h+",
       "view_count": 1806997,
+      "views_per_day": 4733.3,
       "like_count": 36399,
       "comment_count": 3400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/42u_1PKQ1gM/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 30,
@@ -6597,9 +7228,18 @@
       "title": "Number Systems - Exercise 1.3 Solutions | Class 9 Maths Chapter 1",
       "published_at": "2022-05-14",
       "duration_sec": 5039,
+      "duration_bucket": "1h+",
       "view_count": 1777808,
+      "views_per_day": 1054.0,
       "like_count": 30176,
       "comment_count": 4500,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xnneIRtQCOU/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 24,
@@ -6651,9 +7291,18 @@
       "title": "Class 9 Maths, Ex 2.4 Q1 to Q8 || Chapter 2 (Polynomials) || NCERT || MKR",
       "published_at": "2024-07-11",
       "duration_sec": 6500,
+      "duration_bucket": "1h+",
       "view_count": 1757664,
+      "views_per_day": 1957.8,
       "like_count": 17525,
       "comment_count": 2200,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ai18ntMZ2AY/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 41,
@@ -6768,9 +7417,19 @@
       "title": "Euclid's Geometry ONE SHOT | Full Chapter | Class 9 Maths | Chapter 5",
       "published_at": "2024-10-17",
       "duration_sec": 4173,
+      "duration_bucket": "1h+",
       "view_count": 1670642,
+      "views_per_day": 2088.9,
       "like_count": 80338,
       "comment_count": 3300,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BSQZsVZruoY/hqdefault.jpg",
+      "chapter_slugs": [
+        "euclids_geometry"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 30,
@@ -6894,9 +7553,16 @@
       "title": "Class - 9th Ex - 7.1 Q1 to Q8 (Triangles) Maths New NCERT CBSE",
       "published_at": "2024-09-04",
       "duration_sec": 3041,
+      "duration_bucket": "30-60m",
       "view_count": 1646370,
+      "views_per_day": 1953.5,
       "like_count": 19739,
       "comment_count": 2600,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Nc2qUj2C144/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 27,
@@ -6976,9 +7642,16 @@
       "title": "Class - 9th Ex - 9.2 Q1, Q2, Q3, Q4, Q5, Q6 (Circles)  | Class 9 Maths Circles | New NCERT CBSE",
       "published_at": "2024-10-18",
       "duration_sec": 2976,
+      "duration_bucket": "30-60m",
       "view_count": 1627389,
+      "views_per_day": 2037.4,
       "like_count": 15724,
       "comment_count": 1900,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/59uu-xF6UTg/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 25,
@@ -7049,9 +7722,16 @@
       "title": "Class - 9th Ex - 11.1 Q1 to Q8 (Surface Areas and Volumes)| Class 9 Math  New NCERT CBSE @GREENBoard",
       "published_at": "2024-11-06",
       "duration_sec": 2850,
+      "duration_bucket": "30-60m",
       "view_count": 1493987,
+      "views_per_day": 1916.0,
       "like_count": 16671,
       "comment_count": 2700,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ka84T-0m3cc/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 27,
@@ -7122,9 +7802,18 @@
       "title": "Linear Equation In Two Variables in One Shot | Class 9 MATHS Chapter 4 | Ritik Mishra",
       "published_at": "2025-10-14",
       "duration_sec": 3896,
+      "duration_bucket": "1h+",
       "view_count": 1478714,
+      "views_per_day": 3377.9,
       "like_count": 30779,
       "comment_count": 1400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/TfmasgcpD3Y/hqdefault.jpg",
+      "chapter_slugs": [
+        "linear_equations_two_variables"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 31,
@@ -7329,9 +8018,18 @@
       "title": "Triangles - Exercise 7.1 (Q1 - Q8) NCERT Solutions | Class 9 Maths Chapter 7",
       "published_at": "2022-07-18",
       "duration_sec": 5848,
+      "duration_bucket": "1h+",
       "view_count": 1465180,
+      "views_per_day": 903.5,
       "like_count": 24951,
       "comment_count": 2200,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NEOtr2PQUz0/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 36,
@@ -7383,9 +8081,19 @@
       "title": "Introductions to Linear Polynomials ONE SHOT | Class 9 New Syllabus 2026-27 | Uday Sir PW",
       "published_at": "2026-05-30",
       "duration_sec": 11218,
+      "duration_bucket": "1h+",
       "view_count": 1401193,
+      "views_per_day": 6680.0,
       "like_count": 11091,
       "comment_count": 4900,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/dPUKaG_dky4/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry",
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 26,
@@ -7528,9 +8236,18 @@
       "title": "Class 9th Polynomials - Most Important Questions 🔥 | @ShobhitNirwan17",
       "published_at": "2024-07-30",
       "duration_sec": 3923,
+      "duration_bucket": "1h+",
       "view_count": 1372305,
+      "views_per_day": 1561.6,
       "like_count": 41905,
       "comment_count": 2400,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0DwReblu_sY/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 25,
@@ -7618,9 +8335,18 @@
       "title": "Class 9 Ex 6.2 Q1 to Q5 || Lines and Angles ||  NEW NCERT || MKR @GREENBoard",
       "published_at": "2024-01-15",
       "duration_sec": 1840,
+      "duration_bucket": "30-60m",
       "view_count": 1302324,
+      "views_per_day": 1210.6,
       "like_count": 16210,
       "comment_count": 1600,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1oCPG6WhXuM/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 32,
@@ -7708,9 +8434,16 @@
       "title": "Class 9 Maths,  Chapter 1, Introduction to Number System || NCERT CBSE || MKR @GREENBoard",
       "published_at": "2024-03-31",
       "duration_sec": 3031,
+      "duration_bucket": "30-60m",
       "view_count": 1261168,
+      "views_per_day": 1261.5,
       "like_count": 21868,
       "comment_count": 1700,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/UKxzPjg2Vb8/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 44,
@@ -7789,9 +8522,14 @@
       "title": "Matter In Our Surroundings || Class 9 Science Chapter 1 || CBSE NCERT KVS",
       "published_at": "2023-07-12",
       "duration_sec": 3261,
+      "duration_bucket": "30-60m",
       "view_count": 1227260,
+      "views_per_day": 971.9,
       "like_count": 11967,
       "comment_count": 1000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/QnmQ35RYb28/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 36,
@@ -7870,9 +8608,18 @@
       "title": "Number Systems - Exercise 1.2 Solutions | Class 9 Maths Chapter 1",
       "published_at": "2022-05-12",
       "duration_sec": 1134,
+      "duration_bucket": "15-30m",
       "view_count": 1223210,
+      "views_per_day": 724.3,
       "like_count": 22329,
       "comment_count": 2000,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tXCd1xqQ8Xg/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
       "comment_buckets": {
         "both": 10,
         "liked": 29,
@@ -7915,9 +8662,18 @@
       "title": "Statistics in ONE SHOT 🔥 || Class 9 Maths Chapter 12 | Boards 2026 | Ritik Mishra",
       "published_at": "2026-01-30",
       "duration_sec": 5073,
+      "duration_bucket": "1h+",
       "view_count": 1211238,
+      "views_per_day": 3673.1,
       "like_count": 35400,
       "comment_count": 2000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3jVwXMl6-yU/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 22,
@@ -8086,9 +8842,16 @@
       "title": "Class 9 Maths Ex 2.5 Q1 to Q8 in Hindi || NCERT || MKR",
       "published_at": "2023-03-31",
       "duration_sec": 6684,
+      "duration_bucket": "1h+",
       "view_count": 1201173,
+      "views_per_day": 879.5,
       "like_count": 17804,
       "comment_count": 1500,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eLpSP7s6tB8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 41,
         "missing_or_request": 9
@@ -8220,9 +8983,16 @@
       "title": "Class - 9th Ex - 8.2 Q1, Q2, Q3, Q4, Q5, Q6 (Quadrilaterals) Maths New NCERT CBSE @GREENBoard",
       "published_at": "2024-10-01",
       "duration_sec": 3207,
+      "duration_bucket": "30-60m",
       "view_count": 1186437,
+      "views_per_day": 1454.4,
       "like_count": 12068,
       "comment_count": 1200,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/06MUGszx3fI/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 34,
@@ -8302,9 +9072,18 @@
       "title": "Class - 9th Ex 12.1 Q1 to Q9 Statistics | Maths NCERT CBSE @GREENBoard #class9  #class9maths",
       "published_at": "2024-11-20",
       "duration_sec": 5040,
+      "duration_bucket": "1h+",
       "view_count": 1185092,
+      "views_per_day": 1547.6,
       "like_count": 11738,
       "comment_count": 1400,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JYAEfZirTJI/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 28,
@@ -8411,9 +9190,18 @@
       "title": "Lines and Angles - Exercise 6.1 (Q1 - Q6) Solutions | Class 9 Maths Chapter 6",
       "published_at": "2022-06-24",
       "duration_sec": 3714,
+      "duration_bucket": "1h+",
       "view_count": 1184037,
+      "views_per_day": 719.4,
       "like_count": 24819,
       "comment_count": 2600,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/QRvA9BJ5w-g/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 40,
@@ -8465,9 +9253,18 @@
       "title": "Orienting Yourself: The Use of Coordinates ONE SHOT | Class 9 New Syllabus 2026-27 | Uday Sir PW",
       "published_at": "2026-05-24",
       "duration_sec": 7046,
+      "duration_bucket": "1h+",
       "view_count": 1164659,
+      "views_per_day": 5397.9,
       "like_count": 7644,
       "comment_count": 1700,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mUcD-BOoG5w/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 26,
@@ -8573,9 +9370,16 @@
       "title": "Class 9 Maths, Ex - 4.2 Q1 to Q4 (Linear Equations in two Variables) || NEW NCERT || MKR",
       "published_at": "2023-08-09",
       "duration_sec": 1649,
+      "duration_bucket": "15-30m",
       "view_count": 1160943,
+      "views_per_day": 940.2,
       "like_count": 20515,
       "comment_count": 1900,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/V3lDuxEZmIA/hqdefault.jpg",
+      "chapter_slugs": [
+        "linear_equations_two_variables"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 40,
@@ -8628,9 +9432,16 @@
       "title": "Propositions and Their Converses One Shot 🔥 | Class 9 Maths | Uday Bhaiya",
       "published_at": "2026-10-13",
       "duration_sec": 5338,
+      "duration_bucket": "1h+",
       "view_count": 1127740,
+      "views_per_day": 15289.2,
       "like_count": 6649,
       "comment_count": 1400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/leQIbSnO4uw/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 12,
@@ -8763,9 +9574,16 @@
       "title": "Propositions and their Converses One Shot 🔥 | Class 9 Maths Chapter 9 Ganita Manjari By Ritik Sir",
       "published_at": "2026-11-26",
       "duration_sec": 9769,
+      "duration_bucket": "1h+",
       "view_count": 1083276,
+      "views_per_day": 36400.2,
       "like_count": 9195,
       "comment_count": 2500,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/DcMAonxuqqA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 13,
         "liked": 7,
@@ -8943,9 +9761,25 @@
       "title": "Class 9 Maths Chapter 8 | Quadrilaterals | Exercise 8.1 Solutions",
       "published_at": "2024-06-27",
       "duration_sec": 3277,
+      "duration_bucket": "30-60m",
       "view_count": 917392,
+      "views_per_day": 1006.2,
       "like_count": 15017,
       "comment_count": 1400,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/F3fcCtB-jLE/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry",
+        "euclids_geometry",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 36,
@@ -8969,9 +9803,14 @@
       "title": "Class 9th - Final Strategy to Score 95% in Maths 🤫🔥 | Shobhit Nirwan | Check Description",
       "published_at": "2025-01-21",
       "duration_sec": 499,
+      "duration_bucket": "5-15m",
       "view_count": 763786,
+      "views_per_day": 1085.3,
       "like_count": 32185,
       "comment_count": 2500,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/azHNS8IstiY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 19,
@@ -9005,9 +9844,18 @@
       "title": "Surface Areas and Volumes - Exercise 11.1 | Class 9 Maths Chapter 11",
       "published_at": "2023-10-14",
       "duration_sec": 4089,
+      "duration_bucket": "1h+",
       "view_count": 761115,
+      "views_per_day": 651.2,
       "like_count": 10554,
       "comment_count": 955,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_DLe17AFJFk/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 40,
@@ -9068,9 +9916,18 @@
       "title": "Class 9 Maths Chapter 2 | Polynomials Full Chapter Explanation (Part 1)",
       "published_at": "2022-02-09",
       "duration_sec": 18058,
+      "duration_bucket": "1h+",
       "view_count": 725670,
+      "views_per_day": 407.5,
       "like_count": 13840,
       "comment_count": 1200,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/s92vOdtS36c/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 31,
@@ -9284,9 +10141,18 @@
       "title": "Triangles - Exercise 7.2 (Q1 - Q8) NCERT Solutions | Class 9 Maths Chapter 7",
       "published_at": "2022-07-19",
       "duration_sec": 3233,
+      "duration_bucket": "30-60m",
       "view_count": 721328,
+      "views_per_day": 445.1,
       "like_count": 12030,
       "comment_count": 1000,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/b9UyHMZaqbQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 35,
@@ -9329,9 +10195,19 @@
       "title": "Heron's Formula Class 9 in ONE SHOT 🔥 || Maths Chapter 10 || Ritik Mishra",
       "published_at": "2026-01-05",
       "duration_sec": 4769,
+      "duration_bucket": "1h+",
       "view_count": 711411,
+      "views_per_day": 2005.3,
       "like_count": 8819,
       "comment_count": 1500,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eM-D7b419h0/hqdefault.jpg",
+      "chapter_slugs": [
+        "herons_formula",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 14,
@@ -9401,9 +10277,16 @@
       "title": "Polynomials - Introduction | Class 9 Maths Chapter 2",
       "published_at": "2022-01-26",
       "duration_sec": 3039,
+      "duration_bucket": "30-60m",
       "view_count": 684407,
+      "views_per_day": 381.3,
       "like_count": 14707,
       "comment_count": 1400,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/9ziI1fqpJ4o/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 30,
@@ -9482,9 +10365,14 @@
       "title": "GANITA MANJARI PART - 2 IS OUT !! My Request to Students, Teachers & NCERT | Class 9th New NCERT",
       "published_at": "2026-09-25",
       "duration_sec": 963,
+      "duration_bucket": "15-30m",
       "view_count": 669082,
+      "views_per_day": 7291.6,
       "like_count": 7937,
       "comment_count": 1500,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/egZv_LWdVwQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 7,
         "liked": 18,
@@ -9527,9 +10415,16 @@
       "title": "Class 9th/10th - Complete Maths in 45 Days 🔥 | Strategy to Score 95% | Shobhit Nirwan",
       "published_at": "2025-11-24",
       "duration_sec": 807,
+      "duration_bucket": "5-15m",
       "view_count": 637394,
+      "views_per_day": 1606.4,
       "like_count": 24812,
       "comment_count": 2900,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9Pn_hgi43VQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 12,
         "missing_or_request": 34,
@@ -9553,9 +10448,29 @@
       "title": "Class 9 Maths Chapter 12 | Statistics | Exercise 12.1 Solutions",
       "published_at": "2024-09-19",
       "duration_sec": 6019,
+      "duration_bucket": "1h+",
       "view_count": 606328,
+      "views_per_day": 732.5,
       "like_count": 8989,
       "comment_count": 1400,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xwY8lawXew4/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "liked": 37,
         "missing_or_request": 7,
@@ -9579,9 +10494,28 @@
       "title": "Class 9 Maths Chapter 11 | Surface Areas and Volumes | Exercise 11.1 Solutions",
       "published_at": "2024-08-23",
       "duration_sec": 2445,
+      "duration_bucket": "30-60m",
       "view_count": 598825,
+      "views_per_day": 700.6,
       "like_count": 9288,
       "comment_count": 823,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UMRXE9DmJ98/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "liked": 41,
         "missing_or_request": 9
@@ -9650,9 +10584,26 @@
       "title": "Class 9 Maths Chapter 8 | Quadrilaterals | Exercise 8.2 Solutions",
       "published_at": "2024-07-02",
       "duration_sec": 2957,
+      "duration_bucket": "30-60m",
       "view_count": 557284,
+      "views_per_day": 614.6,
       "like_count": 9583,
       "comment_count": 1000,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/qZZbx4B2WAs/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 45,
@@ -9722,9 +10673,19 @@
       "title": "Class 9 Maths Chapter 1 | Number System Full Chapter NCERT Exemplar",
       "published_at": "2022-01-14",
       "duration_sec": 19599,
+      "duration_bucket": "1h+",
       "view_count": 536799,
+      "views_per_day": 297.1,
       "like_count": 9855,
       "comment_count": 833,
+      "title_patterns": [
+        "full_chapter",
+        "pyq"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Beo0ERXW3hM/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 32,
@@ -10046,9 +11007,29 @@
       "title": "Class 9 Maths Chapter 11 | Surface Areas and Volumes | Exercise 11.4 Solutions",
       "published_at": "2024-09-08",
       "duration_sec": 3498,
+      "duration_bucket": "30-60m",
       "view_count": 530000,
+      "views_per_day": 631.9,
       "like_count": 7489,
       "comment_count": 1300,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nI5LTdAyChM/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 43,
@@ -10072,9 +11053,18 @@
       "title": "Statistics | One Shot | Class 9 Maths",
       "published_at": "2024-02-15",
       "duration_sec": 400,
+      "duration_bucket": "5-15m",
       "view_count": 509693,
+      "views_per_day": 487.9,
       "like_count": 6924,
       "comment_count": 1400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oVKWh6H7gjs/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 32,
@@ -10099,9 +11089,18 @@
       "title": "Lines and Angles - Exercise 6.1 | Class 9 Maths Chapter 6 | CBSE",
       "published_at": "2023-12-07",
       "duration_sec": 3190,
+      "duration_bucket": "30-60m",
       "view_count": 498983,
+      "views_per_day": 447.6,
       "like_count": 7982,
       "comment_count": 823,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/AWdkS7r6Th8/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 32,
@@ -10181,9 +11180,18 @@
       "title": "Ganita Manjari Class 9 Maths Chapter 1 | End of Chapter Exercise Solution | New NCERT",
       "published_at": "2026-05-04",
       "duration_sec": 7740,
+      "duration_bucket": "1h+",
       "view_count": 495955,
+      "views_per_day": 2103.5,
       "like_count": 8616,
       "comment_count": 1200,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YoS0geAZm64/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 38,
@@ -10207,9 +11215,18 @@
       "title": "Surface Areas and Volumes - Exercise 11.4 | Class 9 Maths Chapter 11",
       "published_at": "2023-10-21",
       "duration_sec": 5886,
+      "duration_bucket": "1h+",
       "view_count": 474269,
+      "views_per_day": 408.2,
       "like_count": 5717,
       "comment_count": 891,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CfOfBspvQI8/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 25,
@@ -10270,9 +11287,24 @@
       "title": "Class 9 Maths Chapter 7 | Triangles | Exercise 7.2 Solutions",
       "published_at": "2024-06-12",
       "duration_sec": 1978,
+      "duration_bucket": "30-60m",
       "view_count": 470485,
+      "views_per_day": 507.7,
       "like_count": 8317,
       "comment_count": 875,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Wkl1VvlSWCI/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry",
+        "euclids_geometry",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 43,
@@ -10296,9 +11328,16 @@
       "title": "How to Complete Maths In 45 days? 🤫🔥 | CLASS 9th & 10th | Shobhit Nirwan",
       "published_at": "2024-11-24",
       "duration_sec": 788,
+      "duration_bucket": "5-15m",
       "view_count": 469305,
+      "views_per_day": 616.1,
       "like_count": 25145,
       "comment_count": 2400,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/taLOeVCsACE/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 18,
@@ -10322,9 +11361,14 @@
       "title": "URGENT 🚨 Class 9th Maths Half Yearly Exams | Ganita Manjari Full Book Marathon 😱 | Ritik Mishra",
       "published_at": "2026-09-04",
       "duration_sec": 530,
+      "duration_bucket": "5-15m",
       "view_count": 432332,
+      "views_per_day": 3834.1,
       "like_count": 6342,
       "comment_count": 15000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/rK9LXBiBlFs/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 3,
@@ -10358,9 +11402,26 @@
       "title": "Class 9 Maths Chapter 9 | Circles | Exercise 9.2 Solutions",
       "published_at": "2024-07-11",
       "duration_sec": 3746,
+      "duration_bucket": "1h+",
       "view_count": 429591,
+      "views_per_day": 478.5,
       "like_count": 6462,
       "comment_count": 841,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nhZ4B095-30/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "triangles"
+      ],
       "comment_buckets": {
         "liked": 31,
         "missing_or_request": 9,
@@ -10448,9 +11509,18 @@
       "title": "Polynomials - Exercise 2.1 | Class 9 Maths Chapter 2",
       "published_at": "2023-11-14",
       "duration_sec": 2714,
+      "duration_bucket": "30-60m",
       "view_count": 428837,
+      "views_per_day": 376.9,
       "like_count": 7382,
       "comment_count": 965,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UulsC6llbIE/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 34,
@@ -10521,9 +11591,18 @@
       "title": "Surface Area & Volume - NCERT Exercise 13.1 | Class 9 Maths Chapter 13",
       "published_at": "2022-11-01",
       "duration_sec": 3759,
+      "duration_bucket": "1h+",
       "view_count": 420966,
+      "views_per_day": 277.7,
       "like_count": 7211,
       "comment_count": 1200,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/6hOimXdeA2s/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 6,
@@ -10575,9 +11654,28 @@
       "title": "Class 9 Maths Chapter 11 | Surface Areas and Volumes | Exercise 11.3 Solutions",
       "published_at": "2024-09-06",
       "duration_sec": 2654,
+      "duration_bucket": "30-60m",
       "view_count": 418255,
+      "views_per_day": 497.5,
       "like_count": 6911,
       "comment_count": 863,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/QhQdlQY8-Z0/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 45,
@@ -10601,9 +11699,26 @@
       "title": "Class 9 Maths Chapter 9 | Circles | Exercise 9.2 Solutions",
       "published_at": "2025-11-04",
       "duration_sec": 1870,
+      "duration_bucket": "30-60m",
       "view_count": 411347,
+      "views_per_day": 987.0,
       "like_count": 4314,
       "comment_count": 906,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5pT_dWQg00s/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 36,
@@ -10628,9 +11743,28 @@
       "title": "Class 9 Maths Chapter 11 | Surface Areas and Volumes | Exercise 11.2 Solutions",
       "published_at": "2024-08-27",
       "duration_sec": 2056,
+      "duration_bucket": "30-60m",
       "view_count": 408726,
+      "views_per_day": 480.4,
       "like_count": 5337,
       "comment_count": 673,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2d1FJcIdGU8/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 38,
@@ -10691,9 +11825,18 @@
       "title": "Linear Equations in Two Variables - Exercise 4.1 Solutions | Class 9 Maths Chapter 4",
       "published_at": "2022-06-09",
       "duration_sec": 1218,
+      "duration_bucket": "15-30m",
       "view_count": 398490,
+      "views_per_day": 239.9,
       "like_count": 8468,
       "comment_count": 682,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/K8l8Zceukco/hqdefault.jpg",
+      "chapter_slugs": [
+        "linear_equations_two_variables"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 35,
@@ -10736,9 +11879,19 @@
       "title": "Heron's Formula - Exercise 10.1 | Class 9 Maths Chapter 10",
       "published_at": "2023-10-07",
       "duration_sec": 2085,
+      "duration_bucket": "30-60m",
       "view_count": 386965,
+      "views_per_day": 329.1,
       "like_count": 5617,
       "comment_count": 575,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UFyjJjV5U6E/hqdefault.jpg",
+      "chapter_slugs": [
+        "herons_formula",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 21,
@@ -10800,9 +11953,14 @@
       "title": "Class 9th Maths - Last 15 Days !! | Avoid These MISTAKES ⚠️",
       "published_at": "2026-01-29",
       "duration_sec": 556,
+      "duration_bucket": "5-15m",
       "view_count": 351960,
+      "views_per_day": 1064.1,
       "like_count": 17571,
       "comment_count": 18000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/RYyzW7pcNXI/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 4,
@@ -10826,9 +11984,16 @@
       "title": "Ganita Manjari Class 9 Maths Chapter 6 | Exercise Set 6.1 Solution | New NCERT",
       "published_at": "2026-08-25",
       "duration_sec": 5564,
+      "duration_bucket": "1h+",
       "view_count": 347111,
+      "views_per_day": 2827.3,
       "like_count": 5046,
       "comment_count": 747,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CmnAfLmxGac/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 20,
@@ -10852,9 +12017,19 @@
       "title": "Circles | One Shot | Class 9 Maths",
       "published_at": "2024-02-08",
       "duration_sec": 881,
+      "duration_bucket": "5-15m",
       "view_count": 343496,
+      "views_per_day": 326.6,
       "like_count": 5762,
       "comment_count": 822,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YP4wOP_Bxfg/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 27,
@@ -10878,9 +12053,28 @@
       "title": "Class 9 Maths Chapter 10 | Herons Formula | Exercise 10.1 Solutions",
       "published_at": "2024-08-04",
       "duration_sec": 2195,
+      "duration_bucket": "30-60m",
       "view_count": 342997,
+      "views_per_day": 392.5,
       "like_count": 7836,
       "comment_count": 1200,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/lVW7H2FWNg8/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 44,
@@ -10904,9 +12098,27 @@
       "title": "Class 9 Maths Chapter 9 | Circles | Exercise 9.3 Solutions",
       "published_at": "2024-07-29",
       "duration_sec": 4427,
+      "duration_bucket": "1h+",
       "view_count": 335864,
+      "views_per_day": 381.8,
       "like_count": 8722,
       "comment_count": 674,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/POdIiNfPhYU/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 41,
@@ -11003,9 +12215,16 @@
       "title": "CBSE Maths Complete Syllabus For Class 9th 2024-25 | Shobhit Nirwan | Next Toppers",
       "published_at": "2024-05-24",
       "duration_sec": 367,
+      "duration_bucket": "5-15m",
       "view_count": 334074,
+      "views_per_day": 353.2,
       "like_count": 8879,
       "comment_count": 503,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tQQp8i-h9wE/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 9,
@@ -11029,9 +12248,16 @@
       "title": "Ganita Manjari Class 9 Exercise 9.1 | Chapter 9 Proposition and Converse | Full Solution | New NCERT",
       "published_at": "2026-10-07",
       "duration_sec": 2766,
+      "duration_bucket": "30-60m",
       "view_count": 319807,
+      "views_per_day": 4009.0,
       "like_count": 3882,
       "comment_count": 670,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/DHV6gieybC8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 22,
@@ -11101,9 +12327,18 @@
       "title": "Surface Areas And Volumes | One Shot | Class 9 Maths",
       "published_at": "2024-02-13",
       "duration_sec": 615,
+      "duration_bucket": "5-15m",
       "view_count": 312154,
+      "views_per_day": 298.2,
       "like_count": 4942,
       "comment_count": 484,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/SAlQ4kjZP18/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "liked": 19,
         "missing_or_request": 24,
@@ -11127,9 +12362,16 @@
       "title": "What is Democracy? Why Democracy - NCERT Solutions | Class 9 Political Science Chapter 1",
       "published_at": "2024-06-05",
       "duration_sec": 1826,
+      "duration_bucket": "30-60m",
       "view_count": 264775,
+      "views_per_day": 283.6,
       "like_count": 5775,
       "comment_count": 369,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/J4hUH3Ni5oc/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 22,
@@ -11208,12 +12450,19 @@
       "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 1",
       "published_at": "2026-04-27",
       "duration_sec": 1459,
+      "duration_bucket": "15-30m",
       "view_count": 235202,
+      "views_per_day": 968.8,
       "like_count": 4014,
       "comment_count": 541,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/jrf1FXJIk4w/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
-        "both": 8,
-        "liked": 23,
+        "both": 11,
+        "liked": 20,
         "missing_or_request": 19
       },
       "transcript": {
@@ -11262,9 +12511,16 @@
       "title": "India: Size & Location- NCERT Solutions | Class 9 Geography Chapter 1 by Digraj Sir",
       "published_at": "2024-07-10",
       "duration_sec": 1489,
+      "duration_bucket": "15-30m",
       "view_count": 230031,
+      "views_per_day": 255.9,
       "like_count": 5339,
       "comment_count": 460,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3sWbcqSubJI/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 22,
@@ -11317,9 +12573,19 @@
       "title": "Quadrilaterals | One Shot | Class 9 Maths",
       "published_at": "2024-02-06",
       "duration_sec": 728,
+      "duration_bucket": "5-15m",
       "view_count": 200007,
+      "views_per_day": 189.8,
       "like_count": 3327,
       "comment_count": 400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/k7J5c3lgzoU/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 33,
@@ -11343,9 +12609,18 @@
       "title": "Heron's Formula | One Shot | Class 9 Maths",
       "published_at": "2024-02-10",
       "duration_sec": 612,
+      "duration_bucket": "5-15m",
       "view_count": 179792,
+      "views_per_day": 171.3,
       "like_count": 2931,
       "comment_count": 241,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CIxhT5cVugo/hqdefault.jpg",
+      "chapter_slugs": [
+        "herons_formula"
+      ],
       "comment_buckets": {
         "liked": 24,
         "missing_or_request": 15,
@@ -11388,9 +12663,16 @@
       "title": "🔥Class 9th|Maths|Chapter-14|New NCERT|Math of Space:Surface Area & Volume|Pranav Pandey",
       "published_at": "2026-09-30",
       "duration_sec": 4688,
+      "duration_bucket": "1h+",
       "view_count": 157953,
+      "views_per_day": 1820.3,
       "like_count": 1877,
       "comment_count": 384,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/s388dBamk8w/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 24,
@@ -11487,9 +12769,14 @@
       "title": "Class 9th Science Chapter 7🔥| Work, Energy and Simple Machines|New NCERT Exploration | Pranav Pandey",
       "published_at": "2026-09-20",
       "duration_sec": 440,
+      "duration_bucket": "5-15m",
       "view_count": 156474,
+      "views_per_day": 1616.9,
       "like_count": 1542,
       "comment_count": 154,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/mSnrmDgJdGE/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 17,
@@ -11524,9 +12811,16 @@
       "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 6",
       "published_at": "2026-05-05",
       "duration_sec": 2093,
+      "duration_bucket": "30-60m",
       "view_count": 151800,
+      "views_per_day": 646.6,
       "like_count": 1115,
       "comment_count": 114,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ipmoQqtfLKE/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 10,
@@ -11551,9 +12845,18 @@
       "title": "Triangles | One Shot | Class 9 Math",
       "published_at": "2024-02-03",
       "duration_sec": 563,
+      "duration_bucket": "5-15m",
       "view_count": 151738,
+      "views_per_day": 143.6,
       "like_count": 2573,
       "comment_count": 345,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/yxqsKXKHYhQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 26,
@@ -11588,9 +12891,30 @@
       "title": "Number Systems | Complete Chapter In One Shot | Class 9 Maths | 2025-2026",
       "published_at": "2025-04-16",
       "duration_sec": 6109,
+      "duration_bucket": "1h+",
       "view_count": 151181,
+      "views_per_day": 244.3,
       "like_count": 2535,
       "comment_count": 292,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/n56daQEnCkA/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "liked": 24,
         "missing_or_request": 26
@@ -11613,9 +12937,18 @@
       "title": "🔥Class 9th Math|Ch-10|How Quantities Combine:Understanding Data|ONE SHOT|Ganita Manjari-02|Pranav",
       "published_at": "2026-09-28",
       "duration_sec": 6410,
+      "duration_bucket": "1h+",
       "view_count": 148647,
+      "views_per_day": 1674.5,
       "like_count": 2083,
       "comment_count": 508,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2Wu389GZTAo/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 24,
@@ -11639,9 +12972,16 @@
       "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 2",
       "published_at": "2026-04-28",
       "duration_sec": 3056,
+      "duration_bucket": "30-60m",
       "view_count": 142186,
+      "views_per_day": 588.1,
       "like_count": 2076,
       "comment_count": 272,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/WcOQceLsfp0/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 30,
@@ -11665,9 +13005,16 @@
       "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 4",
       "published_at": "2026-05-01",
       "duration_sec": 2434,
+      "duration_bucket": "30-60m",
       "view_count": 137848,
+      "views_per_day": 577.3,
       "like_count": 1526,
       "comment_count": 169,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/eIXmsm5smkk/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 13,
@@ -11737,9 +13084,16 @@
       "title": "Introduction To Linear Polynomials | Part 1 | Chapter 2 | Ganita Manjari | Class 9 | ABHYAAS",
       "published_at": "2026-05-11",
       "duration_sec": 1707,
+      "duration_bucket": "15-30m",
       "view_count": 129833,
+      "views_per_day": 567.5,
       "like_count": 1748,
       "comment_count": 206,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/pB8D6QudDIw/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 28,
@@ -11763,9 +13117,30 @@
       "title": "Polynomials | Complete Chapter In One Shot | Class 9 Maths | 2025-2026",
       "published_at": "2025-04-30",
       "duration_sec": 5871,
+      "duration_bucket": "1h+",
       "view_count": 116789,
+      "views_per_day": 193.1,
       "like_count": 1916,
       "comment_count": 248,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/itohLulJMRo/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "linear_equations_two_variables",
+        "lines_and_angles",
+        "number_systems",
+        "polynomials",
+        "quadrilaterals",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 29,
@@ -11789,9 +13164,14 @@
       "title": "💊Class 9th Science Chapter 11 | Reproduction: How Life Continues | New NCERT Exploration Pranav Sir",
       "published_at": "2026-09-23",
       "duration_sec": 2185,
+      "duration_bucket": "30-60m",
       "view_count": 114321,
+      "views_per_day": 1219.1,
       "like_count": 1360,
       "comment_count": 178,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/DC3Ccv4eu9k/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 21,
@@ -11852,9 +13232,16 @@
       "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 5",
       "published_at": "2026-05-04",
       "duration_sec": 2743,
+      "duration_bucket": "30-60m",
       "view_count": 107972,
+      "views_per_day": 458.0,
       "like_count": 1100,
       "comment_count": 231,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/0wou4jPpeIQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 29,
@@ -11878,9 +13265,16 @@
       "title": "🔥Managing Your Personal Finances One Shot 🔥 Class 9 SST-02 Ch 5 | New NCERT Book | Pranav Sir",
       "published_at": "2026-10-22",
       "duration_sec": 9064,
+      "duration_bucket": "1h+",
       "view_count": 105042,
+      "views_per_day": 1621.7,
       "like_count": 1207,
       "comment_count": 377,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NqiiyC0h2A4/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 24,
@@ -11904,9 +13298,16 @@
       "title": "💊Class 9th|Maths|Chapter-07|The Mathematics of Maybe: Introduction to Probability One Shot| Pranav",
       "published_at": "2026-09-12",
       "duration_sec": 1940,
+      "duration_bucket": "30-60m",
       "view_count": 98171,
+      "views_per_day": 937.0,
       "like_count": 1986,
       "comment_count": 457,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tkT_S-PVNb0/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 23,
@@ -11930,9 +13331,16 @@
       "title": "🔥Class 9th|QuadrilateralChapter-12|New NCERT Maths Chapter-12|Ganita Manjari Part-02 | Pranav Pandey",
       "published_at": "2026-10-06",
       "duration_sec": 3789,
+      "duration_bucket": "1h+",
       "view_count": 95716,
+      "views_per_day": 1185.0,
       "like_count": 982,
       "comment_count": 212,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/IdQBrINU1TU/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 29,
@@ -11956,9 +13364,16 @@
       "title": "Introduction To Linear Polynomials | Part 2 | Chapter 2 | Ganita Manjari | Class 9 | ABHYAAS",
       "published_at": "2026-05-12",
       "duration_sec": 1907,
+      "duration_bucket": "30-60m",
       "view_count": 94308,
+      "views_per_day": 414.0,
       "like_count": 1117,
       "comment_count": 128,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/a4pImtd4fnY/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 26,
@@ -12020,9 +13435,18 @@
       "title": "🔥9th|Ganita Manjari-02|Exercise-14.1|Maths of Space:Surface Area & Volume|Pranav Pandey",
       "published_at": "2026-10-09",
       "duration_sec": 5806,
+      "duration_bucket": "1h+",
       "view_count": 76182,
+      "views_per_day": 979.5,
       "like_count": 655,
       "comment_count": 113,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VjIf80iy0Dc/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 7,
@@ -12138,9 +13562,16 @@
       "title": "🔥 Class 9|Hindi|Chapter-05|Aakhri Chattan Tak One Shot|Ganga|New Ncert Book|Pranav Pandey",
       "published_at": "2026-10-02",
       "duration_sec": 2250,
+      "duration_bucket": "30-60m",
       "view_count": 64872,
+      "views_per_day": 765.2,
       "like_count": 757,
       "comment_count": 173,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5anD7mx0fss/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 11,
@@ -12165,9 +13596,16 @@
       "title": "💊Class 9th|Chapter-14|Maths of Space: Surface Area and Volumes|Pranav Pandey",
       "published_at": "2026-11-27",
       "duration_sec": 2132,
+      "duration_bucket": "30-60m",
       "view_count": 64844,
+      "views_per_day": 2253.6,
       "like_count": 713,
       "comment_count": 139,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Lh_uYeO65Ic/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 12,
@@ -12192,9 +13630,14 @@
       "title": "Class 9 इरावती Chapter 2 🔥 | मातामहाः उपनेत्रम् | New NCERT | Pranav Sir",
       "published_at": "2026-09-17",
       "duration_sec": 1654,
+      "duration_bucket": "15-30m",
       "view_count": 50134,
+      "views_per_day": 502.5,
       "like_count": 761,
       "comment_count": 256,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/lDwICc9FswY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 8,
@@ -12219,9 +13662,16 @@
       "title": "🔥Class 9th|Ex-12.1|Ganita Manjari-02|Quadrilaterals|Pranav Pandey",
       "published_at": "2026-10-10",
       "duration_sec": 4978,
+      "duration_bucket": "1h+",
       "view_count": 47515,
+      "views_per_day": 618.9,
       "like_count": 545,
       "comment_count": 154,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/JxLIPUEjz94/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 16,
@@ -12246,9 +13696,16 @@
       "title": "🔥Class 9th|SST|Chapter-03|Atmosphere & Climate in 8 Min.||New NCERT Book|Pranav Pandey",
       "published_at": "2026-09-13",
       "duration_sec": 485,
+      "duration_bucket": "5-15m",
       "view_count": 47059,
+      "views_per_day": 453.5,
       "like_count": 563,
       "comment_count": 117,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wvO5UhuyRaY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 11,
@@ -12283,9 +13740,18 @@
       "title": "🔥Class 9th|Maths|Exercise-13.5|Two Variables,One Line|Pranav Pandey",
       "published_at": "2026-11-08",
       "duration_sec": 6668,
+      "duration_bucket": "1h+",
       "view_count": 41174,
+      "views_per_day": 861.9,
       "like_count": 392,
       "comment_count": 90,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vrd9mMgQgjA/hqdefault.jpg",
+      "chapter_slugs": [
+        "linear_equations_two_variables"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 10,
@@ -12310,9 +13776,16 @@
       "title": "💊Class 9th|Maths| I Am Up and Down and Round and Round|Chapter-05Pranav Pandey",
       "published_at": "2026-09-15",
       "duration_sec": 1963,
+      "duration_bucket": "30-60m",
       "view_count": 38039,
+      "views_per_day": 373.8,
       "like_count": 749,
       "comment_count": 196,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/7NltMCmYk4E/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 12,

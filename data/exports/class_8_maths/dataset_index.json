@@ -1,6 +1,6 @@
 {
   "track_id": "class_8_maths",
-  "exported_at": "2026-12-25T19:16:52+00:00",
+  "exported_at": "2026-12-25T20:25:52+00:00",
   "stats": {
     "top_channels": 5,
     "similar_channels": 20,
@@ -13,15 +13,39 @@
     },
     "comments_total": 2595,
     "comment_categories": {
-      "missing_or_request": 584,
-      "liked": 1458,
-      "both": 200,
-      "other": 353
+      "missing_or_request": 586,
+      "liked": 1454,
+      "both": 204,
+      "other": 351
     },
     "transcripts_ok": 73,
     "transcripts_no_captions": 1,
     "transcripts_error": 0,
     "total_transcript_est_tokens": 1108717
+  },
+  "subtag_breakdown": {
+    "track_id": "class_8_maths",
+    "total_request_comments": 790,
+    "untagged_request_comments": 360,
+    "subtags": {
+      "concept_confusion": 221,
+      "missing_example_or_pyq": 71,
+      "mistake_or_error": 54,
+      "notes_pdf_request": 48,
+      "next_part": 32,
+      "syllabus_mismatch": 19,
+      "quality_issue": 9,
+      "pacing_too_fast": 0,
+      "pacing_too_slow": 0
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_8_maths",
+    "total_videos": 74,
+    "mapped_videos": 0,
+    "unmapped_videos": 74,
+    "multi_chapter_videos": 0,
+    "chapters": []
   },
   "top_channels": [
     {
@@ -265,9 +289,16 @@
       "title": "Rational Number in One Shot | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-01-12",
       "duration_sec": 5237,
+      "duration_bucket": "1h+",
       "view_count": 5353812,
+      "views_per_day": 2959.9,
       "like_count": 119339,
       "comment_count": 23000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/GJnvCdnrgqQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 37,
@@ -373,9 +404,16 @@
       "title": "Factorization in One Shot | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-02-19",
       "duration_sec": 7452,
+      "duration_bucket": "1h+",
       "view_count": 4518549,
+      "views_per_day": 2551.7,
       "like_count": 97172,
       "comment_count": 16000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/HD3z0c9obrA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 8,
         "liked": 33,
@@ -517,9 +555,14 @@
       "title": "Algebraic Expression and Identities | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-02-16",
       "duration_sec": 6319,
+      "duration_bucket": "1h+",
       "view_count": 4125251,
+      "views_per_day": 2325.7,
       "like_count": 93093,
       "comment_count": 14000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/GQqQPY2wEQA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 34,
@@ -643,9 +686,16 @@
       "title": "Mensuration in One Shot (Part 1) | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-01-29",
       "duration_sec": 5781,
+      "duration_bucket": "1h+",
       "view_count": 4093516,
+      "views_per_day": 2284.6,
       "like_count": 82131,
       "comment_count": 14000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YpP6XEV0B34/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 30,
@@ -760,9 +810,16 @@
       "title": "Understanding Quadrilateral in One Shot | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-01-19",
       "duration_sec": 5244,
+      "duration_bucket": "1h+",
       "view_count": 4070073,
+      "views_per_day": 2258.9,
       "like_count": 87517,
       "comment_count": 11000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/I3vp_4WIiVo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 9,
         "liked": 31,
@@ -868,9 +925,16 @@
       "title": "Linear Equations in One Variable in One Shot | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-01-15",
       "duration_sec": 4696,
+      "duration_bucket": "1h+",
       "view_count": 4065787,
+      "views_per_day": 2251.5,
       "like_count": 107013,
       "comment_count": 13000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/FdS7KIVfks0/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 36,
@@ -967,9 +1031,16 @@
       "title": "Square and Square Roots in One Shot  | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-03-11",
       "duration_sec": 6036,
+      "duration_bucket": "1h+",
       "view_count": 3554712,
+      "views_per_day": 2030.3,
       "like_count": 78585,
       "comment_count": 10000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7iqAutdX2gs/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 40,
@@ -1093,9 +1164,16 @@
       "title": "Comparing Quantities in One Shot (Part 1) | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-02-23",
       "duration_sec": 6834,
+      "duration_bucket": "1h+",
       "view_count": 3476560,
+      "views_per_day": 1967.7,
       "like_count": 63755,
       "comment_count": 11000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7I7Z_ddhUhE/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 38,
@@ -1228,9 +1306,16 @@
       "title": "Exponents and Powers in One Shot | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-01-22",
       "duration_sec": 5340,
+      "duration_bucket": "1h+",
       "view_count": 3372284,
+      "views_per_day": 1874.7,
       "like_count": 81495,
       "comment_count": 11000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nfC8ihzSG58/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 37,
@@ -1336,9 +1421,16 @@
       "title": "Direct and Inverse Proportions in One Shot | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-02-26",
       "duration_sec": 4967,
+      "duration_bucket": "1h+",
       "view_count": 2324110,
+      "views_per_day": 1317.7,
       "like_count": 55680,
       "comment_count": 12000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oCx6f3wNP1w/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 23,
@@ -1445,9 +1537,16 @@
       "title": "Mensuration in One Shot (Part 2) | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-02-12",
       "duration_sec": 6714,
+      "duration_bucket": "1h+",
       "view_count": 1700749,
+      "views_per_day": 956.7,
       "like_count": 33646,
       "comment_count": 6100,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ypYpi2QSpao/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 43,
@@ -1580,9 +1679,16 @@
       "title": "Comparing Quantities in One Shot (Part 2) | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-02-24",
       "duration_sec": 6135,
+      "duration_bucket": "1h+",
       "view_count": 1668385,
+      "views_per_day": 944.8,
       "like_count": 31973,
       "comment_count": 4700,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/F2Gd_idGHOs/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 12,
         "liked": 33,
@@ -1706,9 +1812,16 @@
       "title": "Cube and Cube Roots in One Shot  | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-03-12",
       "duration_sec": 4161,
+      "duration_bucket": "1h+",
       "view_count": 1540323,
+      "views_per_day": 880.3,
       "like_count": 36728,
       "comment_count": 8600,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3nZvOWZhPjQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 41,
@@ -1796,9 +1909,16 @@
       "title": "Data Handling in One Shot  | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-03-09",
       "duration_sec": 6078,
+      "duration_bucket": "1h+",
       "view_count": 1502639,
+      "views_per_day": 857.3,
       "like_count": 34019,
       "comment_count": 5100,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/01nxKH9PNIs/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 41,
@@ -1922,9 +2042,17 @@
       "title": "Class 8 Maths Chapter 1 | Rational Numbers Full Chapter Explanation & Exercise",
       "published_at": "2021-11-05",
       "duration_sec": 12981,
+      "duration_bucket": "1h+",
       "view_count": 1037021,
+      "views_per_day": 552.5,
       "like_count": 14450,
       "comment_count": 2100,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/877YmPOZxhU/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 28,
         "missing_or_request": 10,
@@ -2075,9 +2203,17 @@
       "title": "Comparing Quantities - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 8",
       "published_at": "2022-01-01",
       "duration_sec": 20051,
+      "duration_bucket": "1h+",
       "view_count": 969755,
+      "views_per_day": 532.9,
       "like_count": 13272,
       "comment_count": 2600,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zzZfihe0TSg/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 38,
@@ -2300,9 +2436,14 @@
       "title": "Compound Interest - Comparing Quantities | Class 8 Maths",
       "published_at": "2019-12-17",
       "duration_sec": 398,
+      "duration_bucket": "5-15m",
       "view_count": 928250,
+      "views_per_day": 361.8,
       "like_count": 18146,
       "comment_count": 2100,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/HU29TTJ81vA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 7,
         "liked": 36,
@@ -2326,12 +2467,19 @@
       "title": "Linear Equations in One Variable - Exercise 2.1 | Class 8 Maths Chapter 2 | CBSE 2024-25",
       "published_at": "2024-04-18",
       "duration_sec": 3038,
+      "duration_bucket": "30-60m",
       "view_count": 906714,
+      "views_per_day": 923.5,
       "like_count": 13577,
       "comment_count": 2400,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Tfkk4GwyGXo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
-        "both": 4,
-        "liked": 30,
+        "both": 5,
+        "liked": 29,
         "missing_or_request": 10,
         "other": 6
       },
@@ -2390,9 +2538,16 @@
       "title": "Introduction to Graph in One Shot | Maths - Class 8th | Umang | Physics Wallah",
       "published_at": "2022-03-02",
       "duration_sec": 6235,
+      "duration_bucket": "1h+",
       "view_count": 905715,
+      "views_per_day": 514.7,
       "like_count": 18507,
       "comment_count": 3600,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vSDZAMsIaZI/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 36,
@@ -2516,9 +2671,17 @@
       "title": "Rational Numbers - Full Chapter Explanation NCERT Solutions | Class 8 Chapter 1",
       "published_at": "2021-02-04",
       "duration_sec": 9076,
+      "duration_bucket": "1h+",
       "view_count": 888114,
+      "views_per_day": 412.9,
       "like_count": 16244,
       "comment_count": 2700,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/s71xsxycp34/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 11,
         "liked": 29,
@@ -2633,9 +2796,17 @@
       "title": "Squares and Square Roots - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 6",
       "published_at": "2022-01-31",
       "duration_sec": 24294,
+      "duration_bucket": "1h+",
       "view_count": 872477,
+      "views_per_day": 487.5,
       "like_count": 12800,
       "comment_count": 1900,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-aV_XNYkAVM/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 36,
@@ -2930,9 +3101,17 @@
       "title": "Factorisation -  Full Chapter Explanation & Exercise | Class 8 Maths Chapter 14",
       "published_at": "2022-02-23",
       "duration_sec": 18106,
+      "duration_bucket": "1h+",
       "view_count": 821919,
+      "views_per_day": 465.2,
       "like_count": 11722,
       "comment_count": 1800,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JrUbN26vgDU/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 19,
@@ -3155,12 +3334,17 @@
       "title": "Fraction In Disguise Class 8 Maths || Ganit Prakash Part - 2",
       "published_at": "2026-02-24",
       "duration_sec": 5425,
+      "duration_bucket": "1h+",
       "view_count": 793598,
+      "views_per_day": 2603.7,
       "like_count": 8902,
       "comment_count": 3000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/aB9uHBGVfSc/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
-        "both": 4,
-        "liked": 24,
+        "both": 6,
+        "liked": 22,
         "missing_or_request": 20,
         "other": 2
       },
@@ -3273,9 +3457,16 @@
       "title": "Rational Number Class 8 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-08-16",
       "duration_sec": 5531,
+      "duration_bucket": "1h+",
       "view_count": 787717,
+      "views_per_day": 1585.6,
       "like_count": 15730,
       "comment_count": 4300,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/KkUPmbL0F-Q/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 45,
@@ -3390,9 +3581,16 @@
       "title": "Mensuration Class 8 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-11-03",
       "duration_sec": 4943,
+      "duration_bucket": "1h+",
       "view_count": 725752,
+      "views_per_day": 1737.1,
       "like_count": 13720,
       "comment_count": 4000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/goU7A8M1xQc/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 38,
@@ -3498,9 +3696,16 @@
       "title": "Natural Resources and Their Use Class 8 || NEW NCERT || SST || Complete Chapter",
       "published_at": "2025-12-30",
       "duration_sec": 2540,
+      "duration_bucket": "30-60m",
       "view_count": 696279,
+      "views_per_day": 1929.8,
       "like_count": 10080,
       "comment_count": 2000,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8AJU-oA0b0o/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 39,
@@ -3570,9 +3775,16 @@
       "title": "Nature of Matter: Elements, Compounds & Mixtures Class 8 || NEW NCERT || Science || Complete Chapter",
       "published_at": "2025-11-29",
       "duration_sec": 1698,
+      "duration_bucket": "15-30m",
       "view_count": 667249,
+      "views_per_day": 1703.0,
       "like_count": 7233,
       "comment_count": 2000,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/EKmYIm2y5xY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 38,
@@ -3624,9 +3836,17 @@
       "title": "Quadrilaterals | Maths | One Shot Revision | Class 8th | Exam Preparation",
       "published_at": "2026-08-08",
       "duration_sec": 6532,
+      "duration_bucket": "1h+",
       "view_count": 626390,
+      "views_per_day": 4480.6,
       "like_count": 0,
       "comment_count": 2200,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/H9wEht1QmRo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 20,
@@ -3750,9 +3970,16 @@
       "title": "Comparing Quantities Class 8 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-08-25",
       "duration_sec": 4656,
+      "duration_bucket": "1h+",
       "view_count": 626199,
+      "views_per_day": 1283.7,
       "like_count": 10329,
       "comment_count": 2200,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/4iau4z-NUCA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 29,
@@ -3849,9 +4076,16 @@
       "title": "A Square And A Cube | Maths Class 8 | One Shot By Priyanshu Sir",
       "published_at": "2026-06-03",
       "duration_sec": 5466,
+      "duration_bucket": "1h+",
       "view_count": 600284,
+      "views_per_day": 2916.8,
       "like_count": 11753,
       "comment_count": 4900,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JOHJnngMZd8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 19,
@@ -3967,9 +4201,16 @@
       "title": "Algebraic Expressions and Identities Class 8 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-10-16",
       "duration_sec": 3156,
+      "duration_bucket": "30-60m",
       "view_count": 588915,
+      "views_per_day": 1351.3,
       "like_count": 9528,
       "comment_count": 1900,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wWCyY8pK7x4/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 28,
@@ -4048,9 +4289,16 @@
       "title": "World Geography: Some Glimpses in One Shot 🔥 | Class 8 SST | Term 2 Exam Preparation",
       "published_at": "2026-10-21",
       "duration_sec": 5934,
+      "duration_bucket": "1h+",
       "view_count": 580126,
+      "views_per_day": 8816.4,
       "like_count": 0,
       "comment_count": 1100,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vdNsPwOcGpo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 6,
@@ -4219,9 +4467,17 @@
       "title": "Exponents and Powers - Full Chapter Explanation and NCERT Solutions | Class 8 Maths Chapter 12",
       "published_at": "2022-12-07",
       "duration_sec": 10699,
+      "duration_bucket": "1h+",
       "view_count": 577828,
+      "views_per_day": 390.5,
       "like_count": 8676,
       "comment_count": 1000,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/V5fJA748QGc/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 10,
         "liked": 27,
@@ -4390,9 +4646,16 @@
       "title": "Rational Numbers - Exercise 1.1 | Class 8 Mathematics Chapter 1 | CBSE 2024-25",
       "published_at": "2024-04-09",
       "duration_sec": 659,
+      "duration_bucket": "5-15m",
       "view_count": 575923,
+      "views_per_day": 581.3,
       "like_count": 9005,
       "comment_count": 1100,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2CcPzhRT1Ck/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 16,
@@ -4445,9 +4708,16 @@
       "title": "Electricity: Magnetic And Heating Effects Class 8 || NEW NCERT || Science || Complete Chapter",
       "published_at": "2026-01-17",
       "duration_sec": 1138,
+      "duration_bucket": "15-30m",
       "view_count": 562089,
+      "views_per_day": 1639.7,
       "like_count": 6548,
       "comment_count": 1300,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/es6RKnLLY9E/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 33,
@@ -4491,9 +4761,16 @@
       "title": "The Colonial Era in India Class 8 || NEW NCERT || SST || Complete Chapter",
       "published_at": "2025-11-22",
       "duration_sec": 3681,
+      "duration_bucket": "1h+",
       "view_count": 552010,
+      "views_per_day": 1384.2,
       "like_count": 8309,
       "comment_count": 2100,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/e4oHWSb12eY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 36,
@@ -4581,9 +4858,16 @@
       "title": "Factorisation Class 8 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-12-04",
       "duration_sec": 3452,
+      "duration_bucket": "30-60m",
       "view_count": 545534,
+      "views_per_day": 1410.4,
       "like_count": 8960,
       "comment_count": 1500,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tX53XTvKheA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 41,
         "missing_or_request": 9
@@ -4661,9 +4945,16 @@
       "title": "Squares and Square Roots - Exercise 6.1 Solutions | Class 8 NCERT Maths Chapter 6 (2022-23)",
       "published_at": "2021-10-18",
       "duration_sec": 2779,
+      "duration_bucket": "30-60m",
       "view_count": 544502,
+      "views_per_day": 287.4,
       "like_count": 10730,
       "comment_count": 1000,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ihi_7n1_7Oo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 37,
@@ -4706,12 +4997,17 @@
       "title": "A Square And A Cube Class 8 Maths Chapter 1 | New NCERT Maths Class 8 | Physics Wallah",
       "published_at": "2025-08-21",
       "duration_sec": 7197,
+      "duration_bucket": "1h+",
       "view_count": 543719,
+      "views_per_day": 1105.6,
       "like_count": 8677,
       "comment_count": 1600,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/_ffqUqyUzmg/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
-        "both": 7,
-        "liked": 21,
+        "both": 8,
+        "liked": 20,
         "missing_or_request": 22
       },
       "transcript": {
@@ -4904,9 +5200,14 @@
       "title": "The Baudhayana Pythagoras Theorem Class 8 Maths || Ganit Prakash Part - 2",
       "published_at": "2026-02-27",
       "duration_sec": 4605,
+      "duration_bucket": "1h+",
       "view_count": 533109,
+      "views_per_day": 1766.4,
       "like_count": 5607,
       "comment_count": 1300,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/LOqkR4L0gw8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 19,
@@ -5003,9 +5304,17 @@
       "title": "Data Handling - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 5",
       "published_at": "2021-10-31",
       "duration_sec": 15336,
+      "duration_bucket": "1h+",
       "view_count": 455380,
+      "views_per_day": 242.0,
       "like_count": 7212,
       "comment_count": 1200,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mPUQjcSMHPY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 32,
@@ -5219,9 +5528,16 @@
       "title": "Factorisation - Exercise 12.1 | Class 8 Maths Chapter 12 | CBSE 2024-25",
       "published_at": "2024-09-12",
       "duration_sec": 3001,
+      "duration_bucket": "30-60m",
       "view_count": 448195,
+      "views_per_day": 536.9,
       "like_count": 6585,
       "comment_count": 1800,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3VslfWuNARI/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 18,
         "missing_or_request": 6,
@@ -5291,9 +5607,16 @@
       "title": "Cubes and Cube Roots - Full Chapter Explanation | Class 8 Maths Chapter 7",
       "published_at": "2021-11-07",
       "duration_sec": 7469,
+      "duration_bucket": "1h+",
       "view_count": 424782,
+      "views_per_day": 226.6,
       "like_count": 7516,
       "comment_count": 979,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ql2rFWyoFGg/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 36,
@@ -5489,9 +5812,16 @@
       "title": "Algebraic Expressions and Identities - Exercise 8.1 | Class 8 Maths Chapter 8 | CBSE 2024-25",
       "published_at": "2024-07-06",
       "duration_sec": 1811,
+      "duration_bucket": "30-60m",
       "view_count": 377089,
+      "views_per_day": 417.7,
       "like_count": 6378,
       "comment_count": 1100,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Z4jqwTikSBM/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 33,
         "missing_or_request": 9,
@@ -5552,9 +5882,17 @@
       "title": "Linear Equation in One Variable - Full Chapter Explanation NCERT Solutions | Class 8 Maths Chapter 2",
       "published_at": "2022-11-26",
       "duration_sec": 25732,
+      "duration_bucket": "1h+",
       "view_count": 288936,
+      "views_per_day": 193.8,
       "like_count": 3395,
       "comment_count": 773,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/P-RBDUg-CGc/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 7,
         "liked": 34,
@@ -5660,9 +5998,16 @@
       "title": "Q 2(i) & (ii) - Ex 13.2 - Introduction To Graphs - Maths Class 8th - Chapter 13, CBSE",
       "published_at": "2026-02-02",
       "duration_sec": 415,
+      "duration_bucket": "5-15m",
       "view_count": 15931,
+      "views_per_day": 48.7,
       "like_count": 104,
       "comment_count": 43,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vquyGqd6WRQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 7,
@@ -5697,9 +6042,14 @@
       "title": "Class 8 CBSE Maths: POWER PLAY | Xylem Class 8 CBSE",
       "published_at": "2026-06-15",
       "duration_sec": 594,
+      "duration_bucket": "5-15m",
       "view_count": 15379,
+      "views_per_day": 79.4,
       "like_count": 213,
       "comment_count": 99,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/30_5SqKvK8w/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 3,
@@ -5733,9 +6083,16 @@
       "title": "Class 8 CBSE Maths | Power Play - Complete Chapter Guide | Xylem Class 8 CBSE",
       "published_at": "2026-09-17",
       "duration_sec": 812,
+      "duration_bucket": "5-15m",
       "view_count": 11911,
+      "views_per_day": 119.3,
       "like_count": 123,
       "comment_count": 18,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ivfEy9kl2YM/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 1,
@@ -5778,9 +6135,17 @@
       "title": "Class 8 CBSE Maths | A Square & a Cube / Full Chapter in 25 Minutes | Xylem Class 8 CBSE",
       "published_at": "2026-08-06",
       "duration_sec": 1652,
+      "duration_bucket": "15-30m",
       "view_count": 10430,
+      "views_per_day": 73.6,
       "like_count": 137,
       "comment_count": 35,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/GTZbIl5I-7Y/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 1,
@@ -5832,13 +6197,18 @@
       "title": "Introduction - Algebraic Expressions & Identities - Ch 8 - Class 8th Maths",
       "published_at": "2025-07-24",
       "duration_sec": 2575,
+      "duration_bucket": "30-60m",
       "view_count": 6844,
+      "views_per_day": 13.2,
       "like_count": 85,
       "comment_count": 14,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/HPxuK-nsCUk/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 3,
-        "missing_or_request": 1,
-        "other": 8
+        "missing_or_request": 3,
+        "other": 6
       },
       "transcript": {
         "status": "ok",
@@ -5904,9 +6274,16 @@
       "title": "Q 5(i) to (iii) - Ex 12.2 - Factorisation - Maths Class 8th - Chapter 12, CBSE",
       "published_at": "2025-11-16",
       "duration_sec": 605,
+      "duration_bucket": "5-15m",
       "view_count": 6254,
+      "views_per_day": 15.4,
       "like_count": 73,
       "comment_count": 27,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/U0LxPLBwEVg/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 3,
@@ -5940,9 +6317,14 @@
       "title": "Class 8 CBSE Maths | TOP 5 Questions in Fractions & Disguise | Xylem Class 8 CBSE",
       "published_at": "2026-11-11",
       "duration_sec": 897,
+      "duration_bucket": "5-15m",
       "view_count": 5922,
+      "views_per_day": 132.2,
       "like_count": 60,
       "comment_count": 9,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/3WwYhaI6cmQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 2,
         "other": 4
@@ -5984,9 +6366,14 @@
       "title": "Class 8 CBSE Maths: POWER PLAY : CHEAT NOTES | Xylem Class 8 CBSE",
       "published_at": "2026-07-02",
       "duration_sec": 600,
+      "duration_bucket": "5-15m",
       "view_count": 5916,
+      "views_per_day": 33.5,
       "like_count": 88,
       "comment_count": 6,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/u9PubA9D9ho/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 5
@@ -6019,9 +6406,16 @@
       "title": "Q 5(i) to (vii) - Ex 12.3 - Factorisation - Maths Class 8th - Chapter 12, CBSE",
       "published_at": "2026-01-22",
       "duration_sec": 1117,
+      "duration_bucket": "15-30m",
       "view_count": 5715,
+      "views_per_day": 16.9,
       "like_count": 83,
       "comment_count": 14,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CdFl82z1KiY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 4,
         "other": 5
@@ -6063,9 +6457,14 @@
       "title": "Class 8 CBSE Maths : Top 5 Questions in - A Square & a Cube | Xylem Class 8 CBSE",
       "published_at": "2026-06-02",
       "duration_sec": 1084,
+      "duration_bucket": "15-30m",
       "view_count": 5701,
+      "views_per_day": 27.6,
       "like_count": 95,
       "comment_count": 8,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/gWMT5BrVcfo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 1,
@@ -6108,9 +6507,14 @@
       "title": "Class 8 CBSE Maths | Power Play : Model Question Paper | Xylem Class 8 CBSE",
       "published_at": "2026-07-24",
       "duration_sec": 368,
+      "duration_bucket": "5-15m",
       "view_count": 5610,
+      "views_per_day": 36.2,
       "like_count": 67,
       "comment_count": 27,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/kCSMvACI4Ug/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 2,
@@ -6144,9 +6548,14 @@
       "title": "First Chapter of Class 9 CBSE Maths : What You Must Know Before School Starts | Xylem Class 8 CBSE",
       "published_at": "2026-03-21",
       "duration_sec": 866,
+      "duration_bucket": "5-15m",
       "view_count": 5095,
+      "views_per_day": 18.2,
       "like_count": 48,
       "comment_count": 10,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/GQHi9MVP4RM/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 2,
@@ -6189,9 +6598,16 @@
       "title": "Q 2(i) to (viii) - Ex 12.2 - Factorisation - Maths Class 8th - Chapter 12, CBSE",
       "published_at": "2025-11-13",
       "duration_sec": 1038,
+      "duration_bucket": "15-30m",
       "view_count": 4876,
+      "views_per_day": 12.0,
       "like_count": 57,
       "comment_count": 19,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/p2WUxxg20KQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 3,
         "missing_or_request": 3,
@@ -6234,9 +6650,16 @@
       "title": "Q 1 - Ex 7.3 - Comparing Quantities - Maths Class 8th - Chapter 7, CBSE",
       "published_at": "2025-07-21",
       "duration_sec": 513,
+      "duration_bucket": "5-15m",
       "view_count": 4650,
+      "views_per_day": 8.9,
       "like_count": 60,
       "comment_count": 8,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZnX5KfagpHo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "other": 6
@@ -6269,9 +6692,16 @@
       "title": "Q 1(i) to (viii) - Ex 12.2 - Factorisation - Maths Class 8th - Chapter 12, CBSE",
       "published_at": "2025-11-12",
       "duration_sec": 823,
+      "duration_bucket": "5-15m",
       "view_count": 4155,
+      "views_per_day": 10.2,
       "like_count": 70,
       "comment_count": 19,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/U8bM4zMySzM/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 1,
@@ -6314,9 +6744,16 @@
       "title": "Q 4(i) to (v) - Ex 12.2 - Factorisation - Maths Class 8th - Chapter 12, CBSE",
       "published_at": "2025-11-14",
       "duration_sec": 907,
+      "duration_bucket": "15-30m",
       "view_count": 4028,
+      "views_per_day": 9.9,
       "like_count": 52,
       "comment_count": 22,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/GGfBn6HpKQo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 2,
@@ -6360,9 +6797,14 @@
       "title": "Introduction - Factorization - Chapter 12 - NCERT Class 8th Maths",
       "published_at": "2025-11-08",
       "duration_sec": 2170,
+      "duration_bucket": "30-60m",
       "view_count": 3902,
+      "views_per_day": 9.5,
       "like_count": 66,
       "comment_count": 10,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/sG9KEGcoXKQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 1,
@@ -6423,9 +6865,14 @@
       "title": "Class 8 CBSE Maths Exam : Fractions in Disguise - A1 Level Question. | Xylem Class 8 CBSE",
       "published_at": "2026-11-04",
       "duration_sec": 419,
+      "duration_bucket": "5-15m",
       "view_count": 3763,
+      "views_per_day": 72.6,
       "like_count": 29,
       "comment_count": 4,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/PVAhDN8wb70/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 2
@@ -6458,9 +6905,16 @@
       "title": "Q 1(i) to (viii) - Ex 12.1 - Factorisation - Maths Class 8th - Chapter 12, CBSE",
       "published_at": "2025-11-09",
       "duration_sec": 1035,
+      "duration_bucket": "15-30m",
       "view_count": 3685,
+      "views_per_day": 8.9,
       "like_count": 43,
       "comment_count": 13,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/F-l-XL8I1YI/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 2,
@@ -6503,9 +6957,16 @@
       "title": "Q 4(i) to (iv) - Ex 8.2 - Algebric Expressions & Indentities - Maths Class 8th - Chapter 8, CBSE",
       "published_at": "2025-07-31",
       "duration_sec": 329,
+      "duration_bucket": "5-15m",
       "view_count": 3491,
+      "views_per_day": 6.8,
       "like_count": 38,
       "comment_count": 15,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/42LADqcYiJg/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 3,
         "other": 8
@@ -6538,9 +6999,16 @@
       "title": "Q 2(i) to (x) - Ex 12.1 - Factorisation - Maths Class 8th - Chapter 12, CBSE",
       "published_at": "2025-11-10",
       "duration_sec": 975,
+      "duration_bucket": "15-30m",
       "view_count": 3488,
+      "views_per_day": 8.5,
       "like_count": 36,
       "comment_count": 8,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/aXVK-D7yOGE/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 1,
@@ -6583,9 +7051,16 @@
       "title": "Q 2(i) to (iv) - Ex 8.4 - Algebric Expressions & Indentities - Maths Class 8th - Chapter 8, CBSE",
       "published_at": "2025-08-20",
       "duration_sec": 379,
+      "duration_bucket": "5-15m",
       "view_count": 3471,
+      "views_per_day": 7.0,
       "like_count": 35,
       "comment_count": 18,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iNVFyCQQNTI/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 9,
@@ -6646,9 +7121,16 @@
       "title": "Q1(i) to (xii) - Ex 5.4 - Squares & Square Root - Maths Class 8th - Chapter 5, CBSE",
       "published_at": "2025-06-21",
       "duration_sec": 1119,
+      "duration_bucket": "15-30m",
       "view_count": 3457,
+      "views_per_day": 6.3,
       "like_count": 49,
       "comment_count": 8,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/LdWrcw2cmJw/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 1,
@@ -6691,9 +7173,14 @@
       "title": "Introduction - Squares & Square Roots, Ch 5 - NCERT Class 8 Maths Solutions",
       "published_at": "2025-06-04",
       "duration_sec": 1636,
+      "duration_bucket": "15-30m",
       "view_count": 3418,
+      "views_per_day": 6.0,
       "like_count": 60,
       "comment_count": 6,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/IFPxVkg936A/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "other": 5
@@ -6744,9 +7231,16 @@
       "title": "Class 8 CBSE Maths | Power Play : Divisibility Rules Complete Guide | Xylem Class 8 CBSE",
       "published_at": "2026-08-20",
       "duration_sec": 459,
+      "duration_bucket": "5-15m",
       "view_count": 3304,
+      "views_per_day": 25.9,
       "like_count": 40,
       "comment_count": 3,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/SpcgPiiMxKA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 2
@@ -6779,9 +7273,14 @@
       "title": "Class 9 CBSE New NCERT:  Social Science / Easy or Hard ?| Xylem Class 8 CBSE",
       "published_at": "2026-03-21",
       "duration_sec": 1122,
+      "duration_bucket": "15-30m",
       "view_count": 3111,
+      "views_per_day": 11.1,
       "like_count": 27,
       "comment_count": 4,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/AgZZlLJIPGc/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 1,
@@ -6824,9 +7323,14 @@
       "title": "Class 8 CBSE Maths : Inside Chapter 1 | Xylem Class 8 CBSE",
       "published_at": "2026-04-10",
       "duration_sec": 460,
+      "duration_bucket": "5-15m",
       "view_count": 2757,
+      "views_per_day": 10.6,
       "like_count": 34,
       "comment_count": 4,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/jCXUWwOqF_4/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 3
@@ -6859,9 +7363,14 @@
       "title": "Class 8 CBSE Maths : What is Boudhanya - Pythagoras Theorem ? | Xylem Class 8 CBSE",
       "published_at": "2026-12-01",
       "duration_sec": 611,
+      "duration_bucket": "5-15m",
       "view_count": 1794,
+      "views_per_day": 72.3,
       "like_count": 18,
       "comment_count": 10,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/XtGfCMKnoQ8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 9
@@ -6903,9 +7412,14 @@
       "title": "Class 8 CBSE Maths : A Square & a Cube | Xylem Class 8 CBSE",
       "published_at": "2026-05-13",
       "duration_sec": 369,
+      "duration_bucket": "5-15m",
       "view_count": 1737,
+      "views_per_day": 7.7,
       "like_count": 40,
       "comment_count": 6,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/b2f1kKI4lZ0/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 5

@@ -1,6 +1,6 @@
 {
   "track_id": "class_10_maths",
-  "exported_at": "2026-12-25T19:22:25+00:00",
+  "exported_at": "2026-12-25T20:25:53+00:00",
   "stats": {
     "top_channels": 5,
     "similar_channels": 20,
@@ -14,14 +14,302 @@
     "comments_total": 3750,
     "comment_categories": {
       "missing_or_request": 965,
-      "liked": 1969,
-      "both": 233,
+      "liked": 1967,
+      "both": 235,
       "other": 583
     },
     "transcripts_ok": 75,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
     "total_transcript_est_tokens": 2179728
+  },
+  "subtag_breakdown": {
+    "track_id": "class_10_maths",
+    "total_request_comments": 1200,
+    "untagged_request_comments": 724,
+    "subtags": {
+      "missing_example_or_pyq": 125,
+      "mistake_or_error": 120,
+      "notes_pdf_request": 119,
+      "concept_confusion": 114,
+      "quality_issue": 15,
+      "next_part": 9,
+      "syllabus_mismatch": 4,
+      "pacing_too_fast": 1,
+      "pacing_too_slow": 0
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_10_maths",
+    "total_videos": 75,
+    "mapped_videos": 58,
+    "unmapped_videos": 17,
+    "multi_chapter_videos": 21,
+    "chapters": [
+      {
+        "chapter_slug": "introduction_to_trigonometry",
+        "videos": 19,
+        "captions_ok": 19,
+        "no_captions": 0,
+        "total_views": 136340385,
+        "avg_views_per_day": 11255.6,
+        "request_comments": 306,
+        "top_subtags": {
+          "missing_example_or_pyq": 26,
+          "mistake_or_error": 24,
+          "concept_confusion": 22,
+          "notes_pdf_request": 16
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "polynomials",
+        "videos": 18,
+        "captions_ok": 18,
+        "no_captions": 0,
+        "total_views": 127737547,
+        "avg_views_per_day": 10777.8,
+        "request_comments": 294,
+        "top_subtags": {
+          "mistake_or_error": 21,
+          "concept_confusion": 19,
+          "missing_example_or_pyq": 18,
+          "notes_pdf_request": 10
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "arithmetic_progressions",
+        "videos": 17,
+        "captions_ok": 17,
+        "no_captions": 0,
+        "total_views": 124649007,
+        "avg_views_per_day": 10705.9,
+        "request_comments": 282,
+        "top_subtags": {
+          "missing_example_or_pyq": 32,
+          "mistake_or_error": 32,
+          "concept_confusion": 19,
+          "notes_pdf_request": 9
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "real_numbers",
+        "videos": 15,
+        "captions_ok": 15,
+        "no_captions": 0,
+        "total_views": 121621256,
+        "avg_views_per_day": 12515.1,
+        "request_comments": 242,
+        "top_subtags": {
+          "missing_example_or_pyq": 18,
+          "mistake_or_error": 17,
+          "concept_confusion": 13,
+          "notes_pdf_request": 8
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "triangles",
+        "videos": 17,
+        "captions_ok": 17,
+        "no_captions": 0,
+        "total_views": 116241521,
+        "avg_views_per_day": 10067.4,
+        "request_comments": 279,
+        "top_subtags": {
+          "missing_example_or_pyq": 31,
+          "mistake_or_error": 25,
+          "concept_confusion": 19,
+          "notes_pdf_request": 13
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "quadratic_equations",
+        "videos": 15,
+        "captions_ok": 15,
+        "no_captions": 0,
+        "total_views": 114003796,
+        "avg_views_per_day": 11892.4,
+        "request_comments": 255,
+        "top_subtags": {
+          "concept_confusion": 19,
+          "mistake_or_error": 19,
+          "missing_example_or_pyq": 17,
+          "notes_pdf_request": 11
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "circles",
+        "videos": 14,
+        "captions_ok": 14,
+        "no_captions": 0,
+        "total_views": 109634416,
+        "avg_views_per_day": 12255.8,
+        "request_comments": 219,
+        "top_subtags": {
+          "mistake_or_error": 25,
+          "missing_example_or_pyq": 19,
+          "concept_confusion": 12,
+          "notes_pdf_request": 8
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "pair_linear_equations",
+        "videos": 14,
+        "captions_ok": 14,
+        "no_captions": 0,
+        "total_views": 107598938,
+        "avg_views_per_day": 11426.5,
+        "request_comments": 210,
+        "top_subtags": {
+          "missing_example_or_pyq": 14,
+          "mistake_or_error": 14,
+          "concept_confusion": 12,
+          "notes_pdf_request": 9
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "statistics",
+        "videos": 13,
+        "captions_ok": 13,
+        "no_captions": 0,
+        "total_views": 105228118,
+        "avg_views_per_day": 12130.2,
+        "request_comments": 201,
+        "top_subtags": {
+          "mistake_or_error": 20,
+          "missing_example_or_pyq": 17,
+          "concept_confusion": 14,
+          "notes_pdf_request": 5
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "surface_areas_volumes",
+        "videos": 13,
+        "captions_ok": 13,
+        "no_captions": 0,
+        "total_views": 103627739,
+        "avg_views_per_day": 12002.0,
+        "request_comments": 222,
+        "top_subtags": {
+          "mistake_or_error": 23,
+          "missing_example_or_pyq": 22,
+          "concept_confusion": 19,
+          "notes_pdf_request": 6
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "coordinate_geometry",
+        "videos": 14,
+        "captions_ok": 14,
+        "no_captions": 0,
+        "total_views": 102650803,
+        "avg_views_per_day": 10614.9,
+        "request_comments": 226,
+        "top_subtags": {
+          "missing_example_or_pyq": 28,
+          "mistake_or_error": 24,
+          "concept_confusion": 16,
+          "notes_pdf_request": 7
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "areas_related_to_circles",
+        "videos": 12,
+        "captions_ok": 12,
+        "no_captions": 0,
+        "total_views": 100223754,
+        "avg_views_per_day": 12555.5,
+        "request_comments": 199,
+        "top_subtags": {
+          "mistake_or_error": 24,
+          "missing_example_or_pyq": 16,
+          "concept_confusion": 11,
+          "notes_pdf_request": 6
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "probability",
+        "videos": 12,
+        "captions_ok": 12,
+        "no_captions": 0,
+        "total_views": 98770485,
+        "avg_views_per_day": 12533.8,
+        "request_comments": 184,
+        "top_subtags": {
+          "missing_example_or_pyq": 17,
+          "mistake_or_error": 12,
+          "concept_confusion": 10,
+          "notes_pdf_request": 8
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "applications_of_trigonometry",
+        "videos": 11,
+        "captions_ok": 11,
+        "no_captions": 0,
+        "total_views": 98006382,
+        "avg_views_per_day": 13517.6,
+        "request_comments": 181,
+        "top_subtags": {
+          "missing_example_or_pyq": 14,
+          "mistake_or_error": 12,
+          "concept_confusion": 11,
+          "notes_pdf_request": 7
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      }
+    ]
   },
   "top_channels": [
     {
@@ -265,9 +553,31 @@
       "title": "Class 10th Trigonometry One Shot 🔥 | Class 10 Maths Chapter 8 | Shobhit Nirwan",
       "published_at": "2025-01-25",
       "duration_sec": 16754,
+      "duration_bucket": "1h+",
       "view_count": 18710748,
+      "views_per_day": 26737.1,
       "like_count": 376200,
       "comment_count": 29000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/sRZbjNtOflY/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 9,
         "liked": 23,
@@ -545,9 +855,18 @@
       "title": "Trigonometry ONE SHOT 🔥 | Class 10 Maths Chapter 8 | Ritik Mishra",
       "published_at": "2025-10-26",
       "duration_sec": 16010,
+      "duration_bucket": "1h+",
       "view_count": 12736917,
+      "views_per_day": 29912.6,
       "like_count": 197201,
       "comment_count": 19000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wdaBwIv7Jso/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 26,
@@ -798,12 +1117,34 @@
       "title": "Class 10th Real Numbers One Shot 🔥 | Class 10 Maths Chapter 1 | Shobhit Nirwan",
       "published_at": "2025-02-01",
       "duration_sec": 8893,
+      "duration_bucket": "1h+",
       "view_count": 12619724,
+      "views_per_day": 18215.4,
       "like_count": 251832,
       "comment_count": 30000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-UdHmSTmQtw/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
-        "both": 1,
-        "liked": 15,
+        "both": 2,
+        "liked": 14,
         "missing_or_request": 9,
         "other": 25
       },
@@ -961,9 +1302,19 @@
       "title": "Real Numbers ONE SHOT 🔥 | Class 10 Maths Chapter 1 | Complete Chapter | By Ritik Mishra",
       "published_at": "2025-08-11",
       "duration_sec": 10242,
+      "duration_bucket": "1h+",
       "view_count": 11172165,
+      "views_per_day": 22264.0,
       "like_count": 249385,
       "comment_count": 22000,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MX1iSpb4tRE/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 17,
@@ -1088,9 +1439,31 @@
       "title": "Class 10th Triangles One Shot 🔥 | Class 10 Maths Chapter 6 | Shobhit Nirwan",
       "published_at": "2025-01-27",
       "duration_sec": 14037,
+      "duration_bucket": "1h+",
       "view_count": 10331487,
+      "views_per_day": 14805.7,
       "like_count": 221911,
       "comment_count": 17000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/GY_u1srfGnU/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 27,
@@ -1323,9 +1696,31 @@
       "title": "Class 10th Pair of Linear Eq in 2 Variables One Shot 🔥 | Class 10 Maths Chapter 3 | Shobhit Nirwan",
       "published_at": "2025-02-04",
       "duration_sec": 9854,
+      "duration_bucket": "1h+",
       "view_count": 9270660,
+      "views_per_day": 13439.5,
       "like_count": 245700,
       "comment_count": 17000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/p_yr53bhesU/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "liked": 12,
         "missing_or_request": 5,
@@ -1503,9 +1898,18 @@
       "title": "Class 10th Maths Maha Marathon - Trigonometry, Real Numbers & Polynomials 🔥 | Shobhit Nirwan",
       "published_at": "2025-03-01",
       "duration_sec": 27320,
+      "duration_bucket": "1h+",
       "view_count": 9211688,
+      "views_per_day": 13856.2,
       "like_count": 290324,
       "comment_count": 32000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/4n9D-hl01i4/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry",
+        "polynomials",
+        "real_numbers"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 32,
@@ -1584,9 +1988,31 @@
       "title": "Class 10th Statistics One Shot 🔥 | Class 10 Maths Chapter 13 | Shobhit Nirwan",
       "published_at": "2025-02-06",
       "duration_sec": 8832,
+      "duration_bucket": "1h+",
       "view_count": 7930508,
+      "views_per_day": 11530.2,
       "like_count": 206013,
       "comment_count": 12000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/fFncQze5dBc/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 13,
@@ -1747,9 +2173,31 @@
       "title": "Class 10th Quadratic Equations One Shot 🔥 | Class 10 Maths Chapter 4 | Shobhit Nirwan",
       "published_at": "2025-02-05",
       "duration_sec": 12391,
+      "duration_bucket": "1h+",
       "view_count": 7832856,
+      "views_per_day": 11371.7,
       "like_count": 185029,
       "comment_count": 10000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/t8fUmrKnvEM/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 20,
@@ -1964,9 +2412,18 @@
       "title": "Triangles ONE SHOT 🔥 | Class 10 Maths Chapter 6 | Ritik Mishra",
       "published_at": "2025-11-10",
       "duration_sec": 15121,
+      "duration_bucket": "1h+",
       "view_count": 7586090,
+      "views_per_day": 18466.4,
       "like_count": 127081,
       "comment_count": 15000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nxo1ItY3oTo/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 9,
         "liked": 27,
@@ -2388,9 +2845,18 @@
       "title": "Arithmetic Progressions ONE SHOT 🔥 | Class 10 Maths Chapter 5 | Ritik Mishra",
       "published_at": "2025-12-02",
       "duration_sec": 16597,
+      "duration_bucket": "1h+",
       "view_count": 7518355,
+      "views_per_day": 19337.1,
       "like_count": 85586,
       "comment_count": 8600,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vsGPaLIAW10/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 16,
@@ -2911,9 +3377,18 @@
       "title": "Hum Nahi Rukne Wale !! - Class 10th Polynomials One Shot 🔥| Shobhit Nirwan",
       "published_at": "2025-02-03",
       "duration_sec": 4891,
+      "duration_bucket": "1h+",
       "view_count": 7499507,
+      "views_per_day": 10856.2,
       "like_count": 229765,
       "comment_count": 29000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Hnoe8hNPFr8/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 20,
@@ -3020,9 +3495,31 @@
       "title": "Class 10th Circles One Shot 🔥 | Class 10 Maths Chapter 10 | Shobhit Nirwan",
       "published_at": "2025-01-29",
       "duration_sec": 11628,
+      "duration_bucket": "1h+",
       "view_count": 7299488,
+      "views_per_day": 10490.7,
       "like_count": 162128,
       "comment_count": 13000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wYshjXUHgLA/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 9,
         "liked": 15,
@@ -3228,12 +3725,23 @@
       "title": "Polynomials ONE SHOT 🔥 | Class 10 Maths Chapter 2 | Complete Chapter | By Ritik Mishra",
       "published_at": "2025-08-26",
       "duration_sec": 10798,
+      "duration_bucket": "1h+",
       "view_count": 7194071,
+      "views_per_day": 14778.2,
       "like_count": 161086,
       "comment_count": 16000,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kiegUjhq8Ao/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials",
+        "quadratic_equations"
+      ],
       "comment_buckets": {
-        "both": 2,
-        "liked": 21,
+        "both": 3,
+        "liked": 20,
         "missing_or_request": 16,
         "other": 11
       },
@@ -3382,9 +3890,31 @@
       "title": "Class 10th Coordinate Geometry One Shot 🔥 | Class 10 Maths Chapter 7 | Shobhit Nirwan",
       "published_at": "2025-01-28",
       "duration_sec": 13417,
+      "duration_bucket": "1h+",
       "view_count": 7079364,
+      "views_per_day": 10159.7,
       "like_count": 165175,
       "comment_count": 10000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/TmvcTktQPDo/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 22,
@@ -3617,9 +4147,20 @@
       "title": "Class 10th Maths Maha Marathon - CH-1 TO CH-5 🔥 | STAGE-2 | Shobhit Nirwan",
       "published_at": "2025-03-07",
       "duration_sec": 19679,
+      "duration_bucket": "1h+",
       "view_count": 6728749,
+      "views_per_day": 10213.6,
       "like_count": 222281,
       "comment_count": 12000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/4ytrRmWW5V0/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 24,
@@ -3708,9 +4249,18 @@
       "title": "Circles One Shot 🔥 | Class 10 Maths Chapter 10 | Ritik Mishra",
       "published_at": "2025-12-13",
       "duration_sec": 13286,
+      "duration_bucket": "1h+",
       "view_count": 6696589,
+      "views_per_day": 17725.0,
       "like_count": 68314,
       "comment_count": 8700,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/dazX40Ct7J0/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 25,
@@ -4006,9 +4556,19 @@
       "title": "Statistics One Shot 🔥 | Class 10 Maths Chapter 13 | Complete Chapter | Ritik Mishra",
       "published_at": "2026-01-20",
       "duration_sec": 7851,
+      "duration_bucket": "1h+",
       "view_count": 6335043,
+      "views_per_day": 18643.2,
       "like_count": 58510,
       "comment_count": 6800,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BPRM1J8QCb8/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 14,
@@ -4187,9 +4747,18 @@
       "title": "Pair Of Linear Equations In Two Variables ONE SHOT 🔥 | Class 10 Maths Chapter 3 | Ritik Mishra",
       "published_at": "2025-09-21",
       "duration_sec": 11489,
+      "duration_bucket": "1h+",
       "view_count": 6224200,
+      "views_per_day": 13507.2,
       "like_count": 128736,
       "comment_count": 14000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/uz1yjvlu-RU/hqdefault.jpg",
+      "chapter_slugs": [
+        "pair_linear_equations"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 15,
@@ -4629,9 +5198,31 @@
       "title": "Class 10th Arithmetic Progressions One Shot 🔥 | Class 10 Maths Chapter 5 | Shobhit Nirwan",
       "published_at": "2025-02-02",
       "duration_sec": 13644,
+      "duration_bucket": "1h+",
       "view_count": 6045340,
+      "views_per_day": 8738.5,
       "like_count": 146795,
       "comment_count": 9000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NUsxSiOpW54/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 28,
@@ -4864,9 +5455,18 @@
       "title": "Quadratic Equations ONE SHOT 🔥 | Class 10 Maths Chapter 4 | Ritik Mishra",
       "published_at": "2025-10-07",
       "duration_sec": 11843,
+      "duration_bucket": "1h+",
       "view_count": 5856276,
+      "views_per_day": 13166.0,
       "like_count": 127793,
       "comment_count": 19000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hayFtYnAB-Q/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadratic_equations"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 17,
@@ -5036,9 +5636,18 @@
       "title": "Probability One Shot 🔥 | Class 10 Maths Chapter 14 | Ritik Mishra",
       "published_at": "2026-01-16",
       "duration_sec": 9483,
+      "duration_bucket": "1h+",
       "view_count": 5621612,
+      "views_per_day": 16351.2,
       "like_count": 42948,
       "comment_count": 3900,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/u1A7OvCJgIM/hqdefault.jpg",
+      "chapter_slugs": [
+        "probability"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 38,
@@ -5207,9 +5816,18 @@
       "title": "Surface Areas and Volumes One Shot 🔥 | Class 10 Maths Chapter 12 | Ritik Mishra",
       "published_at": "2026-01-14",
       "duration_sec": 8977,
+      "duration_bucket": "1h+",
       "view_count": 5536621,
+      "views_per_day": 16010.8,
       "like_count": 45186,
       "comment_count": 4400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9-__HOYREi8/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 16,
@@ -5325,9 +5943,31 @@
       "title": "Class 10th Some Applications of Trigonometry One Shot 🔥 | Class 10 Maths Chapter 9 | Shobhit Nirwan",
       "published_at": "2025-01-26",
       "duration_sec": 14655,
+      "duration_bucket": "1h+",
       "view_count": 5514028,
+      "views_per_day": 7890.7,
       "like_count": 149282,
       "comment_count": 6500,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/rEg_uRmnNNg/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 25,
@@ -5578,9 +6218,19 @@
       "title": "Some Applications of Trigonometry One Shot 🔥 | Class 10 Maths Chapter 9 | Ritik Mishra",
       "published_at": "2026-01-09",
       "duration_sec": 11139,
+      "duration_bucket": "1h+",
       "view_count": 5372179,
+      "views_per_day": 15313.9,
       "like_count": 34265,
       "comment_count": 3200,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/otABxL0TP6U/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "introduction_to_trigonometry"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 26,
@@ -5885,9 +6535,19 @@
       "title": "Areas Related to Circles One Shot 🔥 | Class 10 Maths Chapter 11 | Ritik Mishra",
       "published_at": "2025-12-23",
       "duration_sec": 8577,
+      "duration_bucket": "1h+",
       "view_count": 5360904,
+      "views_per_day": 14575.4,
       "like_count": 36381,
       "comment_count": 5300,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/usf6lf_3DnU/hqdefault.jpg",
+      "chapter_slugs": [
+        "areas_related_to_circles",
+        "circles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 23,
@@ -6030,9 +6690,16 @@
       "title": "Class 10th Maths Maha Marathon - Some App of Trigonometry & Coord. Geometry 🔥 | Shobhit Nirwan",
       "published_at": "2025-03-02",
       "duration_sec": 20618,
+      "duration_bucket": "1h+",
       "view_count": 5200691,
+      "views_per_day": 7834.7,
       "like_count": 212419,
       "comment_count": 12000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/SY1nC7K3Fks/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 16,
@@ -6094,9 +6761,17 @@
       "title": "Class 10th Maths Maha Marathon - Triangles & Arithmetic Progressions 🔥 | Shobhit Nirwan",
       "published_at": "2025-03-03",
       "duration_sec": 20178,
+      "duration_bucket": "1h+",
       "view_count": 5182735,
+      "views_per_day": 7819.4,
       "like_count": 196123,
       "comment_count": 10000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/zB6TxSkGg2k/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 34,
@@ -6158,9 +6833,18 @@
       "title": "Class - 10th, Ex 5.2, Q1 to Q10 (Arithmetic Progressions) || New NCERT || CBSE || Green Board",
       "published_at": "2023-08-28",
       "duration_sec": 5488,
+      "duration_bucket": "1h+",
       "view_count": 4609063,
+      "views_per_day": 3791.0,
       "like_count": 48999,
       "comment_count": 4500,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mzGNPPylIog/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 27,
@@ -6275,9 +6959,18 @@
       "title": "Class - 10th, Ex 5.1, Q1 to Q4 (Arithmetic Progressions) || New NCERT || CBSE || Green Board",
       "published_at": "2023-08-17",
       "duration_sec": 4289,
+      "duration_bucket": "1h+",
       "view_count": 4253191,
+      "views_per_day": 3466.9,
       "like_count": 50931,
       "comment_count": 4100,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BFXeD4KmJ4g/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 21,
@@ -6374,9 +7067,16 @@
       "title": "Class - 10 Ex - 6.3, Q1 to Q16 (Triangles) || NEW NCERT CBSE || Green Board",
       "published_at": "2023-11-20",
       "duration_sec": 6547,
+      "duration_bucket": "1h+",
       "view_count": 4187282,
+      "views_per_day": 3699.7,
       "like_count": 43774,
       "comment_count": 3800,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/HeegfKjkNbY/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 28,
@@ -6554,9 +7254,18 @@
       "title": "Class 10 Ex 8.1 Q1 to Q11 || Trigonometry class 10, trigonometry CBSE NCERT, NEW",
       "published_at": "2024-05-21",
       "duration_sec": 4358,
+      "duration_bucket": "1h+",
       "view_count": 4030519,
+      "views_per_day": 4248.0,
       "like_count": 50966,
       "comment_count": 3300,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_uv3nTo_Shk/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 39,
@@ -6699,9 +7408,16 @@
       "title": "Class - 10 Ex - 13.1 Q1 to Q9 (Statistics) || NEW NCERT || CBSE GREEN Board",
       "published_at": "2023-12-25",
       "duration_sec": 4569,
+      "duration_bucket": "1h+",
       "view_count": 3828853,
+      "views_per_day": 3490.9,
       "like_count": 39514,
       "comment_count": 6600,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/imfKNy2LAGk/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 21,
@@ -6826,9 +7542,16 @@
       "title": "Class - 10 Ex - 6.2, Q-1,2,3,4,5,6,7,8,9,10 (Triangles) || NEW NCERT CBSE || Green Board",
       "published_at": "2023-11-18",
       "duration_sec": 3715,
+      "duration_bucket": "1h+",
       "view_count": 3792685,
+      "views_per_day": 3345.1,
       "like_count": 39543,
       "comment_count": 3800,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/qUqFGrk5T0A/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 15,
@@ -6980,9 +7703,16 @@
       "title": "Class - 10, Ex - 12.1, Q1 to Q9 (Surface Areas and Volumes) New NCERT CBSE || Green Board",
       "published_at": "2024-09-24",
       "duration_sec": 3348,
+      "duration_bucket": "30-60m",
       "view_count": 3228268,
+      "views_per_day": 3923.5,
       "like_count": 32497,
       "comment_count": 4900,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/TRg8N2_SpDI/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 19,
@@ -7062,9 +7792,18 @@
       "title": "Coordinate Geometry ONE SHOT 🔥 | Class 10 Maths Chapter 7 | Ritik Mishra",
       "published_at": "2025-11-24",
       "duration_sec": 10787,
+      "duration_bucket": "1h+",
       "view_count": 3145815,
+      "views_per_day": 7927.9,
       "like_count": 80833,
       "comment_count": 8200,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/TXDyGK_GdNM/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 18,
@@ -7449,9 +8188,16 @@
       "title": "Class - 10 Ex - 11.1 Q1 to Q7 (Areas related to Cirlces) || New NCERT || CBSE || Green Board",
       "published_at": "2024-09-03",
       "duration_sec": 2413,
+      "duration_bucket": "30-60m",
       "view_count": 3103062,
+      "views_per_day": 3677.5,
       "like_count": 31714,
       "comment_count": 2900,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/3h3OfiXLuUA/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 31,
@@ -7521,9 +8267,16 @@
       "title": "Class - 10 Ex - 7.1, Q1 to Q10 (Coordinate Geometry) || NEW NCERT CBSE || Green Board",
       "published_at": "2023-11-26",
       "duration_sec": 5738,
+      "duration_bucket": "1h+",
       "view_count": 2839447,
+      "views_per_day": 2522.1,
       "like_count": 31934,
       "comment_count": 2900,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/dv6qX_zISAA/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "liked": 35,
         "missing_or_request": 6,
@@ -7647,9 +8400,16 @@
       "title": "Class - 10 Ex - 10.2 Q1 to Q8 (Cirlces) || New NCERT || CBSE || Green Board",
       "published_at": "2024-08-27",
       "duration_sec": 2151,
+      "duration_bucket": "30-60m",
       "view_count": 2714073,
+      "views_per_day": 3190.0,
       "like_count": 26954,
       "comment_count": 2100,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/NqDzLWGcbQw/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 20,
@@ -7711,9 +8471,18 @@
       "title": "Ex - 8.3, Q1 to Q4 Class 10, Trigonometry ch 8 || CBSE Oneshot || #trigonometryclass10",
       "published_at": "2024-11-04",
       "duration_sec": 6418,
+      "duration_bucket": "1h+",
       "view_count": 2535913,
+      "views_per_day": 3243.7,
       "like_count": 30515,
       "comment_count": 2500,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pUpQZJxpjYg/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 17,
@@ -7838,9 +8607,16 @@
       "title": "Class - 10 Ch - 13, Introduction to Statistics || NEW NCERT CBSE GREEN Board",
       "published_at": "2023-12-07",
       "duration_sec": 2165,
+      "duration_bucket": "30-60m",
       "view_count": 2430019,
+      "views_per_day": 2179.8,
       "like_count": 33701,
       "comment_count": 3400,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/EgVJDIlh59A/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
       "comment_buckets": {
         "liked": 24,
         "missing_or_request": 5,
@@ -7901,9 +8677,18 @@
       "title": "Class - 10th, Ex 5.2, Q11 to Q20 (Arithmetic Progressions) || New NCERT || CBSE || Green Board",
       "published_at": "2023-09-08",
       "duration_sec": 3295,
+      "duration_bucket": "30-60m",
       "view_count": 2410314,
+      "views_per_day": 2000.6,
       "like_count": 28397,
       "comment_count": 1600,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VKCKenKitPM/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 33,
@@ -7982,9 +8767,14 @@
       "title": "My REQUEST to CBSE 🙏🏻 Class 10th Maths Exam | CBSE Board Exams 2026 | Ritik Mishra",
       "published_at": "2026-02-21",
       "duration_sec": 333,
+      "duration_bucket": "5-15m",
       "view_count": 2283481,
+      "views_per_day": 7418.6,
       "like_count": 122821,
       "comment_count": 28000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/4w4r6TvAztk/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 12,
@@ -8019,9 +8809,18 @@
       "title": "Class - 10, Ex - 12.2, Q1 to Q8 (Surface Areas and Volumes) New NCERT CBSE || Green Board",
       "published_at": "2024-09-25",
       "duration_sec": 3079,
+      "duration_bucket": "30-60m",
       "view_count": 2228647,
+      "views_per_day": 2711.9,
       "like_count": 25680,
       "comment_count": 2700,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ca5sVjrLL90/hqdefault.jpg",
+      "chapter_slugs": [
+        "areas_related_to_circles",
+        "circles",
+        "surface_areas_volumes"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 24,
@@ -8101,9 +8900,16 @@
       "title": "Class - 10 Ex - 7.2, Q1 to Q10 (Coordinate Geometry) || NEW NCERT CBSE || Green Board",
       "published_at": "2023-11-27",
       "duration_sec": 4081,
+      "duration_bucket": "1h+",
       "view_count": 2144815,
+      "views_per_day": 1906.8,
       "like_count": 22579,
       "comment_count": 1900,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/VWQDEuP3hTU/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 36,
@@ -8227,9 +9033,18 @@
       "title": "Complete Coordinate Geometry in One Video by Ritik Sir || Chapter - 7 || Class 10 Maths",
       "published_at": "2025-03-09",
       "duration_sec": 6504,
+      "duration_bucket": "1h+",
       "view_count": 1886523,
+      "views_per_day": 2872.3,
       "like_count": 31661,
       "comment_count": 2500,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9Us5-Q0V_C4/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 38,
@@ -8353,9 +9168,19 @@
       "title": "POLYNOMIALS - Complete Revision in 15 Minutes 🔥 | Class 10th Board",
       "published_at": "2024-12-11",
       "duration_sec": 1055,
+      "duration_bucket": "15-30m",
       "view_count": 1720012,
+      "views_per_day": 2309.3,
       "like_count": 33582,
       "comment_count": 1600,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/rD7ThbyTh-k/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "liked": 38,
         "missing_or_request": 12
@@ -8397,9 +9222,18 @@
       "title": "Complete Triangles in One Video by Ritik Sir || Chapter - 6 || Class 10 Maths",
       "published_at": "2025-03-09",
       "duration_sec": 12990,
+      "duration_bucket": "1h+",
       "view_count": 1343313,
+      "views_per_day": 2045.2,
       "like_count": 23106,
       "comment_count": 1900,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/G4ei87_yUMU/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 39,
@@ -8622,9 +9456,18 @@
       "title": "Complete Arithmetic Progressions in One Video || Chapter - 5 || Class 10 Maths",
       "published_at": "2025-03-07",
       "duration_sec": 12741,
+      "duration_bucket": "1h+",
       "view_count": 1312397,
+      "views_per_day": 1992.1,
       "like_count": 23302,
       "comment_count": 2500,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ws1FzLaHhCk/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 40,
@@ -8847,9 +9690,18 @@
       "title": "Complete Polynomials in One Video By Ritik Sir || Chapter - 2 || Class 10 Maths",
       "published_at": "2025-03-07",
       "duration_sec": 9315,
+      "duration_bucket": "1h+",
       "view_count": 1234257,
+      "views_per_day": 1873.5,
       "like_count": 20184,
       "comment_count": 2700,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/21H8oo3nxP0/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 37,
@@ -9018,9 +9870,19 @@
       "title": "PAIR OF LINEAR EQUATIONS IN 2 VARIABLES - Complete Revision in 10 Minutes 🔥 | Class 10th Board",
       "published_at": "2024-12-21",
       "duration_sec": 567,
+      "duration_bucket": "5-15m",
       "view_count": 1166150,
+      "views_per_day": 1587.0,
       "like_count": 17879,
       "comment_count": 1000,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/S6hCiHmky_U/hqdefault.jpg",
+      "chapter_slugs": [
+        "pair_linear_equations"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 19,
@@ -9055,9 +9917,20 @@
       "title": "TRIGONOMETRY - Complete Revision in 30 Minutes 🔥 | Class 10th Board",
       "published_at": "2024-12-03",
       "duration_sec": 1698,
+      "duration_bucket": "15-30m",
       "view_count": 1150983,
+      "views_per_day": 1528.9,
       "like_count": 18926,
       "comment_count": 894,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hOjWdH2jMqo/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry",
+        "triangles"
+      ],
       "comment_buckets": {
         "liked": 25,
         "missing_or_request": 17,
@@ -9109,9 +9982,18 @@
       "title": "Complete Real Numbers in One Video By Ritik Sir || Chapter - 1 || Class 10 Maths",
       "published_at": "2025-03-07",
       "duration_sec": 9960,
+      "duration_bucket": "1h+",
       "view_count": 998413,
+      "views_per_day": 1515.5,
       "like_count": 19042,
       "comment_count": 2800,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iAzxh5vDSRs/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 37,
@@ -9263,9 +10145,14 @@
       "title": "Class 10 Maths Final Blueprint 🚨 | Last Minute Tips & Strategy Before You Enter the Exam | Ritik Sir",
       "published_at": "2026-02-15",
       "duration_sec": 837,
+      "duration_bucket": "5-15m",
       "view_count": 946279,
+      "views_per_day": 3015.5,
       "like_count": 43176,
       "comment_count": 2900,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/BZYf9j0-IiM/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 39,
@@ -9308,9 +10195,18 @@
       "title": "Complete Quadratic Equations in One Video By Ritik Sir || Chapter - 4 || Class 10 Maths",
       "published_at": "2025-03-07",
       "duration_sec": 8964,
+      "duration_bucket": "1h+",
       "view_count": 921073,
+      "views_per_day": 1398.1,
       "like_count": 14360,
       "comment_count": 1100,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vHfuTThhW0M/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadratic_equations"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 35,
@@ -9470,9 +10366,18 @@
       "title": "Class 10th REAL NUMBERS in 20 Minutes! ⚡ | Class 10 Maths Rapid Revision",
       "published_at": "2026-08-13",
       "duration_sec": 1229,
+      "duration_bucket": "15-30m",
       "view_count": 876038,
+      "views_per_day": 6498.6,
       "like_count": 5327,
       "comment_count": 618,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZCcVfJ8f32E/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 30,
@@ -9606,9 +10511,19 @@
       "title": "Complete Pair of Linear Equation in Two Variables in One Video || Chapter - 3 || Class 10 Maths",
       "published_at": "2025-03-07",
       "duration_sec": 12098,
+      "duration_bucket": "1h+",
       "view_count": 845636,
+      "views_per_day": 1283.6,
       "like_count": 12858,
       "comment_count": 1800,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/EXAkGQGpP7E/hqdefault.jpg",
+      "chapter_slugs": [
+        "pair_linear_equations",
+        "polynomials"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 41,
@@ -9822,9 +10737,16 @@
       "title": "Complete CLASS 10th Maths 📖🔥 | All Chapters in One Video! ✅",
       "published_at": "2025-02-12",
       "duration_sec": 11257,
+      "duration_bucket": "1h+",
       "view_count": 818994,
+      "views_per_day": 1201.2,
       "like_count": 18045,
       "comment_count": 2000,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hV39cDu8E7c/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 30,
@@ -10021,9 +10943,18 @@
       "title": "COMPLETE Class 10 SST in One Shot 🔥 | Full NCERT Coverage | Rapid Revision | Board Exam 2026",
       "published_at": "2026-02-02",
       "duration_sec": 12578,
+      "duration_bucket": "1h+",
       "view_count": 803928,
+      "views_per_day": 2460.0,
       "like_count": 11540,
       "comment_count": 2200,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0qS-aNOy1hU/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 22,
@@ -10238,9 +11169,17 @@
       "title": "The Rise of Nationalism in Europe | Complete Chapter in ONE SHOT | Class 10 SST | NCERT | 2025-26",
       "published_at": "2025-08-16",
       "duration_sec": 7075,
+      "duration_bucket": "1h+",
       "view_count": 715827,
+      "views_per_day": 1440.9,
       "like_count": 10469,
       "comment_count": 2200,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/LwQhGkeQ5_k/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 7,
         "liked": 37,
@@ -10607,9 +11546,19 @@
       "title": "Class 10th POLYNOMIALS in 20 Minutes! ⚡ | Class 10 Maths Rapid Revision",
       "published_at": "2026-08-25",
       "duration_sec": 1216,
+      "duration_bucket": "15-30m",
       "view_count": 669424,
+      "views_per_day": 5451.1,
       "like_count": 3281,
       "comment_count": 647,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/yQl8wwlrGL8/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials",
+        "quadratic_equations"
+      ],
       "comment_buckets": {
         "liked": 12,
         "missing_or_request": 30,
@@ -10724,9 +11673,16 @@
       "title": "Carbon and its Compounds Class 10th in ONE SHOT | CBSE Class 10 Science Chapter 4 | NCERT",
       "published_at": "2025-12-11",
       "duration_sec": 8669,
+      "duration_bucket": "1h+",
       "view_count": 642576,
+      "views_per_day": 1691.9,
       "like_count": 5410,
       "comment_count": 750,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1QNfrqfIREg/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 24,
@@ -11039,9 +11995,17 @@
       "title": "Nationalism In India | Complete Chapter in ONE SHOT | CBSE Class 10 SST | NCERT | 2025-26",
       "published_at": "2025-08-27",
       "duration_sec": 5918,
+      "duration_bucket": "1h+",
       "view_count": 543821,
+      "views_per_day": 1119.4,
       "like_count": 9466,
       "comment_count": 1300,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ed_kc86ONpY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 32,
@@ -11273,9 +12237,18 @@
       "title": "COMPLETE Class 10 Hindi in One Shot 🔥 | Full NCERT Coverage | Rapid Revision | Board Exam 2026",
       "published_at": "2026-02-03",
       "duration_sec": 13963,
+      "duration_bucket": "1h+",
       "view_count": 518940,
+      "views_per_day": 1592.8,
       "like_count": 9016,
       "comment_count": 2000,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VefnbwNsVBk/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 20,
@@ -11499,9 +12472,18 @@
       "title": "Probability in 31 Minutes || Mind Map Series for Class 10th",
       "published_at": "2024-11-23",
       "duration_sec": 1850,
+      "duration_bucket": "30-60m",
       "view_count": 514670,
+      "views_per_day": 674.7,
       "like_count": 10761,
       "comment_count": 3700,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pcSkt2B3bKg/hqdefault.jpg",
+      "chapter_slugs": [
+        "probability"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 32,
@@ -11608,9 +12590,16 @@
       "title": "Score 100/100 Marks In MATHS 🔥 | Class 10th 2026 Boards Exams 🚨 | Complete Roadmap By Ritik Sir",
       "published_at": "2025-04-06",
       "duration_sec": 897,
+      "duration_bucket": "5-15m",
       "view_count": 501680,
+      "views_per_day": 797.8,
       "like_count": 17136,
       "comment_count": 5000,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Fz_P-QkWC4A/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 17,
@@ -11654,9 +12643,18 @@
       "title": "COMPLETE Class 10 Biology 🔥 | Full NCERT Coverage | One Shot Revision | Board Exam 2026",
       "published_at": "2026-01-29",
       "duration_sec": 8924,
+      "duration_bucket": "1h+",
       "view_count": 462928,
+      "views_per_day": 1399.4,
       "like_count": 8667,
       "comment_count": 1100,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mDv3N9MH7hk/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 36,
@@ -12212,9 +13210,16 @@
       "title": "Class 10: Complete Maths in 45 Days 🔥 | ULTIMATE COMEBACK STRATEGY For Boards By Ritik Sir",
       "published_at": "2026-11-28",
       "duration_sec": 878,
+      "duration_bucket": "5-15m",
       "view_count": 384715,
+      "views_per_day": 13836.3,
       "like_count": 4492,
       "comment_count": 1500,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/b8Z1knzmPRA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 22,
         "missing_or_request": 18,
@@ -12293,9 +13298,17 @@
       "title": "Life Processes | Complete Chapter in ONE SHOT | CBSE Class 10 Science | NCERT | 2025-26",
       "published_at": "2025-08-24",
       "duration_sec": 8336,
+      "duration_bucket": "1h+",
       "view_count": 370795,
+      "views_per_day": 758.6,
       "like_count": 4920,
       "comment_count": 435,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hVbqx75ZFL4/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 37,
@@ -12527,9 +13540,19 @@
       "title": "Introduction To Trigonometry ONE SHOT | Class 10th Maths Chapter 8 | PYQs | Akshay Sir",
       "published_at": "2025-10-29",
       "duration_sec": 8474,
+      "duration_bucket": "1h+",
       "view_count": 364230,
+      "views_per_day": 861.5,
       "like_count": 5412,
       "comment_count": 881,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mgkuPOv-4WA/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry",
+        "triangles"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 34,
@@ -12932,9 +13955,17 @@
       "title": "Electricity | Complete Chapter in ONE SHOT | CBSE Class 10 Science | NCERT | 2025-26",
       "published_at": "2025-08-22",
       "duration_sec": 8526,
+      "duration_bucket": "1h+",
       "view_count": 357478,
+      "views_per_day": 728.4,
       "like_count": 4807,
       "comment_count": 890,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kztqRvkryMU/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 9,
         "liked": 36,
@@ -13157,9 +14188,17 @@
       "title": "Control And Coordination | Full Chapter in ONE SHOT | CBSE Class 10 Science | NCERT | 2025-26",
       "published_at": "2025-09-11",
       "duration_sec": 5269,
+      "duration_bucket": "1h+",
       "view_count": 355461,
+      "views_per_day": 755.0,
       "like_count": 3578,
       "comment_count": 361,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zngFHbrfrTw/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 24,
         "missing_or_request": 19,
@@ -13337,9 +14376,14 @@
       "title": "Score 95+ in MATHS || 50 DAYS STRATEGY⚡️|| Class 10th",
       "published_at": "2024-12-23",
       "duration_sec": 1015,
+      "duration_bucket": "15-30m",
       "view_count": 355220,
+      "views_per_day": 484.7,
       "like_count": 17782,
       "comment_count": 1700,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/fcpEaZu-x9A/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 45,
@@ -13382,9 +14426,17 @@
       "title": "Metals & Non Metals | Complete Chapter in ONE SHOT | CBSE Class 10 Science | NCERT | 2025-26",
       "published_at": "2025-10-01",
       "duration_sec": 7629,
+      "duration_bucket": "1h+",
       "view_count": 349375,
+      "views_per_day": 775.0,
       "like_count": 4483,
       "comment_count": 682,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ky7zziHmhqw/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 28,
@@ -13697,9 +14749,18 @@
       "title": "COMPLETE Class 10 Physics 🔥 | Full NCERT Coverage | One Shot Revision | Board Exam 2026",
       "published_at": "2026-01-30",
       "duration_sec": 5297,
+      "duration_bucket": "1h+",
       "view_count": 344923,
+      "views_per_day": 1045.8,
       "like_count": 6292,
       "comment_count": 796,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/onTI7bhdlkA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 36,
