@@ -17,6 +17,7 @@ from src.comments import run_comments
 from src.db import ResearchDB, utc_now
 from src.discover import run_discover
 from src.export import run_export
+from src.reclassify import reclassify_comments
 from src.transcripts import run_transcripts
 from src.videos import run_videos
 from src.yt_client import YouTubeClient
@@ -125,6 +126,11 @@ def parse_args(argv: List[str] | None = None) -> argparse.Namespace:
         help="Skip YouTube Data API and use zero-quota yt-dlp fallback for videos/comments",
     )
     parser.add_argument(
+        "--reclassify-comments",
+        action="store_true",
+        help="Reclassify stored comments in-place with zero API quota and exit",
+    )
+    parser.add_argument(
         "--git-sync",
         action="store_true",
         help="Commit and push only the active track DB + exports on a feature branch",
@@ -152,6 +158,12 @@ def main(argv: List[str] | None = None) -> int:
     db_path = Path(args.db) if args.db else (repo_root / "data" / "dbs" / f"{args.track}.db")
     if not db_path.is_absolute():
         db_path = repo_root / db_path
+
+    if args.reclassify_comments:
+        with ResearchDB(db_path) as db:
+            res = reclassify_comments(db, track_id=args.track)
+        print(json.dumps({"track": args.track, "quota_units": 0, "reclassify": res}, indent=2, ensure_ascii=False))
+        return 0
 
     stages = [s.strip() for s in args.stages.split(",") if s.strip()]
     invalid = [s for s in stages if s not in ALL_STAGES]

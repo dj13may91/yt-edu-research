@@ -16,8 +16,8 @@
 | ID | Workstream | Branch | DB Impact | Model | Status | Notes |
 |---|---|---|---|---|---|---|
 | **WS-1** | Branch guardrails (`.githooks`), CI workflow, `git_sync()` safety, `TRACKER.md` | `chore/ws-1-guardrails-and-tracker` | None | `inherit` | `done` | Hooks enabled (`core.hooksPath=.githooks`), CI added, `git_sync` hardened |
-| **WS-2** | Comment sub-tags (`pacing_too_fast`/`pacing_too_slow`, `syllabus_mismatch`, `derive_request_subtags`, `--subtag` in `query_db.py`, 0-quota `--reclassify-comments`) | `feat/ws-2-comment-subtags` | Code PR: none | `flash` | `in_progress` | Reuses existing `comments.matched_signals` |
-| **WS-3** | SQLite `PRAGMA user_version` migration runner + derived query metrics (`views_per_day`, `duration_bucket`, `thumbnail_url`, `?mode=ro`) | `feat/ws-3-migrations-and-metrics` | Code PR: none | `inherit` / `flash` | `pending` | Prerequisite for WS-5 |
+| **WS-2** | Comment sub-tags (`pacing_too_fast`/`pacing_too_slow`, `syllabus_mismatch`, `derive_request_subtags`, `--subtag` in `query_db.py`, 0-quota `--reclassify-comments`) | `feat/ws-2-comment-subtags` | Code PR: none | `flash` | `done` | Reuses existing `comments.matched_signals`; added `src/reclassify.py` & `?mode=ro` in `query_db.py` |
+| **WS-3** | SQLite `PRAGMA user_version` migration runner + derived query metrics (`views_per_day`, `duration_bucket`, `thumbnail_url`, `?mode=ro`) | `feat/ws-3-migrations-and-metrics` | Code PR: none | `inherit` / `flash` | `in_progress` | Prerequisite for WS-5 |
 | **WS-4** | Caption gap retry (`hi-IN` in `transcript_langs`, `--retry-no-captions` targeted filter) | `feat/ws-4-caption-retry` | Code PR: none (post-merge `class_9_maths.db`) | `flash` | `pending` | Targets 32 `no_captions` videos in Class 9 |
 | **WS-5** | Chapter taxonomy (`config/chapters.yaml` for `class_9_maths` + `class_10_maths`), `video_chapters` table, 0-quota tagger, `query_db.py --coverage` | `feat/ws-5-chapter-taxonomy` | Code PR: none (post-merge tagging) | `inherit` / `flash` | `pending` | Canonical concept slugs + edition mapping |
 | **WS-6** | Zero-quota YouTube autocomplete capture -> `data/exports/<track>/autocomplete.json` | `feat/ws-6-autocomplete` | Exports JSON only | `flash` | `pending` | Diffable output, no binary DB churn |
@@ -27,3 +27,4 @@
 ## Execution Log
 - `2026-12-25`: Independent plan review completed (`pro`). Created `TRACKER.md`.
 - `2026-12-25`: Completed `WS-1` (`chore/ws-1-guardrails-and-tracker`) — `.githooks`, CI workflow, `git_sync()` guardrails, `upsert_track()` diff-avoidance. All 8 unit tests passing.
+- `2026-12-25`: Completed `WS-2` (`feat/ws-2-comment-subtags`) — split `pacing` into `pacing_too_fast`/`pacing_too_slow`, added `syllabus_mismatch`, `derive_request_subtags()`, `query_db.py` (`?mode=ro`, `request_subtags`, `--subtag`, `--subtag-breakdown`), `src/reclassify.py`, and `--reclassify-comments`. All 12 unit tests passing.

@@ -2,13 +2,16 @@
 
 from __future__ import annotations
 
+import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
 
-from src.comment_rules import classify_comment
+from query_db import _connect as query_connect, get_subtag_breakdown, get_top_requests
+from src.comment_rules import classify_comment, derive_request_subtags
 from src.db import ResearchDB
 from src.discover import _compile_patterns, matches_track
+from src.reclassify import reclassify_comments
 from src.transcripts import (
     deduplicate_rolling_segments,
     parse_chapters_from_description,
@@ -211,6 +214,163 @@ class TestPipelineCore(unittest.TestCase):
                 )
                 self.assertEqual(res["skipped_channels"], 1)
                 self.assertEqual(res["videos_saved"], 0)
+
+    def test_pacing_split_and_syllabus_mismatch(self) -> None:
+        fast = classify_comment("Sir you are speaking too fast, please slow down")
+        self.assertEqual(fast["category"], "missing_or_request")
+        self.assertIn("req:pacing_too_fast", str(fast["matched_signals"]))
+        self.assertNotIn("req:pacing_too_slow", str(fast["matched_signals"]))
+        self.assertNotIn("req:pacing,", str(fast["matched_signals"]))
+
+        slow = classify_comment("Lecture is very slow, speed is too slow")
+        self.assertEqual(slow["category"], "missing_or_request")
+        self.assertIn("req:pacing_too_slow", str(slow["matched_signals"]))
+        self.assertNotIn("req:pacing_too_fast", str(slow["matched_signals"]))
+
+        eng_syl = classify_comment("Is Exercise 2.4 deleted from new NCERT or rationalised? Seems out of syllabus")
+        self.assertEqual(eng_syl["category"], "missing_or_request")
+        self.assertIn("req:syllabus_mismatch", str(eng_syl["matched_signals"]))
+
+        hinglish_syl = classify_comment("Sir ye chapter syllabus me nahi hai, Ganita Prakash new book me hat gaya")
+        self.assertEqual(hinglish_syl["category"], "missing_or_request")
+        self.assertIn("req:syllabus_mismatch", str(hinglish_syl["matched_signals"]))
+
+        old_ed = classify_comment("This is from old NCERT, not reduced for new edition?")
+        self.assertEqual(old_ed["category"], "missing_or_request")
+        self.assertIn("req:syllabus_mismatch", str(old_ed["matched_signals"]))
+
+    def test_derive_request_subtags(self) -> None:
+        self.assertEqual(derive_request_subtags(""), [])
+        self.assertEqual(derive_request_subtags("req:question_mark"), [])
+        self.assertEqual(derive_request_subtags("like:best,like:thank"), [])
+        self.assertEqual(
+            derive_request_subtags("req:question_mark,req:doubt,req:confused,req:samajh_nahi"),
+            ["concept_confusion"],
+        )
+        self.assertEqual(
+            derive_request_subtags(
+                "req:explain,req:exercise_ref,req:pacing_too_fast,req:syllabus_mismatch,req:notes_or_pdf,like:easy"
+            ),
+            [
+                "concept_confusion",
+                "missing_example_or_pyq",
+                "pacing_too_fast",
+                "syllabus_mismatch",
+                "notes_pdf_request",
+            ],
+        )
+        self.assertEqual(
+            derive_request_subtags("req:pacing_too_slow,req:quality_issue,req:mistake_or_error,req:next_part"),
+            ["pacing_too_slow", "quality_issue", "mistake_or_error", "next_part"],
+        )
+
+    def test_query_db_readonly_and_subtags(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "ws2_query.db"
+            with ResearchDB(db_path) as db:
+                db.upsert_track("class_9_maths", {"queries": ["test"]})
+                db.upsert_channel({"channel_id": "UC1", "title": "Ch1"})
+                db.upsert_video(
+                    {
+                        "video_id": "v1",
+                        "channel_id": "UC1",
+                        "track_id": "class_9_maths",
+                        "title": "Polynomials One Shot",
+                        "duration_sec": 3600,
+                        "view_count": 1000,
+                    }
+                )
+                c1 = classify_comment("Please upload PDF notes and explain Q5, samajh nahi aaya", like_count=100)
+                c2 = classify_comment("Is this deleted from new NCERT?", like_count=1)
+                c3 = classify_comment("Why?", like_count=20)
+                c4 = classify_comment("Best explanation thanks!", like_count=500)
+                db.replace_video_comments(
+                    "v1",
+                    [
+                        {"comment_id": "c1", "text": "Please upload PDF notes and explain Q5, samajh nahi aaya", "like_count": 100, **c1},
+                        {"comment_id": "c2", "text": "Is this deleted from new NCERT?", "like_count": 1, **c2},
+                        {"comment_id": "c3", "text": "Why?", "like_count": 20, **c3},
+                        {"comment_id": "c4", "text": "Best explanation thanks!", "like_count": 500, **c4},
+                    ],
+                )
+
+            conn = query_connect(str(db_path))
+            try:
+                with self.assertRaises(sqlite3.OperationalError):
+                    conn.execute("DELETE FROM comments WHERE comment_id = 'c1'")
+
+                top_all = get_top_requests(conn, "class_9_maths", limit=10)
+                self.assertEqual(len(top_all), 3)
+                self.assertEqual(top_all[0]["request_subtags"], ["concept_confusion", "missing_example_or_pyq", "notes_pdf_request"])
+
+                filtered = get_top_requests(conn, "class_9_maths", limit=1, subtag="syllabus_mismatch")
+                self.assertEqual(len(filtered), 1)
+                self.assertEqual(filtered[0]["text"], "Is this deleted from new NCERT?")
+                self.assertEqual(filtered[0]["request_subtags"], ["syllabus_mismatch"])
+
+                breakdown = get_subtag_breakdown(conn, "class_9_maths")
+                self.assertEqual(breakdown["track_id"], "class_9_maths")
+                self.assertEqual(breakdown["total_request_comments"], 3)
+                self.assertEqual(breakdown["untagged_request_comments"], 1)
+                self.assertEqual(breakdown["subtags"]["concept_confusion"], 1)
+                self.assertEqual(breakdown["subtags"]["syllabus_mismatch"], 1)
+                self.assertEqual(breakdown["subtags"]["notes_pdf_request"], 1)
+                self.assertEqual(breakdown["subtags"]["pacing_too_fast"], 0)
+            finally:
+                conn.close()
+
+    def test_reclassify_comments_zero_quota(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "ws2_reclassify.db"
+            with ResearchDB(db_path) as db:
+                db.upsert_track("class_9_maths", {"queries": ["test"]})
+                db.upsert_channel({"channel_id": "UC1", "title": "Ch1"})
+                db.upsert_video(
+                    {
+                        "video_id": "v1",
+                        "channel_id": "UC1",
+                        "track_id": "class_9_maths",
+                        "title": "Linear Equations",
+                    }
+                )
+                db.replace_video_comments(
+                    "v1",
+                    [
+                        {
+                            "comment_id": "legacy_fast",
+                            "text": "Sir you are teaching too fast",
+                            "like_count": 10,
+                            "category": "missing_or_request",
+                            "matched_signals": "req:pacing",
+                            "signal_score": 4.062,
+                        },
+                        {
+                            "comment_id": "legacy_syl",
+                            "text": "Ye topic syllabus me nahi hai?",
+                            "like_count": 2,
+                            "category": "missing_or_request",
+                            "matched_signals": "req:question_mark",
+                            "signal_score": 2.216,
+                        },
+                    ],
+                )
+
+                first = reclassify_comments(db, track_id="class_9_maths")
+                self.assertEqual(first["total_comments"], 2)
+                self.assertEqual(first["updated_comments"], 2)
+                self.assertEqual(first["subtags"]["pacing_too_fast"], 1)
+                self.assertEqual(first["subtags"]["syllabus_mismatch"], 1)
+
+                rows = {
+                    r["comment_id"]: dict(r)
+                    for r in db.conn.execute("SELECT comment_id, category, matched_signals FROM comments").fetchall()
+                }
+                self.assertEqual(rows["legacy_fast"]["matched_signals"], "req:pacing_too_fast")
+                self.assertIn("req:syllabus_mismatch", rows["legacy_syl"]["matched_signals"])
+
+                second = reclassify_comments(db, track_id="class_9_maths")
+                self.assertEqual(second["updated_comments"], 0)
+                self.assertEqual(second["unchanged_comments"], 2)
 
 
 if __name__ == "__main__":

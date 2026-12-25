@@ -19,13 +19,51 @@ MISSING_OR_REQUEST_RULES: List[Tuple[str, re.Pattern[str], float]] = [
     ("next_part", re.compile(r"\bnext\s*(part|chapter|video|lecture|ex|exercise)\b|\bpart\s*2\b", re.I), 2.8),
     ("missing_or_skipped", re.compile(r"\b(missing|skip(ped)?|left\s*out|forgot)\b", re.I), 3.0),
     ("mistake_or_error", re.compile(r"\b(mistake|wrong|error|incorrect)\b", re.I), 3.0),
-    ("pacing", re.compile(r"\b(too\s*fast|very\s*fast|slow\s*down|too\s*slow)\b", re.I), 2.5),
+    ("pacing_too_fast", re.compile(r"\b(too\s*fast|very\s*fast|slow\s*down)\b", re.I), 2.5),
+    ("pacing_too_slow", re.compile(r"\b(too\s*slow|very\s*slow)\b", re.I), 2.5),
+    (
+        "syllabus_mismatch",
+        re.compile(
+            r"\b(deleted|reduced|rationalis(ed|ation)|out\s*of\s*syllabus|new\s*ncert|old\s*ncert|ganita\s*prakash|syllabus\s*me\s*nahi|hat\s*gaya|new\s*book|new\s*edition)\b",
+            re.I,
+        ),
+        2.8,
+    ),
     ("quality_issue", re.compile(r"\b(blur(ry)?|audio|voice|sound\s*low|no\s*sound|board\s*not\s*visible)\b", re.I), 2.5),
     ("notes_or_pdf", re.compile(r"\b(notes?|pdf|worksheet|dpp|assignment|slides?)\b", re.I), 2.6),
     ("important_questions", re.compile(r"\bimportant\s*(question|que|q|topic|mcqs?)\b|\bexemplar\b|\bpyq\b", re.I), 2.6),
     ("exercise_ref", re.compile(r"\b(exercise|ex)\s*\.?\s*\d+|\bq\.?\s*\d+\b", re.I), 2.0),
     ("hinglish_request", re.compile(r"\b(kab\s*aayega|kab\s*ayega|chahiye|banao|upload\s*karo|karwa\s*do|bata\s*do|sir\s*please)\b", re.I), 2.8),
 ]
+
+REQUEST_SUBTAG_RULES: List[Tuple[str, frozenset[str]]] = [
+    ("concept_confusion", frozenset({"doubt", "confused", "didnt_understand", "not_clear", "samajh_nahi", "explain"})),
+    ("missing_example_or_pyq", frozenset({"missing_or_skipped", "important_questions", "exercise_ref"})),
+    ("pacing_too_fast", frozenset({"pacing_too_fast"})),
+    ("pacing_too_slow", frozenset({"pacing_too_slow"})),
+    ("syllabus_mismatch", frozenset({"syllabus_mismatch"})),
+    ("notes_pdf_request", frozenset({"notes_or_pdf"})),
+    ("quality_issue", frozenset({"quality_issue"})),
+    ("mistake_or_error", frozenset({"mistake_or_error"})),
+    ("next_part", frozenset({"next_part"})),
+]
+
+REQUEST_SUBTAGS: Tuple[str, ...] = tuple(subtag for subtag, _ in REQUEST_SUBTAG_RULES)
+
+
+def derive_request_subtags(matched_signals: str) -> List[str]:
+    """Map stored req:* tokens in matched_signals to deduplicated actionable sub-tags."""
+    if not matched_signals:
+        return []
+    req_tokens = {
+        tok.strip()[4:]
+        for tok in str(matched_signals).split(",")
+        if tok.strip().startswith("req:")
+    }
+    if not req_tokens:
+        return []
+    return [subtag for subtag, sources in REQUEST_SUBTAG_RULES if req_tokens & sources]
+
 
 LIKED_RULES: List[Tuple[str, re.Pattern[str], float]] = [
     ("best", re.compile(r"\bbest\b", re.I), 1.8),
