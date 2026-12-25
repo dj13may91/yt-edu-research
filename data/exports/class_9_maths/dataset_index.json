@@ -1,27 +1,27 @@
 {
   "track_id": "class_9_maths",
-  "exported_at": "2026-12-25T18:17:56+00:00",
+  "exported_at": "2026-12-25T18:34:37+00:00",
   "stats": {
-    "top_channels": 5,
-    "similar_channels": 20,
-    "videos": 75,
+    "top_channels": 9,
+    "similar_channels": 16,
+    "videos": 128,
     "duration_buckets": {
-      "under_30m": 7,
-      "30m_to_1h": 18,
-      "1h_to_2h": 23,
-      "over_2h": 27
+      "under_30m": 24,
+      "30m_to_1h": 39,
+      "1h_to_2h": 36,
+      "over_2h": 29
     },
-    "comments_total": 3736,
+    "comments_total": 6386,
     "comment_categories": {
-      "missing_or_request": 1123,
-      "liked": 2127,
-      "both": 284,
-      "other": 202
+      "missing_or_request": 2112,
+      "liked": 3440,
+      "both": 429,
+      "other": 405
     },
-    "transcripts_ok": 75,
-    "transcripts_no_captions": 0,
+    "transcripts_ok": 96,
+    "transcripts_no_captions": 32,
     "transcripts_error": 0,
-    "total_transcript_est_tokens": 1915049
+    "total_transcript_est_tokens": 2137981
   },
   "top_channels": [
     {
@@ -73,9 +73,7 @@
       "view_count": 255287734,
       "video_count": 983,
       "relevance_score": 243.357
-    }
-  ],
-  "similar_channels": [
+    },
     {
       "rank": 6,
       "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
@@ -83,6 +81,7 @@
       "title": "Class 9 Learn With Mansi",
       "subscriber_count": 1340000,
       "view_count": 347522123,
+      "video_count": 769,
       "relevance_score": 234.64
     },
     {
@@ -92,6 +91,7 @@
       "title": "MD Sir Class 9",
       "subscriber_count": 365000,
       "view_count": 84182221,
+      "video_count": 1402,
       "relevance_score": 223.274
     },
     {
@@ -101,8 +101,21 @@
       "title": "Next Toppers",
       "subscriber_count": 5160000,
       "view_count": 570195990,
+      "video_count": 673,
       "relevance_score": 214.969
     },
+    {
+      "rank": 12,
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "handle": "@vedantucbseclass",
+      "title": "Vedantu CBSE 9th",
+      "subscriber_count": 244000,
+      "view_count": 87611838,
+      "video_count": 5195,
+      "relevance_score": 191.927
+    }
+  ],
+  "similar_channels": [
     {
       "rank": 9,
       "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
@@ -129,15 +142,6 @@
       "subscriber_count": 2670000,
       "view_count": 441036911,
       "relevance_score": 192.346
-    },
-    {
-      "rank": 12,
-      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
-      "handle": "@vedantucbseclass",
-      "title": "Vedantu CBSE 9th",
-      "subscriber_count": 244000,
-      "view_count": 87611838,
-      "relevance_score": 191.927
     },
     {
       "rank": 13,
@@ -7518,6 +7522,96 @@
       }
     },
     {
+      "video_id": "0DwReblu_sY",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th Polynomials - Most Important Questions 🔥 | @ShobhitNirwan17",
+      "published_at": "2024-07-30",
+      "duration_sec": 3923,
+      "view_count": 1372305,
+      "like_count": 41905,
+      "comment_count": 2400,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 25,
+        "missing_or_request": 21
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 12699,
+        "est_tokens": 16509,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "0DwReblu_sY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1996,
+            "est_tokens": 2595
+          },
+          {
+            "video_id": "0DwReblu_sY",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1802,
+            "est_tokens": 2343
+          },
+          {
+            "video_id": "0DwReblu_sY",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1873,
+            "est_tokens": 2435
+          },
+          {
+            "video_id": "0DwReblu_sY",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 2005,
+            "est_tokens": 2606
+          },
+          {
+            "video_id": "0DwReblu_sY",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1903,
+            "est_tokens": 2474
+          },
+          {
+            "video_id": "0DwReblu_sY",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 2034,
+            "est_tokens": 2644
+          },
+          {
+            "video_id": "0DwReblu_sY",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:05:23)",
+            "start_sec": 3600,
+            "end_sec": 3923,
+            "word_count": 1086,
+            "est_tokens": 1412
+          }
+        ]
+      }
+    },
+    {
       "video_id": "1oCPG6WhXuM",
       "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
       "channel_title": "MKR Class 9th",
@@ -8843,6 +8937,68 @@
       }
     },
     {
+      "video_id": "F3fcCtB-jLE",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 8 | Quadrilaterals | Exercise 8.1 Solutions",
+      "published_at": "2024-06-27",
+      "duration_sec": 3277,
+      "view_count": 917392,
+      "like_count": 15017,
+      "comment_count": 1400,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 36,
+        "missing_or_request": 12
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "azHNS8IstiY",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th - Final Strategy to Score 95% in Maths 🤫🔥 | Shobhit Nirwan | Check Description",
+      "published_at": "2025-01-21",
+      "duration_sec": 499,
+      "view_count": 763786,
+      "like_count": 32185,
+      "comment_count": 2500,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 19,
+        "missing_or_request": 29
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1874,
+        "est_tokens": 2436,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "azHNS8IstiY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-08:19)",
+            "start_sec": 0,
+            "end_sec": 499,
+            "word_count": 1874,
+            "est_tokens": 2436
+          }
+        ]
+      }
+    },
+    {
       "video_id": "_DLe17AFJFk",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -9365,6 +9521,201 @@
       }
     },
     {
+      "video_id": "9Pn_hgi43VQ",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th/10th - Complete Maths in 45 Days 🔥 | Strategy to Score 95% | Shobhit Nirwan",
+      "published_at": "2025-11-24",
+      "duration_sec": 807,
+      "view_count": 637394,
+      "like_count": 24812,
+      "comment_count": 2900,
+      "comment_buckets": {
+        "liked": 12,
+        "missing_or_request": 34,
+        "other": 4
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "xwY8lawXew4",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 12 | Statistics | Exercise 12.1 Solutions",
+      "published_at": "2024-09-19",
+      "duration_sec": 6019,
+      "view_count": 606328,
+      "like_count": 8989,
+      "comment_count": 1400,
+      "comment_buckets": {
+        "liked": 37,
+        "missing_or_request": 7,
+        "other": 6
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "UMRXE9DmJ98",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 11 | Surface Areas and Volumes | Exercise 11.1 Solutions",
+      "published_at": "2024-08-23",
+      "duration_sec": 2445,
+      "view_count": 598825,
+      "like_count": 9288,
+      "comment_count": 823,
+      "comment_buckets": {
+        "liked": 41,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 9946,
+        "est_tokens": 12930,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "UMRXE9DmJ98",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2543,
+            "est_tokens": 3306
+          },
+          {
+            "video_id": "UMRXE9DmJ98",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2546,
+            "est_tokens": 3310
+          },
+          {
+            "video_id": "UMRXE9DmJ98",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 2327,
+            "est_tokens": 3025
+          },
+          {
+            "video_id": "UMRXE9DmJ98",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 2366,
+            "est_tokens": 3076
+          },
+          {
+            "video_id": "UMRXE9DmJ98",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-40:45)",
+            "start_sec": 2400,
+            "end_sec": 2445,
+            "word_count": 164,
+            "est_tokens": 213
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "qZZbx4B2WAs",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 8 | Quadrilaterals | Exercise 8.2 Solutions",
+      "published_at": "2024-07-02",
+      "duration_sec": 2957,
+      "view_count": 557284,
+      "like_count": 9583,
+      "comment_count": 1000,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 45,
+        "missing_or_request": 4
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 10163,
+        "est_tokens": 13212,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "qZZbx4B2WAs",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1904,
+            "est_tokens": 2475
+          },
+          {
+            "video_id": "qZZbx4B2WAs",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2006,
+            "est_tokens": 2608
+          },
+          {
+            "video_id": "qZZbx4B2WAs",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1985,
+            "est_tokens": 2580
+          },
+          {
+            "video_id": "qZZbx4B2WAs",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 2244,
+            "est_tokens": 2917
+          },
+          {
+            "video_id": "qZZbx4B2WAs",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-49:18)",
+            "start_sec": 2400,
+            "end_sec": 2958,
+            "word_count": 2024,
+            "est_tokens": 2631
+          }
+        ]
+      }
+    },
+    {
       "video_id": "Beo0ERXW3hM",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -9689,6 +10040,59 @@
       }
     },
     {
+      "video_id": "nI5LTdAyChM",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 11 | Surface Areas and Volumes | Exercise 11.4 Solutions",
+      "published_at": "2024-09-08",
+      "duration_sec": 3498,
+      "view_count": 530000,
+      "like_count": 7489,
+      "comment_count": 1300,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 43,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "oVKWh6H7gjs",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Statistics | One Shot | Class 9 Maths",
+      "published_at": "2024-02-15",
+      "duration_sec": 400,
+      "view_count": 509693,
+      "like_count": 6924,
+      "comment_count": 1400,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 32,
+        "missing_or_request": 14,
+        "other": 2
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
       "video_id": "AWdkS7r6Th8",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -9771,6 +10175,32 @@
       }
     },
     {
+      "video_id": "YoS0geAZm64",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Ganita Manjari Class 9 Maths Chapter 1 | End of Chapter Exercise Solution | New NCERT",
+      "published_at": "2026-05-04",
+      "duration_sec": 7740,
+      "view_count": 495955,
+      "like_count": 8616,
+      "comment_count": 1200,
+      "comment_buckets": {
+        "both": 8,
+        "liked": 38,
+        "missing_or_request": 4
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
       "video_id": "CfOfBspvQI8",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -9834,6 +10264,58 @@
       }
     },
     {
+      "video_id": "Wkl1VvlSWCI",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 7 | Triangles | Exercise 7.2 Solutions",
+      "published_at": "2024-06-12",
+      "duration_sec": 1978,
+      "view_count": 470485,
+      "like_count": 8317,
+      "comment_count": 875,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 43,
+        "missing_or_request": 3
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "taLOeVCsACE",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "How to Complete Maths In 45 days? 🤫🔥 | CLASS 9th & 10th | Shobhit Nirwan",
+      "published_at": "2024-11-24",
+      "duration_sec": 788,
+      "view_count": 469305,
+      "like_count": 25145,
+      "comment_count": 2400,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 18,
+        "missing_or_request": 31
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
       "video_id": "rK9LXBiBlFs",
       "channel_id": "UCvc7GHr7u6l7Af4t78z790A",
       "channel_title": "Ritik Mishra - 9th & 10th",
@@ -9865,6 +10347,96 @@
             "end_sec": 531,
             "word_count": 1985,
             "est_tokens": 2580
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "nhZ4B095-30",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 9 | Circles | Exercise 9.2 Solutions",
+      "published_at": "2024-07-11",
+      "duration_sec": 3746,
+      "view_count": 429591,
+      "like_count": 6462,
+      "comment_count": 841,
+      "comment_buckets": {
+        "liked": 31,
+        "missing_or_request": 9,
+        "other": 10
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 12699,
+        "est_tokens": 16509,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "nhZ4B095-30",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2171,
+            "est_tokens": 2822
+          },
+          {
+            "video_id": "nhZ4B095-30",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2341,
+            "est_tokens": 3043
+          },
+          {
+            "video_id": "nhZ4B095-30",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1500,
+            "est_tokens": 1950
+          },
+          {
+            "video_id": "nhZ4B095-30",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 2134,
+            "est_tokens": 2774
+          },
+          {
+            "video_id": "nhZ4B095-30",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1784,
+            "est_tokens": 2319
+          },
+          {
+            "video_id": "nhZ4B095-30",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 2104,
+            "est_tokens": 2735
+          },
+          {
+            "video_id": "nhZ4B095-30",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:02:28)",
+            "start_sec": 3600,
+            "end_sec": 3748,
+            "word_count": 665,
+            "est_tokens": 864
           }
         ]
       }
@@ -9997,6 +10569,122 @@
       }
     },
     {
+      "video_id": "QhQdlQY8-Z0",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 11 | Surface Areas and Volumes | Exercise 11.3 Solutions",
+      "published_at": "2024-09-06",
+      "duration_sec": 2654,
+      "view_count": 418255,
+      "like_count": 6911,
+      "comment_count": 863,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 45,
+        "missing_or_request": 4
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "5pT_dWQg00s",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 9 | Circles | Exercise 9.2 Solutions",
+      "published_at": "2025-11-04",
+      "duration_sec": 1870,
+      "view_count": 411347,
+      "like_count": 4314,
+      "comment_count": 906,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 36,
+        "missing_or_request": 8,
+        "other": 3
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "2d1FJcIdGU8",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 11 | Surface Areas and Volumes | Exercise 11.2 Solutions",
+      "published_at": "2024-08-27",
+      "duration_sec": 2056,
+      "view_count": 408726,
+      "like_count": 5337,
+      "comment_count": 673,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 38,
+        "missing_or_request": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 8351,
+        "est_tokens": 10856,
+        "chapter_count": 4,
+        "chapters": [
+          {
+            "video_id": "2d1FJcIdGU8",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2498,
+            "est_tokens": 3247
+          },
+          {
+            "video_id": "2d1FJcIdGU8",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2482,
+            "est_tokens": 3227
+          },
+          {
+            "video_id": "2d1FJcIdGU8",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 2373,
+            "est_tokens": 3085
+          },
+          {
+            "video_id": "2d1FJcIdGU8",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-34:16)",
+            "start_sec": 1800,
+            "end_sec": 2056,
+            "word_count": 998,
+            "est_tokens": 1297
+          }
+        ]
+      }
+    },
+    {
       "video_id": "K8l8Zceukco",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -10101,6 +10789,1580 @@
             "end_sec": 2085,
             "word_count": 135,
             "est_tokens": 176
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "RYyzW7pcNXI",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th Maths - Last 15 Days !! | Avoid These MISTAKES ⚠️",
+      "published_at": "2026-01-29",
+      "duration_sec": 556,
+      "view_count": 351960,
+      "like_count": 17571,
+      "comment_count": 18000,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 4,
+        "missing_or_request": 45
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "CmnAfLmxGac",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Ganita Manjari Class 9 Maths Chapter 6 | Exercise Set 6.1 Solution | New NCERT",
+      "published_at": "2026-08-25",
+      "duration_sec": 5564,
+      "view_count": 347111,
+      "like_count": 5046,
+      "comment_count": 747,
+      "comment_buckets": {
+        "both": 5,
+        "liked": 20,
+        "missing_or_request": 25
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "YP4wOP_Bxfg",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Circles | One Shot | Class 9 Maths",
+      "published_at": "2024-02-08",
+      "duration_sec": 881,
+      "view_count": 343496,
+      "like_count": 5762,
+      "comment_count": 822,
+      "comment_buckets": {
+        "both": 6,
+        "liked": 27,
+        "missing_or_request": 17
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "lVW7H2FWNg8",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 10 | Herons Formula | Exercise 10.1 Solutions",
+      "published_at": "2024-08-04",
+      "duration_sec": 2195,
+      "view_count": 342997,
+      "like_count": 7836,
+      "comment_count": 1200,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 44,
+        "missing_or_request": 3
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "POdIiNfPhYU",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Chapter 9 | Circles | Exercise 9.3 Solutions",
+      "published_at": "2024-07-29",
+      "duration_sec": 4427,
+      "view_count": 335864,
+      "like_count": 8722,
+      "comment_count": 674,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 41,
+        "missing_or_request": 8
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 16251,
+        "est_tokens": 21126,
+        "chapter_count": 8,
+        "chapters": [
+          {
+            "video_id": "POdIiNfPhYU",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2534,
+            "est_tokens": 3294
+          },
+          {
+            "video_id": "POdIiNfPhYU",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2194,
+            "est_tokens": 2852
+          },
+          {
+            "video_id": "POdIiNfPhYU",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 2177,
+            "est_tokens": 2830
+          },
+          {
+            "video_id": "POdIiNfPhYU",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 2040,
+            "est_tokens": 2652
+          },
+          {
+            "video_id": "POdIiNfPhYU",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 2315,
+            "est_tokens": 3010
+          },
+          {
+            "video_id": "POdIiNfPhYU",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 2449,
+            "est_tokens": 3184
+          },
+          {
+            "video_id": "POdIiNfPhYU",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1655,
+            "est_tokens": 2152
+          },
+          {
+            "video_id": "POdIiNfPhYU",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:13:47)",
+            "start_sec": 4200,
+            "end_sec": 4427,
+            "word_count": 887,
+            "est_tokens": 1153
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "tQQp8i-h9wE",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "CBSE Maths Complete Syllabus For Class 9th 2024-25 | Shobhit Nirwan | Next Toppers",
+      "published_at": "2024-05-24",
+      "duration_sec": 367,
+      "view_count": 334074,
+      "like_count": 8879,
+      "comment_count": 503,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 9,
+        "missing_or_request": 37
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "DHV6gieybC8",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Ganita Manjari Class 9 Exercise 9.1 | Chapter 9 Proposition and Converse | Full Solution | New NCERT",
+      "published_at": "2026-10-07",
+      "duration_sec": 2766,
+      "view_count": 319807,
+      "like_count": 3882,
+      "comment_count": 670,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 22,
+        "missing_or_request": 25
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 10584,
+        "est_tokens": 13759,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "DHV6gieybC8",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2307,
+            "est_tokens": 2999
+          },
+          {
+            "video_id": "DHV6gieybC8",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2316,
+            "est_tokens": 3011
+          },
+          {
+            "video_id": "DHV6gieybC8",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 2406,
+            "est_tokens": 3128
+          },
+          {
+            "video_id": "DHV6gieybC8",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 2108,
+            "est_tokens": 2740
+          },
+          {
+            "video_id": "DHV6gieybC8",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-46:07)",
+            "start_sec": 2400,
+            "end_sec": 2767,
+            "word_count": 1447,
+            "est_tokens": 1881
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "SAlQ4kjZP18",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Surface Areas And Volumes | One Shot | Class 9 Maths",
+      "published_at": "2024-02-13",
+      "duration_sec": 615,
+      "view_count": 312154,
+      "like_count": 4942,
+      "comment_count": 484,
+      "comment_buckets": {
+        "liked": 19,
+        "missing_or_request": 24,
+        "other": 7
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "J4hUH3Ni5oc",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "What is Democracy? Why Democracy - NCERT Solutions | Class 9 Political Science Chapter 1",
+      "published_at": "2024-06-05",
+      "duration_sec": 1826,
+      "view_count": 264775,
+      "like_count": 5775,
+      "comment_count": 369,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 22,
+        "missing_or_request": 26
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 6117,
+        "est_tokens": 7952,
+        "chapter_count": 6,
+        "chapters": [
+          {
+            "video_id": "J4hUH3Ni5oc",
+            "chapter_index": 0,
+            "title": "Introduction",
+            "start_sec": 0,
+            "end_sec": 56,
+            "word_count": 189,
+            "est_tokens": 246
+          },
+          {
+            "video_id": "J4hUH3Ni5oc",
+            "chapter_index": 1,
+            "title": "7:24 NCERT Solutions (Q1-Q3)",
+            "start_sec": 56,
+            "end_sec": 444,
+            "word_count": 1333,
+            "est_tokens": 1733
+          },
+          {
+            "video_id": "J4hUH3Ni5oc",
+            "chapter_index": 2,
+            "title": "13:51 NCERT Solutions (Q4-Q6)",
+            "start_sec": 444,
+            "end_sec": 831,
+            "word_count": 1296,
+            "est_tokens": 1685
+          },
+          {
+            "video_id": "J4hUH3Ni5oc",
+            "chapter_index": 3,
+            "title": "26:20 NCERT Solutions (Q7-Q9)",
+            "start_sec": 831,
+            "end_sec": 1580,
+            "word_count": 2533,
+            "est_tokens": 3293
+          },
+          {
+            "video_id": "J4hUH3Ni5oc",
+            "chapter_index": 4,
+            "title": "27:15 - NCERT Solutions (Q10)",
+            "start_sec": 1580,
+            "end_sec": 1635,
+            "word_count": 174,
+            "est_tokens": 226
+          },
+          {
+            "video_id": "J4hUH3Ni5oc",
+            "chapter_index": 5,
+            "title": "30:26 Write an Essay on \"Democracy & Poverty in India\"",
+            "start_sec": 1635,
+            "end_sec": 1828,
+            "word_count": 592,
+            "est_tokens": 770
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "jrf1FXJIk4w",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 1",
+      "published_at": "2026-04-27",
+      "duration_sec": 1459,
+      "view_count": 235202,
+      "like_count": 4014,
+      "comment_count": 541,
+      "comment_buckets": {
+        "both": 8,
+        "liked": 23,
+        "missing_or_request": 19
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 4588,
+        "est_tokens": 5964,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "jrf1FXJIk4w",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2076,
+            "est_tokens": 2699
+          },
+          {
+            "video_id": "jrf1FXJIk4w",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1746,
+            "est_tokens": 2270
+          },
+          {
+            "video_id": "jrf1FXJIk4w",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-24:19)",
+            "start_sec": 1200,
+            "end_sec": 1459,
+            "word_count": 766,
+            "est_tokens": 996
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "3sWbcqSubJI",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "India: Size & Location- NCERT Solutions | Class 9 Geography Chapter 1 by Digraj Sir",
+      "published_at": "2024-07-10",
+      "duration_sec": 1489,
+      "view_count": 230031,
+      "like_count": 5339,
+      "comment_count": 460,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 22,
+        "missing_or_request": 19,
+        "other": 8
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 5038,
+        "est_tokens": 6549,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "3sWbcqSubJI",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2012,
+            "est_tokens": 2616
+          },
+          {
+            "video_id": "3sWbcqSubJI",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2107,
+            "est_tokens": 2739
+          },
+          {
+            "video_id": "3sWbcqSubJI",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-24:51)",
+            "start_sec": 1200,
+            "end_sec": 1491,
+            "word_count": 919,
+            "est_tokens": 1195
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "k7J5c3lgzoU",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Quadrilaterals | One Shot | Class 9 Maths",
+      "published_at": "2024-02-06",
+      "duration_sec": 728,
+      "view_count": 200007,
+      "like_count": 3327,
+      "comment_count": 400,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 33,
+        "missing_or_request": 16
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "CIxhT5cVugo",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Heron's Formula | One Shot | Class 9 Maths",
+      "published_at": "2024-02-10",
+      "duration_sec": 612,
+      "view_count": 179792,
+      "like_count": 2931,
+      "comment_count": 241,
+      "comment_buckets": {
+        "liked": 24,
+        "missing_or_request": 15,
+        "other": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1929,
+        "est_tokens": 2508,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "CIxhT5cVugo",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1884,
+            "est_tokens": 2449
+          },
+          {
+            "video_id": "CIxhT5cVugo",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-10:13)",
+            "start_sec": 600,
+            "end_sec": 613,
+            "word_count": 45,
+            "est_tokens": 58
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "s388dBamk8w",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9th|Maths|Chapter-14|New NCERT|Math of Space:Surface Area & Volume|Pranav Pandey",
+      "published_at": "2026-09-30",
+      "duration_sec": 4688,
+      "view_count": 157953,
+      "like_count": 1877,
+      "comment_count": 384,
+      "comment_buckets": {
+        "both": 5,
+        "liked": 24,
+        "missing_or_request": 21
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 15907,
+        "est_tokens": 20679,
+        "chapter_count": 8,
+        "chapters": [
+          {
+            "video_id": "s388dBamk8w",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2260,
+            "est_tokens": 2938
+          },
+          {
+            "video_id": "s388dBamk8w",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1943,
+            "est_tokens": 2526
+          },
+          {
+            "video_id": "s388dBamk8w",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 2191,
+            "est_tokens": 2848
+          },
+          {
+            "video_id": "s388dBamk8w",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 2074,
+            "est_tokens": 2696
+          },
+          {
+            "video_id": "s388dBamk8w",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1896,
+            "est_tokens": 2465
+          },
+          {
+            "video_id": "s388dBamk8w",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1969,
+            "est_tokens": 2560
+          },
+          {
+            "video_id": "s388dBamk8w",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1874,
+            "est_tokens": 2436
+          },
+          {
+            "video_id": "s388dBamk8w",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:18:09)",
+            "start_sec": 4200,
+            "end_sec": 4689,
+            "word_count": 1700,
+            "est_tokens": 2210
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "mSnrmDgJdGE",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "Class 9th Science Chapter 7🔥| Work, Energy and Simple Machines|New NCERT Exploration | Pranav Pandey",
+      "published_at": "2026-09-20",
+      "duration_sec": 440,
+      "view_count": 156474,
+      "like_count": 1542,
+      "comment_count": 154,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 17,
+        "missing_or_request": 12,
+        "other": 19
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1974,
+        "est_tokens": 2566,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "mSnrmDgJdGE",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-07:20)",
+            "start_sec": 0,
+            "end_sec": 440,
+            "word_count": 1974,
+            "est_tokens": 2566
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "ipmoQqtfLKE",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 6",
+      "published_at": "2026-05-05",
+      "duration_sec": 2093,
+      "view_count": 151800,
+      "like_count": 1115,
+      "comment_count": 114,
+      "comment_buckets": {
+        "both": 6,
+        "liked": 10,
+        "missing_or_request": 29,
+        "other": 5
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "yxqsKXKHYhQ",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Triangles | One Shot | Class 9 Math",
+      "published_at": "2024-02-03",
+      "duration_sec": 563,
+      "view_count": 151738,
+      "like_count": 2573,
+      "comment_count": 345,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 26,
+        "missing_or_request": 20,
+        "other": 1
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1436,
+        "est_tokens": 1867,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "yxqsKXKHYhQ",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-09:25)",
+            "start_sec": 0,
+            "end_sec": 565,
+            "word_count": 1436,
+            "est_tokens": 1867
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "n56daQEnCkA",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Number Systems | Complete Chapter In One Shot | Class 9 Maths | 2025-2026",
+      "published_at": "2025-04-16",
+      "duration_sec": 6109,
+      "view_count": 151181,
+      "like_count": 2535,
+      "comment_count": 292,
+      "comment_buckets": {
+        "liked": 24,
+        "missing_or_request": 26
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "2Wu389GZTAo",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9th Math|Ch-10|How Quantities Combine:Understanding Data|ONE SHOT|Ganita Manjari-02|Pranav",
+      "published_at": "2026-09-28",
+      "duration_sec": 6410,
+      "view_count": 148647,
+      "like_count": 2083,
+      "comment_count": 508,
+      "comment_buckets": {
+        "both": 5,
+        "liked": 24,
+        "missing_or_request": 21
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "WcOQceLsfp0",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 2",
+      "published_at": "2026-04-28",
+      "duration_sec": 3056,
+      "view_count": 142186,
+      "like_count": 2076,
+      "comment_count": 272,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 30,
+        "missing_or_request": 16
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "eIXmsm5smkk",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 4",
+      "published_at": "2026-05-01",
+      "duration_sec": 2434,
+      "view_count": 137848,
+      "like_count": 1526,
+      "comment_count": 169,
+      "comment_buckets": {
+        "both": 5,
+        "liked": 13,
+        "missing_or_request": 32
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 6888,
+        "est_tokens": 8954,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "eIXmsm5smkk",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1728,
+            "est_tokens": 2246
+          },
+          {
+            "video_id": "eIXmsm5smkk",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1811,
+            "est_tokens": 2354
+          },
+          {
+            "video_id": "eIXmsm5smkk",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1659,
+            "est_tokens": 2157
+          },
+          {
+            "video_id": "eIXmsm5smkk",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1586,
+            "est_tokens": 2062
+          },
+          {
+            "video_id": "eIXmsm5smkk",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-40:34)",
+            "start_sec": 2400,
+            "end_sec": 2434,
+            "word_count": 104,
+            "est_tokens": 135
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "pB8D6QudDIw",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Introduction To Linear Polynomials | Part 1 | Chapter 2 | Ganita Manjari | Class 9 | ABHYAAS",
+      "published_at": "2026-05-11",
+      "duration_sec": 1707,
+      "view_count": 129833,
+      "like_count": 1748,
+      "comment_count": 206,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 28,
+        "missing_or_request": 20
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "itohLulJMRo",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Polynomials | Complete Chapter In One Shot | Class 9 Maths | 2025-2026",
+      "published_at": "2025-04-30",
+      "duration_sec": 5871,
+      "view_count": 116789,
+      "like_count": 1916,
+      "comment_count": 248,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 29,
+        "missing_or_request": 19
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "DC3Ccv4eu9k",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "💊Class 9th Science Chapter 11 | Reproduction: How Life Continues | New NCERT Exploration Pranav Sir",
+      "published_at": "2026-09-23",
+      "duration_sec": 2185,
+      "view_count": 114321,
+      "like_count": 1360,
+      "comment_count": 178,
+      "comment_buckets": {
+        "both": 6,
+        "liked": 21,
+        "missing_or_request": 23
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 8301,
+        "est_tokens": 10791,
+        "chapter_count": 4,
+        "chapters": [
+          {
+            "video_id": "DC3Ccv4eu9k",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2248,
+            "est_tokens": 2922
+          },
+          {
+            "video_id": "DC3Ccv4eu9k",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2316,
+            "est_tokens": 3011
+          },
+          {
+            "video_id": "DC3Ccv4eu9k",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 2255,
+            "est_tokens": 2932
+          },
+          {
+            "video_id": "DC3Ccv4eu9k",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-36:26)",
+            "start_sec": 1800,
+            "end_sec": 2186,
+            "word_count": 1482,
+            "est_tokens": 1927
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "0wou4jPpeIQ",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 5",
+      "published_at": "2026-05-04",
+      "duration_sec": 2743,
+      "view_count": 107972,
+      "like_count": 1100,
+      "comment_count": 231,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 29,
+        "missing_or_request": 18
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "NqiiyC0h2A4",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Managing Your Personal Finances One Shot 🔥 Class 9 SST-02 Ch 5 | New NCERT Book | Pranav Sir",
+      "published_at": "2026-10-22",
+      "duration_sec": 9064,
+      "view_count": 105042,
+      "like_count": 1207,
+      "comment_count": 377,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 24,
+        "missing_or_request": 23
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "tkT_S-PVNb0",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "💊Class 9th|Maths|Chapter-07|The Mathematics of Maybe: Introduction to Probability One Shot| Pranav",
+      "published_at": "2026-09-12",
+      "duration_sec": 1940,
+      "view_count": 98171,
+      "like_count": 1986,
+      "comment_count": 457,
+      "comment_buckets": {
+        "both": 6,
+        "liked": 23,
+        "missing_or_request": 21
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "IdQBrINU1TU",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9th|QuadrilateralChapter-12|New NCERT Maths Chapter-12|Ganita Manjari Part-02 | Pranav Pandey",
+      "published_at": "2026-10-06",
+      "duration_sec": 3789,
+      "view_count": 95716,
+      "like_count": 982,
+      "comment_count": 212,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 29,
+        "missing_or_request": 19
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "a4pImtd4fnY",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Introduction To Linear Polynomials | Part 2 | Chapter 2 | Ganita Manjari | Class 9 | ABHYAAS",
+      "published_at": "2026-05-12",
+      "duration_sec": 1907,
+      "view_count": 94308,
+      "like_count": 1117,
+      "comment_count": 128,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 26,
+        "missing_or_request": 18,
+        "other": 2
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 5385,
+        "est_tokens": 7000,
+        "chapter_count": 4,
+        "chapters": [
+          {
+            "video_id": "a4pImtd4fnY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1697,
+            "est_tokens": 2206
+          },
+          {
+            "video_id": "a4pImtd4fnY",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1745,
+            "est_tokens": 2268
+          },
+          {
+            "video_id": "a4pImtd4fnY",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1627,
+            "est_tokens": 2115
+          },
+          {
+            "video_id": "a4pImtd4fnY",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-31:48)",
+            "start_sec": 1800,
+            "end_sec": 1908,
+            "word_count": 316,
+            "est_tokens": 411
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "VjIf80iy0Dc",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥9th|Ganita Manjari-02|Exercise-14.1|Maths of Space:Surface Area & Volume|Pranav Pandey",
+      "published_at": "2026-10-09",
+      "duration_sec": 5806,
+      "view_count": 76182,
+      "like_count": 655,
+      "comment_count": 113,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 7,
+        "missing_or_request": 31,
+        "other": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 21404,
+        "est_tokens": 27825,
+        "chapter_count": 10,
+        "chapters": [
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2480,
+            "est_tokens": 3224
+          },
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2240,
+            "est_tokens": 2912
+          },
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 2068,
+            "est_tokens": 2688
+          },
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1999,
+            "est_tokens": 2599
+          },
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 2035,
+            "est_tokens": 2646
+          },
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 2277,
+            "est_tokens": 2960
+          },
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 2083,
+            "est_tokens": 2708
+          },
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:20:00)",
+            "start_sec": 4200,
+            "end_sec": 4800,
+            "word_count": 2173,
+            "est_tokens": 2825
+          },
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 8,
+            "title": "Chunk 9 (01:20:00-01:30:00)",
+            "start_sec": 4800,
+            "end_sec": 5400,
+            "word_count": 2356,
+            "est_tokens": 3063
+          },
+          {
+            "video_id": "VjIf80iy0Dc",
+            "chapter_index": 9,
+            "title": "Chunk 10 (01:30:00-01:36:47)",
+            "start_sec": 5400,
+            "end_sec": 5807,
+            "word_count": 1693,
+            "est_tokens": 2201
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "5anD7mx0fss",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥 Class 9|Hindi|Chapter-05|Aakhri Chattan Tak One Shot|Ganga|New Ncert Book|Pranav Pandey",
+      "published_at": "2026-10-02",
+      "duration_sec": 2250,
+      "view_count": 64872,
+      "like_count": 757,
+      "comment_count": 173,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 11,
+        "missing_or_request": 21,
+        "other": 16
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "Lh_uYeO65Ic",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "💊Class 9th|Chapter-14|Maths of Space: Surface Area and Volumes|Pranav Pandey",
+      "published_at": "2026-11-27",
+      "duration_sec": 2132,
+      "view_count": 64844,
+      "like_count": 713,
+      "comment_count": 139,
+      "comment_buckets": {
+        "both": 5,
+        "liked": 12,
+        "missing_or_request": 8,
+        "other": 25
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "lDwICc9FswY",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "Class 9 इरावती Chapter 2 🔥 | मातामहाः उपनेत्रम् | New NCERT | Pranav Sir",
+      "published_at": "2026-09-17",
+      "duration_sec": 1654,
+      "view_count": 50134,
+      "like_count": 761,
+      "comment_count": 256,
+      "comment_buckets": {
+        "both": 5,
+        "liked": 8,
+        "missing_or_request": 29,
+        "other": 8
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "JxLIPUEjz94",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9th|Ex-12.1|Ganita Manjari-02|Quadrilaterals|Pranav Pandey",
+      "published_at": "2026-10-10",
+      "duration_sec": 4978,
+      "view_count": 47515,
+      "like_count": 545,
+      "comment_count": 154,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 16,
+        "missing_or_request": 29,
+        "other": 2
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "wvO5UhuyRaY",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9th|SST|Chapter-03|Atmosphere & Climate in 8 Min.||New NCERT Book|Pranav Pandey",
+      "published_at": "2026-09-13",
+      "duration_sec": 485,
+      "view_count": 47059,
+      "like_count": 563,
+      "comment_count": 117,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 11,
+        "missing_or_request": 26,
+        "other": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 2128,
+        "est_tokens": 2766,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "wvO5UhuyRaY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-08:05)",
+            "start_sec": 0,
+            "end_sec": 485,
+            "word_count": 2128,
+            "est_tokens": 2766
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "vrd9mMgQgjA",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9th|Maths|Exercise-13.5|Two Variables,One Line|Pranav Pandey",
+      "published_at": "2026-11-08",
+      "duration_sec": 6668,
+      "view_count": 41174,
+      "like_count": 392,
+      "comment_count": 90,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 10,
+        "missing_or_request": 11,
+        "other": 27
+      },
+      "transcript": {
+        "status": "no_captions",
+        "language": "",
+        "is_generated": null,
+        "source": "innertube_android",
+        "word_count": 0,
+        "est_tokens": 0,
+        "chapter_count": 0,
+        "chapters": []
+      }
+    },
+    {
+      "video_id": "7NltMCmYk4E",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "💊Class 9th|Maths| I Am Up and Down and Round and Round|Chapter-05Pranav Pandey",
+      "published_at": "2026-09-15",
+      "duration_sec": 1963,
+      "view_count": 38039,
+      "like_count": 749,
+      "comment_count": 196,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 12,
+        "missing_or_request": 11,
+        "other": 25
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 7826,
+        "est_tokens": 10174,
+        "chapter_count": 4,
+        "chapters": [
+          {
+            "video_id": "7NltMCmYk4E",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2398,
+            "est_tokens": 3117
+          },
+          {
+            "video_id": "7NltMCmYk4E",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2358,
+            "est_tokens": 3065
+          },
+          {
+            "video_id": "7NltMCmYk4E",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 2395,
+            "est_tokens": 3114
+          },
+          {
+            "video_id": "7NltMCmYk4E",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-32:44)",
+            "start_sec": 1800,
+            "end_sec": 1964,
+            "word_count": 675,
+            "est_tokens": 878
           }
         ]
       }

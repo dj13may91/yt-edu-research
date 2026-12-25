@@ -376,6 +376,8 @@ class ResearchDB:
         char_count = len(full_text)
         est_tokens = int(round(word_count * 1.3))
         is_gen_int = None if is_generated is None else int(bool(is_generated))
+        # Avoid duplicating multi-hour transcript text in both transcripts and transcript_chapters.
+        stored_full_text = "" if chapters else full_text
 
         self.conn.execute(
             """
@@ -404,7 +406,7 @@ class ResearchDB:
                 char_count,
                 word_count,
                 est_tokens,
-                full_text,
+                stored_full_text,
                 error,
                 utc_now(),
             ),
@@ -432,6 +434,58 @@ class ResearchDB:
                 ],
             )
         self.conn.commit()
+
+    def promote_seed_channels(self, track_id: str, seed_handles_or_ids: List[str]) -> int:
+        """Promote any matching channels already in DB for track_id to role='top'."""
+        if not seed_handles_or_ids:
+            return 0
+        normalized = set()
+        for s in seed_handles_or_ids:
+            clean = s.strip().lower()
+            if not clean:
+                continue
+            normalized.add(clean)
+            if not clean.startswith("@") and not clean.startswith("uc"):
+                normalized.add("@" + clean)
+
+        rows = self.conn.execute(
+            """
+            SELECT tc.channel_id, tc.role, c.handle, c.title
+            FROM track_channels tc
+            JOIN channels c ON c.channel_id = tc.channel_id
+            WHERE tc.track_id = ?
+            """,
+            (track_id,),
+        ).fetchall()
+
+        promoted = 0
+        for r in rows:
+            cid_l = str(r["channel_id"] or "").lower()
+            handle_l = str(r["handle"] or "").lower()
+            title_l = str(r["title"] or "").lower()
+            if cid_l in normalized or handle_l in normalized or title_l in normalized:
+                if r["role"] != "top":
+                    self.conn.execute(
+                        "UPDATE track_channels SET role = 'top' WHERE track_id = ? AND channel_id = ?",
+                        (track_id, r["channel_id"]),
+                    )
+                    promoted += 1
+        if promoted:
+            self.conn.commit()
+        return promoted
+
+    def compact(self) -> None:
+        """Clear duplicate full_text where chapters exist and VACUUM."""
+        self.conn.execute(
+            """
+            UPDATE transcripts
+            SET full_text = ''
+            WHERE full_text != ''
+              AND video_id IN (SELECT DISTINCT video_id FROM transcript_chapters)
+            """
+        )
+        self.conn.commit()
+        self.conn.execute("VACUUM;")
 
     def start_run(self, track_id: str, stages: List[str]) -> int:
         cur = self.conn.execute(

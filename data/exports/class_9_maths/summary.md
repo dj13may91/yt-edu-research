@@ -1,13 +1,13 @@
 # Track Summary: `class_9_maths`
 
-Exported at: 2026-12-25T18:17:56+00:00
+Exported at: 2026-12-25T18:34:37+00:00
 
 ## Overview
-- **Top channels:** 5
-- **Similar channels:** 20
-- **Videos:** 75 (`<30m`: 7, `30m-1h`: 18, `1h-2h`: 23, `>2h`: 27)
-- **Comments stored:** 3736 (`missing_or_request`: 1123, `liked`: 2127, `both`: 284, `other`: 202)
-- **Transcripts:** 75 ok, 0 no captions, 0 errors (~1,915,049 est. tokens total across full transcripts)
+- **Top channels:** 9
+- **Similar channels:** 16
+- **Videos:** 128 (`<30m`: 24, `30m-1h`: 39, `1h-2h`: 36, `>2h`: 29)
+- **Comments stored:** 6386 (`missing_or_request`: 2112, `liked`: 3440, `both`: 429, `other`: 405)
+- **Transcripts:** 96 ok, 32 no captions, 0 errors (~2,137,981 est. tokens total across full transcripts)
 
 ## Top Channels
 | Rank | Channel | Handle | Subscribers | Views | Score |
@@ -17,17 +17,17 @@ Exported at: 2026-12-25T18:17:56+00:00
 | 3 | MKR Class 9th | @mkrclasses | 3,060,000 | 604,843,357 | 253.2 |
 | 4 | Ritik Mishra - 9th & 10th | @ritikmishraclass9-10 | 1,210,000 | 273,562,148 | 249.0 |
 | 5 | PW Class 9 - NEEV | @class9-neev | 1,040,000 | 255,287,734 | 243.4 |
+| 6 | Class 9 Learn With Mansi | @class9mathsscience | 1,340,000 | 347,522,123 | 234.6 |
+| 7 | MD Sir Class 9 | @mdsirclass9 | 365,000 | 84,182,221 | 223.3 |
+| 8 | Next Toppers | @nexttoppers23 | 5,160,000 | 570,195,990 | 215.0 |
+| 12 | Vedantu CBSE 9th | @vedantucbseclass | 244,000 | 87,611,838 | 191.9 |
 
 ## Similar / Competitor Channels
 | Rank | Channel | Handle | Subscribers | Score |
 | ---: | --- | --- | ---: | ---: |
-| 6 | Class 9 Learn With Mansi | @class9mathsscience | 1,340,000 | 234.6 |
-| 7 | MD Sir Class 9 | @mdsirclass9 | 365,000 | 223.3 |
-| 8 | Next Toppers | @nexttoppers23 | 5,160,000 | 215.0 |
 | 9 | Magnet Brains Hindi Medium | @magnetbrainshindimedium | 1,370,000 | 199.5 |
 | 10 | Pankaj study centre | @pankajstudycentre | 3,200,000 | 192.9 |
 | 11 | Mathematics Analysis | @mathematicsanalysis | 2,670,000 | 192.3 |
-| 12 | Vedantu CBSE 9th | @vedantucbseclass | 244,000 | 191.9 |
 | 13 | eSaral Class 8, 9 & 10 | @esaralfoundation | 694,000 | 177.0 |
 | 14 | Physics Wallah Foundation | @pw-foundation | 6,800,000 | 172.8 |
 | 15 | PW UP BOARD 9&10th | @pwhindifoundation | 820,000 | 146.7 |

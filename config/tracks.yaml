@@ -29,8 +29,12 @@ tracks:
     other_grade_patterns:
       - "class\\s*[-]?\\s*(6|7|8|10|11|12)\\b"
       - "\\b(6|7|8|10|11|12)th\\b"
-    seed_channels: []
-    top_channels: 5
+    seed_channels:
+      - "@class9mathsscience"
+      - "@mdsirclass9"
+      - "@nexttoppers23"
+      - "@vedantucbseclass"
+    top_channels: 9
     similar_channels_limit: 20
     videos_per_channel: 15
     max_uploads_scan: 200

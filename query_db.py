@@ -16,8 +16,8 @@ def _connect(db_path: str) -> sqlite3.Connection:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Query data/research.db with minimal token output")
-    parser.add_argument("--db", default="data/research.db", help="Path to SQLite database")
+    parser = argparse.ArgumentParser(description="Query per-track SQLite DB with minimal token output")
+    parser.add_argument("--db", default=None, help="Path to SQLite database (defaults to data/dbs/<track>.db)")
     parser.add_argument("--track", help="Track ID (e.g. class_9_maths)")
     parser.add_argument("--channels", action="store_true", help="List top channels")
     parser.add_argument("--similar-channels", action="store_true", help="List similar channels")
@@ -29,7 +29,16 @@ def main() -> None:
     parser.add_argument("--chapter", nargs=2, metavar=("VIDEO_ID", "INDEX"), help="Print one chapter transcript")
     args = parser.parse_args()
 
-    conn = _connect(args.db)
+    if args.db:
+        db_path = Path(args.db)
+    elif args.track:
+        db_path = Path("data/dbs") / f"{args.track}.db"
+    else:
+        dbs = sorted(p.stem for p in Path("data/dbs").glob("*.db")) if Path("data/dbs").exists() else []
+        print(json.dumps({"tracks": dbs}, indent=2))
+        return
+
+    conn = _connect(str(db_path))
     try:
         if args.chapter:
             vid, idx = args.chapter[0], int(args.chapter[1])

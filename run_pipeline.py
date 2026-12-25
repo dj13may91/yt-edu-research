@@ -34,7 +34,7 @@ def load_track_config(config_path: Path, track_id: str) -> Dict[str, Any]:
 
 
 def git_sync(repo_root: Path, track_id: str, db_path: Path, summary: Dict[str, Any]) -> None:
-    """Stage code + DB + exports, commit if changed, and push to origin main."""
+    """Stage code + per-track DBs + exports, commit if changed, and push to origin main."""
     paths = [
         "config",
         "src",
@@ -44,11 +44,15 @@ def git_sync(repo_root: Path, track_id: str, db_path: Path, summary: Dict[str, A
         "requirements.txt",
         "README.md",
         ".gitignore",
-        str(db_path.relative_to(repo_root)) if db_path.is_relative_to(repo_root) else str(db_path),
+        "data/dbs",
         "data/exports",
     ]
+    if db_path.is_relative_to(repo_root):
+        rel = str(db_path.relative_to(repo_root))
+        if rel not in paths:
+            paths.append(rel)
     existing = [p for p in paths if (repo_root / p).exists()]
-    subprocess.run(["git", "add", *existing], cwd=repo_root, check=True)
+    subprocess.run(["git", "add", "-A", *existing], cwd=repo_root, check=True)
     status = subprocess.run(
         ["git", "status", "--porcelain"], cwd=repo_root, check=True, capture_output=True, text=True
     )
@@ -73,7 +77,11 @@ def parse_args(argv: List[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="YouTube educational research pipeline (0 AI tokens)")
     parser.add_argument("--track", required=True, help="Track ID from config/tracks.yaml")
     parser.add_argument("--config", default="config/tracks.yaml", help="Path to tracks YAML config")
-    parser.add_argument("--db", default="data/research.db", help="Path to SQLite database")
+    parser.add_argument(
+        "--db",
+        default=None,
+        help="Path to SQLite database (defaults to data/dbs/<track>.db for multi-subject scalability)",
+    )
     parser.add_argument(
         "--stages",
         default=",".join(ALL_STAGES),
@@ -115,7 +123,7 @@ def main(argv: List[str] | None = None) -> int:
     config_path = Path(args.config)
     if not config_path.is_absolute():
         config_path = repo_root / config_path
-    db_path = Path(args.db)
+    db_path = Path(args.db) if args.db else (repo_root / "data" / "dbs" / f"{args.track}.db")
     if not db_path.is_absolute():
         db_path = repo_root / db_path
 
@@ -149,6 +157,10 @@ def main(argv: List[str] | None = None) -> int:
                 if client is None:
                     raise SystemExit("discover stage requires YouTube Data API (omit --no-api).")
                 summary["discover"] = run_discover(client, db, args.track, config)
+            else:
+                promoted = db.promote_seed_channels(args.track, config.get("seed_channels") or [])
+                if promoted:
+                    logging.info("Promoted %d configured seed channels to role='top'", promoted)
             if "videos" in stages:
                 summary["videos"] = run_videos(
                     client,
