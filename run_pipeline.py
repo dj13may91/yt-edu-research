@@ -33,31 +33,52 @@ def load_track_config(config_path: Path, track_id: str) -> Dict[str, Any]:
     return dict(tracks[track_id])
 
 
-def git_sync(repo_root: Path, track_id: str, db_path: Path, summary: Dict[str, Any]) -> None:
-    """Stage code + per-track DBs + exports, commit if changed, and push to origin main."""
-    paths = [
-        "config",
-        "src",
-        "tests",
-        "run_pipeline.py",
-        "query_db.py",
-        "requirements.txt",
-        "README.md",
-        ".gitignore",
-        "data/dbs",
-        "data/exports",
-    ]
+def git_sync(
+    repo_root: Path,
+    track_id: str,
+    db_path: Path,
+    summary: Dict[str, Any],
+    dry_run: bool = False,
+) -> None:
+    """Stage only the active track's DB + exports, commit on a feature branch, and push HEAD."""
+    branch = subprocess.run(
+        ["git", "rev-parse", "--abbrev-ref", "HEAD"],
+        cwd=repo_root,
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.strip()
+    if branch in {"main", "master"}:
+        raise SystemExit(
+            f"Refusing to run --git-sync directly on protected branch '{branch}'. "
+            f"Create a branch first (e.g. git checkout -b data/{track_id}-sync)."
+        )
+
+    paths: List[str] = [f"data/exports/{track_id}"]
     if db_path.is_relative_to(repo_root):
-        rel = str(db_path.relative_to(repo_root))
-        if rel not in paths:
-            paths.append(rel)
+        paths.append(str(db_path.relative_to(repo_root)))
+    else:
+        paths.append(f"data/dbs/{track_id}.db")
+
     existing = [p for p in paths if (repo_root / p).exists()]
-    subprocess.run(["git", "add", "-A", *existing], cwd=repo_root, check=True)
+    if not existing:
+        logging.info("Git sync: no track DB/export paths found to stage.")
+        return
+
+    if dry_run:
+        logging.info("Git sync (dry-run): branch=%s paths=%s", branch, existing)
+        return
+
+    subprocess.run(["git", "add", "-A", "--", *existing], cwd=repo_root, check=True)
     status = subprocess.run(
-        ["git", "status", "--porcelain"], cwd=repo_root, check=True, capture_output=True, text=True
+        ["git", "status", "--porcelain", "--", *existing],
+        cwd=repo_root,
+        check=True,
+        capture_output=True,
+        text=True,
     )
     if not status.stdout.strip():
-        logging.info("Git sync: nothing to commit.")
+        logging.info("Git sync: nothing to commit for %s.", track_id)
         return
 
     ts = utc_now()
@@ -68,9 +89,9 @@ def git_sync(repo_root: Path, track_id: str, db_path: Path, summary: Dict[str, A
         f"comments={stats.get('comments_total', '?')} "
         f"transcripts_ok={stats.get('transcripts_ok', '?')}"
     )
-    subprocess.run(["git", "commit", "-m", msg], cwd=repo_root, check=True)
-    subprocess.run(["git", "push", "origin", "main"], cwd=repo_root, check=True)
-    logging.info("Git sync complete: %s", msg)
+    subprocess.run(["git", "commit", "-m", msg, "--", *existing], cwd=repo_root, check=True)
+    subprocess.run(["git", "push", "-u", "origin", branch], cwd=repo_root, check=True)
+    logging.info("Git sync complete on branch %s: %s", branch, msg)
 
 
 def parse_args(argv: List[str] | None = None) -> argparse.Namespace:
@@ -106,7 +127,12 @@ def parse_args(argv: List[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--git-sync",
         action="store_true",
-        help="Commit and push code + SQLite DB + exports to origin main",
+        help="Commit and push only the active track DB + exports on a feature branch",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Preview git-sync actions without committing or pushing",
     )
     parser.add_argument("--verbose", action="store_true", help="Enable debug logging")
     return parser.parse_args(argv)
@@ -205,7 +231,7 @@ def main(argv: List[str] | None = None) -> int:
     )
 
     if args.git_sync:
-        git_sync(repo_root, args.track, db_path, summary)
+        git_sync(repo_root, args.track, db_path, summary, dry_run=args.dry_run)
     return 0
 
 
