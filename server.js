@@ -101,7 +101,7 @@ app.get('/api/tracks/:trackId', (req, res) => {
     reportMd,
     summaryMd,
     channels: [...topChannels, ...similarChannels],
-    topVideos: (idx?.videos || []).slice(0, 25).map((v) => ({
+    topVideos: (idx?.videos || []).slice(0, 150).map((v) => ({
       videoId: v.video_id,
       title: v.title,
       channelTitle: v.channel_title,

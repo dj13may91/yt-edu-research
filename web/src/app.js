@@ -29,6 +29,11 @@ const state = {
   activeTrackId: null,
   trackDetail: null,
   activeTab: 'analysis',
+  analysisSubTab: 'overview',
+  videoSearch: '',
+  videoChannelFilter: 'all',
+  videoDurationFilter: 'all',
+  videoSort: 'views',
   user: null,
   notes: [],
   channelOverrides: new Map(), // key: `${trackId}::${channelKey}` -> doc
@@ -225,12 +230,39 @@ async function fetchTracks() {
 async function selectTrack(trackId) {
   state.activeTrackId = trackId;
   state.trackDetail = null;
+  state.videoSearch = '';
+  state.videoChannelFilter = 'all';
+  state.videoDurationFilter = 'all';
   render();
   const res = await fetch(`/api/tracks/${encodeURIComponent(trackId)}`);
   if (res.ok) {
     state.trackDetail = await res.json();
   }
   render();
+}
+
+function splitReportSections(md) {
+  if (!md) return { overview: '', gaps: '', hooks: '', full: '' };
+  const parts = md.split(/\n(?=##\s+)/);
+  const overview = [];
+  const gaps = [];
+  const hooks = [];
+  for (const part of parts) {
+    const firstLine = (part.split('\n')[0] || '').toLowerCase();
+    if (firstLine.includes('gap') || firstLine.includes('winning') || firstLine.includes('action plan')) {
+      gaps.push(part);
+    } else if (firstLine.includes('short') || firstLine.includes('hook')) {
+      hooks.push(part);
+    } else {
+      overview.push(part);
+    }
+  }
+  return {
+    overview: overview.join('\n\n'),
+    gaps: gaps.join('\n\n'),
+    hooks: hooks.join('\n\n'),
+    full: md,
+  };
 }
 
 function renderAuthBar() {
@@ -302,6 +334,80 @@ function renderTabs() {
   });
 }
 
+function renderVideosExplorer(detail) {
+  const allVideos = detail.topVideos || [];
+  const channels = [...new Set(allVideos.map((v) => v.channelTitle).filter(Boolean))].sort();
+  const q = state.videoSearch.trim().toLowerCase();
+
+  const filtered = allVideos
+    .filter((v) => {
+      if (state.videoChannelFilter !== 'all' && v.channelTitle !== state.videoChannelFilter) return false;
+      if (state.videoDurationFilter === 'under30' && v.durationSec >= 1800) return false;
+      if (state.videoDurationFilter === '30to60' && (v.durationSec < 1800 || v.durationSec >= 3600)) return false;
+      if (state.videoDurationFilter === '1to2h' && (v.durationSec < 3600 || v.durationSec >= 7200)) return false;
+      if (state.videoDurationFilter === 'over2h' && v.durationSec < 7200) return false;
+      if (q && !`${v.title} ${v.channelTitle}`.toLowerCase().includes(q)) return false;
+      return true;
+    })
+    .sort((a, b) => {
+      if (state.videoSort === 'duration') return (b.durationSec || 0) - (a.durationSec || 0);
+      if (state.videoSort === 'likes') return (b.likeCount || 0) - (a.likeCount || 0);
+      return (b.viewCount || 0) - (a.viewCount || 0);
+    });
+
+  return `
+    <div class="card">
+      <div class="filter-bar">
+        <input id="vid-search" type="search" placeholder="Filter by chapter or title..." value="${esc(state.videoSearch)}" />
+        <select id="vid-channel">
+          <option value="all">All channels (${channels.length})</option>
+          ${channels.map((c) => `<option value="${esc(c)}" ${state.videoChannelFilter === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}
+        </select>
+        <select id="vid-duration">
+          <option value="all" ${state.videoDurationFilter === 'all' ? 'selected' : ''}>Any duration</option>
+          <option value="under30" ${state.videoDurationFilter === 'under30' ? 'selected' : ''}>&lt; 30 min</option>
+          <option value="30to60" ${state.videoDurationFilter === '30to60' ? 'selected' : ''}>30m – 1h</option>
+          <option value="1to2h" ${state.videoDurationFilter === '1to2h' ? 'selected' : ''}>1h – 2h</option>
+          <option value="over2h" ${state.videoDurationFilter === 'over2h' ? 'selected' : ''}>&gt; 2h</option>
+        </select>
+        <select id="vid-sort">
+          <option value="views" ${state.videoSort === 'views' ? 'selected' : ''}>Sort: Views</option>
+          <option value="likes" ${state.videoSort === 'likes' ? 'selected' : ''}>Sort: Likes</option>
+          <option value="duration" ${state.videoSort === 'duration' ? 'selected' : ''}>Sort: Duration</option>
+        </select>
+      </div>
+      <p class="muted small mt-12">Showing ${filtered.length} of ${allVideos.length} videos</p>
+      <div class="table-wrap mt-12">
+        <table>
+          <thead>
+            <tr><th>Channel</th><th>Title</th><th>Duration</th><th>Views</th><th>Likes</th><th>Chapters</th></tr>
+          </thead>
+          <tbody>
+            ${
+              filtered.length === 0
+                ? '<tr><td colspan="6" class="muted">No videos match these filters.</td></tr>'
+                : filtered
+                    .map(
+                      (v) => `
+                  <tr>
+                    <td>${esc(v.channelTitle)}</td>
+                    <td><a href="https://www.youtube.com/watch?v=${esc(v.videoId)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a></td>
+                    <td>${fmtMin(v.durationSec)}</td>
+                    <td>${fmtNum(v.viewCount)}</td>
+                    <td>${fmtNum(v.likeCount)}</td>
+                    <td>${v.chapterCount}</td>
+                  </tr>
+                `
+                    )
+                    .join('')
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
 function renderAnalysisTab(detail) {
   const stats = detail.stats;
   const statsHtml = stats
@@ -316,42 +422,44 @@ function renderAnalysisTab(detail) {
     : '<p class="muted">No dataset collected for this track yet.</p>';
 
   const md = detail.reportMd || detail.summaryMd;
-  const reportHtml = md
-    ? `<article class="prose">${marked.parse(md)}</article>`
-    : '<div class="card"><p class="muted">No analysis report generated for this track yet.</p></div>';
+  const sections = splitReportSections(md);
+  const subTabs = [
+    { id: 'overview', label: 'Overview & Channels' },
+    { id: 'gaps', label: 'Content Gaps' },
+    { id: 'hooks', label: 'Short Hooks' },
+    { id: 'videos', label: `Videos (${(detail.topVideos || []).length})` },
+    { id: 'full', label: 'Full Report' },
+  ];
 
-  const topVidsHtml =
-    detail.topVideos && detail.topVideos.length > 0
-      ? `
-      <details class="card mt-16">
-        <summary class="summary-toggle">Top ${detail.topVideos.length} Collected Videos (click to expand)</summary>
-        <div class="table-wrap mt-12">
-          <table>
-            <thead>
-              <tr><th>Channel</th><th>Title</th><th>Duration</th><th>Views</th><th>Chapters</th></tr>
-            </thead>
-            <tbody>
-              ${detail.topVideos
-                .map(
-                  (v) => `
-                <tr>
-                  <td>${esc(v.channelTitle)}</td>
-                  <td><a href="https://www.youtube.com/watch?v=${esc(v.videoId)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a></td>
-                  <td>${fmtMin(v.durationSec)}</td>
-                  <td>${fmtNum(v.viewCount)}</td>
-                  <td>${v.chapterCount}</td>
-                </tr>
-              `
-                )
-                .join('')}
-            </tbody>
-          </table>
-        </div>
-      </details>
-    `
-      : '';
+  const subTabsHtml = `
+    <div class="subtabs">
+      ${subTabs
+        .map(
+          (st) =>
+            `<button class="subtab ${state.analysisSubTab === st.id ? 'active' : ''}" data-subtab="${st.id}">${esc(st.label)}</button>`
+        )
+        .join('')}
+    </div>
+  `;
 
-  return `${statsHtml}${reportHtml}${topVidsHtml}`;
+  let bodyHtml = '';
+  if (state.analysisSubTab === 'videos') {
+    bodyHtml = renderVideosExplorer(detail);
+  } else {
+    const selectedMd =
+      state.analysisSubTab === 'overview'
+        ? sections.overview || md
+        : state.analysisSubTab === 'gaps'
+          ? sections.gaps
+          : state.analysisSubTab === 'hooks'
+            ? sections.hooks
+            : sections.full;
+    bodyHtml = selectedMd
+      ? `<article class="prose">${marked.parse(selectedMd)}</article>`
+      : '<div class="card"><p class="muted">No section data available for this track yet.</p></div>';
+  }
+
+  return `${statsHtml}${subTabsHtml}${bodyHtml}`;
 }
 
 function renderNotesTab(detail) {
@@ -550,6 +658,40 @@ function renderSettingsTab(detail) {
 }
 
 function attachMainHandlers(detail) {
+  // Analysis sub-tabs & video filters
+  document.querySelectorAll('[data-subtab]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.analysisSubTab = btn.dataset.subtab;
+      renderMain();
+    });
+  });
+
+  const vidSearch = document.getElementById('vid-search');
+  if (vidSearch) {
+    vidSearch.addEventListener('input', (e) => {
+      state.videoSearch = e.target.value;
+      const pos = e.target.selectionStart;
+      renderMain();
+      const nextInput = document.getElementById('vid-search');
+      if (nextInput) {
+        nextInput.focus();
+        if (pos !== null) nextInput.setSelectionRange(pos, pos);
+      }
+    });
+  }
+  document.getElementById('vid-channel')?.addEventListener('change', (e) => {
+    state.videoChannelFilter = e.target.value;
+    renderMain();
+  });
+  document.getElementById('vid-duration')?.addEventListener('change', (e) => {
+    state.videoDurationFilter = e.target.value;
+    renderMain();
+  });
+  document.getElementById('vid-sort')?.addEventListener('change', (e) => {
+    state.videoSort = e.target.value;
+    renderMain();
+  });
+
   // Notes handlers
   const noteForm = document.getElementById('note-form');
   if (noteForm) {
