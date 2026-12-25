@@ -1,6 +1,6 @@
 {
   "track_id": "class_7_maths",
-  "exported_at": "2026-12-25T19:12:19+00:00",
+  "exported_at": "2026-12-25T20:25:52+00:00",
   "stats": {
     "top_channels": 5,
     "similar_channels": 20,
@@ -13,15 +13,39 @@
     },
     "comments_total": 3126,
     "comment_categories": {
-      "missing_or_request": 850,
+      "missing_or_request": 852,
       "liked": 1758,
       "both": 212,
-      "other": 306
+      "other": 304
     },
     "transcripts_ok": 75,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
     "total_transcript_est_tokens": 820536
+  },
+  "subtag_breakdown": {
+    "track_id": "class_7_maths",
+    "total_request_comments": 1064,
+    "untagged_request_comments": 551,
+    "subtags": {
+      "concept_confusion": 265,
+      "notes_pdf_request": 71,
+      "missing_example_or_pyq": 65,
+      "next_part": 55,
+      "mistake_or_error": 48,
+      "syllabus_mismatch": 18,
+      "quality_issue": 12,
+      "pacing_too_fast": 1,
+      "pacing_too_slow": 0
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_7_maths",
+    "total_videos": 75,
+    "mapped_videos": 0,
+    "unmapped_videos": 75,
+    "multi_chapter_videos": 0,
+    "chapters": []
   },
   "top_channels": [
     {
@@ -265,9 +289,17 @@
       "title": "Class 7 Maths Chapter 1 - NCERT Ex 1.1/ Ex 1.2/ Ex 1.3/ Ex 1.4 (Complete Solutions) | Class 7 Maths",
       "published_at": "2021-06-04",
       "duration_sec": 12027,
+      "duration_bucket": "1h+",
       "view_count": 3966154,
+      "views_per_day": 1953.0,
       "like_count": 61814,
       "comment_count": 15000,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7MC7vnGs7T0/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 8,
         "liked": 33,
@@ -337,9 +369,14 @@
       "title": "Integers - Introduction | Class 7 Maths Chapter 1",
       "published_at": "2021-06-02",
       "duration_sec": 3984,
+      "duration_bucket": "1h+",
       "view_count": 1319020,
+      "views_per_day": 648.9,
       "like_count": 28316,
       "comment_count": 3700,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/YKBsYF2RtnQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 37,
@@ -454,9 +491,16 @@
       "title": "Class 7 Maths Chapter 5 Exercise 5.1 | Lines and Angles | NCERT Class 7 Maths",
       "published_at": "2021-06-21",
       "duration_sec": 2383,
+      "duration_bucket": "30-60m",
       "view_count": 1259145,
+      "views_per_day": 625.3,
       "like_count": 24453,
       "comment_count": 4400,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iUKNyQiSzAQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 7,
         "liked": 33,
@@ -508,9 +552,16 @@
       "title": "Integers || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-09-03",
       "duration_sec": 5003,
+      "duration_bucket": "1h+",
       "view_count": 1107263,
+      "views_per_day": 703.1,
       "like_count": 19545,
       "comment_count": 8800,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7QjhVrz60So/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 43,
@@ -598,9 +649,16 @@
       "title": "Comparing Quantities - Ex 8.3 | NCERT Maths Class 7 Chapter 8",
       "published_at": "2021-07-01",
       "duration_sec": 2814,
+      "duration_bucket": "30-60m",
       "view_count": 1096433,
+      "views_per_day": 547.2,
       "like_count": 18062,
       "comment_count": 3700,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iMfHrB7pSbc/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 8,
         "liked": 33,
@@ -670,9 +728,17 @@
       "title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
       "published_at": "2021-10-25",
       "duration_sec": 7980,
+      "duration_bucket": "1h+",
       "view_count": 1070280,
+      "views_per_day": 566.9,
       "like_count": 18185,
       "comment_count": 3500,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pNYUzZRJJgU/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 7,
         "liked": 31,
@@ -814,9 +880,14 @@
       "title": "Class 7 Maths Chapter 5 | Lines and Angles - Introduction | NCERT Class 7 Maths",
       "published_at": "2021-06-21",
       "duration_sec": 2931,
+      "duration_bucket": "30-60m",
       "view_count": 1016204,
+      "views_per_day": 504.6,
       "like_count": 23285,
       "comment_count": 3500,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/wZV1FFYb9k8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 8,
         "liked": 38,
@@ -922,9 +993,16 @@
       "title": "Class 7 Maths Chapter 5 Exercise 5.2 | Lines and Angles | NCERT Class 7 Maths",
       "published_at": "2021-06-22",
       "duration_sec": 2821,
+      "duration_bucket": "30-60m",
       "view_count": 948484,
+      "views_per_day": 471.2,
       "like_count": 17835,
       "comment_count": 3400,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tLS6vLIYOso/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 32,
@@ -977,9 +1055,16 @@
       "title": "Perimeter and Area - Ex 11.1 | NCERT Maths Class 7 Chapter 11",
       "published_at": "2021-07-07",
       "duration_sec": 2078,
+      "duration_bucket": "30-60m",
       "view_count": 922228,
+      "views_per_day": 461.6,
       "like_count": 18156,
       "comment_count": 4200,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/PjgaO6e065A/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 12,
         "liked": 34,
@@ -1040,9 +1125,16 @@
       "title": "The Triangle and its Properties || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-09-21",
       "duration_sec": 3677,
+      "duration_bucket": "1h+",
       "view_count": 829692,
+      "views_per_day": 532.9,
       "like_count": 14181,
       "comment_count": 4900,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZMzs7BNN0YA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 36,
@@ -1176,9 +1268,16 @@
       "title": "Large Number Around Us Class 7 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-08-08",
       "duration_sec": 5600,
+      "duration_bucket": "1h+",
       "view_count": 784258,
+      "views_per_day": 1553.6,
       "like_count": 13713,
       "comment_count": 10000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ReFvzq8GUqU/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 22,
         "missing_or_request": 8,
@@ -1293,9 +1392,16 @@
       "title": "Class 7 Maths Chapter 9 Exercise 9.2 | Rational Numbers | NCERT Class 7 Maths",
       "published_at": "2021-06-26",
       "duration_sec": 1551,
+      "duration_bucket": "15-30m",
       "view_count": 780127,
+      "views_per_day": 388.4,
       "like_count": 12868,
       "comment_count": 2600,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/76YiKcI7IVs/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 10,
         "liked": 35,
@@ -1347,9 +1453,16 @@
       "title": "Lines and Angles || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-09-17",
       "duration_sec": 3563,
+      "duration_bucket": "30-60m",
       "view_count": 769393,
+      "views_per_day": 492.9,
       "like_count": 14690,
       "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/uu6NtmP4zEo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {},
       "transcript": {
         "status": "ok",
@@ -1460,9 +1573,17 @@
       "title": "Geometric Twins Class 7 One Shot || Maths Ganita Prakash Part 2 || Priyanshu Sir",
       "published_at": "2025-12-05",
       "duration_sec": 4189,
+      "duration_bucket": "1h+",
       "view_count": 764887,
+      "views_per_day": 1982.6,
       "like_count": 10734,
       "comment_count": 3400,
+      "title_patterns": [
+        "one_shot",
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ri-xzVitzkM/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 38,
@@ -1550,9 +1671,16 @@
       "title": "Rational Numbers in One Shot | Cheat Sheet For Class 7th",
       "published_at": "2024-02-15",
       "duration_sec": 1317,
+      "duration_bucket": "15-30m",
       "view_count": 761734,
+      "views_per_day": 729.1,
       "like_count": 12488,
       "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iLSzMsXcvlQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {},
       "transcript": {
         "status": "ok",
@@ -1600,9 +1728,16 @@
       "title": "Arithmetic Expressions Class 7 One Shot || Maths",
       "published_at": "2025-08-02",
       "duration_sec": 4940,
+      "duration_bucket": "1h+",
       "view_count": 718421,
+      "views_per_day": 1406.5,
       "like_count": 12881,
       "comment_count": 9400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/HBPceiu5POY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 39,
@@ -1709,9 +1844,16 @@
       "title": "Perimeter and Area || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-10-12",
       "duration_sec": 4356,
+      "duration_bucket": "1h+",
       "view_count": 716252,
+      "views_per_day": 466.4,
       "like_count": 11903,
       "comment_count": 5100,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8H5xsT9Q6P8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 8,
         "liked": 39,
@@ -1808,9 +1950,14 @@
       "title": "Exponents And Powers | Cheat Sheet Series For Class 7th",
       "published_at": "2024-02-26",
       "duration_sec": 743,
+      "duration_bucket": "5-15m",
       "view_count": 695843,
+      "views_per_day": 673.1,
       "like_count": 11665,
       "comment_count": 3800,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/d2JbM1ySxnA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 28,
@@ -1854,9 +2001,16 @@
       "title": "Parallel and Intersecting Lines Class 7 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-10-14",
       "duration_sec": 3991,
+      "duration_bucket": "1h+",
       "view_count": 672981,
+      "views_per_day": 1537.2,
       "like_count": 12863,
       "comment_count": 5900,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/I3OxyGWbI44/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 29,
@@ -1944,9 +2098,16 @@
       "title": "Algebraic Expressions || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-10-15",
       "duration_sec": 3817,
+      "duration_bucket": "1h+",
       "view_count": 668229,
+      "views_per_day": 436.0,
       "like_count": 11381,
       "comment_count": 4300,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pbt8Rz5_YQ8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 42,
@@ -2034,9 +2195,16 @@
       "title": "Class 7 Maths Chapter 6 Exercise 6.1 | The Triangle & its Properties | NCERT Class 7 Maths",
       "published_at": "2021-06-23",
       "duration_sec": 1281,
+      "duration_bucket": "15-30m",
       "view_count": 633721,
+      "views_per_day": 315.0,
       "like_count": 11942,
       "comment_count": 1300,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Er9hvYcriNI/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 37,
@@ -2079,9 +2247,16 @@
       "title": "Expressions Using Letter Numbers Class 7 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-08-22",
       "duration_sec": 5032,
+      "duration_bucket": "1h+",
       "view_count": 622706,
+      "views_per_day": 1268.8,
       "like_count": 10371,
       "comment_count": 5100,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9Zst3TGb4xQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 30,
@@ -2187,9 +2362,16 @@
       "title": "Rational Numbers || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-10-01",
       "duration_sec": 4494,
+      "duration_bucket": "1h+",
       "view_count": 563190,
+      "views_per_day": 364.1,
       "like_count": 10153,
       "comment_count": 3700,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/e-Nqno00_Bo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 44,
@@ -2286,9 +2468,16 @@
       "title": "Exponents and Powers || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-10-19",
       "duration_sec": 3570,
+      "duration_bucket": "30-60m",
       "view_count": 560790,
+      "views_per_day": 366.8,
       "like_count": 11058,
       "comment_count": 5000,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VIo-8mKkYTI/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 36,
@@ -2367,9 +2556,14 @@
       "title": "Fractions Class 7 Chapter 2 | Fractions and Decimals | Class 7 Maths",
       "published_at": "2021-06-05",
       "duration_sec": 3802,
+      "duration_bucket": "1h+",
       "view_count": 556391,
+      "views_per_day": 274.1,
       "like_count": 11258,
       "comment_count": 1500,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/1IMynH1SagY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 35,
@@ -2457,9 +2651,16 @@
       "title": "Comparing Quantities || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-09-28",
       "duration_sec": 4084,
+      "duration_bucket": "1h+",
       "view_count": 542508,
+      "views_per_day": 350.1,
       "like_count": 8275,
       "comment_count": 1900,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gbYrmz1ccSY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 36,
@@ -2565,9 +2766,16 @@
       "title": "Fractions and Decimals || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-09-07",
       "duration_sec": 3945,
+      "duration_bucket": "1h+",
       "view_count": 541916,
+      "views_per_day": 345.0,
       "like_count": 8304,
       "comment_count": 5200,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/L0FqcY88ers/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 25,
@@ -2683,9 +2891,16 @@
       "title": "Simple Equations || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
       "published_at": "2022-09-14",
       "duration_sec": 3129,
+      "duration_bucket": "30-60m",
       "view_count": 512811,
+      "views_per_day": 327.9,
       "like_count": 7925,
       "comment_count": 3300,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/T6j94-iG3z8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 38,
@@ -2791,9 +3006,17 @@
       "title": "Operations With Integers Class 7 One Shot || Maths Ganita Prakash Part 2 || Priyanshu Sir",
       "published_at": "2025-12-10",
       "duration_sec": 4897,
+      "duration_bucket": "1h+",
       "view_count": 480278,
+      "views_per_day": 1261.2,
       "like_count": 6214,
       "comment_count": 2500,
+      "title_patterns": [
+        "one_shot",
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/lu0d1MxCTlI/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 7,
         "liked": 29,
@@ -2899,9 +3122,14 @@
       "title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Percentage | Class 7 Maths",
       "published_at": "2021-06-28",
       "duration_sec": 1982,
+      "duration_bucket": "30-60m",
       "view_count": 466866,
+      "views_per_day": 232.6,
       "like_count": 8964,
       "comment_count": 1200,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/X1Rid83aBhY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 41,
@@ -2962,9 +3190,16 @@
       "title": "Number Play Class 7 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-11-04",
       "duration_sec": 3882,
+      "duration_bucket": "1h+",
       "view_count": 464446,
+      "views_per_day": 1114.3,
       "like_count": 7114,
       "comment_count": 3800,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/52AOvU5MixQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 7,
         "liked": 37,
@@ -3052,9 +3287,16 @@
       "title": "A Tale Of Three Intersecting Lines Class 7  Chapter 7 Maths || One Shot",
       "published_at": "2025-11-11",
       "duration_sec": 3497,
+      "duration_bucket": "30-60m",
       "view_count": 452701,
+      "views_per_day": 1104.7,
       "like_count": 6554,
       "comment_count": 2500,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Wa3ZBo-_XH0/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 3,
         "liked": 40,
@@ -3133,9 +3375,16 @@
       "title": "Working With Fractions Class 7 One Shot || Maths || Priyanshu Sir",
       "published_at": "2025-11-22",
       "duration_sec": 3940,
+      "duration_bucket": "1h+",
       "view_count": 445934,
+      "views_per_day": 1118.2,
       "like_count": 7027,
       "comment_count": 2000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xknRPaetoFk/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 44,
         "missing_or_request": 6
@@ -3222,9 +3471,14 @@
       "title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Ratio | Class 7 Maths",
       "published_at": "2021-06-27",
       "duration_sec": 1574,
+      "duration_bucket": "15-30m",
       "view_count": 388598,
+      "views_per_day": 193.5,
       "like_count": 8926,
       "comment_count": 1300,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/n9WrDAys-7c/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 12,
         "liked": 34,
@@ -3276,9 +3530,14 @@
       "title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Profit & Loss |Class 7 Maths",
       "published_at": "2021-06-30",
       "duration_sec": 1473,
+      "duration_bucket": "15-30m",
       "view_count": 363779,
+      "views_per_day": 181.5,
       "like_count": 7490,
       "comment_count": 674,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/N0x9BypQgM0/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 6,
         "liked": 26,
@@ -3330,9 +3589,17 @@
       "title": "Geometric Twins in One Shot 🔥 | Class 7 Maths | Term 2 Revision",
       "published_at": "2026-10-29",
       "duration_sec": 5649,
+      "duration_bucket": "1h+",
       "view_count": 348139,
+      "views_per_day": 6023.4,
       "like_count": 0,
       "comment_count": 1300,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2kagrr9V3GM/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 37,
@@ -3600,9 +3867,17 @@
       "title": "Parallel And Intersecting Lines Maths Class 7 || Complete Chapter In 15 Minutes 🎯",
       "published_at": "2026-01-17",
       "duration_sec": 895,
+      "duration_bucket": "5-15m",
       "view_count": 333407,
+      "views_per_day": 972.6,
       "like_count": 4719,
       "comment_count": 1900,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/k-YkOBzmwCo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 42,
@@ -3645,9 +3920,14 @@
       "title": "Percentage Chapter 11 Rd Sharma Solutions | Rd Sharma Class 7 Maths | Maths Class 7",
       "published_at": "2021-07-05",
       "duration_sec": 2829,
+      "duration_bucket": "30-60m",
       "view_count": 283821,
+      "views_per_day": 141.9,
       "like_count": 4384,
       "comment_count": 646,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/YaJr-xSk3n4/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 24,
@@ -3717,9 +3997,17 @@
       "title": "Finding Common Ground Class 7 One Shot || Maths Ganita Prakash Part 2 || Priyanshu Sir",
       "published_at": "2025-12-24",
       "duration_sec": 6943,
+      "duration_bucket": "1h+",
       "view_count": 259729,
+      "views_per_day": 708.1,
       "like_count": 3179,
       "comment_count": 1400,
+      "title_patterns": [
+        "one_shot",
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/sVX6egyHr7k/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 41,
@@ -3852,9 +4140,17 @@
       "title": "Parallel and Intersecting Lines | Maths | One Shot Revision | Class 7th | Exam Preparation",
       "published_at": "2026-08-08",
       "duration_sec": 4676,
+      "duration_bucket": "1h+",
       "view_count": 236505,
+      "views_per_day": 1691.8,
       "like_count": 0,
       "comment_count": 2800,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/viiwj7JEkLQ/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 37,
@@ -3951,9 +4247,17 @@
       "title": "Operations with Integers in One Shot 🔥 | Class 7 Maths | Term 2 Revision",
       "published_at": "2026-11-07",
       "duration_sec": 6626,
+      "duration_bucket": "1h+",
       "view_count": 234565,
+      "views_per_day": 4806.9,
       "like_count": 0,
       "comment_count": 2400,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/S4llqB6uGhw/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 23,
         "missing_or_request": 12,
@@ -4194,9 +4498,17 @@
       "title": "Complete Class 7 Maths Revision in 2 Hours 🔥 | 80/80 Midterm Exam Revision",
       "published_at": "2026-09-22",
       "duration_sec": 7838,
+      "duration_bucket": "1h+",
       "view_count": 232138,
+      "views_per_day": 2448.8,
       "like_count": 0,
       "comment_count": 2600,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3ZRpXPmt6ok/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 37,
@@ -4311,9 +4623,17 @@
       "title": "Number Play Maths Class 7 || Complete Chapter In 15 Minutes 🎯",
       "published_at": "2026-01-21",
       "duration_sec": 994,
+      "duration_bucket": "15-30m",
       "view_count": 192340,
+      "views_per_day": 567.7,
       "like_count": 2525,
       "comment_count": 1000,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/TClpbgTnumk/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 44,
         "missing_or_request": 6
@@ -4355,9 +4675,17 @@
       "title": "Expressions Using Letter Numbers || Maths Class 7 || Rapid Revision || Complete Chapter",
       "published_at": "2025-09-16",
       "duration_sec": 621,
+      "duration_bucket": "5-15m",
       "view_count": 173800,
+      "views_per_day": 373.1,
       "like_count": 2156,
       "comment_count": 483,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hJicG5EXNQE/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 27,
@@ -4400,9 +4728,16 @@
       "title": "A Peek Beyond the Point | Class 7 Maths | One Shot by Priyanshu Sir",
       "published_at": "2026-06-20",
       "duration_sec": 4758,
+      "duration_bucket": "1h+",
       "view_count": 162463,
+      "views_per_day": 860.5,
       "like_count": 0,
       "comment_count": 2400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/SbRPJdyexJE/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 33,
         "missing_or_request": 10,
@@ -4499,9 +4834,16 @@
       "title": "The Story of Indian Farming🌴l Class 7 SST l One Shot🔥Chapter 1 l New NCERT Term 2 #class7 #cbse",
       "published_at": "2026-10-31",
       "duration_sec": 3568,
+      "duration_bucket": "30-60m",
       "view_count": 138071,
+      "views_per_day": 2474.5,
       "like_count": 1712,
       "comment_count": 558,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VJKe4WXVbL8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 5,
         "liked": 31,
@@ -4580,9 +4922,14 @@
       "title": "Class 7 Periodic Test 2 | 4 Subjects in 2 Hours 🔥 Most Important NCERT Questions #class7",
       "published_at": "2026-12-04",
       "duration_sec": 6898,
+      "duration_bucket": "1h+",
       "view_count": 104163,
+      "views_per_day": 4778.5,
       "like_count": 1201,
       "comment_count": 217,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/k9ZqiYEJ58c/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 15,
         "missing_or_request": 35
@@ -4714,9 +5061,16 @@
       "title": "Empires and Kingdoms 6th to 10th Centuries 👑l Class 7 SST l Chapter 3 One Shot🔥l New NCERT Term 2",
       "published_at": "2026-11-21",
       "duration_sec": 2552,
+      "duration_bucket": "30-60m",
       "view_count": 102044,
+      "views_per_day": 2932.4,
       "like_count": 897,
       "comment_count": 245,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/I8NbFMfVbNo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 11,
@@ -4787,9 +5141,16 @@
       "title": "Measurement of Time and Motion⏳ l Class 7 Science l One Shot 🔥 Chapter 8 l New NCERT Term 2 #class7",
       "published_at": "2026-11-02",
       "duration_sec": 2336,
+      "duration_bucket": "30-60m",
       "view_count": 94489,
+      "views_per_day": 1756.4,
       "like_count": 798,
       "comment_count": 210,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gQxZhxMcVAY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 13,
@@ -4851,9 +5212,14 @@
       "title": "CLASS 7 HALF YEARLY 🚨 ये Questions छोड़ना मत! | Most Imp. Questions | Science, Maths & SST 🔥#class7",
       "published_at": "2026-09-02",
       "duration_sec": 1227,
+      "duration_bucket": "15-30m",
       "view_count": 90569,
+      "views_per_day": 788.9,
       "like_count": 1186,
       "comment_count": 200,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ppBK3sk0fiU/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 9,
         "missing_or_request": 41
@@ -4904,9 +5270,16 @@
       "title": "Class 7 Science Chapter 6 | Adolescence The Journey Towards Adulthood⚡| One Shot🔥l New NCERT #class7",
       "published_at": "2026-10-02",
       "duration_sec": 2627,
+      "duration_bucket": "30-60m",
       "view_count": 81563,
+      "views_per_day": 961.8,
       "like_count": 580,
       "comment_count": 193,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/uMI5tR6yTfw/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 20,
@@ -4977,9 +5350,17 @@
       "title": "Class 7 Science Chapter 2 | Acids, Bases & Neutral | Full Chapter in One Shot l New NCERT",
       "published_at": "2026-07-24",
       "duration_sec": 3785,
+      "duration_bucket": "1h+",
       "view_count": 71628,
+      "views_per_day": 462.7,
       "like_count": 954,
       "comment_count": 260,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/F0p742ng3-M/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 11,
@@ -5068,9 +5449,16 @@
       "title": "Geometric Twins📔Class 7 Maths Part 2 Chapter 1 | One Shot 🔥 New NCERT | Term 2 #class7 #maths #cbse",
       "published_at": "2026-11-01",
       "duration_sec": 6185,
+      "duration_bucket": "1h+",
       "view_count": 71406,
+      "views_per_day": 1303.1,
       "like_count": 755,
       "comment_count": 191,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1VDVYVYqbMo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 13,
@@ -5195,9 +5583,16 @@
       "title": "Life Processes in Animals🫎l Class 7 Science l One Shot🔥Chapter 9 l New NCERT Term 2 #class7 #cbse",
       "published_at": "2026-11-14",
       "duration_sec": 1724,
+      "duration_bucket": "15-30m",
       "view_count": 67111,
+      "views_per_day": 1605.6,
       "like_count": 646,
       "comment_count": 125,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3qVGWim1RrA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 14,
         "missing_or_request": 28,
@@ -5249,9 +5644,16 @@
       "title": "Class 7 Science Chapter 5 |  Changes Around Us: Physical & Chemical🧪 | One Shot🔥l New NCERT #class8",
       "published_at": "2026-09-26",
       "duration_sec": 2898,
+      "duration_bucket": "30-60m",
       "view_count": 64617,
+      "views_per_day": 711.7,
       "like_count": 638,
       "comment_count": 150,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vaGnZsigCoY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 18,
@@ -5322,9 +5724,16 @@
       "title": "Indian and Her Neighbours🏡 l Class 7 SST l One Shot🔥Chapter 2 l New NCERT Term 2 #class7 #cbse #sst",
       "published_at": "2026-11-05",
       "duration_sec": 3670,
+      "duration_bucket": "1h+",
       "view_count": 62910,
+      "views_per_day": 1238.4,
       "like_count": 528,
       "comment_count": 138,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZxZtQbwp9o4/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 9,
         "missing_or_request": 28,
@@ -5412,9 +5821,16 @@
       "title": "Class 7 SST Chapter 3 | Climates of India ☁️🌳| ONE SHOT🔥| New NCERT #cbse #class7 #nexttoppers",
       "published_at": "2026-09-12",
       "duration_sec": 2335,
+      "duration_bucket": "30-60m",
       "view_count": 59259,
+      "views_per_day": 565.5,
       "like_count": 522,
       "comment_count": 135,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-sQr8f7Xnxg/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 2,
         "liked": 9,
@@ -5476,9 +5892,16 @@
       "title": "Class 7 SST Part 2 🔥 New NCERT Complete Book Analysis | Next Toppers #class7 #class7sst #newncertsst",
       "published_at": "2026-10-17",
       "duration_sec": 1034,
+      "duration_bucket": "15-30m",
       "view_count": 58410,
+      "views_per_day": 836.8,
       "like_count": 409,
       "comment_count": 163,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nFPEpTdMyno/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 4,
         "liked": 13,
@@ -5521,9 +5944,16 @@
       "title": "Class 7 Science Chapter 4 | The World of Metals And Non Metals | One Shot🔥 l New NCERT #cbse #class8",
       "published_at": "2026-09-18",
       "duration_sec": 2615,
+      "duration_bucket": "30-60m",
       "view_count": 58124,
+      "views_per_day": 588.3,
       "like_count": 586,
       "comment_count": 133,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/TQtk3VBoftU/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 8,
         "missing_or_request": 16,
@@ -5593,9 +6023,16 @@
       "title": "Heat Transfer in Nature l  Class 7 Science l One Shot 🔥 Chapter 7 l New NCERT Term 2 #class7 #cbse",
       "published_at": "2026-10-27",
       "duration_sec": 2435,
+      "duration_bucket": "30-60m",
       "view_count": 51865,
+      "views_per_day": 867.3,
       "like_count": 567,
       "comment_count": 90,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/I6YIVk6Az4Y/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 11,
@@ -5666,9 +6103,16 @@
       "title": "Q 5, Ex 9.2 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
       "published_at": "2025-01-28",
       "duration_sec": 347,
+      "duration_bucket": "5-15m",
       "view_count": 14894,
+      "views_per_day": 21.4,
       "like_count": 160,
       "comment_count": 31,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/paTLQde3PbA/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 9,
         "missing_or_request": 1,
@@ -5702,13 +6146,20 @@
       "title": "Q 4(e to j), Ex 11.3 - Exponents & Powers - Chapter 11, Maths Class 7th - NCERT",
       "published_at": "2026-02-11",
       "duration_sec": 491,
+      "duration_bucket": "5-15m",
       "view_count": 7780,
+      "views_per_day": 24.5,
       "like_count": 66,
       "comment_count": 38,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/4TviKWiNWiY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 4,
-        "missing_or_request": 5,
-        "other": 25
+        "missing_or_request": 7,
+        "other": 23
       },
       "transcript": {
         "status": "ok",
@@ -5738,9 +6189,16 @@
       "title": "Q 7, Ex 9.2 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
       "published_at": "2025-01-29",
       "duration_sec": 309,
+      "duration_bucket": "5-15m",
       "view_count": 5592,
+      "views_per_day": 8.0,
       "like_count": 51,
       "comment_count": 12,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/6Yu1ns9WpP4/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 2,
         "other": 8
@@ -5773,9 +6231,16 @@
       "title": "Q 1(i to iv), Ex 8.1 - Rational Numbers - Chapter 8, Maths Class 7th - NCERT, CBSE",
       "published_at": "2025-10-25",
       "duration_sec": 585,
+      "duration_bucket": "5-15m",
       "view_count": 5207,
+      "views_per_day": 12.2,
       "like_count": 64,
       "comment_count": 19,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/OjZHGwCCIRw/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 7,
         "other": 11
@@ -5808,9 +6273,16 @@
       "title": "Q 4, Ex 9.1 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
       "published_at": "2025-11-13",
       "duration_sec": 440,
+      "duration_bucket": "5-15m",
       "view_count": 5204,
+      "views_per_day": 12.8,
       "like_count": 54,
       "comment_count": 33,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/R7LkEAixTEo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 3,
         "missing_or_request": 7,
@@ -5844,9 +6316,16 @@
       "title": "Q 8(a & b), Ex 2.2 - Fractions & Decimals - Chapter 2, Maths Class 7th - NCERT",
       "published_at": "2025-05-06",
       "duration_sec": 361,
+      "duration_bucket": "5-15m",
       "view_count": 5120,
+      "views_per_day": 8.6,
       "like_count": 73,
       "comment_count": 32,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/A78t_loRqN4/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 14,
@@ -5880,9 +6359,14 @@
       "title": "Integer - Chapter 1 - Introduction - Class 7",
       "published_at": "2025-04-11",
       "duration_sec": 1843,
+      "duration_bucket": "30-60m",
       "view_count": 4653,
+      "views_per_day": 7.5,
       "like_count": 103,
       "comment_count": 22,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ckypN90Aq6g/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 9,
         "missing_or_request": 1,
@@ -5943,9 +6427,14 @@
       "title": "Fractions & Decimals - Chapter 2 - Introduction - Class 7",
       "published_at": "2025-04-25",
       "duration_sec": 2972,
+      "duration_bucket": "30-60m",
       "view_count": 4589,
+      "views_per_day": 7.5,
       "like_count": 97,
       "comment_count": 19,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/RCfFMOkAy8o/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 2,
@@ -6015,9 +6504,16 @@
       "title": "Q 4, Ex 9.1 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
       "published_at": "2025-01-02",
       "duration_sec": 440,
+      "duration_bucket": "5-15m",
       "view_count": 3445,
+      "views_per_day": 4.8,
       "like_count": 38,
       "comment_count": 9,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/joenyfYP4YE/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 5,
         "missing_or_request": 1,
@@ -6051,9 +6547,16 @@
       "title": "Q 2(a) to (c), Ex 9.2 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
       "published_at": "2025-01-07",
       "duration_sec": 594,
+      "duration_bucket": "5-15m",
       "view_count": 3348,
+      "views_per_day": 4.7,
       "like_count": 43,
       "comment_count": 21,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/fzyppXsMjlY/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 6,
@@ -6087,9 +6590,16 @@
       "title": "Q 5(i to iii), Ex 11.2 - Exponents & Powers - Chapter 11, Maths Class 7th - NCERT",
       "published_at": "2026-02-04",
       "duration_sec": 750,
+      "duration_bucket": "5-15m",
       "view_count": 3344,
+      "views_per_day": 10.3,
       "like_count": 41,
       "comment_count": 4,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/RNWCssPx5Q8/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 3
@@ -6131,9 +6641,14 @@
       "title": "Introduction - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
       "published_at": "2025-11-08",
       "duration_sec": 1035,
+      "duration_bucket": "15-30m",
       "view_count": 2935,
+      "views_per_day": 7.1,
       "like_count": 46,
       "comment_count": 9,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/yrFohEJhFoo/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 4,
@@ -6176,9 +6691,16 @@
       "title": "Q 3(a to d), Ex 9.1 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
       "published_at": "2024-12-24",
       "duration_sec": 659,
+      "duration_bucket": "5-15m",
       "view_count": 2630,
+      "views_per_day": 3.6,
       "like_count": 50,
       "comment_count": 13,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VgKgH0_b3Fg/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "both": 1,
         "liked": 4,
@@ -6222,9 +6744,16 @@
       "title": "Q 10, Ex 9.2 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
       "published_at": "2025-01-30",
       "duration_sec": 377,
+      "duration_bucket": "5-15m",
       "view_count": 2600,
+      "views_per_day": 3.7,
       "like_count": 32,
       "comment_count": 6,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8V6EGsPSm1Y/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 3,
@@ -6258,9 +6787,14 @@
       "title": "Introduction - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
       "published_at": "2024-12-23",
       "duration_sec": 1035,
+      "duration_bucket": "15-30m",
       "view_count": 2536,
+      "views_per_day": 3.5,
       "like_count": 55,
       "comment_count": 7,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/rTfpXdog9kc/hqdefault.jpg",
+      "chapter_slugs": [],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 3,

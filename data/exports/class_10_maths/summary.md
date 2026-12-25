@@ -1,12 +1,12 @@
 # Track Summary: `class_10_maths`
 
-Exported at: 2026-12-25T19:22:25+00:00
+Exported at: 2026-12-25T20:25:53+00:00
 
 ## Overview
 - **Top channels:** 5
 - **Similar channels:** 20
 - **Videos:** 75 (`<30m`: 10, `30m-1h`: 7, `1h-2h`: 15, `>2h`: 43)
-- **Comments stored:** 3750 (`missing_or_request`: 965, `liked`: 1969, `both`: 233, `other`: 583)
+- **Comments stored:** 3750 (`missing_or_request`: 965, `liked`: 1967, `both`: 235, `other`: 583)
 - **Transcripts:** 75 ok, 0 no captions, 0 errors (~2,179,728 est. tokens total across full transcripts)
 
 ## Top Channels

@@ -1,12 +1,12 @@
 # Track Summary: `class_7_maths`
 
-Exported at: 2026-12-25T19:12:19+00:00
+Exported at: 2026-12-25T20:25:52+00:00
 
 ## Overview
 - **Top channels:** 5
 - **Similar channels:** 20
 - **Videos:** 75 (`<30m`: 25, `30m-1h`: 21, `1h-2h`: 26, `>2h`: 3)
-- **Comments stored:** 3126 (`missing_or_request`: 850, `liked`: 1758, `both`: 212, `other`: 306)
+- **Comments stored:** 3126 (`missing_or_request`: 852, `liked`: 1758, `both`: 212, `other`: 304)
 - **Transcripts:** 75 ok, 0 no captions, 0 errors (~820,536 est. tokens total across full transcripts)
 
 ## Top Channels
