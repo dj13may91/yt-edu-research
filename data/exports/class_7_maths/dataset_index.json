@@ -1,0 +1,6300 @@
+{
+  "track_id": "class_7_maths",
+  "exported_at": "2026-12-25T19:12:19+00:00",
+  "stats": {
+    "top_channels": 5,
+    "similar_channels": 20,
+    "videos": 75,
+    "duration_buckets": {
+      "under_30m": 25,
+      "30m_to_1h": 21,
+      "1h_to_2h": 26,
+      "over_2h": 3
+    },
+    "comments_total": 3126,
+    "comment_categories": {
+      "missing_or_request": 850,
+      "liked": 1758,
+      "both": 212,
+      "other": 306
+    },
+    "transcripts_ok": 75,
+    "transcripts_no_captions": 0,
+    "transcripts_error": 0,
+    "total_transcript_est_tokens": 820536
+  },
+  "top_channels": [
+    {
+      "rank": 1,
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "handle": "@MagnetBrainsEducation",
+      "title": "Magnet Brains",
+      "subscriber_count": 0,
+      "view_count": 25900133,
+      "video_count": 0,
+      "relevance_score": 319.133
+    },
+    {
+      "rank": 2,
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "handle": "@class_7_pw",
+      "title": "PW Class 7",
+      "subscriber_count": 0,
+      "view_count": 7525230,
+      "video_count": 0,
+      "relevance_score": 288.765
+    },
+    {
+      "rank": 3,
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "handle": "@PWLittleChamps",
+      "title": "PW Little Champs 6th, 7th & 8th",
+      "subscriber_count": 0,
+      "view_count": 6620440,
+      "video_count": 0,
+      "relevance_score": 234.209
+    },
+    {
+      "rank": 4,
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "handle": "@MathematicsClassVII",
+      "title": "Mathematics Class VII",
+      "subscriber_count": 0,
+      "view_count": 22540779,
+      "video_count": 0,
+      "relevance_score": 196.53
+    },
+    {
+      "rank": 5,
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "handle": "@NextToppers.Juniors",
+      "title": "Next Toppers Juniors",
+      "subscriber_count": 0,
+      "view_count": 448713,
+      "video_count": 0,
+      "relevance_score": 185.52
+    }
+  ],
+  "similar_channels": [
+    {
+      "rank": 6,
+      "channel_id": "UCkvAw9vZlHKoD5abvkH2c1A",
+      "handle": "@XylemCBSEClass7-ey3re",
+      "title": "Xylem CBSE Class 7",
+      "subscriber_count": 0,
+      "view_count": 191569,
+      "relevance_score": 126.823
+    },
+    {
+      "rank": 7,
+      "channel_id": "UCIULpu38rn17KjiRXY0-TOQ",
+      "handle": "@RanveerMaths7",
+      "title": "Ranveer Maths 7",
+      "subscriber_count": 0,
+      "view_count": 654266,
+      "relevance_score": 126.158
+    },
+    {
+      "rank": 8,
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "handle": "@LearningNotebook",
+      "title": "Learning Notebook",
+      "subscriber_count": 0,
+      "view_count": 631105,
+      "relevance_score": 126.001
+    },
+    {
+      "rank": 9,
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "handle": "@pwicse_class6-7-8",
+      "title": "PW ICSE Class 6, 7 & 8",
+      "subscriber_count": 0,
+      "view_count": 573667,
+      "relevance_score": 118.587
+    },
+    {
+      "rank": 10,
+      "channel_id": "UCOtpCsZxYQNtUtQi6NVRIFg",
+      "handle": "@cbseworldz",
+      "title": "CBSE Worldz",
+      "subscriber_count": 0,
+      "view_count": 79830,
+      "relevance_score": 111.022
+    },
+    {
+      "rank": 11,
+      "channel_id": "UCi-J9CCaQ8w427GPHmoQGHA",
+      "handle": "@Vedantu_CBSE_Foundation",
+      "title": "Vedantu CBSE Foundation",
+      "subscriber_count": 0,
+      "view_count": 3198,
+      "relevance_score": 90.049
+    },
+    {
+      "rank": 12,
+      "channel_id": "UCWVVNI7ePdOUipYw_mt3hDA",
+      "handle": "@carbacademy",
+      "title": "CARB ACADEMY",
+      "subscriber_count": 0,
+      "view_count": 598512,
+      "relevance_score": 88.771
+    },
+    {
+      "rank": 13,
+      "channel_id": "UCaEojug2LXylY1dfFVE4xGw",
+      "handle": "@KaliyaanTv",
+      "title": "@ Kaliyaan Tv",
+      "subscriber_count": 0,
+      "view_count": 12348,
+      "relevance_score": 83.916
+    },
+    {
+      "rank": 14,
+      "channel_id": "UChqNc09kRGBohHir7p3G7uA",
+      "handle": "@knkglearneasy4440",
+      "title": "knkg learn easy",
+      "subscriber_count": 0,
+      "view_count": 99843,
+      "relevance_score": 80.993
+    },
+    {
+      "rank": 15,
+      "channel_id": "UCQ60JFypHS_hvZadpnjdGbQ",
+      "handle": "@TeachersGuild",
+      "title": "The Teachers Guild",
+      "subscriber_count": 0,
+      "view_count": 84623,
+      "relevance_score": 80.275
+    },
+    {
+      "rank": 16,
+      "channel_id": "UCMJwpf_avN3dGTzoT6OnROQ",
+      "handle": "@pwcuriousjr",
+      "title": "CuriousJr (Powered by PW)",
+      "subscriber_count": 0,
+      "view_count": 71999,
+      "relevance_score": 79.573
+    },
+    {
+      "rank": 17,
+      "channel_id": "UC8gnlsed8PJ1nwURyacjzzA",
+      "handle": "@Learnfatafat",
+      "title": "LearnFatafat",
+      "subscriber_count": 0,
+      "view_count": 44820,
+      "relevance_score": 77.515
+    },
+    {
+      "rank": 18,
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "handle": "@byjus-class-678",
+      "title": "BYJU'S - Class 6, 7 & 8",
+      "subscriber_count": 0,
+      "view_count": 44554,
+      "relevance_score": 77.489
+    },
+    {
+      "rank": 19,
+      "channel_id": "UCRKmEfF4BAkNMhp-HjgwTDQ",
+      "handle": "@KrispClass",
+      "title": "Krisp Class",
+      "subscriber_count": 0,
+      "view_count": 44434,
+      "relevance_score": 77.477
+    },
+    {
+      "rank": 20,
+      "channel_id": "UCOdaAFNVSCnC4e87ZtEOlRQ",
+      "handle": "@nksclasses",
+      "title": "NKS CLASSES",
+      "subscriber_count": 0,
+      "view_count": 26022,
+      "relevance_score": 75.153
+    },
+    {
+      "rank": 21,
+      "channel_id": "UC63sV2jsA51MOc17xySVYfg",
+      "handle": "@mcqncert",
+      "title": "MCQ NCERT",
+      "subscriber_count": 0,
+      "view_count": 23734,
+      "relevance_score": 74.754
+    },
+    {
+      "rank": 22,
+      "channel_id": "UCSmtTFhAV8fzFiG4nhybsZw",
+      "handle": "@mathsbykhushi",
+      "title": "Maths Solutions by Khushi",
+      "subscriber_count": 0,
+      "view_count": 16083,
+      "relevance_score": 73.064
+    },
+    {
+      "rank": 23,
+      "channel_id": "UC5P3XKbtwJNKWvlW4j80oFA",
+      "handle": "@GlobalShikshaIndia",
+      "title": "GlobalShiksha",
+      "subscriber_count": 0,
+      "view_count": 12102,
+      "relevance_score": 71.829
+    },
+    {
+      "rank": 24,
+      "channel_id": "UCzL4MR1dfHUcWDXI1bTmvjg",
+      "handle": "@ekakshaenglishmedium",
+      "title": "Ekaksha English Medium",
+      "subscriber_count": 0,
+      "view_count": 84,
+      "relevance_score": 67.0
+    },
+    {
+      "rank": 25,
+      "channel_id": "UCZvlUoz1ajwES9Bhxz6hFRg",
+      "handle": "@cbseclass7995",
+      "title": "CBSE Class 7",
+      "subscriber_count": 0,
+      "view_count": 1323,
+      "relevance_score": 62.216
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "7MC7vnGs7T0",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Maths Chapter 1 - NCERT Ex 1.1/ Ex 1.2/ Ex 1.3/ Ex 1.4 (Complete Solutions) | Class 7 Maths",
+      "published_at": "2021-06-04",
+      "duration_sec": 12027,
+      "view_count": 3966154,
+      "like_count": 61814,
+      "comment_count": 15000,
+      "comment_buckets": {
+        "both": 8,
+        "liked": 33,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 25733,
+        "est_tokens": 33453,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "7MC7vnGs7T0",
+            "chapter_index": 0,
+            "title": "Maths Introduction: Integers",
+            "start_sec": 0,
+            "end_sec": 5,
+            "word_count": 13,
+            "est_tokens": 17
+          },
+          {
+            "video_id": "7MC7vnGs7T0",
+            "chapter_index": 1,
+            "title": "NCERT Exercise 1.1 - 7th Maths Chapter 1(Integers)",
+            "start_sec": 5,
+            "end_sec": 4764,
+            "word_count": 10168,
+            "est_tokens": 13218
+          },
+          {
+            "video_id": "7MC7vnGs7T0",
+            "chapter_index": 2,
+            "title": "NCERT Exercise 1.2 - 7th Maths Chapter 1(Integers)",
+            "start_sec": 4764,
+            "end_sec": 6490,
+            "word_count": 4128,
+            "est_tokens": 5366
+          },
+          {
+            "video_id": "7MC7vnGs7T0",
+            "chapter_index": 3,
+            "title": "NCERT Exercise 1.3 - 7th Maths Chapter 1(Integers)",
+            "start_sec": 6490,
+            "end_sec": 9227,
+            "word_count": 5633,
+            "est_tokens": 7323
+          },
+          {
+            "video_id": "7MC7vnGs7T0",
+            "chapter_index": 4,
+            "title": "NCERT  Exercise 1.4 - 7th Maths Chapter 1(Integers)",
+            "start_sec": 9227,
+            "end_sec": 12028,
+            "word_count": 5791,
+            "est_tokens": 7528
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "YKBsYF2RtnQ",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Integers - Introduction | Class 7 Maths Chapter 1",
+      "published_at": "2021-06-02",
+      "duration_sec": 3984,
+      "view_count": 1319020,
+      "like_count": 28316,
+      "comment_count": 3700,
+      "comment_buckets": {
+        "both": 5,
+        "liked": 37,
+        "missing_or_request": 8
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 8107,
+        "est_tokens": 10539,
+        "chapter_count": 10,
+        "chapters": [
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 0,
+            "title": "Maths Introduction: Integers",
+            "start_sec": 0,
+            "end_sec": 22,
+            "word_count": 53,
+            "est_tokens": 69
+          },
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 1,
+            "title": "Introduction of Integers",
+            "start_sec": 22,
+            "end_sec": 184,
+            "word_count": 394,
+            "est_tokens": 512
+          },
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 2,
+            "title": "Natural Numbers",
+            "start_sec": 184,
+            "end_sec": 440,
+            "word_count": 504,
+            "est_tokens": 655
+          },
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 3,
+            "title": "Integers",
+            "start_sec": 440,
+            "end_sec": 630,
+            "word_count": 272,
+            "est_tokens": 354
+          },
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 4,
+            "title": "Integers on Number Line",
+            "start_sec": 630,
+            "end_sec": 833,
+            "word_count": 437,
+            "est_tokens": 568
+          },
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 5,
+            "title": "Absolute Value",
+            "start_sec": 833,
+            "end_sec": 1123,
+            "word_count": 691,
+            "est_tokens": 898
+          },
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 6,
+            "title": "Multiplication of + & - Sign",
+            "start_sec": 1123,
+            "end_sec": 1387,
+            "word_count": 439,
+            "est_tokens": 571
+          },
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 7,
+            "title": "How to Add and Subtract Integers on the Number Line",
+            "start_sec": 1387,
+            "end_sec": 2192,
+            "word_count": 1582,
+            "est_tokens": 2057
+          },
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 8,
+            "title": "Properties of Addition and Subtraction of Integers",
+            "start_sec": 2192,
+            "end_sec": 3157,
+            "word_count": 1915,
+            "est_tokens": 2490
+          },
+          {
+            "video_id": "YKBsYF2RtnQ",
+            "chapter_index": 9,
+            "title": "Properties of Multiplication of Integers",
+            "start_sec": 3157,
+            "end_sec": 3986,
+            "word_count": 1820,
+            "est_tokens": 2366
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "iUKNyQiSzAQ",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Maths Chapter 5 Exercise 5.1 | Lines and Angles | NCERT Class 7 Maths",
+      "published_at": "2021-06-21",
+      "duration_sec": 2383,
+      "view_count": 1259145,
+      "like_count": 24453,
+      "comment_count": 4400,
+      "comment_buckets": {
+        "both": 7,
+        "liked": 33,
+        "missing_or_request": 10
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 5563,
+        "est_tokens": 7232,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "iUKNyQiSzAQ",
+            "chapter_index": 0,
+            "title": "Maths Introduction: Lines And Angles",
+            "start_sec": 0,
+            "end_sec": 17,
+            "word_count": 53,
+            "est_tokens": 69
+          },
+          {
+            "video_id": "iUKNyQiSzAQ",
+            "chapter_index": 1,
+            "title": "Question 1 to 7: Exercise 5.1: Maths",
+            "start_sec": 17,
+            "end_sec": 930,
+            "word_count": 2169,
+            "est_tokens": 2820
+          },
+          {
+            "video_id": "iUKNyQiSzAQ",
+            "chapter_index": 2,
+            "title": "Question 8 to 14: Exercise 5.1: Maths",
+            "start_sec": 930,
+            "end_sec": 2384,
+            "word_count": 3341,
+            "est_tokens": 4343
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "7QjhVrz60So",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Integers || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-09-03",
+      "duration_sec": 5003,
+      "view_count": 1107263,
+      "like_count": 19545,
+      "comment_count": 8800,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 43,
+        "missing_or_request": 4
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 4816,
+        "est_tokens": 6261,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "7QjhVrz60So",
+            "chapter_index": 0,
+            "title": "Introduction",
+            "start_sec": 0,
+            "end_sec": 160,
+            "word_count": 178,
+            "est_tokens": 231
+          },
+          {
+            "video_id": "7QjhVrz60So",
+            "chapter_index": 1,
+            "title": "Concept of Integers",
+            "start_sec": 160,
+            "end_sec": 435,
+            "word_count": 386,
+            "est_tokens": 502
+          },
+          {
+            "video_id": "7QjhVrz60So",
+            "chapter_index": 2,
+            "title": "What are Integers?",
+            "start_sec": 435,
+            "end_sec": 700,
+            "word_count": 299,
+            "est_tokens": 389
+          },
+          {
+            "video_id": "7QjhVrz60So",
+            "chapter_index": 3,
+            "title": "Integers on Number line",
+            "start_sec": 700,
+            "end_sec": 1275,
+            "word_count": 496,
+            "est_tokens": 645
+          },
+          {
+            "video_id": "7QjhVrz60So",
+            "chapter_index": 4,
+            "title": "Operation on integers",
+            "start_sec": 1275,
+            "end_sec": 3145,
+            "word_count": 1680,
+            "est_tokens": 2184
+          },
+          {
+            "video_id": "7QjhVrz60So",
+            "chapter_index": 5,
+            "title": "Properties of integers",
+            "start_sec": 3145,
+            "end_sec": 4080,
+            "word_count": 961,
+            "est_tokens": 1249
+          },
+          {
+            "video_id": "7QjhVrz60So",
+            "chapter_index": 6,
+            "title": "Practice Questions",
+            "start_sec": 4080,
+            "end_sec": 5003,
+            "word_count": 816,
+            "est_tokens": 1061
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "iMfHrB7pSbc",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Comparing Quantities - Ex 8.3 | NCERT Maths Class 7 Chapter 8",
+      "published_at": "2021-07-01",
+      "duration_sec": 2814,
+      "view_count": 1096433,
+      "like_count": 18062,
+      "comment_count": 3700,
+      "comment_buckets": {
+        "both": 8,
+        "liked": 33,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 6648,
+        "est_tokens": 8642,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "iMfHrB7pSbc",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1555,
+            "est_tokens": 2022
+          },
+          {
+            "video_id": "iMfHrB7pSbc",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1307,
+            "est_tokens": 1699
+          },
+          {
+            "video_id": "iMfHrB7pSbc",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1423,
+            "est_tokens": 1850
+          },
+          {
+            "video_id": "iMfHrB7pSbc",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1391,
+            "est_tokens": 1808
+          },
+          {
+            "video_id": "iMfHrB7pSbc",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-46:54)",
+            "start_sec": 2400,
+            "end_sec": 2814,
+            "word_count": 972,
+            "est_tokens": 1264
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "pNYUzZRJJgU",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+      "published_at": "2021-10-25",
+      "duration_sec": 7980,
+      "view_count": 1070280,
+      "like_count": 18185,
+      "comment_count": 3500,
+      "comment_buckets": {
+        "both": 7,
+        "liked": 31,
+        "missing_or_request": 12
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 19356,
+        "est_tokens": 25163,
+        "chapter_count": 13,
+        "chapters": [
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 0,
+            "title": "Introduction",
+            "start_sec": 0,
+            "end_sec": 402,
+            "word_count": 1181,
+            "est_tokens": 1535
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 1,
+            "title": "Complementary Angles",
+            "start_sec": 402,
+            "end_sec": 534,
+            "word_count": 344,
+            "est_tokens": 447
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 2,
+            "title": "Supplementary Angles",
+            "start_sec": 534,
+            "end_sec": 693,
+            "word_count": 378,
+            "est_tokens": 491
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 3,
+            "title": "Adjacent Angles",
+            "start_sec": 693,
+            "end_sec": 1036,
+            "word_count": 993,
+            "est_tokens": 1291
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 4,
+            "title": "Linear Pair",
+            "start_sec": 1036,
+            "end_sec": 1407,
+            "word_count": 947,
+            "est_tokens": 1231
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 5,
+            "title": "Vertically Opposite Angles",
+            "start_sec": 1407,
+            "end_sec": 1594,
+            "word_count": 448,
+            "est_tokens": 582
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 6,
+            "title": "Pairs of Lines",
+            "start_sec": 1594,
+            "end_sec": 2628,
+            "word_count": 2598,
+            "est_tokens": 3377
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 7,
+            "title": "Angles made by a Transversal",
+            "start_sec": 2628,
+            "end_sec": 2863,
+            "word_count": 592,
+            "est_tokens": 770
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 8,
+            "title": "Exercise 5.1: Question - 1 to 7",
+            "start_sec": 2863,
+            "end_sec": 3774,
+            "word_count": 2182,
+            "est_tokens": 2837
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 9,
+            "title": "Question - 8 to 10",
+            "start_sec": 3774,
+            "end_sec": 4327,
+            "word_count": 1281,
+            "est_tokens": 1665
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 10,
+            "title": "Question - 11 to 14",
+            "start_sec": 4327,
+            "end_sec": 5196,
+            "word_count": 1971,
+            "est_tokens": 2562
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 11,
+            "title": "Exercise 5.2: Question - 1 to 3",
+            "start_sec": 5196,
+            "end_sec": 6502,
+            "word_count": 3140,
+            "est_tokens": 4082
+          },
+          {
+            "video_id": "pNYUzZRJJgU",
+            "chapter_index": 12,
+            "title": "Question - 4 to 6",
+            "start_sec": 6502,
+            "end_sec": 7981,
+            "word_count": 3301,
+            "est_tokens": 4291
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "wZV1FFYb9k8",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Maths Chapter 5 | Lines and Angles - Introduction | NCERT Class 7 Maths",
+      "published_at": "2021-06-21",
+      "duration_sec": 2931,
+      "view_count": 1016204,
+      "like_count": 23285,
+      "comment_count": 3500,
+      "comment_buckets": {
+        "both": 8,
+        "liked": 38,
+        "missing_or_request": 4
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 7539,
+        "est_tokens": 9801,
+        "chapter_count": 9,
+        "chapters": [
+          {
+            "video_id": "wZV1FFYb9k8",
+            "chapter_index": 0,
+            "title": "Maths Introduction: Lines And Angles",
+            "start_sec": 0,
+            "end_sec": 15,
+            "word_count": 47,
+            "est_tokens": 61
+          },
+          {
+            "video_id": "wZV1FFYb9k8",
+            "chapter_index": 1,
+            "title": "Introduction of Lines And Angles",
+            "start_sec": 15,
+            "end_sec": 402,
+            "word_count": 1052,
+            "est_tokens": 1368
+          },
+          {
+            "video_id": "wZV1FFYb9k8",
+            "chapter_index": 2,
+            "title": "Complementary Angles",
+            "start_sec": 402,
+            "end_sec": 545,
+            "word_count": 351,
+            "est_tokens": 456
+          },
+          {
+            "video_id": "wZV1FFYb9k8",
+            "chapter_index": 3,
+            "title": "Supplementary Angles",
+            "start_sec": 545,
+            "end_sec": 693,
+            "word_count": 385,
+            "est_tokens": 500
+          },
+          {
+            "video_id": "wZV1FFYb9k8",
+            "chapter_index": 4,
+            "title": "Adjacent Angles",
+            "start_sec": 693,
+            "end_sec": 1036,
+            "word_count": 979,
+            "est_tokens": 1273
+          },
+          {
+            "video_id": "wZV1FFYb9k8",
+            "chapter_index": 5,
+            "title": "Linear Pair",
+            "start_sec": 1036,
+            "end_sec": 1407,
+            "word_count": 979,
+            "est_tokens": 1273
+          },
+          {
+            "video_id": "wZV1FFYb9k8",
+            "chapter_index": 6,
+            "title": "Vertically Opposite Angles",
+            "start_sec": 1407,
+            "end_sec": 1594,
+            "word_count": 498,
+            "est_tokens": 647
+          },
+          {
+            "video_id": "wZV1FFYb9k8",
+            "chapter_index": 7,
+            "title": "Pairs of Lines",
+            "start_sec": 1594,
+            "end_sec": 2628,
+            "word_count": 2542,
+            "est_tokens": 3305
+          },
+          {
+            "video_id": "wZV1FFYb9k8",
+            "chapter_index": 8,
+            "title": "Angles Made by a Transversal",
+            "start_sec": 2628,
+            "end_sec": 2931,
+            "word_count": 706,
+            "est_tokens": 918
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "tLS6vLIYOso",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Maths Chapter 5 Exercise 5.2 | Lines and Angles | NCERT Class 7 Maths",
+      "published_at": "2021-06-22",
+      "duration_sec": 2821,
+      "view_count": 948484,
+      "like_count": 17835,
+      "comment_count": 3400,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 32,
+        "missing_or_request": 7,
+        "other": 7
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 6644,
+        "est_tokens": 8637,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "tLS6vLIYOso",
+            "chapter_index": 0,
+            "title": "Lines And Angles Introduction: Exercise 5.2",
+            "start_sec": 0,
+            "end_sec": 37,
+            "word_count": 91,
+            "est_tokens": 118
+          },
+          {
+            "video_id": "tLS6vLIYOso",
+            "chapter_index": 1,
+            "title": "Question 1 to 3:  Exercise 5.2: Maths",
+            "start_sec": 37,
+            "end_sec": 1344,
+            "word_count": 3167,
+            "est_tokens": 4117
+          },
+          {
+            "video_id": "tLS6vLIYOso",
+            "chapter_index": 2,
+            "title": "Question 4 to 6:  Exercise 5.2: Maths",
+            "start_sec": 1344,
+            "end_sec": 2821,
+            "word_count": 3386,
+            "est_tokens": 4402
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "PjgaO6e065A",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Perimeter and Area - Ex 11.1 | NCERT Maths Class 7 Chapter 11",
+      "published_at": "2021-07-07",
+      "duration_sec": 2078,
+      "view_count": 922228,
+      "like_count": 18156,
+      "comment_count": 4200,
+      "comment_buckets": {
+        "both": 12,
+        "liked": 34,
+        "missing_or_request": 4
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 4593,
+        "est_tokens": 5971,
+        "chapter_count": 4,
+        "chapters": [
+          {
+            "video_id": "PjgaO6e065A",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1327,
+            "est_tokens": 1725
+          },
+          {
+            "video_id": "PjgaO6e065A",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1305,
+            "est_tokens": 1696
+          },
+          {
+            "video_id": "PjgaO6e065A",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1348,
+            "est_tokens": 1752
+          },
+          {
+            "video_id": "PjgaO6e065A",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-34:39)",
+            "start_sec": 1800,
+            "end_sec": 2079,
+            "word_count": 613,
+            "est_tokens": 797
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "ZMzs7BNN0YA",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "The Triangle and its Properties || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-09-21",
+      "duration_sec": 3677,
+      "view_count": 829692,
+      "like_count": 14181,
+      "comment_count": 4900,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 36,
+        "missing_or_request": 8,
+        "other": 4
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 11272,
+        "est_tokens": 14654,
+        "chapter_count": 12,
+        "chapters": [
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 0,
+            "title": "Introduction",
+            "start_sec": 0,
+            "end_sec": 130,
+            "word_count": 416,
+            "est_tokens": 541
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 1,
+            "title": "Triangles",
+            "start_sec": 130,
+            "end_sec": 160,
+            "word_count": 113,
+            "est_tokens": 147
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 2,
+            "title": "Types of triangles",
+            "start_sec": 160,
+            "end_sec": 215,
+            "word_count": 188,
+            "est_tokens": 244
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 3,
+            "title": "Median of triangles",
+            "start_sec": 215,
+            "end_sec": 580,
+            "word_count": 1098,
+            "est_tokens": 1427
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 4,
+            "title": "Altitude of triangles",
+            "start_sec": 580,
+            "end_sec": 910,
+            "word_count": 963,
+            "est_tokens": 1252
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 5,
+            "title": "Exterior angle of a triangle",
+            "start_sec": 910,
+            "end_sec": 1605,
+            "word_count": 2195,
+            "est_tokens": 2854
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 6,
+            "title": "Angle sum property of a triangle",
+            "start_sec": 1605,
+            "end_sec": 2245,
+            "word_count": 1926,
+            "est_tokens": 2504
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 7,
+            "title": "Two special triangles",
+            "start_sec": 2245,
+            "end_sec": 2590,
+            "word_count": 1052,
+            "est_tokens": 1368
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 8,
+            "title": "Sum of the length of the two sides of a triangle",
+            "start_sec": 2590,
+            "end_sec": 3105,
+            "word_count": 1641,
+            "est_tokens": 2133
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 9,
+            "title": "Right-angled triangle",
+            "start_sec": 3105,
+            "end_sec": 3230,
+            "word_count": 370,
+            "est_tokens": 481
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 10,
+            "title": "Pythagoras theorem",
+            "start_sec": 3230,
+            "end_sec": 3630,
+            "word_count": 1194,
+            "est_tokens": 1552
+          },
+          {
+            "video_id": "ZMzs7BNN0YA",
+            "chapter_index": 11,
+            "title": "Regards",
+            "start_sec": 3630,
+            "end_sec": 3678,
+            "word_count": 116,
+            "est_tokens": 151
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "ReFvzq8GUqU",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Large Number Around Us Class 7 One Shot || Maths || Priyanshu Sir",
+      "published_at": "2025-08-08",
+      "duration_sec": 5600,
+      "view_count": 784258,
+      "like_count": 13713,
+      "comment_count": 10000,
+      "comment_buckets": {
+        "liked": 22,
+        "missing_or_request": 8,
+        "other": 20
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 18257,
+        "est_tokens": 23734,
+        "chapter_count": 10,
+        "chapters": [
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2081,
+            "est_tokens": 2705
+          },
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2098,
+            "est_tokens": 2727
+          },
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1885,
+            "est_tokens": 2450
+          },
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1938,
+            "est_tokens": 2519
+          },
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 2116,
+            "est_tokens": 2751
+          },
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1748,
+            "est_tokens": 2272
+          },
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 2166,
+            "est_tokens": 2816
+          },
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:20:00)",
+            "start_sec": 4200,
+            "end_sec": 4800,
+            "word_count": 1863,
+            "est_tokens": 2422
+          },
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 8,
+            "title": "Chunk 9 (01:20:00-01:30:00)",
+            "start_sec": 4800,
+            "end_sec": 5400,
+            "word_count": 1735,
+            "est_tokens": 2256
+          },
+          {
+            "video_id": "ReFvzq8GUqU",
+            "chapter_index": 9,
+            "title": "Chunk 10 (01:30:00-01:33:21)",
+            "start_sec": 5400,
+            "end_sec": 5601,
+            "word_count": 627,
+            "est_tokens": 815
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "76YiKcI7IVs",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Maths Chapter 9 Exercise 9.2 | Rational Numbers | NCERT Class 7 Maths",
+      "published_at": "2021-06-26",
+      "duration_sec": 1551,
+      "view_count": 780127,
+      "like_count": 12868,
+      "comment_count": 2600,
+      "comment_buckets": {
+        "both": 10,
+        "liked": 35,
+        "missing_or_request": 5
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 3618,
+        "est_tokens": 4703,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "76YiKcI7IVs",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1380,
+            "est_tokens": 1794
+          },
+          {
+            "video_id": "76YiKcI7IVs",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1430,
+            "est_tokens": 1859
+          },
+          {
+            "video_id": "76YiKcI7IVs",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-25:52)",
+            "start_sec": 1200,
+            "end_sec": 1552,
+            "word_count": 808,
+            "est_tokens": 1050
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "uu6NtmP4zEo",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Lines and Angles || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-09-17",
+      "duration_sec": 3563,
+      "view_count": 769393,
+      "like_count": 14690,
+      "comment_count": 0,
+      "comment_buckets": {},
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 10045,
+        "est_tokens": 13058,
+        "chapter_count": 10,
+        "chapters": [
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 0,
+            "title": "Introduction",
+            "start_sec": 0,
+            "end_sec": 175,
+            "word_count": 564,
+            "est_tokens": 733
+          },
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 1,
+            "title": "Angles",
+            "start_sec": 175,
+            "end_sec": 295,
+            "word_count": 407,
+            "est_tokens": 529
+          },
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 2,
+            "title": "Complementary angles",
+            "start_sec": 295,
+            "end_sec": 735,
+            "word_count": 1300,
+            "est_tokens": 1690
+          },
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 3,
+            "title": "Supplementary angles",
+            "start_sec": 735,
+            "end_sec": 925,
+            "word_count": 541,
+            "est_tokens": 703
+          },
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 4,
+            "title": "Adjacent angles",
+            "start_sec": 925,
+            "end_sec": 1655,
+            "word_count": 2057,
+            "est_tokens": 2674
+          },
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 5,
+            "title": "Linear pair",
+            "start_sec": 1655,
+            "end_sec": 2025,
+            "word_count": 811,
+            "est_tokens": 1054
+          },
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 6,
+            "title": "Vertically opposite angles",
+            "start_sec": 2025,
+            "end_sec": 2605,
+            "word_count": 1529,
+            "est_tokens": 1988
+          },
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 7,
+            "title": "Pairs of lines",
+            "start_sec": 2605,
+            "end_sec": 2710,
+            "word_count": 303,
+            "est_tokens": 394
+          },
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 8,
+            "title": "Angles made by transversal",
+            "start_sec": 2710,
+            "end_sec": 3265,
+            "word_count": 1660,
+            "est_tokens": 2158
+          },
+          {
+            "video_id": "uu6NtmP4zEo",
+            "chapter_index": 9,
+            "title": "Alternate angles",
+            "start_sec": 3265,
+            "end_sec": 3564,
+            "word_count": 873,
+            "est_tokens": 1135
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "ri-xzVitzkM",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Geometric Twins Class 7 One Shot || Maths Ganita Prakash Part 2 || Priyanshu Sir",
+      "published_at": "2025-12-05",
+      "duration_sec": 4189,
+      "view_count": 764887,
+      "like_count": 10734,
+      "comment_count": 3400,
+      "comment_buckets": {
+        "both": 6,
+        "liked": 38,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 13414,
+        "est_tokens": 17438,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "ri-xzVitzkM",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2222,
+            "est_tokens": 2889
+          },
+          {
+            "video_id": "ri-xzVitzkM",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2005,
+            "est_tokens": 2606
+          },
+          {
+            "video_id": "ri-xzVitzkM",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1832,
+            "est_tokens": 2382
+          },
+          {
+            "video_id": "ri-xzVitzkM",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1738,
+            "est_tokens": 2259
+          },
+          {
+            "video_id": "ri-xzVitzkM",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1869,
+            "est_tokens": 2430
+          },
+          {
+            "video_id": "ri-xzVitzkM",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 2025,
+            "est_tokens": 2632
+          },
+          {
+            "video_id": "ri-xzVitzkM",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:09:50)",
+            "start_sec": 3600,
+            "end_sec": 4190,
+            "word_count": 1723,
+            "est_tokens": 2240
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "iLSzMsXcvlQ",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Rational Numbers in One Shot | Cheat Sheet For Class 7th",
+      "published_at": "2024-02-15",
+      "duration_sec": 1317,
+      "view_count": 761734,
+      "like_count": 12488,
+      "comment_count": 0,
+      "comment_buckets": {},
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 3761,
+        "est_tokens": 4889,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "iLSzMsXcvlQ",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1709,
+            "est_tokens": 2222
+          },
+          {
+            "video_id": "iLSzMsXcvlQ",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1720,
+            "est_tokens": 2236
+          },
+          {
+            "video_id": "iLSzMsXcvlQ",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-21:58)",
+            "start_sec": 1200,
+            "end_sec": 1318,
+            "word_count": 332,
+            "est_tokens": 432
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "HBPceiu5POY",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Arithmetic Expressions Class 7 One Shot || Maths",
+      "published_at": "2025-08-02",
+      "duration_sec": 4940,
+      "view_count": 718421,
+      "like_count": 12881,
+      "comment_count": 9400,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 39,
+        "missing_or_request": 7,
+        "other": 1
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 15425,
+        "est_tokens": 20052,
+        "chapter_count": 9,
+        "chapters": [
+          {
+            "video_id": "HBPceiu5POY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2108,
+            "est_tokens": 2740
+          },
+          {
+            "video_id": "HBPceiu5POY",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2043,
+            "est_tokens": 2656
+          },
+          {
+            "video_id": "HBPceiu5POY",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1773,
+            "est_tokens": 2305
+          },
+          {
+            "video_id": "HBPceiu5POY",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1791,
+            "est_tokens": 2328
+          },
+          {
+            "video_id": "HBPceiu5POY",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1776,
+            "est_tokens": 2309
+          },
+          {
+            "video_id": "HBPceiu5POY",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1771,
+            "est_tokens": 2302
+          },
+          {
+            "video_id": "HBPceiu5POY",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1840,
+            "est_tokens": 2392
+          },
+          {
+            "video_id": "HBPceiu5POY",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:20:00)",
+            "start_sec": 4200,
+            "end_sec": 4800,
+            "word_count": 1844,
+            "est_tokens": 2397
+          },
+          {
+            "video_id": "HBPceiu5POY",
+            "chapter_index": 8,
+            "title": "Chunk 9 (01:20:00-01:22:20)",
+            "start_sec": 4800,
+            "end_sec": 4940,
+            "word_count": 479,
+            "est_tokens": 623
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "8H5xsT9Q6P8",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Perimeter and Area || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-10-12",
+      "duration_sec": 4356,
+      "view_count": 716252,
+      "like_count": 11903,
+      "comment_count": 5100,
+      "comment_buckets": {
+        "both": 8,
+        "liked": 39,
+        "missing_or_request": 3
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 12261,
+        "est_tokens": 15939,
+        "chapter_count": 8,
+        "chapters": [
+          {
+            "video_id": "8H5xsT9Q6P8",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1914,
+            "est_tokens": 2488
+          },
+          {
+            "video_id": "8H5xsT9Q6P8",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1799,
+            "est_tokens": 2339
+          },
+          {
+            "video_id": "8H5xsT9Q6P8",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1702,
+            "est_tokens": 2213
+          },
+          {
+            "video_id": "8H5xsT9Q6P8",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1579,
+            "est_tokens": 2053
+          },
+          {
+            "video_id": "8H5xsT9Q6P8",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1610,
+            "est_tokens": 2093
+          },
+          {
+            "video_id": "8H5xsT9Q6P8",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1680,
+            "est_tokens": 2184
+          },
+          {
+            "video_id": "8H5xsT9Q6P8",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1562,
+            "est_tokens": 2031
+          },
+          {
+            "video_id": "8H5xsT9Q6P8",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:12:36)",
+            "start_sec": 4200,
+            "end_sec": 4356,
+            "word_count": 415,
+            "est_tokens": 540
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "d2JbM1ySxnA",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Exponents And Powers | Cheat Sheet Series For Class 7th",
+      "published_at": "2024-02-26",
+      "duration_sec": 743,
+      "view_count": 695843,
+      "like_count": 11665,
+      "comment_count": 3800,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 28,
+        "missing_or_request": 12,
+        "other": 9
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 2354,
+        "est_tokens": 3060,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "d2JbM1ySxnA",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1907,
+            "est_tokens": 2479
+          },
+          {
+            "video_id": "d2JbM1ySxnA",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-12:25)",
+            "start_sec": 600,
+            "end_sec": 745,
+            "word_count": 447,
+            "est_tokens": 581
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "I3OxyGWbI44",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Parallel and Intersecting Lines Class 7 One Shot || Maths || Priyanshu Sir",
+      "published_at": "2025-10-14",
+      "duration_sec": 3991,
+      "view_count": 672981,
+      "like_count": 12863,
+      "comment_count": 5900,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 29,
+        "missing_or_request": 17
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 12646,
+        "est_tokens": 16440,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "I3OxyGWbI44",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2153,
+            "est_tokens": 2799
+          },
+          {
+            "video_id": "I3OxyGWbI44",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1953,
+            "est_tokens": 2539
+          },
+          {
+            "video_id": "I3OxyGWbI44",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1963,
+            "est_tokens": 2552
+          },
+          {
+            "video_id": "I3OxyGWbI44",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1878,
+            "est_tokens": 2441
+          },
+          {
+            "video_id": "I3OxyGWbI44",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1813,
+            "est_tokens": 2357
+          },
+          {
+            "video_id": "I3OxyGWbI44",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1677,
+            "est_tokens": 2180
+          },
+          {
+            "video_id": "I3OxyGWbI44",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:06:32)",
+            "start_sec": 3600,
+            "end_sec": 3992,
+            "word_count": 1209,
+            "est_tokens": 1572
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "pbt8Rz5_YQ8",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Algebraic Expressions || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-10-15",
+      "duration_sec": 3817,
+      "view_count": 668229,
+      "like_count": 11381,
+      "comment_count": 4300,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 42,
+        "missing_or_request": 5
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 11157,
+        "est_tokens": 14504,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "pbt8Rz5_YQ8",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1937,
+            "est_tokens": 2518
+          },
+          {
+            "video_id": "pbt8Rz5_YQ8",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1813,
+            "est_tokens": 2357
+          },
+          {
+            "video_id": "pbt8Rz5_YQ8",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1690,
+            "est_tokens": 2197
+          },
+          {
+            "video_id": "pbt8Rz5_YQ8",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1740,
+            "est_tokens": 2262
+          },
+          {
+            "video_id": "pbt8Rz5_YQ8",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1426,
+            "est_tokens": 1854
+          },
+          {
+            "video_id": "pbt8Rz5_YQ8",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1773,
+            "est_tokens": 2305
+          },
+          {
+            "video_id": "pbt8Rz5_YQ8",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:03:37)",
+            "start_sec": 3600,
+            "end_sec": 3817,
+            "word_count": 778,
+            "est_tokens": 1011
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "Er9hvYcriNI",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Maths Chapter 6 Exercise 6.1 | The Triangle & its Properties | NCERT Class 7 Maths",
+      "published_at": "2021-06-23",
+      "duration_sec": 1281,
+      "view_count": 633721,
+      "like_count": 11942,
+      "comment_count": 1300,
+      "comment_buckets": {
+        "both": 6,
+        "liked": 37,
+        "missing_or_request": 7
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 3090,
+        "est_tokens": 4017,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "Er9hvYcriNI",
+            "chapter_index": 0,
+            "title": "Maths Introduction: The Triangles And its Properties",
+            "start_sec": 0,
+            "end_sec": 15,
+            "word_count": 50,
+            "est_tokens": 65
+          },
+          {
+            "video_id": "Er9hvYcriNI",
+            "chapter_index": 1,
+            "title": "Question - 1 to 3: Exercise 6.1: Chapter 6",
+            "start_sec": 15,
+            "end_sec": 1281,
+            "word_count": 3040,
+            "est_tokens": 3952
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "9Zst3TGb4xQ",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Expressions Using Letter Numbers Class 7 One Shot || Maths || Priyanshu Sir",
+      "published_at": "2025-08-22",
+      "duration_sec": 5032,
+      "view_count": 622706,
+      "like_count": 10371,
+      "comment_count": 5100,
+      "comment_buckets": {
+        "both": 6,
+        "liked": 30,
+        "missing_or_request": 14
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 14899,
+        "est_tokens": 19369,
+        "chapter_count": 9,
+        "chapters": [
+          {
+            "video_id": "9Zst3TGb4xQ",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1764,
+            "est_tokens": 2293
+          },
+          {
+            "video_id": "9Zst3TGb4xQ",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1653,
+            "est_tokens": 2149
+          },
+          {
+            "video_id": "9Zst3TGb4xQ",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1846,
+            "est_tokens": 2400
+          },
+          {
+            "video_id": "9Zst3TGb4xQ",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1900,
+            "est_tokens": 2470
+          },
+          {
+            "video_id": "9Zst3TGb4xQ",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1825,
+            "est_tokens": 2372
+          },
+          {
+            "video_id": "9Zst3TGb4xQ",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1890,
+            "est_tokens": 2457
+          },
+          {
+            "video_id": "9Zst3TGb4xQ",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1823,
+            "est_tokens": 2370
+          },
+          {
+            "video_id": "9Zst3TGb4xQ",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:20:00)",
+            "start_sec": 4200,
+            "end_sec": 4800,
+            "word_count": 1680,
+            "est_tokens": 2184
+          },
+          {
+            "video_id": "9Zst3TGb4xQ",
+            "chapter_index": 8,
+            "title": "Chunk 9 (01:20:00-01:23:52)",
+            "start_sec": 4800,
+            "end_sec": 5032,
+            "word_count": 518,
+            "est_tokens": 673
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "e-Nqno00_Bo",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Rational Numbers || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-10-01",
+      "duration_sec": 4494,
+      "view_count": 563190,
+      "like_count": 10153,
+      "comment_count": 3700,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 44,
+        "missing_or_request": 4
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 11867,
+        "est_tokens": 15427,
+        "chapter_count": 8,
+        "chapters": [
+          {
+            "video_id": "e-Nqno00_Bo",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1718,
+            "est_tokens": 2233
+          },
+          {
+            "video_id": "e-Nqno00_Bo",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1434,
+            "est_tokens": 1864
+          },
+          {
+            "video_id": "e-Nqno00_Bo",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1669,
+            "est_tokens": 2170
+          },
+          {
+            "video_id": "e-Nqno00_Bo",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1669,
+            "est_tokens": 2170
+          },
+          {
+            "video_id": "e-Nqno00_Bo",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1655,
+            "est_tokens": 2152
+          },
+          {
+            "video_id": "e-Nqno00_Bo",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1474,
+            "est_tokens": 1916
+          },
+          {
+            "video_id": "e-Nqno00_Bo",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1496,
+            "est_tokens": 1945
+          },
+          {
+            "video_id": "e-Nqno00_Bo",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:14:55)",
+            "start_sec": 4200,
+            "end_sec": 4495,
+            "word_count": 752,
+            "est_tokens": 978
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "VIo-8mKkYTI",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Exponents and Powers || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-10-19",
+      "duration_sec": 3570,
+      "view_count": 560790,
+      "like_count": 11058,
+      "comment_count": 5000,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 36,
+        "missing_or_request": 10
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 10773,
+        "est_tokens": 14005,
+        "chapter_count": 6,
+        "chapters": [
+          {
+            "video_id": "VIo-8mKkYTI",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1888,
+            "est_tokens": 2454
+          },
+          {
+            "video_id": "VIo-8mKkYTI",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1808,
+            "est_tokens": 2350
+          },
+          {
+            "video_id": "VIo-8mKkYTI",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1923,
+            "est_tokens": 2500
+          },
+          {
+            "video_id": "VIo-8mKkYTI",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1809,
+            "est_tokens": 2352
+          },
+          {
+            "video_id": "VIo-8mKkYTI",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1587,
+            "est_tokens": 2063
+          },
+          {
+            "video_id": "VIo-8mKkYTI",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-59:31)",
+            "start_sec": 3000,
+            "end_sec": 3571,
+            "word_count": 1758,
+            "est_tokens": 2285
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "1IMynH1SagY",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Fractions Class 7 Chapter 2 | Fractions and Decimals | Class 7 Maths",
+      "published_at": "2021-06-05",
+      "duration_sec": 3802,
+      "view_count": 556391,
+      "like_count": 11258,
+      "comment_count": 1500,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 35,
+        "missing_or_request": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 8616,
+        "est_tokens": 11201,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "1IMynH1SagY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1190,
+            "est_tokens": 1547
+          },
+          {
+            "video_id": "1IMynH1SagY",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1198,
+            "est_tokens": 1557
+          },
+          {
+            "video_id": "1IMynH1SagY",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1309,
+            "est_tokens": 1702
+          },
+          {
+            "video_id": "1IMynH1SagY",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1412,
+            "est_tokens": 1836
+          },
+          {
+            "video_id": "1IMynH1SagY",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1456,
+            "est_tokens": 1893
+          },
+          {
+            "video_id": "1IMynH1SagY",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1504,
+            "est_tokens": 1955
+          },
+          {
+            "video_id": "1IMynH1SagY",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:03:23)",
+            "start_sec": 3600,
+            "end_sec": 3803,
+            "word_count": 547,
+            "est_tokens": 711
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "gbYrmz1ccSY",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Comparing Quantities || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-09-28",
+      "duration_sec": 4084,
+      "view_count": 542508,
+      "like_count": 8275,
+      "comment_count": 1900,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 36,
+        "missing_or_request": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 11732,
+        "est_tokens": 15252,
+        "chapter_count": 9,
+        "chapters": [
+          {
+            "video_id": "gbYrmz1ccSY",
+            "chapter_index": 0,
+            "title": "Introduction",
+            "start_sec": 0,
+            "end_sec": 75,
+            "word_count": 218,
+            "est_tokens": 283
+          },
+          {
+            "video_id": "gbYrmz1ccSY",
+            "chapter_index": 1,
+            "title": "Ratio",
+            "start_sec": 75,
+            "end_sec": 840,
+            "word_count": 2306,
+            "est_tokens": 2998
+          },
+          {
+            "video_id": "gbYrmz1ccSY",
+            "chapter_index": 2,
+            "title": "Applying ratios and proportions",
+            "start_sec": 840,
+            "end_sec": 1255,
+            "word_count": 1277,
+            "est_tokens": 1660
+          },
+          {
+            "video_id": "gbYrmz1ccSY",
+            "chapter_index": 3,
+            "title": "Percentage",
+            "start_sec": 1255,
+            "end_sec": 2115,
+            "word_count": 2590,
+            "est_tokens": 3367
+          },
+          {
+            "video_id": "gbYrmz1ccSY",
+            "chapter_index": 4,
+            "title": "Parts always add to give a whole",
+            "start_sec": 2115,
+            "end_sec": 2585,
+            "word_count": 1261,
+            "est_tokens": 1639
+          },
+          {
+            "video_id": "gbYrmz1ccSY",
+            "chapter_index": 5,
+            "title": "Increase or decrease as a percent",
+            "start_sec": 2585,
+            "end_sec": 3100,
+            "word_count": 1340,
+            "est_tokens": 1742
+          },
+          {
+            "video_id": "gbYrmz1ccSY",
+            "chapter_index": 6,
+            "title": "Buying and selling",
+            "start_sec": 3100,
+            "end_sec": 3660,
+            "word_count": 1572,
+            "est_tokens": 2044
+          },
+          {
+            "video_id": "gbYrmz1ccSY",
+            "chapter_index": 7,
+            "title": "Simple interest",
+            "start_sec": 3660,
+            "end_sec": 4050,
+            "word_count": 1072,
+            "est_tokens": 1394
+          },
+          {
+            "video_id": "gbYrmz1ccSY",
+            "chapter_index": 8,
+            "title": "Regards",
+            "start_sec": 4050,
+            "end_sec": 4084,
+            "word_count": 96,
+            "est_tokens": 125
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "L0FqcY88ers",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Fractions and Decimals || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-09-07",
+      "duration_sec": 3945,
+      "view_count": 541916,
+      "like_count": 8304,
+      "comment_count": 5200,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 25,
+        "missing_or_request": 6,
+        "other": 15
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 12083,
+        "est_tokens": 15708,
+        "chapter_count": 10,
+        "chapters": [
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 0,
+            "title": "Introduction",
+            "start_sec": 0,
+            "end_sec": 140,
+            "word_count": 411,
+            "est_tokens": 534
+          },
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 1,
+            "title": "Introduction to a fraction",
+            "start_sec": 140,
+            "end_sec": 270,
+            "word_count": 433,
+            "est_tokens": 563
+          },
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 2,
+            "title": "Types of fraction",
+            "start_sec": 270,
+            "end_sec": 790,
+            "word_count": 1503,
+            "est_tokens": 1954
+          },
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 3,
+            "title": "Vocabulary",
+            "start_sec": 790,
+            "end_sec": 1035,
+            "word_count": 774,
+            "est_tokens": 1006
+          },
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 4,
+            "title": "Magic square",
+            "start_sec": 1035,
+            "end_sec": 1350,
+            "word_count": 996,
+            "est_tokens": 1295
+          },
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 5,
+            "title": "Multiplication of fractions",
+            "start_sec": 1350,
+            "end_sec": 2090,
+            "word_count": 2310,
+            "est_tokens": 3003
+          },
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 6,
+            "title": "Division of fraction",
+            "start_sec": 2090,
+            "end_sec": 2280,
+            "word_count": 565,
+            "est_tokens": 734
+          },
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 7,
+            "title": "Decimal numbers",
+            "start_sec": 2280,
+            "end_sec": 2835,
+            "word_count": 1730,
+            "est_tokens": 2249
+          },
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 8,
+            "title": "Multiplying decimals",
+            "start_sec": 2835,
+            "end_sec": 3145,
+            "word_count": 881,
+            "est_tokens": 1145
+          },
+          {
+            "video_id": "L0FqcY88ers",
+            "chapter_index": 9,
+            "title": "Division of decimals",
+            "start_sec": 3145,
+            "end_sec": 3946,
+            "word_count": 2480,
+            "est_tokens": 3224
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "T6j94-iG3z8",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Simple Equations || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+      "published_at": "2022-09-14",
+      "duration_sec": 3129,
+      "view_count": 512811,
+      "like_count": 7925,
+      "comment_count": 3300,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 38,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 2945,
+        "est_tokens": 3828,
+        "chapter_count": 9,
+        "chapters": [
+          {
+            "video_id": "T6j94-iG3z8",
+            "chapter_index": 0,
+            "title": "Introduction🎯 Click Here to Enroll in Pre Foundation Batches:- ✨",
+            "start_sec": 0,
+            "end_sec": 80,
+            "word_count": 104,
+            "est_tokens": 135
+          },
+          {
+            "video_id": "T6j94-iG3z8",
+            "chapter_index": 1,
+            "title": "Algebraic Expression",
+            "start_sec": 80,
+            "end_sec": 335,
+            "word_count": 246,
+            "est_tokens": 320
+          },
+          {
+            "video_id": "T6j94-iG3z8",
+            "chapter_index": 2,
+            "title": "Variables",
+            "start_sec": 335,
+            "end_sec": 435,
+            "word_count": 108,
+            "est_tokens": 140
+          },
+          {
+            "video_id": "T6j94-iG3z8",
+            "chapter_index": 3,
+            "title": "Equation",
+            "start_sec": 435,
+            "end_sec": 800,
+            "word_count": 329,
+            "est_tokens": 428
+          },
+          {
+            "video_id": "T6j94-iG3z8",
+            "chapter_index": 4,
+            "title": "How to form equations using statements",
+            "start_sec": 800,
+            "end_sec": 1165,
+            "word_count": 291,
+            "est_tokens": 378
+          },
+          {
+            "video_id": "T6j94-iG3z8",
+            "chapter_index": 5,
+            "title": "Balanced equation",
+            "start_sec": 1165,
+            "end_sec": 1370,
+            "word_count": 277,
+            "est_tokens": 360
+          },
+          {
+            "video_id": "T6j94-iG3z8",
+            "chapter_index": 6,
+            "title": "The solution of an equation",
+            "start_sec": 1370,
+            "end_sec": 1565,
+            "word_count": 200,
+            "est_tokens": 260
+          },
+          {
+            "video_id": "T6j94-iG3z8",
+            "chapter_index": 7,
+            "title": "Transposition Method",
+            "start_sec": 1565,
+            "end_sec": 2270,
+            "word_count": 583,
+            "est_tokens": 758
+          },
+          {
+            "video_id": "T6j94-iG3z8",
+            "chapter_index": 8,
+            "title": "Practice questions",
+            "start_sec": 2270,
+            "end_sec": 3131,
+            "word_count": 807,
+            "est_tokens": 1049
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "lu0d1MxCTlI",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Operations With Integers Class 7 One Shot || Maths Ganita Prakash Part 2 || Priyanshu Sir",
+      "published_at": "2025-12-10",
+      "duration_sec": 4897,
+      "view_count": 480278,
+      "like_count": 6214,
+      "comment_count": 2500,
+      "comment_buckets": {
+        "both": 7,
+        "liked": 29,
+        "missing_or_request": 14
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 16360,
+        "est_tokens": 21268,
+        "chapter_count": 9,
+        "chapters": [
+          {
+            "video_id": "lu0d1MxCTlI",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2317,
+            "est_tokens": 3012
+          },
+          {
+            "video_id": "lu0d1MxCTlI",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2076,
+            "est_tokens": 2699
+          },
+          {
+            "video_id": "lu0d1MxCTlI",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1927,
+            "est_tokens": 2505
+          },
+          {
+            "video_id": "lu0d1MxCTlI",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1842,
+            "est_tokens": 2395
+          },
+          {
+            "video_id": "lu0d1MxCTlI",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1824,
+            "est_tokens": 2371
+          },
+          {
+            "video_id": "lu0d1MxCTlI",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 2020,
+            "est_tokens": 2626
+          },
+          {
+            "video_id": "lu0d1MxCTlI",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1899,
+            "est_tokens": 2469
+          },
+          {
+            "video_id": "lu0d1MxCTlI",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:20:00)",
+            "start_sec": 4200,
+            "end_sec": 4800,
+            "word_count": 2113,
+            "est_tokens": 2747
+          },
+          {
+            "video_id": "lu0d1MxCTlI",
+            "chapter_index": 8,
+            "title": "Chunk 9 (01:20:00-01:21:38)",
+            "start_sec": 4800,
+            "end_sec": 4898,
+            "word_count": 342,
+            "est_tokens": 445
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "X1Rid83aBhY",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Percentage | Class 7 Maths",
+      "published_at": "2021-06-28",
+      "duration_sec": 1982,
+      "view_count": 466866,
+      "like_count": 8964,
+      "comment_count": 1200,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 41,
+        "missing_or_request": 5
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 5234,
+        "est_tokens": 6804,
+        "chapter_count": 4,
+        "chapters": [
+          {
+            "video_id": "X1Rid83aBhY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1549,
+            "est_tokens": 2014
+          },
+          {
+            "video_id": "X1Rid83aBhY",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1596,
+            "est_tokens": 2075
+          },
+          {
+            "video_id": "X1Rid83aBhY",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1582,
+            "est_tokens": 2057
+          },
+          {
+            "video_id": "X1Rid83aBhY",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-33:04)",
+            "start_sec": 1800,
+            "end_sec": 1984,
+            "word_count": 507,
+            "est_tokens": 659
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "52AOvU5MixQ",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Number Play Class 7 One Shot || Maths || Priyanshu Sir",
+      "published_at": "2025-11-04",
+      "duration_sec": 3882,
+      "view_count": 464446,
+      "like_count": 7114,
+      "comment_count": 3800,
+      "comment_buckets": {
+        "both": 7,
+        "liked": 37,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 12558,
+        "est_tokens": 16325,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "52AOvU5MixQ",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2290,
+            "est_tokens": 2977
+          },
+          {
+            "video_id": "52AOvU5MixQ",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1998,
+            "est_tokens": 2597
+          },
+          {
+            "video_id": "52AOvU5MixQ",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1848,
+            "est_tokens": 2402
+          },
+          {
+            "video_id": "52AOvU5MixQ",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1844,
+            "est_tokens": 2397
+          },
+          {
+            "video_id": "52AOvU5MixQ",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1749,
+            "est_tokens": 2274
+          },
+          {
+            "video_id": "52AOvU5MixQ",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1918,
+            "est_tokens": 2493
+          },
+          {
+            "video_id": "52AOvU5MixQ",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:04:42)",
+            "start_sec": 3600,
+            "end_sec": 3882,
+            "word_count": 911,
+            "est_tokens": 1184
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "Wa3ZBo-_XH0",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "A Tale Of Three Intersecting Lines Class 7  Chapter 7 Maths || One Shot",
+      "published_at": "2025-11-11",
+      "duration_sec": 3497,
+      "view_count": 452701,
+      "like_count": 6554,
+      "comment_count": 2500,
+      "comment_buckets": {
+        "both": 3,
+        "liked": 40,
+        "missing_or_request": 7
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 10594,
+        "est_tokens": 13772,
+        "chapter_count": 6,
+        "chapters": [
+          {
+            "video_id": "Wa3ZBo-_XH0",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1807,
+            "est_tokens": 2349
+          },
+          {
+            "video_id": "Wa3ZBo-_XH0",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1849,
+            "est_tokens": 2404
+          },
+          {
+            "video_id": "Wa3ZBo-_XH0",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1858,
+            "est_tokens": 2415
+          },
+          {
+            "video_id": "Wa3ZBo-_XH0",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1839,
+            "est_tokens": 2391
+          },
+          {
+            "video_id": "Wa3ZBo-_XH0",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1797,
+            "est_tokens": 2336
+          },
+          {
+            "video_id": "Wa3ZBo-_XH0",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-58:18)",
+            "start_sec": 3000,
+            "end_sec": 3498,
+            "word_count": 1444,
+            "est_tokens": 1877
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "xknRPaetoFk",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Working With Fractions Class 7 One Shot || Maths || Priyanshu Sir",
+      "published_at": "2025-11-22",
+      "duration_sec": 3940,
+      "view_count": 445934,
+      "like_count": 7027,
+      "comment_count": 2000,
+      "comment_buckets": {
+        "liked": 44,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 13016,
+        "est_tokens": 16921,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "xknRPaetoFk",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2264,
+            "est_tokens": 2943
+          },
+          {
+            "video_id": "xknRPaetoFk",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 2001,
+            "est_tokens": 2601
+          },
+          {
+            "video_id": "xknRPaetoFk",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1776,
+            "est_tokens": 2309
+          },
+          {
+            "video_id": "xknRPaetoFk",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1932,
+            "est_tokens": 2512
+          },
+          {
+            "video_id": "xknRPaetoFk",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1809,
+            "est_tokens": 2352
+          },
+          {
+            "video_id": "xknRPaetoFk",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 2047,
+            "est_tokens": 2661
+          },
+          {
+            "video_id": "xknRPaetoFk",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:05:41)",
+            "start_sec": 3600,
+            "end_sec": 3941,
+            "word_count": 1187,
+            "est_tokens": 1543
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "n9WrDAys-7c",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Ratio | Class 7 Maths",
+      "published_at": "2021-06-27",
+      "duration_sec": 1574,
+      "view_count": 388598,
+      "like_count": 8926,
+      "comment_count": 1300,
+      "comment_buckets": {
+        "both": 12,
+        "liked": 34,
+        "missing_or_request": 4
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 4240,
+        "est_tokens": 5512,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "n9WrDAys-7c",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1582,
+            "est_tokens": 2057
+          },
+          {
+            "video_id": "n9WrDAys-7c",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1662,
+            "est_tokens": 2161
+          },
+          {
+            "video_id": "n9WrDAys-7c",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-26:15)",
+            "start_sec": 1200,
+            "end_sec": 1575,
+            "word_count": 996,
+            "est_tokens": 1295
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "N0x9BypQgM0",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Profit & Loss |Class 7 Maths",
+      "published_at": "2021-06-30",
+      "duration_sec": 1473,
+      "view_count": 363779,
+      "like_count": 7490,
+      "comment_count": 674,
+      "comment_buckets": {
+        "both": 6,
+        "liked": 26,
+        "missing_or_request": 18
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 4089,
+        "est_tokens": 5316,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "N0x9BypQgM0",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1748,
+            "est_tokens": 2272
+          },
+          {
+            "video_id": "N0x9BypQgM0",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1647,
+            "est_tokens": 2141
+          },
+          {
+            "video_id": "N0x9BypQgM0",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-24:34)",
+            "start_sec": 1200,
+            "end_sec": 1474,
+            "word_count": 694,
+            "est_tokens": 902
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "2kagrr9V3GM",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Geometric Twins in One Shot 🔥 | Class 7 Maths | Term 2 Revision",
+      "published_at": "2026-10-29",
+      "duration_sec": 5649,
+      "view_count": 348139,
+      "like_count": 0,
+      "comment_count": 1300,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 37,
+        "missing_or_request": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 17966,
+        "est_tokens": 23356,
+        "chapter_count": 27,
+        "chapters": [
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 0,
+            "title": "Introduction",
+            "start_sec": 0,
+            "end_sec": 216,
+            "word_count": 779,
+            "est_tokens": 1013
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 1,
+            "title": "Understanding Congruent Figures",
+            "start_sec": 216,
+            "end_sec": 361,
+            "word_count": 467,
+            "est_tokens": 607
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 2,
+            "title": "Rotating & Flipping Figures in Congruency",
+            "start_sec": 361,
+            "end_sec": 466,
+            "word_count": 338,
+            "est_tokens": 439
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 3,
+            "title": "Symbol of Congruence",
+            "start_sec": 466,
+            "end_sec": 522,
+            "word_count": 164,
+            "est_tokens": 213
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 4,
+            "title": "Difference Between Congruency and Similarity",
+            "start_sec": 522,
+            "end_sec": 666,
+            "word_count": 496,
+            "est_tokens": 645
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 5,
+            "title": "Congruence in Circles and Rectangles",
+            "start_sec": 666,
+            "end_sec": 751,
+            "word_count": 258,
+            "est_tokens": 335
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 6,
+            "title": "Introduction to Congruence of Triangles",
+            "start_sec": 751,
+            "end_sec": 949,
+            "word_count": 763,
+            "est_tokens": 992
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 7,
+            "title": "SSS",
+            "start_sec": 949,
+            "end_sec": 1108,
+            "word_count": 467,
+            "est_tokens": 607
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 8,
+            "title": "Naming Conventions & Corresponding Vertices/Sides/Angles",
+            "start_sec": 1108,
+            "end_sec": 1400,
+            "word_count": 890,
+            "est_tokens": 1157
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 9,
+            "title": "6 Valid Ways to Express Congruence of Two Triangles",
+            "start_sec": 1400,
+            "end_sec": 1655,
+            "word_count": 817,
+            "est_tokens": 1062
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 10,
+            "title": "Understanding CPCT",
+            "start_sec": 1655,
+            "end_sec": 1880,
+            "word_count": 656,
+            "est_tokens": 853
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 11,
+            "title": "SSS Criterion Examples",
+            "start_sec": 1880,
+            "end_sec": 2364,
+            "word_count": 1417,
+            "est_tokens": 1842
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 12,
+            "title": "Why AAA Does Not Guarantee Congruency",
+            "start_sec": 2364,
+            "end_sec": 2496,
+            "word_count": 393,
+            "est_tokens": 511
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 13,
+            "title": "Included Angle vs Non-Included Angle Explained",
+            "start_sec": 2496,
+            "end_sec": 2705,
+            "word_count": 667,
+            "est_tokens": 867
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 14,
+            "title": "SAS",
+            "start_sec": 2705,
+            "end_sec": 2931,
+            "word_count": 714,
+            "est_tokens": 928
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 15,
+            "title": "Why SSA (Side-Side-Angle) Does Not Work",
+            "start_sec": 2931,
+            "end_sec": 3085,
+            "word_count": 552,
+            "est_tokens": 718
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 16,
+            "title": "Included Side vs Non-Included Side Explained",
+            "start_sec": 3085,
+            "end_sec": 3318,
+            "word_count": 758,
+            "est_tokens": 985
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 17,
+            "title": "ASA Congruence Criterion",
+            "start_sec": 3318,
+            "end_sec": 3500,
+            "word_count": 617,
+            "est_tokens": 802
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 18,
+            "title": "Practice Question",
+            "start_sec": 3500,
+            "end_sec": 3734,
+            "word_count": 716,
+            "est_tokens": 931
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 19,
+            "title": "AAS Congruence Criterion",
+            "start_sec": 3734,
+            "end_sec": 3917,
+            "word_count": 518,
+            "est_tokens": 673
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 20,
+            "title": "RHS (Right Angle-Hypotenuse-Side) Criterion",
+            "start_sec": 3917,
+            "end_sec": 4130,
+            "word_count": 622,
+            "est_tokens": 809
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 21,
+            "title": "Practice Questions",
+            "start_sec": 4130,
+            "end_sec": 4328,
+            "word_count": 638,
+            "est_tokens": 829
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 22,
+            "title": "Properties of Isosceles Triangle & Congruency Proof",
+            "start_sec": 4328,
+            "end_sec": 4549,
+            "word_count": 694,
+            "est_tokens": 902
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 23,
+            "title": "Equilateral Triangle Proof",
+            "start_sec": 4549,
+            "end_sec": 4775,
+            "word_count": 766,
+            "est_tokens": 996
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 24,
+            "title": "Important Exam Questions & Step-by-Step Proofs",
+            "start_sec": 4775,
+            "end_sec": 5498,
+            "word_count": 2288,
+            "est_tokens": 2974
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 25,
+            "title": "Circle Radius & Isosceles Triangle Problem",
+            "start_sec": 5498,
+            "end_sec": 5609,
+            "word_count": 365,
+            "est_tokens": 474
+          },
+          {
+            "video_id": "2kagrr9V3GM",
+            "chapter_index": 26,
+            "title": "Thank you",
+            "start_sec": 5609,
+            "end_sec": 5649,
+            "word_count": 146,
+            "est_tokens": 190
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "k-YkOBzmwCo",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Parallel And Intersecting Lines Maths Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "2026-01-17",
+      "duration_sec": 895,
+      "view_count": 333407,
+      "like_count": 4719,
+      "comment_count": 1900,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 42,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 3288,
+        "est_tokens": 4274,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "k-YkOBzmwCo",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2222,
+            "est_tokens": 2889
+          },
+          {
+            "video_id": "k-YkOBzmwCo",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-14:56)",
+            "start_sec": 600,
+            "end_sec": 896,
+            "word_count": 1066,
+            "est_tokens": 1386
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "YaJr-xSk3n4",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Percentage Chapter 11 Rd Sharma Solutions | Rd Sharma Class 7 Maths | Maths Class 7",
+      "published_at": "2021-07-05",
+      "duration_sec": 2829,
+      "view_count": 283821,
+      "like_count": 4384,
+      "comment_count": 646,
+      "comment_buckets": {
+        "both": 5,
+        "liked": 24,
+        "missing_or_request": 21
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 5972,
+        "est_tokens": 7764,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "YaJr-xSk3n4",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1253,
+            "est_tokens": 1629
+          },
+          {
+            "video_id": "YaJr-xSk3n4",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1192,
+            "est_tokens": 1550
+          },
+          {
+            "video_id": "YaJr-xSk3n4",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1313,
+            "est_tokens": 1707
+          },
+          {
+            "video_id": "YaJr-xSk3n4",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1209,
+            "est_tokens": 1572
+          },
+          {
+            "video_id": "YaJr-xSk3n4",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-47:10)",
+            "start_sec": 2400,
+            "end_sec": 2830,
+            "word_count": 1005,
+            "est_tokens": 1306
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "sVX6egyHr7k",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Finding Common Ground Class 7 One Shot || Maths Ganita Prakash Part 2 || Priyanshu Sir",
+      "published_at": "2025-12-24",
+      "duration_sec": 6943,
+      "view_count": 259729,
+      "like_count": 3179,
+      "comment_count": 1400,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 41,
+        "missing_or_request": 8
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 22097,
+        "est_tokens": 28726,
+        "chapter_count": 12,
+        "chapters": [
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2003,
+            "est_tokens": 2604
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1998,
+            "est_tokens": 2597
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 2137,
+            "est_tokens": 2778
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 2059,
+            "est_tokens": 2677
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 2090,
+            "est_tokens": 2717
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1985,
+            "est_tokens": 2580
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1889,
+            "est_tokens": 2456
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:20:00)",
+            "start_sec": 4200,
+            "end_sec": 4800,
+            "word_count": 1762,
+            "est_tokens": 2291
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 8,
+            "title": "Chunk 9 (01:20:00-01:30:00)",
+            "start_sec": 4800,
+            "end_sec": 5400,
+            "word_count": 1774,
+            "est_tokens": 2306
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 9,
+            "title": "Chunk 10 (01:30:00-01:40:00)",
+            "start_sec": 5400,
+            "end_sec": 6000,
+            "word_count": 1716,
+            "est_tokens": 2231
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 10,
+            "title": "Chunk 11 (01:40:00-01:50:00)",
+            "start_sec": 6000,
+            "end_sec": 6600,
+            "word_count": 1772,
+            "est_tokens": 2304
+          },
+          {
+            "video_id": "sVX6egyHr7k",
+            "chapter_index": 11,
+            "title": "Chunk 12 (01:50:00-01:55:44)",
+            "start_sec": 6600,
+            "end_sec": 6944,
+            "word_count": 912,
+            "est_tokens": 1186
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "viiwj7JEkLQ",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Parallel and Intersecting Lines | Maths | One Shot Revision | Class 7th | Exam Preparation",
+      "published_at": "2026-08-08",
+      "duration_sec": 4676,
+      "view_count": 236505,
+      "like_count": 0,
+      "comment_count": 2800,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 37,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 15034,
+        "est_tokens": 19544,
+        "chapter_count": 8,
+        "chapters": [
+          {
+            "video_id": "viiwj7JEkLQ",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2186,
+            "est_tokens": 2842
+          },
+          {
+            "video_id": "viiwj7JEkLQ",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1884,
+            "est_tokens": 2449
+          },
+          {
+            "video_id": "viiwj7JEkLQ",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1898,
+            "est_tokens": 2467
+          },
+          {
+            "video_id": "viiwj7JEkLQ",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1812,
+            "est_tokens": 2356
+          },
+          {
+            "video_id": "viiwj7JEkLQ",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1834,
+            "est_tokens": 2384
+          },
+          {
+            "video_id": "viiwj7JEkLQ",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1848,
+            "est_tokens": 2402
+          },
+          {
+            "video_id": "viiwj7JEkLQ",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 2068,
+            "est_tokens": 2688
+          },
+          {
+            "video_id": "viiwj7JEkLQ",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:17:57)",
+            "start_sec": 4200,
+            "end_sec": 4677,
+            "word_count": 1504,
+            "est_tokens": 1955
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "S4llqB6uGhw",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Operations with Integers in One Shot 🔥 | Class 7 Maths | Term 2 Revision",
+      "published_at": "2026-11-07",
+      "duration_sec": 6626,
+      "view_count": 234565,
+      "like_count": 0,
+      "comment_count": 2400,
+      "comment_buckets": {
+        "liked": 23,
+        "missing_or_request": 12,
+        "other": 15
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 22100,
+        "est_tokens": 28730,
+        "chapter_count": 24,
+        "chapters": [
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 0,
+            "title": "What are Integers",
+            "start_sec": 42,
+            "end_sec": 87,
+            "word_count": 158,
+            "est_tokens": 205
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 1,
+            "title": "Quick Recap & Hit and Trial Method",
+            "start_sec": 87,
+            "end_sec": 432,
+            "word_count": 1319,
+            "est_tokens": 1715
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 2,
+            "title": "Addition of Integers (Carrom Coin & Number Line Concept)",
+            "start_sec": 432,
+            "end_sec": 1113,
+            "word_count": 2405,
+            "est_tokens": 3126
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 3,
+            "title": "Short Trick & Sign Rules for Addition",
+            "start_sec": 1113,
+            "end_sec": 1354,
+            "word_count": 795,
+            "est_tokens": 1034
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 4,
+            "title": "Practice Questions on Addition of Integers",
+            "start_sec": 1354,
+            "end_sec": 1720,
+            "word_count": 1109,
+            "est_tokens": 1442
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 5,
+            "title": "Additive Inverse",
+            "start_sec": 1720,
+            "end_sec": 1800,
+            "word_count": 261,
+            "est_tokens": 339
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 6,
+            "title": "Subtraction of Integers (Token Method & Sign Rules)",
+            "start_sec": 1800,
+            "end_sec": 2057,
+            "word_count": 805,
+            "est_tokens": 1046
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 7,
+            "title": "Practice Questions on Subtraction of Integers",
+            "start_sec": 2057,
+            "end_sec": 2241,
+            "word_count": 614,
+            "est_tokens": 798
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 8,
+            "title": "Multiplication of Integers (Token Model System)",
+            "start_sec": 2241,
+            "end_sec": 2584,
+            "word_count": 1217,
+            "est_tokens": 1582
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 9,
+            "title": "Case 1: Positive × Positive",
+            "start_sec": 2584,
+            "end_sec": 2728,
+            "word_count": 479,
+            "est_tokens": 623
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 10,
+            "title": "Case 2: Positive × Negative",
+            "start_sec": 2728,
+            "end_sec": 2847,
+            "word_count": 358,
+            "est_tokens": 465
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 11,
+            "title": "Case 3: Negative × Positive",
+            "start_sec": 2847,
+            "end_sec": 3112,
+            "word_count": 796,
+            "est_tokens": 1035
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 12,
+            "title": "Case 4: Negative × Negative",
+            "start_sec": 3112,
+            "end_sec": 3283,
+            "word_count": 585,
+            "est_tokens": 760
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 13,
+            "title": "Sign Rules & Practice Questions on Multiplication",
+            "start_sec": 3283,
+            "end_sec": 3673,
+            "word_count": 1233,
+            "est_tokens": 1603
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 14,
+            "title": "Commutative Property of Multiplication",
+            "start_sec": 3673,
+            "end_sec": 3758,
+            "word_count": 293,
+            "est_tokens": 381
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 15,
+            "title": "Word Problems on Integers (Exam Marks & Mining Elevator)",
+            "start_sec": 3758,
+            "end_sec": 4166,
+            "word_count": 1201,
+            "est_tokens": 1561
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 16,
+            "title": "Magic Grid Concept & Creation",
+            "start_sec": 4166,
+            "end_sec": 4618,
+            "word_count": 1462,
+            "est_tokens": 1901
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 17,
+            "title": "Division of Integers (Rules & Practice Questions)",
+            "start_sec": 4618,
+            "end_sec": 4793,
+            "word_count": 571,
+            "est_tokens": 742
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 18,
+            "title": "Word Problems on Division & Multiplication (Freezing Process & Cement Company)",
+            "start_sec": 4793,
+            "end_sec": 5389,
+            "word_count": 1956,
+            "est_tokens": 2543
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 19,
+            "title": "Associative Property",
+            "start_sec": 5389,
+            "end_sec": 5503,
+            "word_count": 424,
+            "est_tokens": 551
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 20,
+            "title": "Rule of Signs (Even vs Odd Number of Negative Signs)",
+            "start_sec": 5503,
+            "end_sec": 5662,
+            "word_count": 556,
+            "est_tokens": 723
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 21,
+            "title": "Distributive Property",
+            "start_sec": 5662,
+            "end_sec": 5805,
+            "word_count": 562,
+            "est_tokens": 731
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 22,
+            "title": "Pattern Recognition & Miscellaneous Practice Questions",
+            "start_sec": 5805,
+            "end_sec": 6593,
+            "word_count": 2649,
+            "est_tokens": 3444
+          },
+          {
+            "video_id": "S4llqB6uGhw",
+            "chapter_index": 23,
+            "title": "Conclusion & Outro",
+            "start_sec": 6593,
+            "end_sec": 6628,
+            "word_count": 132,
+            "est_tokens": 172
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "3ZRpXPmt6ok",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Complete Class 7 Maths Revision in 2 Hours 🔥 | 80/80 Midterm Exam Revision",
+      "published_at": "2026-09-22",
+      "duration_sec": 7838,
+      "view_count": 232138,
+      "like_count": 0,
+      "comment_count": 2600,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 37,
+        "missing_or_request": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 28156,
+        "est_tokens": 36603,
+        "chapter_count": 10,
+        "chapters": [
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 0,
+            "title": "Introduction",
+            "start_sec": 0,
+            "end_sec": 54,
+            "word_count": 221,
+            "est_tokens": 287
+          },
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 1,
+            "title": "Large Number Around Us",
+            "start_sec": 54,
+            "end_sec": 1085,
+            "word_count": 3430,
+            "est_tokens": 4459
+          },
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 2,
+            "title": "Arithmetic Expression",
+            "start_sec": 1085,
+            "end_sec": 1878,
+            "word_count": 2576,
+            "est_tokens": 3349
+          },
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 3,
+            "title": "A Peek Beyond The Point",
+            "start_sec": 1878,
+            "end_sec": 2903,
+            "word_count": 3200,
+            "est_tokens": 4160
+          },
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 4,
+            "title": "Expression Using Letter Numbers",
+            "start_sec": 2903,
+            "end_sec": 3929,
+            "word_count": 3851,
+            "est_tokens": 5006
+          },
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 5,
+            "title": "Intersecting Lines",
+            "start_sec": 3929,
+            "end_sec": 4910,
+            "word_count": 3450,
+            "est_tokens": 4485
+          },
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 6,
+            "title": "Number Play",
+            "start_sec": 4910,
+            "end_sec": 5807,
+            "word_count": 3224,
+            "est_tokens": 4191
+          },
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 7,
+            "title": "A Tale of Three Intersecting Lines",
+            "start_sec": 5807,
+            "end_sec": 6901,
+            "word_count": 4329,
+            "est_tokens": 5628
+          },
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 8,
+            "title": "Working With Fractions",
+            "start_sec": 6901,
+            "end_sec": 7825,
+            "word_count": 3816,
+            "est_tokens": 4961
+          },
+          {
+            "video_id": "3ZRpXPmt6ok",
+            "chapter_index": 9,
+            "title": "Thank you",
+            "start_sec": 7825,
+            "end_sec": 7839,
+            "word_count": 59,
+            "est_tokens": 77
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "TClpbgTnumk",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Number Play Maths Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "2026-01-21",
+      "duration_sec": 994,
+      "view_count": 192340,
+      "like_count": 2525,
+      "comment_count": 1000,
+      "comment_buckets": {
+        "liked": 44,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 3687,
+        "est_tokens": 4793,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "TClpbgTnumk",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2191,
+            "est_tokens": 2848
+          },
+          {
+            "video_id": "TClpbgTnumk",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-16:34)",
+            "start_sec": 600,
+            "end_sec": 994,
+            "word_count": 1496,
+            "est_tokens": 1945
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "hJicG5EXNQE",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Expressions Using Letter Numbers || Maths Class 7 || Rapid Revision || Complete Chapter",
+      "published_at": "2025-09-16",
+      "duration_sec": 621,
+      "view_count": 173800,
+      "like_count": 2156,
+      "comment_count": 483,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 27,
+        "missing_or_request": 21
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 2166,
+        "est_tokens": 2816,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "hJicG5EXNQE",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2112,
+            "est_tokens": 2746
+          },
+          {
+            "video_id": "hJicG5EXNQE",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-10:21)",
+            "start_sec": 600,
+            "end_sec": 621,
+            "word_count": 54,
+            "est_tokens": 70
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "SbRPJdyexJE",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "A Peek Beyond the Point | Class 7 Maths | One Shot by Priyanshu Sir",
+      "published_at": "2026-06-20",
+      "duration_sec": 4758,
+      "view_count": 162463,
+      "like_count": 0,
+      "comment_count": 2400,
+      "comment_buckets": {
+        "liked": 33,
+        "missing_or_request": 10,
+        "other": 7
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 14442,
+        "est_tokens": 18775,
+        "chapter_count": 8,
+        "chapters": [
+          {
+            "video_id": "SbRPJdyexJE",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 2114,
+            "est_tokens": 2748
+          },
+          {
+            "video_id": "SbRPJdyexJE",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1937,
+            "est_tokens": 2518
+          },
+          {
+            "video_id": "SbRPJdyexJE",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1957,
+            "est_tokens": 2544
+          },
+          {
+            "video_id": "SbRPJdyexJE",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1795,
+            "est_tokens": 2334
+          },
+          {
+            "video_id": "SbRPJdyexJE",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1592,
+            "est_tokens": 2070
+          },
+          {
+            "video_id": "SbRPJdyexJE",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1655,
+            "est_tokens": 2152
+          },
+          {
+            "video_id": "SbRPJdyexJE",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1773,
+            "est_tokens": 2305
+          },
+          {
+            "video_id": "SbRPJdyexJE",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:19:19)",
+            "start_sec": 4200,
+            "end_sec": 4759,
+            "word_count": 1619,
+            "est_tokens": 2105
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "VJKe4WXVbL8",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "The Story of Indian Farming🌴l Class 7 SST l One Shot🔥Chapter 1 l New NCERT Term 2 #class7 #cbse",
+      "published_at": "2026-10-31",
+      "duration_sec": 3568,
+      "view_count": 138071,
+      "like_count": 1712,
+      "comment_count": 558,
+      "comment_buckets": {
+        "both": 5,
+        "liked": 31,
+        "missing_or_request": 14
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 9791,
+        "est_tokens": 12728,
+        "chapter_count": 6,
+        "chapters": [
+          {
+            "video_id": "VJKe4WXVbL8",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1591,
+            "est_tokens": 2068
+          },
+          {
+            "video_id": "VJKe4WXVbL8",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1606,
+            "est_tokens": 2088
+          },
+          {
+            "video_id": "VJKe4WXVbL8",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1702,
+            "est_tokens": 2213
+          },
+          {
+            "video_id": "VJKe4WXVbL8",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1731,
+            "est_tokens": 2250
+          },
+          {
+            "video_id": "VJKe4WXVbL8",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1626,
+            "est_tokens": 2114
+          },
+          {
+            "video_id": "VJKe4WXVbL8",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-59:30)",
+            "start_sec": 3000,
+            "end_sec": 3570,
+            "word_count": 1535,
+            "est_tokens": 1996
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "k9ZqiYEJ58c",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 7 Periodic Test 2 | 4 Subjects in 2 Hours 🔥 Most Important NCERT Questions #class7",
+      "published_at": "2026-12-04",
+      "duration_sec": 6898,
+      "view_count": 104163,
+      "like_count": 1201,
+      "comment_count": 217,
+      "comment_buckets": {
+        "liked": 15,
+        "missing_or_request": 35
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 16775,
+        "est_tokens": 21808,
+        "chapter_count": 12,
+        "chapters": [
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1819,
+            "est_tokens": 2365
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1786,
+            "est_tokens": 2322
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1599,
+            "est_tokens": 2079
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1673,
+            "est_tokens": 2175
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1650,
+            "est_tokens": 2145
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1637,
+            "est_tokens": 2128
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1533,
+            "est_tokens": 1993
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:20:00)",
+            "start_sec": 4200,
+            "end_sec": 4800,
+            "word_count": 1460,
+            "est_tokens": 1898
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 8,
+            "title": "Chunk 9 (01:20:00-01:30:00)",
+            "start_sec": 4800,
+            "end_sec": 5400,
+            "word_count": 1204,
+            "est_tokens": 1565
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 9,
+            "title": "Chunk 10 (01:30:00-01:40:00)",
+            "start_sec": 5400,
+            "end_sec": 6000,
+            "word_count": 942,
+            "est_tokens": 1225
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 10,
+            "title": "Chunk 11 (01:40:00-01:50:00)",
+            "start_sec": 6000,
+            "end_sec": 6600,
+            "word_count": 1070,
+            "est_tokens": 1391
+          },
+          {
+            "video_id": "k9ZqiYEJ58c",
+            "chapter_index": 11,
+            "title": "Chunk 12 (01:50:00-01:54:58)",
+            "start_sec": 6600,
+            "end_sec": 6898,
+            "word_count": 402,
+            "est_tokens": 523
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "I8NbFMfVbNo",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Empires and Kingdoms 6th to 10th Centuries 👑l Class 7 SST l Chapter 3 One Shot🔥l New NCERT Term 2",
+      "published_at": "2026-11-21",
+      "duration_sec": 2552,
+      "view_count": 102044,
+      "like_count": 897,
+      "comment_count": 245,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 11,
+        "missing_or_request": 30,
+        "other": 8
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 6637,
+        "est_tokens": 8628,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "I8NbFMfVbNo",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1703,
+            "est_tokens": 2214
+          },
+          {
+            "video_id": "I8NbFMfVbNo",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1598,
+            "est_tokens": 2077
+          },
+          {
+            "video_id": "I8NbFMfVbNo",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1464,
+            "est_tokens": 1903
+          },
+          {
+            "video_id": "I8NbFMfVbNo",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1511,
+            "est_tokens": 1964
+          },
+          {
+            "video_id": "I8NbFMfVbNo",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-42:32)",
+            "start_sec": 2400,
+            "end_sec": 2552,
+            "word_count": 361,
+            "est_tokens": 469
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "gQxZhxMcVAY",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Measurement of Time and Motion⏳ l Class 7 Science l One Shot 🔥 Chapter 8 l New NCERT Term 2 #class7",
+      "published_at": "2026-11-02",
+      "duration_sec": 2336,
+      "view_count": 94489,
+      "like_count": 798,
+      "comment_count": 210,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 13,
+        "missing_or_request": 25,
+        "other": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 6300,
+        "est_tokens": 8190,
+        "chapter_count": 4,
+        "chapters": [
+          {
+            "video_id": "gQxZhxMcVAY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1736,
+            "est_tokens": 2257
+          },
+          {
+            "video_id": "gQxZhxMcVAY",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1627,
+            "est_tokens": 2115
+          },
+          {
+            "video_id": "gQxZhxMcVAY",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1526,
+            "est_tokens": 1984
+          },
+          {
+            "video_id": "gQxZhxMcVAY",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-38:57)",
+            "start_sec": 1800,
+            "end_sec": 2337,
+            "word_count": 1411,
+            "est_tokens": 1834
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "ppBK3sk0fiU",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "CLASS 7 HALF YEARLY 🚨 ये Questions छोड़ना मत! | Most Imp. Questions | Science, Maths & SST 🔥#class7",
+      "published_at": "2026-09-02",
+      "duration_sec": 1227,
+      "view_count": 90569,
+      "like_count": 1186,
+      "comment_count": 200,
+      "comment_buckets": {
+        "liked": 9,
+        "missing_or_request": 41
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 3734,
+        "est_tokens": 4854,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "ppBK3sk0fiU",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1776,
+            "est_tokens": 2309
+          },
+          {
+            "video_id": "ppBK3sk0fiU",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1881,
+            "est_tokens": 2445
+          },
+          {
+            "video_id": "ppBK3sk0fiU",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-20:27)",
+            "start_sec": 1200,
+            "end_sec": 1227,
+            "word_count": 77,
+            "est_tokens": 100
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "uMI5tR6yTfw",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 7 Science Chapter 6 | Adolescence The Journey Towards Adulthood⚡| One Shot🔥l New NCERT #class7",
+      "published_at": "2026-10-02",
+      "duration_sec": 2627,
+      "view_count": 81563,
+      "like_count": 580,
+      "comment_count": 193,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 20,
+        "missing_or_request": 26,
+        "other": 2
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 7467,
+        "est_tokens": 9707,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "uMI5tR6yTfw",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1685,
+            "est_tokens": 2190
+          },
+          {
+            "video_id": "uMI5tR6yTfw",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1778,
+            "est_tokens": 2311
+          },
+          {
+            "video_id": "uMI5tR6yTfw",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1716,
+            "est_tokens": 2231
+          },
+          {
+            "video_id": "uMI5tR6yTfw",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1722,
+            "est_tokens": 2239
+          },
+          {
+            "video_id": "uMI5tR6yTfw",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-43:47)",
+            "start_sec": 2400,
+            "end_sec": 2627,
+            "word_count": 566,
+            "est_tokens": 736
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "F0p742ng3-M",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 7 Science Chapter 2 | Acids, Bases & Neutral | Full Chapter in One Shot l New NCERT",
+      "published_at": "2026-07-24",
+      "duration_sec": 3785,
+      "view_count": 71628,
+      "like_count": 954,
+      "comment_count": 260,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 11,
+        "missing_or_request": 34,
+        "other": 3
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 10165,
+        "est_tokens": 13214,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "F0p742ng3-M",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1666,
+            "est_tokens": 2166
+          },
+          {
+            "video_id": "F0p742ng3-M",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1635,
+            "est_tokens": 2126
+          },
+          {
+            "video_id": "F0p742ng3-M",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1660,
+            "est_tokens": 2158
+          },
+          {
+            "video_id": "F0p742ng3-M",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1600,
+            "est_tokens": 2080
+          },
+          {
+            "video_id": "F0p742ng3-M",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1549,
+            "est_tokens": 2014
+          },
+          {
+            "video_id": "F0p742ng3-M",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1591,
+            "est_tokens": 2068
+          },
+          {
+            "video_id": "F0p742ng3-M",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:03:06)",
+            "start_sec": 3600,
+            "end_sec": 3786,
+            "word_count": 464,
+            "est_tokens": 603
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "1VDVYVYqbMo",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Geometric Twins📔Class 7 Maths Part 2 Chapter 1 | One Shot 🔥 New NCERT | Term 2 #class7 #maths #cbse",
+      "published_at": "2026-11-01",
+      "duration_sec": 6185,
+      "view_count": 71406,
+      "like_count": 755,
+      "comment_count": 191,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 13,
+        "missing_or_request": 28,
+        "other": 7
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 17082,
+        "est_tokens": 22207,
+        "chapter_count": 11,
+        "chapters": [
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1755,
+            "est_tokens": 2282
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1860,
+            "est_tokens": 2418
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1629,
+            "est_tokens": 2118
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1700,
+            "est_tokens": 2210
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1684,
+            "est_tokens": 2189
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1722,
+            "est_tokens": 2239
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:10:00)",
+            "start_sec": 3600,
+            "end_sec": 4200,
+            "word_count": 1640,
+            "est_tokens": 2132
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 7,
+            "title": "Chunk 8 (01:10:00-01:20:00)",
+            "start_sec": 4200,
+            "end_sec": 4800,
+            "word_count": 1618,
+            "est_tokens": 2103
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 8,
+            "title": "Chunk 9 (01:20:00-01:30:00)",
+            "start_sec": 4800,
+            "end_sec": 5400,
+            "word_count": 1513,
+            "est_tokens": 1967
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 9,
+            "title": "Chunk 10 (01:30:00-01:40:00)",
+            "start_sec": 5400,
+            "end_sec": 6000,
+            "word_count": 1499,
+            "est_tokens": 1949
+          },
+          {
+            "video_id": "1VDVYVYqbMo",
+            "chapter_index": 10,
+            "title": "Chunk 11 (01:40:00-01:43:06)",
+            "start_sec": 6000,
+            "end_sec": 6186,
+            "word_count": 462,
+            "est_tokens": 601
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "3qVGWim1RrA",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Life Processes in Animals🫎l Class 7 Science l One Shot🔥Chapter 9 l New NCERT Term 2 #class7 #cbse",
+      "published_at": "2026-11-14",
+      "duration_sec": 1724,
+      "view_count": 67111,
+      "like_count": 646,
+      "comment_count": 125,
+      "comment_buckets": {
+        "liked": 14,
+        "missing_or_request": 28,
+        "other": 8
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 3560,
+        "est_tokens": 4628,
+        "chapter_count": 3,
+        "chapters": [
+          {
+            "video_id": "3qVGWim1RrA",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1333,
+            "est_tokens": 1733
+          },
+          {
+            "video_id": "3qVGWim1RrA",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1226,
+            "est_tokens": 1594
+          },
+          {
+            "video_id": "3qVGWim1RrA",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-28:45)",
+            "start_sec": 1200,
+            "end_sec": 1725,
+            "word_count": 1001,
+            "est_tokens": 1301
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "vaGnZsigCoY",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 7 Science Chapter 5 |  Changes Around Us: Physical & Chemical🧪 | One Shot🔥l New NCERT #class8",
+      "published_at": "2026-09-26",
+      "duration_sec": 2898,
+      "view_count": 64617,
+      "like_count": 638,
+      "comment_count": 150,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 18,
+        "missing_or_request": 26,
+        "other": 4
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 7474,
+        "est_tokens": 9716,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "vaGnZsigCoY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1599,
+            "est_tokens": 2079
+          },
+          {
+            "video_id": "vaGnZsigCoY",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1491,
+            "est_tokens": 1938
+          },
+          {
+            "video_id": "vaGnZsigCoY",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1522,
+            "est_tokens": 1979
+          },
+          {
+            "video_id": "vaGnZsigCoY",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1597,
+            "est_tokens": 2076
+          },
+          {
+            "video_id": "vaGnZsigCoY",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-48:19)",
+            "start_sec": 2400,
+            "end_sec": 2899,
+            "word_count": 1265,
+            "est_tokens": 1644
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "ZxZtQbwp9o4",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Indian and Her Neighbours🏡 l Class 7 SST l One Shot🔥Chapter 2 l New NCERT Term 2 #class7 #cbse #sst",
+      "published_at": "2026-11-05",
+      "duration_sec": 3670,
+      "view_count": 62910,
+      "like_count": 528,
+      "comment_count": 138,
+      "comment_buckets": {
+        "liked": 9,
+        "missing_or_request": 28,
+        "other": 13
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 9619,
+        "est_tokens": 12505,
+        "chapter_count": 7,
+        "chapters": [
+          {
+            "video_id": "ZxZtQbwp9o4",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1631,
+            "est_tokens": 2120
+          },
+          {
+            "video_id": "ZxZtQbwp9o4",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1601,
+            "est_tokens": 2081
+          },
+          {
+            "video_id": "ZxZtQbwp9o4",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1588,
+            "est_tokens": 2064
+          },
+          {
+            "video_id": "ZxZtQbwp9o4",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1521,
+            "est_tokens": 1977
+          },
+          {
+            "video_id": "ZxZtQbwp9o4",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-50:00)",
+            "start_sec": 2400,
+            "end_sec": 3000,
+            "word_count": 1539,
+            "est_tokens": 2001
+          },
+          {
+            "video_id": "ZxZtQbwp9o4",
+            "chapter_index": 5,
+            "title": "Chunk 6 (50:00-01:00:00)",
+            "start_sec": 3000,
+            "end_sec": 3600,
+            "word_count": 1535,
+            "est_tokens": 1996
+          },
+          {
+            "video_id": "ZxZtQbwp9o4",
+            "chapter_index": 6,
+            "title": "Chunk 7 (01:00:00-01:01:12)",
+            "start_sec": 3600,
+            "end_sec": 3672,
+            "word_count": 204,
+            "est_tokens": 265
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "-sQr8f7Xnxg",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 7 SST Chapter 3 | Climates of India ☁️🌳| ONE SHOT🔥| New NCERT #cbse #class7 #nexttoppers",
+      "published_at": "2026-09-12",
+      "duration_sec": 2335,
+      "view_count": 59259,
+      "like_count": 522,
+      "comment_count": 135,
+      "comment_buckets": {
+        "both": 2,
+        "liked": 9,
+        "missing_or_request": 36,
+        "other": 3
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 7050,
+        "est_tokens": 9165,
+        "chapter_count": 4,
+        "chapters": [
+          {
+            "video_id": "-sQr8f7Xnxg",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1905,
+            "est_tokens": 2476
+          },
+          {
+            "video_id": "-sQr8f7Xnxg",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1730,
+            "est_tokens": 2249
+          },
+          {
+            "video_id": "-sQr8f7Xnxg",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1799,
+            "est_tokens": 2339
+          },
+          {
+            "video_id": "-sQr8f7Xnxg",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-38:55)",
+            "start_sec": 1800,
+            "end_sec": 2335,
+            "word_count": 1616,
+            "est_tokens": 2101
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "nFPEpTdMyno",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 7 SST Part 2 🔥 New NCERT Complete Book Analysis | Next Toppers #class7 #class7sst #newncertsst",
+      "published_at": "2026-10-17",
+      "duration_sec": 1034,
+      "view_count": 58410,
+      "like_count": 409,
+      "comment_count": 163,
+      "comment_buckets": {
+        "both": 4,
+        "liked": 13,
+        "missing_or_request": 33
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 3378,
+        "est_tokens": 4391,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "nFPEpTdMyno",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1930,
+            "est_tokens": 2509
+          },
+          {
+            "video_id": "nFPEpTdMyno",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-17:14)",
+            "start_sec": 600,
+            "end_sec": 1034,
+            "word_count": 1448,
+            "est_tokens": 1882
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "TQtk3VBoftU",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 7 Science Chapter 4 | The World of Metals And Non Metals | One Shot🔥 l New NCERT #cbse #class8",
+      "published_at": "2026-09-18",
+      "duration_sec": 2615,
+      "view_count": 58124,
+      "like_count": 586,
+      "comment_count": 133,
+      "comment_buckets": {
+        "liked": 8,
+        "missing_or_request": 16,
+        "other": 26
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 6824,
+        "est_tokens": 8871,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "TQtk3VBoftU",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1585,
+            "est_tokens": 2060
+          },
+          {
+            "video_id": "TQtk3VBoftU",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1578,
+            "est_tokens": 2051
+          },
+          {
+            "video_id": "TQtk3VBoftU",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1569,
+            "est_tokens": 2040
+          },
+          {
+            "video_id": "TQtk3VBoftU",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1572,
+            "est_tokens": 2044
+          },
+          {
+            "video_id": "TQtk3VBoftU",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-43:35)",
+            "start_sec": 2400,
+            "end_sec": 2615,
+            "word_count": 520,
+            "est_tokens": 676
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "I6YIVk6Az4Y",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Heat Transfer in Nature l  Class 7 Science l One Shot 🔥 Chapter 7 l New NCERT Term 2 #class7 #cbse",
+      "published_at": "2026-10-27",
+      "duration_sec": 2435,
+      "view_count": 51865,
+      "like_count": 567,
+      "comment_count": 90,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 11,
+        "missing_or_request": 17,
+        "other": 21
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 5921,
+        "est_tokens": 7697,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "I6YIVk6Az4Y",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1421,
+            "est_tokens": 1847
+          },
+          {
+            "video_id": "I6YIVk6Az4Y",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1500,
+            "est_tokens": 1950
+          },
+          {
+            "video_id": "I6YIVk6Az4Y",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1509,
+            "est_tokens": 1962
+          },
+          {
+            "video_id": "I6YIVk6Az4Y",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1411,
+            "est_tokens": 1834
+          },
+          {
+            "video_id": "I6YIVk6Az4Y",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-40:35)",
+            "start_sec": 2400,
+            "end_sec": 2435,
+            "word_count": 80,
+            "est_tokens": 104
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "paTLQde3PbA",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 5, Ex 9.2 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2025-01-28",
+      "duration_sec": 347,
+      "view_count": 14894,
+      "like_count": 160,
+      "comment_count": 31,
+      "comment_buckets": {
+        "liked": 9,
+        "missing_or_request": 1,
+        "other": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 745,
+        "est_tokens": 968,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "paTLQde3PbA",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-05:47)",
+            "start_sec": 0,
+            "end_sec": 347,
+            "word_count": 745,
+            "est_tokens": 968
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "4TviKWiNWiY",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 4(e to j), Ex 11.3 - Exponents & Powers - Chapter 11, Maths Class 7th - NCERT",
+      "published_at": "2026-02-11",
+      "duration_sec": 491,
+      "view_count": 7780,
+      "like_count": 66,
+      "comment_count": 38,
+      "comment_buckets": {
+        "liked": 4,
+        "missing_or_request": 5,
+        "other": 25
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1203,
+        "est_tokens": 1564,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "4TviKWiNWiY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-08:11)",
+            "start_sec": 0,
+            "end_sec": 491,
+            "word_count": 1203,
+            "est_tokens": 1564
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "6Yu1ns9WpP4",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 7, Ex 9.2 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2025-01-29",
+      "duration_sec": 309,
+      "view_count": 5592,
+      "like_count": 51,
+      "comment_count": 12,
+      "comment_buckets": {
+        "missing_or_request": 2,
+        "other": 8
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 646,
+        "est_tokens": 840,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "6Yu1ns9WpP4",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-05:11)",
+            "start_sec": 0,
+            "end_sec": 311,
+            "word_count": 646,
+            "est_tokens": 840
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "OjZHGwCCIRw",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 1(i to iv), Ex 8.1 - Rational Numbers - Chapter 8, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2025-10-25",
+      "duration_sec": 585,
+      "view_count": 5207,
+      "like_count": 64,
+      "comment_count": 19,
+      "comment_buckets": {
+        "liked": 7,
+        "other": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1369,
+        "est_tokens": 1780,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "OjZHGwCCIRw",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-09:45)",
+            "start_sec": 0,
+            "end_sec": 585,
+            "word_count": 1369,
+            "est_tokens": 1780
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "R7LkEAixTEo",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 4, Ex 9.1 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2025-11-13",
+      "duration_sec": 440,
+      "view_count": 5204,
+      "like_count": 54,
+      "comment_count": 33,
+      "comment_buckets": {
+        "liked": 3,
+        "missing_or_request": 7,
+        "other": 11
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1026,
+        "est_tokens": 1334,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "R7LkEAixTEo",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-07:20)",
+            "start_sec": 0,
+            "end_sec": 440,
+            "word_count": 1026,
+            "est_tokens": 1334
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "A78t_loRqN4",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 8(a & b), Ex 2.2 - Fractions & Decimals - Chapter 2, Maths Class 7th - NCERT",
+      "published_at": "2025-05-06",
+      "duration_sec": 361,
+      "view_count": 5120,
+      "like_count": 73,
+      "comment_count": 32,
+      "comment_buckets": {
+        "liked": 2,
+        "missing_or_request": 14,
+        "other": 10
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 934,
+        "est_tokens": 1214,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "A78t_loRqN4",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-06:01)",
+            "start_sec": 0,
+            "end_sec": 361,
+            "word_count": 934,
+            "est_tokens": 1214
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "ckypN90Aq6g",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Integer - Chapter 1 - Introduction - Class 7",
+      "published_at": "2025-04-11",
+      "duration_sec": 1843,
+      "view_count": 4653,
+      "like_count": 103,
+      "comment_count": 22,
+      "comment_buckets": {
+        "liked": 9,
+        "missing_or_request": 1,
+        "other": 8
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 4628,
+        "est_tokens": 6016,
+        "chapter_count": 4,
+        "chapters": [
+          {
+            "video_id": "ckypN90Aq6g",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1590,
+            "est_tokens": 2067
+          },
+          {
+            "video_id": "ckypN90Aq6g",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1464,
+            "est_tokens": 1903
+          },
+          {
+            "video_id": "ckypN90Aq6g",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1476,
+            "est_tokens": 1919
+          },
+          {
+            "video_id": "ckypN90Aq6g",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-30:43)",
+            "start_sec": 1800,
+            "end_sec": 1843,
+            "word_count": 98,
+            "est_tokens": 127
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "RCfFMOkAy8o",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Fractions & Decimals - Chapter 2 - Introduction - Class 7",
+      "published_at": "2025-04-25",
+      "duration_sec": 2972,
+      "view_count": 4589,
+      "like_count": 97,
+      "comment_count": 19,
+      "comment_buckets": {
+        "liked": 2,
+        "missing_or_request": 2,
+        "other": 14
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 7081,
+        "est_tokens": 9205,
+        "chapter_count": 5,
+        "chapters": [
+          {
+            "video_id": "RCfFMOkAy8o",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1399,
+            "est_tokens": 1819
+          },
+          {
+            "video_id": "RCfFMOkAy8o",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-20:00)",
+            "start_sec": 600,
+            "end_sec": 1200,
+            "word_count": 1437,
+            "est_tokens": 1868
+          },
+          {
+            "video_id": "RCfFMOkAy8o",
+            "chapter_index": 2,
+            "title": "Chunk 3 (20:00-30:00)",
+            "start_sec": 1200,
+            "end_sec": 1800,
+            "word_count": 1496,
+            "est_tokens": 1945
+          },
+          {
+            "video_id": "RCfFMOkAy8o",
+            "chapter_index": 3,
+            "title": "Chunk 4 (30:00-40:00)",
+            "start_sec": 1800,
+            "end_sec": 2400,
+            "word_count": 1372,
+            "est_tokens": 1784
+          },
+          {
+            "video_id": "RCfFMOkAy8o",
+            "chapter_index": 4,
+            "title": "Chunk 5 (40:00-49:32)",
+            "start_sec": 2400,
+            "end_sec": 2972,
+            "word_count": 1377,
+            "est_tokens": 1790
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "joenyfYP4YE",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 4, Ex 9.1 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2025-01-02",
+      "duration_sec": 440,
+      "view_count": 3445,
+      "like_count": 38,
+      "comment_count": 9,
+      "comment_buckets": {
+        "liked": 5,
+        "missing_or_request": 1,
+        "other": 2
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 997,
+        "est_tokens": 1296,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "joenyfYP4YE",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-07:21)",
+            "start_sec": 0,
+            "end_sec": 441,
+            "word_count": 997,
+            "est_tokens": 1296
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "fzyppXsMjlY",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 2(a) to (c), Ex 9.2 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2025-01-07",
+      "duration_sec": 594,
+      "view_count": 3348,
+      "like_count": 43,
+      "comment_count": 21,
+      "comment_buckets": {
+        "liked": 1,
+        "missing_or_request": 6,
+        "other": 12
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1283,
+        "est_tokens": 1668,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "fzyppXsMjlY",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-09:55)",
+            "start_sec": 0,
+            "end_sec": 595,
+            "word_count": 1283,
+            "est_tokens": 1668
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "RNWCssPx5Q8",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 5(i to iii), Ex 11.2 - Exponents & Powers - Chapter 11, Maths Class 7th - NCERT",
+      "published_at": "2026-02-04",
+      "duration_sec": 750,
+      "view_count": 3344,
+      "like_count": 41,
+      "comment_count": 4,
+      "comment_buckets": {
+        "missing_or_request": 1,
+        "other": 3
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1991,
+        "est_tokens": 2588,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "RNWCssPx5Q8",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1624,
+            "est_tokens": 2111
+          },
+          {
+            "video_id": "RNWCssPx5Q8",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-12:30)",
+            "start_sec": 600,
+            "end_sec": 750,
+            "word_count": 367,
+            "est_tokens": 477
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "yrFohEJhFoo",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Introduction - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2025-11-08",
+      "duration_sec": 1035,
+      "view_count": 2935,
+      "like_count": 46,
+      "comment_count": 9,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 4,
+        "other": 2
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 2573,
+        "est_tokens": 3345,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "yrFohEJhFoo",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1519,
+            "est_tokens": 1975
+          },
+          {
+            "video_id": "yrFohEJhFoo",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-17:15)",
+            "start_sec": 600,
+            "end_sec": 1035,
+            "word_count": 1054,
+            "est_tokens": 1370
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "VgKgH0_b3Fg",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 3(a to d), Ex 9.1 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2024-12-24",
+      "duration_sec": 659,
+      "view_count": 2630,
+      "like_count": 50,
+      "comment_count": 13,
+      "comment_buckets": {
+        "both": 1,
+        "liked": 4,
+        "missing_or_request": 2,
+        "other": 2
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 1499,
+        "est_tokens": 1949,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "VgKgH0_b3Fg",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1390,
+            "est_tokens": 1807
+          },
+          {
+            "video_id": "VgKgH0_b3Fg",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-11:01)",
+            "start_sec": 600,
+            "end_sec": 661,
+            "word_count": 109,
+            "est_tokens": 142
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "8V6EGsPSm1Y",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Q 10, Ex 9.2 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2025-01-30",
+      "duration_sec": 377,
+      "view_count": 2600,
+      "like_count": 32,
+      "comment_count": 6,
+      "comment_buckets": {
+        "liked": 2,
+        "missing_or_request": 3,
+        "other": 1
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "hi",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 754,
+        "est_tokens": 980,
+        "chapter_count": 1,
+        "chapters": [
+          {
+            "video_id": "8V6EGsPSm1Y",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-06:18)",
+            "start_sec": 0,
+            "end_sec": 378,
+            "word_count": 754,
+            "est_tokens": 980
+          }
+        ]
+      }
+    },
+    {
+      "video_id": "rTfpXdog9kc",
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "title": "Introduction - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+      "published_at": "2024-12-23",
+      "duration_sec": 1035,
+      "view_count": 2536,
+      "like_count": 55,
+      "comment_count": 7,
+      "comment_buckets": {
+        "liked": 2,
+        "missing_or_request": 3,
+        "other": 2
+      },
+      "transcript": {
+        "status": "ok",
+        "language": "en-US",
+        "is_generated": true,
+        "source": "innertube_android",
+        "word_count": 2465,
+        "est_tokens": 3204,
+        "chapter_count": 2,
+        "chapters": [
+          {
+            "video_id": "rTfpXdog9kc",
+            "chapter_index": 0,
+            "title": "Chunk 1 (00:00-10:00)",
+            "start_sec": 0,
+            "end_sec": 600,
+            "word_count": 1468,
+            "est_tokens": 1908
+          },
+          {
+            "video_id": "rTfpXdog9kc",
+            "chapter_index": 1,
+            "title": "Chunk 2 (10:00-17:15)",
+            "start_sec": 600,
+            "end_sec": 1035,
+            "word_count": 997,
+            "est_tokens": 1296
+          }
+        ]
+      }
+    }
+  ]
+}

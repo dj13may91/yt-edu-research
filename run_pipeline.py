@@ -142,8 +142,6 @@ def main(argv: List[str] | None = None) -> int:
         try:
             client = YouTubeClient()
         except Exception as exc:
-            if "discover" in stages:
-                raise
             logging.warning("YouTube API unavailable (%s); continuing with zero-quota yt-dlp fallback", exc)
             client = None
 
@@ -154,8 +152,6 @@ def main(argv: List[str] | None = None) -> int:
 
         try:
             if "discover" in stages:
-                if client is None:
-                    raise SystemExit("discover stage requires YouTube Data API (omit --no-api).")
                 summary["discover"] = run_discover(client, db, args.track, config)
             else:
                 promoted = db.promote_seed_channels(args.track, config.get("seed_channels") or [])

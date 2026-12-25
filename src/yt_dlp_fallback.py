@@ -222,3 +222,47 @@ def fetch_video_comments(video_id: str, max_comments: int = 150) -> List[Dict[st
         info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False)
         raw = (info or {}).get("comments") or []
         return normalize_yt_dlp_comments(raw)
+
+
+def search_videos_yt_dlp(query: str, max_results: int = 30) -> List[Dict[str, Any]]:
+    """Search YouTube videos via yt-dlp ytsearch without using YouTube Data API quota."""
+    opts = {
+        "quiet": True,
+        "no_warnings": True,
+        "skip_download": True,
+        "extract_flat": True,
+    }
+    with yt_dlp.YoutubeDL(opts) as ydl:
+        info = ydl.extract_info(f"ytsearch{max_results}:{query}", download=False)
+        return list((info or {}).get("entries") or [])
+
+
+def fetch_channel_basic_info(channel_id_or_handle: str) -> Dict[str, Any]:
+    """Fetch channel title, handle, and follower count (best-effort) via yt-dlp."""
+    clean = channel_id_or_handle.strip()
+    if clean.startswith("UC") and len(clean) >= 20:
+        url = f"https://www.youtube.com/channel/{clean}/videos"
+    else:
+        handle = clean if clean.startswith("@") else f"@{clean}"
+        url = f"https://www.youtube.com/{handle}/videos"
+    opts = {
+        "quiet": True,
+        "no_warnings": True,
+        "skip_download": True,
+        "extract_flat": True,
+        "playlistend": 1,
+    }
+    with yt_dlp.YoutubeDL(opts) as ydl:
+        info = ydl.extract_info(url, download=False) or {}
+        cid = str(info.get("channel_id") or (clean if clean.startswith("UC") else ""))
+        return {
+            "channel_id": cid,
+            "handle": str(info.get("uploader_id") or ""),
+            "title": str(info.get("channel") or info.get("uploader") or info.get("title") or cid),
+            "description": str(info.get("description") or ""),
+            "country": "",
+            "subscriber_count": int(info.get("channel_follower_count") or 0),
+            "view_count": 0,
+            "video_count": 0,
+            "uploads_playlist_id": "",
+        }

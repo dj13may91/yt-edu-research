@@ -1,4 +1,93 @@
 tracks:
+  class_7_maths:
+    queries:
+      - "Class 7 Maths NCERT full chapter"
+      - "Class 7 Maths CBSE integers fractions one shot"
+      - "Class 7 Maths simple equations triangles NCERT"
+      - "Class 7 Maths algebraic expressions perimeter area"
+      - "Class 7 Maths Ganita Prakash one shot"
+    grade_patterns:
+      - "class\\s*[-]?\\s*7\\b"
+      - "\\b7th\\b"
+      - "\\bclass\\s*vii\\b"
+    subject_patterns:
+      - "math"
+      - "integer"
+      - "fraction"
+      - "decimal"
+      - "data\\s*handling"
+      - "simple\\s*equation"
+      - "lines\\s*and\\s*angles"
+      - "triangle"
+      - "comparing\\s*quantit"
+      - "rational\\s*number"
+      - "perimeter"
+      - "area"
+      - "algebraic"
+      - "exponent"
+      - "symmetry"
+      - "solid\\s*shape"
+      - "ganita\\s*prakash"
+      - "intersecting\\s*lines"
+      - "finding\\s*the\\s*unknown"
+      - "ncert"
+    other_grade_patterns:
+      - "class\\s*[-]?\\s*(5|6|8|9|10|11|12)\\b"
+      - "\\b(5|6|8|9|10|11|12)th\\b"
+    seed_channels: []
+    top_channels: 5
+    similar_channels_limit: 20
+    videos_per_channel: 15
+    max_uploads_scan: 200
+    min_duration_sec: 300
+    top_comments: 50
+    comments_fetch_pool: 150
+    transcript_langs: ["en", "en-IN", "hi"]
+    chunk_minutes: 10
+
+  class_8_maths:
+    queries:
+      - "Class 8 Maths NCERT full chapter"
+      - "Class 8 Maths CBSE linear equations quadrilaterals one shot"
+      - "Class 8 Maths algebraic expressions factorisation NCERT"
+      - "Class 8 Maths mensuration comparing quantities"
+      - "Class 8 Maths squares cubes exponents NCERT"
+    grade_patterns:
+      - "class\\s*[-]?\\s*8\\b"
+      - "\\b8th\\b"
+      - "\\bclass\\s*viii\\b"
+    subject_patterns:
+      - "math"
+      - "rational\\s*number"
+      - "linear\\s*equation"
+      - "quadrilateral"
+      - "data\\s*handling"
+      - "square"
+      - "cube"
+      - "comparing\\s*quantit"
+      - "algebraic"
+      - "mensuration"
+      - "exponent"
+      - "direct\\s*and\\s*inverse"
+      - "factorisation"
+      - "factorization"
+      - "graph"
+      - "ganita\\s*prakash"
+      - "ncert"
+    other_grade_patterns:
+      - "class\\s*[-]?\\s*(5|6|7|9|10|11|12)\\b"
+      - "\\b(5|6|7|9|10|11|12)th\\b"
+    seed_channels: []
+    top_channels: 5
+    similar_channels_limit: 20
+    videos_per_channel: 15
+    max_uploads_scan: 200
+    min_duration_sec: 300
+    top_comments: 50
+    comments_fetch_pool: 150
+    transcript_langs: ["en", "en-IN", "hi"]
+    chunk_minutes: 10
+
   class_9_maths:
     queries:
       - "Class 9 Maths NCERT full chapter"
