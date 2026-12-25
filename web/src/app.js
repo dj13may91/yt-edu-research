@@ -350,6 +350,7 @@ function renderVideosExplorer(detail) {
       return true;
     })
     .sort((a, b) => {
+      if (state.videoSort === 'views_per_day') return (b.viewsPerDay || 0) - (a.viewsPerDay || 0);
       if (state.videoSort === 'duration') return (b.durationSec || 0) - (a.durationSec || 0);
       if (state.videoSort === 'likes') return (b.likeCount || 0) - (a.likeCount || 0);
       return (b.viewCount || 0) - (a.viewCount || 0);
@@ -372,6 +373,7 @@ function renderVideosExplorer(detail) {
         </select>
         <select id="vid-sort">
           <option value="views" ${state.videoSort === 'views' ? 'selected' : ''}>Sort: Views</option>
+          <option value="views_per_day" ${state.videoSort === 'views_per_day' ? 'selected' : ''}>Sort: Views/day</option>
           <option value="likes" ${state.videoSort === 'likes' ? 'selected' : ''}>Sort: Likes</option>
           <option value="duration" ${state.videoSort === 'duration' ? 'selected' : ''}>Sort: Duration</option>
         </select>
@@ -380,20 +382,24 @@ function renderVideosExplorer(detail) {
       <div class="table-wrap mt-12">
         <table>
           <thead>
-            <tr><th>Channel</th><th>Title</th><th>Duration</th><th>Views</th><th>Likes</th><th>Chapters</th></tr>
+            <tr><th>Channel</th><th>Title</th><th>Duration</th><th>Views</th><th>Views/day</th><th>Likes</th><th>Chapters</th></tr>
           </thead>
           <tbody>
             ${
               filtered.length === 0
-                ? '<tr><td colspan="6" class="muted">No videos match these filters.</td></tr>'
+                ? '<tr><td colspan="7" class="muted">No videos match these filters.</td></tr>'
                 : filtered
                     .map(
                       (v) => `
                   <tr>
                     <td>${esc(v.channelTitle)}</td>
-                    <td><a href="https://www.youtube.com/watch?v=${esc(v.videoId)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a></td>
+                    <td>
+                      <a href="https://www.youtube.com/watch?v=${esc(v.videoId)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a>
+                      ${(v.chapterSlugs || []).length ? `<div class="muted small">${(v.chapterSlugs || []).map((s) => `<span class="tag">${esc(s.replace(/_/g, ' '))}</span>`).join(' ')}</div>` : ''}
+                    </td>
                     <td>${fmtMin(v.durationSec)}</td>
                     <td>${fmtNum(v.viewCount)}</td>
+                    <td>${v.viewsPerDay != null ? fmtNum(Math.round(v.viewsPerDay)) : '—'}</td>
                     <td>${fmtNum(v.likeCount)}</td>
                     <td>${v.chapterCount}</td>
                   </tr>
@@ -403,6 +409,109 @@ function renderVideosExplorer(detail) {
             }
           </tbody>
         </table>
+      </div>
+    </div>
+  `;
+}
+
+function renderSubtagCard(detail) {
+  const sb = detail.subtagBreakdown;
+  if (!sb || !sb.subtags) return '';
+  const entries = Object.entries(sb.subtags).filter(([, count]) => count > 0);
+  if (entries.length === 0) return '';
+  return `
+    <div class="card mb-16">
+      <h3>Student Request Sub-Tags (${fmtNum(sb.total_request_comments || 0)} request comments)</h3>
+      <div class="stats-grid mt-12">
+        ${entries
+          .map(
+            ([tag, count]) => `
+          <div class="stat-card">
+            <div class="stat-val">${count}</div>
+            <div class="stat-lbl">${esc(tag.replace(/_/g, ' '))}</div>
+          </div>
+        `
+          )
+          .join('')}
+      </div>
+    </div>
+  `;
+}
+
+function renderChaptersCoverage(detail) {
+  const cov = detail.chapterCoverage;
+  if (!cov || !Array.isArray(cov.chapters) || cov.chapters.length === 0) {
+    return '<div class="card"><p class="muted">No chapter coverage data exported yet. Run <code>python -m src.chapter_tagger --track ' + esc(detail.trackId) + '</code> and re-export.</p></div>';
+  }
+  const summary = `
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-val">${cov.chapters.length}</div><div class="stat-lbl">Chapters Tagged</div></div>
+      <div class="stat-card"><div class="stat-val">${cov.mapped_videos}/${cov.total_videos}</div><div class="stat-lbl">Videos Mapped</div></div>
+      <div class="stat-card"><div class="stat-val">${cov.unmapped_videos}</div><div class="stat-lbl">Unmapped</div></div>
+      <div class="stat-card"><div class="stat-val">${cov.multi_chapter_videos}</div><div class="stat-lbl">Multi-Chapter</div></div>
+    </div>
+  `;
+  const rowsHtml = cov.chapters
+    .map((ch) => {
+      const topTags = Object.entries(ch.top_subtags || {})
+        .map(([k, v]) => `${k.replace(/_/g, ' ')}: ${v}`)
+        .join(', ');
+      return `
+        <tr>
+          <td><strong>${esc(ch.chapter_slug.replace(/_/g, ' '))}</strong><div class="muted small">${esc((ch.editions || []).join(', '))}</div></td>
+          <td>${ch.videos}</td>
+          <td>${ch.captions_ok}/${ch.videos}</td>
+          <td>${fmtNum(ch.total_views)}</td>
+          <td>${ch.avg_views_per_day != null ? fmtNum(Math.round(ch.avg_views_per_day)) : '—'}</td>
+          <td>${ch.request_comments}</td>
+          <td class="small muted">${esc(topTags || '—')}</td>
+        </tr>
+      `;
+    })
+    .join('');
+
+  return `
+    ${summary}
+    <div class="card mt-16">
+      <h3>Chapter-Wise Coverage &amp; Demand</h3>
+      <div class="table-wrap mt-12">
+        <table>
+          <thead>
+            <tr><th>Chapter</th><th>Videos</th><th>Captions OK</th><th>Total Views</th><th>Avg Views/day</th><th>Requests</th><th>Top Sub-Tags</th></tr>
+          </thead>
+          <tbody>${rowsHtml}</tbody>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+function renderKeywordsExplorer(detail) {
+  const ac = detail.autocomplete;
+  if (!ac || !ac.chapters) {
+    return '<div class="card"><p class="muted">No autocomplete keywords exported yet. Run <code>python -m src.autocomplete --track ' + esc(detail.trackId) + '</code>.</p></div>';
+  }
+  const chapters = Object.entries(ac.chapters);
+  if (chapters.length === 0) {
+    return '<div class="card"><p class="muted">Autocomplete file is empty for this track.</p></div>';
+  }
+  return `
+    <div class="card">
+      <h3>YouTube Search Autocomplete (${ac.seed_count || 0} seeds)</h3>
+      <p class="muted small">Captured: ${esc(ac.fetched_at || 'unknown')}</p>
+      <div class="mt-12">
+        ${chapters
+          .map(
+            ([slug, suggestions]) => `
+          <div class="mb-16">
+            <h4>${esc(slug.replace(/_/g, ' '))} (${(suggestions || []).length})</h4>
+            <div class="mt-8">
+              ${(suggestions || []).map((s) => `<span class="tag">${esc(s)}</span>`).join(' ')}
+            </div>
+          </div>
+        `
+          )
+          .join('')}
       </div>
     </div>
   `;
@@ -425,7 +534,9 @@ function renderAnalysisTab(detail) {
   const sections = splitReportSections(md);
   const subTabs = [
     { id: 'overview', label: 'Overview & Channels' },
+    { id: 'chapters', label: `Chapters (${detail.chapterCoverage?.chapters?.length || 0})` },
     { id: 'gaps', label: 'Content Gaps' },
+    { id: 'keywords', label: 'Keywords' },
     { id: 'hooks', label: 'Short Hooks' },
     { id: 'videos', label: `Videos (${(detail.topVideos || []).length})` },
     { id: 'full', label: 'Full Report' },
@@ -445,15 +556,23 @@ function renderAnalysisTab(detail) {
   let bodyHtml = '';
   if (state.analysisSubTab === 'videos') {
     bodyHtml = renderVideosExplorer(detail);
+  } else if (state.analysisSubTab === 'chapters') {
+    bodyHtml = renderChaptersCoverage(detail);
+  } else if (state.analysisSubTab === 'keywords') {
+    bodyHtml = renderKeywordsExplorer(detail);
+  } else if (state.analysisSubTab === 'gaps') {
+    bodyHtml =
+      renderSubtagCard(detail) +
+      (sections.gaps
+        ? `<article class="prose">${marked.parse(sections.gaps)}</article>`
+        : '<div class="card"><p class="muted">No content gaps narrative yet.</p></div>');
   } else {
     const selectedMd =
       state.analysisSubTab === 'overview'
         ? sections.overview || md
-        : state.analysisSubTab === 'gaps'
-          ? sections.gaps
-          : state.analysisSubTab === 'hooks'
-            ? sections.hooks
-            : sections.full;
+        : state.analysisSubTab === 'hooks'
+          ? sections.hooks
+          : sections.full;
     bodyHtml = selectedMd
       ? `<article class="prose">${marked.parse(selectedMd)}</article>`
       : '<div class="card"><p class="muted">No section data available for this track yet.</p></div>';
