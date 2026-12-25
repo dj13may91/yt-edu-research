@@ -372,6 +372,60 @@ class TestPipelineCore(unittest.TestCase):
                 self.assertEqual(second["updated_comments"], 0)
                 self.assertEqual(second["unchanged_comments"], 2)
 
+    def test_migrations_idempotent_on_real_db_copy(self) -> None:
+        import shutil
+        from src.db import SCHEMA_VERSION, run_migrations
+
+        real_db = Path(__file__).resolve().parent.parent / "data" / "dbs" / "class_7_maths.db"
+        self.assertTrue(real_db.exists())
+        with tempfile.TemporaryDirectory() as tmp:
+            copy_path = Path(tmp) / "class_7_copy.db"
+            shutil.copy2(real_db, copy_path)
+            with ResearchDB(copy_path) as db:
+                ver = int(db.conn.execute("PRAGMA user_version;").fetchone()[0])
+                self.assertEqual(ver, SCHEMA_VERSION)
+                tables = {
+                    r[0]
+                    for r in db.conn.execute(
+                        "SELECT name FROM sqlite_master WHERE type='table'"
+                    ).fetchall()
+                }
+                self.assertIn("video_chapters", tables)
+                # Existing rows preserved intact.
+                v_count = int(db.conn.execute("SELECT COUNT(*) FROM videos").fetchone()[0])
+                self.assertGreater(v_count, 0)
+                # Re-running migrations is a safe no-op.
+                self.assertEqual(run_migrations(db.conn), SCHEMA_VERSION)
+
+    def test_derived_video_packaging_metrics(self) -> None:
+        import query_db
+
+        self.assertEqual(query_db.duration_bucket(120), "<5m")
+        self.assertEqual(query_db.duration_bucket(600), "5-15m")
+        self.assertEqual(query_db.duration_bucket(1200), "15-30m")
+        self.assertEqual(query_db.duration_bucket(2400), "30-60m")
+        self.assertEqual(query_db.duration_bucket(3600), "1h+")
+        self.assertEqual(
+            query_db.thumbnail_url("IMnSIaPcqiE"),
+            "https://i.ytimg.com/vi/IMnSIaPcqiE/hqdefault.jpg",
+        )
+        self.assertEqual(
+            query_db.compute_views_per_day(1000, "2026-12-15T00:00:00+00:00", "2026-12-25T00:00:00+00:00"),
+            100.0,
+        )
+        # Same-day video floors at 1.0 day.
+        self.assertEqual(
+            query_db.compute_views_per_day(500, "2026-12-25T00:00:00+00:00", "2026-12-25T06:00:00+00:00"),
+            500.0,
+        )
+        patterns = query_db.extract_title_patterns(
+            "Polynomials Class 9 One Shot | Full Chapter | NCERT Solutions & PYQ"
+        )
+        self.assertIn("one_shot", patterns)
+        self.assertIn("full_chapter", patterns)
+        self.assertIn("ncert_solutions", patterns)
+        self.assertIn("pyq", patterns)
+
 
 if __name__ == "__main__":
     unittest.main()

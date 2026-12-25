@@ -124,6 +124,55 @@ CREATE INDEX IF NOT EXISTS idx_chapters_video ON transcript_chapters(video_id, c
 """
 
 
+SCHEMA_VERSION = 1
+
+
+def _table_exists(conn: sqlite3.Connection, table_name: str) -> bool:
+    row = conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name=?",
+        (table_name,),
+    ).fetchone()
+    return row is not None
+
+
+def _migration_v1_video_chapters(conn: sqlite3.Connection) -> None:
+    """Create edition-aware many-to-many video_chapters sidecar table."""
+    if not _table_exists(conn, "video_chapters"):
+        conn.execute(
+            """
+            CREATE TABLE video_chapters (
+                video_id TEXT NOT NULL,
+                chapter_slug TEXT NOT NULL,
+                syllabus_edition TEXT NOT NULL DEFAULT 'unknown',
+                match_source TEXT NOT NULL,
+                confidence REAL NOT NULL,
+                PRIMARY KEY (video_id, chapter_slug, syllabus_edition),
+                FOREIGN KEY (video_id) REFERENCES videos(video_id)
+            )
+            """
+        )
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_video_chapters_slug ON video_chapters(chapter_slug, syllabus_edition)"
+    )
+
+
+MIGRATIONS = [
+    (1, _migration_v1_video_chapters),
+]
+
+
+def run_migrations(conn: sqlite3.Connection) -> int:
+    """Run pending schema migrations guarded by PRAGMA user_version."""
+    current = int(conn.execute("PRAGMA user_version;").fetchone()[0])
+    for version, fn in MIGRATIONS:
+        if version > current:
+            fn(conn)
+            conn.execute(f"PRAGMA user_version = {int(version)};")
+            current = version
+    conn.commit()
+    return current
+
+
 class ResearchDB:
     """SQLite database helper using journal_mode=DELETE for clean single-file Git sync."""
 
@@ -135,6 +184,7 @@ class ResearchDB:
         self.conn.execute("PRAGMA journal_mode=DELETE;")
         self.conn.execute("PRAGMA foreign_keys=ON;")
         self.conn.executescript(SCHEMA_SQL)
+        run_migrations(self.conn)
         self.conn.commit()
 
     def close(self) -> None:

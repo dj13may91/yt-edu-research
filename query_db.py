@@ -5,11 +5,109 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sqlite3
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
 from src.comment_rules import REQUEST_SUBTAGS, derive_request_subtags
+
+TITLE_PATTERN_RULES = [
+    ("one_shot", re.compile(r"\bone\s*shot\b", re.I)),
+    ("full_chapter", re.compile(r"\bfull\s*chapter\b|\bcomplete\b", re.I)),
+    ("ncert_solutions", re.compile(r"\bncert\s*solutions?\b|\bexercise\b|\bex\s*\.?\s*\d+", re.I)),
+    ("important_questions", re.compile(r"\bimportant\s*(questions?|que|q)\b|\bmost\s*expected\b", re.I)),
+    ("pyq", re.compile(r"\bpyq\b|\bprevious\s*year\b|\bexemplar\b", re.I)),
+    ("revision", re.compile(r"\brevision\b|\bin\s+\d+\s*min", re.I)),
+    ("ganita_prakash", re.compile(r"\bganita\s*prakash\b", re.I)),
+]
+
+
+def duration_bucket(duration_sec: Optional[int]) -> str:
+    sec = int(duration_sec or 0)
+    if sec < 300:
+        return "<5m"
+    if sec < 900:
+        return "5-15m"
+    if sec < 1800:
+        return "15-30m"
+    if sec < 3600:
+        return "30-60m"
+    return "1h+"
+
+
+def thumbnail_url(video_id: str) -> str:
+    return f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg"
+
+
+def _parse_iso_dt(value: Optional[str]) -> Optional[datetime]:
+    if not value:
+        return None
+    text = value.strip()
+    if text.endswith("Z"):
+        text = text[:-1] + "+00:00"
+    try:
+        dt = datetime.fromisoformat(text)
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
+def compute_views_per_day(
+    view_count: Optional[int],
+    published_at: Optional[str],
+    fetched_at: Optional[str],
+) -> Optional[float]:
+    pub = _parse_iso_dt(published_at)
+    fet = _parse_iso_dt(fetched_at)
+    if pub is None or fet is None or view_count is None:
+        return None
+    age_days = max((fet - pub).total_seconds() / 86400.0, 1.0)
+    return round(float(view_count) / age_days, 1)
+
+
+def extract_title_patterns(title: Optional[str]) -> List[str]:
+    clean = title or ""
+    return [label for label, pat in TITLE_PATTERN_RULES if pat.search(clean)]
+
+
+def get_videos_with_metrics(
+    conn: sqlite3.Connection,
+    track_id: str,
+    limit: int = 30,
+    sort_by: str = "views",
+) -> List[Dict[str, Any]]:
+    rows = conn.execute(
+        """
+        SELECT v.video_id, v.title, c.title AS channel_title, v.published_at, v.fetched_at,
+               v.duration_sec, v.view_count, v.like_count, v.comment_count,
+               t.status AS transcript_status
+        FROM videos v
+        LEFT JOIN channels c ON c.channel_id = v.channel_id
+        LEFT JOIN transcripts t ON t.video_id = v.video_id
+        WHERE v.track_id = ?
+        """,
+        (track_id,),
+    ).fetchall()
+    items: List[Dict[str, Any]] = []
+    for r in rows:
+        item = dict(r)
+        item["duration_bucket"] = duration_bucket(item.get("duration_sec"))
+        item["thumbnail_url"] = thumbnail_url(item["video_id"])
+        item["views_per_day"] = compute_views_per_day(
+            item.get("view_count"), item.get("published_at"), item.get("fetched_at")
+        )
+        item["title_patterns"] = extract_title_patterns(item.get("title"))
+        items.append(item)
+
+    if sort_by == "views_per_day":
+        items.sort(key=lambda x: (x.get("views_per_day") is not None, x.get("views_per_day") or 0.0), reverse=True)
+    else:
+        items.sort(key=lambda x: x.get("view_count") or 0, reverse=True)
+    return items[:limit]
 
 
 def _connect(db_path: str) -> sqlite3.Connection:
@@ -174,6 +272,11 @@ def main() -> None:
                 (args.track,),
             ).fetchall()
             print(json.dumps([dict(r) for r in rows], indent=2, ensure_ascii=False))
+            return
+
+        if args.videos:
+            rows = get_videos_with_metrics(conn, args.track, limit=args.limit, sort_by=args.sort)
+            print(json.dumps(rows, indent=2, ensure_ascii=False))
             return
 
         if args.subtag_breakdown:
