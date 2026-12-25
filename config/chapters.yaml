@@ -1,0 +1,187 @@
+# Canonical edition-independent chapter taxonomy for yt-edu-research.
+# Slugs represent concepts (not chapter numbers) so old NCERT, rationalised NCERT,
+# and Ganita Prakash renumbering map cleanly to the same concept.
+
+edition_patterns:
+  ganita_prakash:
+    - "ganita\\s*prakash"
+    - "new\\s*ncert\\s*202[56]"
+    - "orienting\\s*yourself"
+  ncert_old:
+    - "old\\s*ncert"
+    - "deleted\\s*(exercise|topic|syllabus)"
+    - "pre[- ]?rationali[sz]ed"
+  ncert_rationalised:
+    - "rationali[sz]ed"
+    - "new\\s*ncert"
+    - "latest\\s*syllabus"
+    - "cbse\\s*202[456]"
+
+tracks:
+  class_9_maths:
+    chapters:
+      - slug: number_systems
+        title: Number Systems
+        ncert_chapter_no: 1
+        match_patterns: ["number\\s*system", "irrational\\s*number", "rationali[sz]ing", "real\\s*numbers?"]
+        queries:
+          - "Class 9 Maths Number System one shot"
+          - "Class 9 Maths Number System important questions"
+      - slug: polynomials
+        title: Polynomials
+        ncert_chapter_no: 2
+        match_patterns: ["polynomial", "factor\\s*theorem", "remainder\\s*theorem", "zeroes\\s*of"]
+        queries:
+          - "Class 9 Maths Polynomials one shot"
+          - "Class 9 Maths Polynomials important questions"
+      - slug: coordinate_geometry
+        title: Coordinate Geometry
+        ncert_chapter_no: 3
+        match_patterns: ["coordinate\\s*geometry", "cartesian\\s*plane", "orienting\\s*yourself", "use\\s*of\\s*coordinates"]
+        queries:
+          - "Class 9 Maths Coordinate Geometry one shot"
+          - "Class 9 Maths Orienting Yourself coordinates"
+      - slug: linear_equations_two_variables
+        title: Linear Equations in Two Variables
+        ncert_chapter_no: 4
+        match_patterns: ["linear\\s*equation"]
+        queries:
+          - "Class 9 Maths Linear Equations in Two Variables one shot"
+      - slug: euclids_geometry
+        title: Introduction to Euclid's Geometry
+        ncert_chapter_no: 5
+        match_patterns: ["euclid", "axioms?\\s*and\\s*postulates?"]
+        queries:
+          - "Class 9 Maths Euclid Geometry one shot"
+      - slug: lines_and_angles
+        title: Lines and Angles
+        ncert_chapter_no: 6
+        match_patterns: ["lines\\s*and\\s*angles", "parallel\\s*lines", "transversal"]
+        queries:
+          - "Class 9 Maths Lines and Angles one shot"
+      - slug: triangles
+        title: Triangles
+        ncert_chapter_no: 7
+        match_patterns: ["\\btriangles?\\b", "congruen(ce|t)"]
+        queries:
+          - "Class 9 Maths Triangles one shot"
+          - "Class 9 Maths Triangles important questions"
+      - slug: quadrilaterals
+        title: Quadrilaterals
+        ncert_chapter_no: 8
+        match_patterns: ["quadrilateral", "parallelogram", "mid[- ]?point\\s*theorem"]
+        queries:
+          - "Class 9 Maths Quadrilaterals one shot"
+      - slug: circles
+        title: Circles
+        ncert_chapter_no: 9
+        match_patterns: ["\\bcircles?\\b", "\\bchords?\\b", "cyclic\\s*quadrilateral"]
+        queries:
+          - "Class 9 Maths Circles one shot"
+          - "Class 9 Maths Circles important questions"
+      - slug: herons_formula
+        title: Heron's Formula
+        ncert_chapter_no: 10
+        match_patterns: ["heron'?s?\\s*formula"]
+        queries:
+          - "Class 9 Maths Heron Formula one shot"
+      - slug: surface_areas_volumes
+        title: Surface Areas and Volumes
+        ncert_chapter_no: 11
+        match_patterns: ["surface\\s*areas?", "\\bvolumes?\\b", "\\bcones?\\b", "\\bspheres?\\b"]
+        queries:
+          - "Class 9 Maths Surface Areas and Volumes one shot"
+      - slug: statistics
+        title: Statistics
+        ncert_chapter_no: 12
+        match_patterns: ["\\bstatistics?\\b", "histogram", "frequency\\s*polygon", "bar\\s*graph"]
+        queries:
+          - "Class 9 Maths Statistics one shot"
+
+  class_10_maths:
+    chapters:
+      - slug: real_numbers
+        title: Real Numbers
+        ncert_chapter_no: 1
+        match_patterns: ["real\\s*numbers?", "fundamental\\s*theorem\\s*of\\s*arithmetic", "hcf.*lcm"]
+        queries:
+          - "Class 10 Maths Real Numbers one shot"
+      - slug: polynomials
+        title: Polynomials
+        ncert_chapter_no: 2
+        match_patterns: ["polynomial", "zeroes\\s*and\\s*coefficients"]
+        queries:
+          - "Class 10 Maths Polynomials one shot"
+      - slug: pair_linear_equations
+        title: Pair of Linear Equations in Two Variables
+        ncert_chapter_no: 3
+        match_patterns: ["linear\\s*equation", "substitution\\s*method", "elimination\\s*method"]
+        queries:
+          - "Class 10 Maths Pair of Linear Equations one shot"
+      - slug: quadratic_equations
+        title: Quadratic Equations
+        ncert_chapter_no: 4
+        match_patterns: ["quadratic", "discriminant"]
+        queries:
+          - "Class 10 Maths Quadratic Equations one shot"
+      - slug: arithmetic_progressions
+        title: Arithmetic Progressions
+        ncert_chapter_no: 5
+        match_patterns: ["arithmetic\\s*progression", "\\bap\\b.*class\\s*10", "class\\s*10.*\\bap\\b"]
+        queries:
+          - "Class 10 Maths Arithmetic Progressions one shot"
+      - slug: triangles
+        title: Triangles
+        ncert_chapter_no: 6
+        match_patterns: ["\\btriangles?\\b", "bpt\\b", "thales", "similar\\s*triangles?"]
+        queries:
+          - "Class 10 Maths Triangles one shot"
+      - slug: coordinate_geometry
+        title: Coordinate Geometry
+        ncert_chapter_no: 7
+        match_patterns: ["coordinate\\s*geometry", "distance\\s*formula", "section\\s*formula"]
+        queries:
+          - "Class 10 Maths Coordinate Geometry one shot"
+      - slug: introduction_to_trigonometry
+        title: Introduction to Trigonometry
+        ncert_chapter_no: 8
+        match_patterns: ["trigonometr", "trigonometric\\s*identit", "sin\\s*cos\\s*tan"]
+        queries:
+          - "Class 10 Maths Trigonometry one shot"
+          - "Class 10 Maths Trigonometry important questions"
+      - slug: applications_of_trigonometry
+        title: Some Applications of Trigonometry
+        ncert_chapter_no: 9
+        match_patterns: ["applications?\\s*of\\s*trigonometry", "heights?\\s*and\\s*distances?"]
+        queries:
+          - "Class 10 Maths Heights and Distances one shot"
+      - slug: circles
+        title: Circles
+        ncert_chapter_no: 10
+        match_patterns: ["\\bcircles?\\b", "\\btangents?\\b"]
+        queries:
+          - "Class 10 Maths Circles one shot"
+      - slug: areas_related_to_circles
+        title: Areas Related to Circles
+        ncert_chapter_no: 11
+        match_patterns: ["areas?\\s*related\\s*to\\s*circles?", "sector\\s*and\\s*segment"]
+        queries:
+          - "Class 10 Maths Areas Related to Circles one shot"
+      - slug: surface_areas_volumes
+        title: Surface Areas and Volumes
+        ncert_chapter_no: 12
+        match_patterns: ["surface\\s*areas?", "\\bvolumes?\\b"]
+        queries:
+          - "Class 10 Maths Surface Areas and Volumes one shot"
+      - slug: statistics
+        title: Statistics
+        ncert_chapter_no: 13
+        match_patterns: ["\\bstatistics?\\b", "mean\\s*median\\s*mode"]
+        queries:
+          - "Class 10 Maths Statistics one shot"
+      - slug: probability
+        title: Probability
+        ncert_chapter_no: 14
+        match_patterns: ["\\bprobability\\b"]
+        queries:
+          - "Class 10 Maths Probability one shot"

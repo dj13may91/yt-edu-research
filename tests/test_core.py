@@ -504,6 +504,93 @@ class TestPipelineCore(unittest.TestCase):
                 self.assertEqual(row["status"], "ok")
                 self.assertEqual(row["language"], "hi-IN")
 
+    def test_chapter_tagger_and_coverage(self) -> None:
+        import query_db
+        from src.chapter_tagger import load_chapters_config, tag_track_chapters
+
+        cfg = load_chapters_config(Path(__file__).resolve().parent.parent / "config" / "chapters.yaml")
+        self.assertIn("class_9_maths", cfg["tracks"])
+        self.assertIn("class_10_maths", cfg["tracks"])
+
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "test.db"
+            with ResearchDB(db_path) as db:
+                db.upsert_track("class_9_maths", {"queries": []})
+                db.upsert_channel({"channel_id": "UC1", "title": "Ch"})
+                db.upsert_video(
+                    {
+                        "video_id": "v_single",
+                        "channel_id": "UC1",
+                        "track_id": "class_9_maths",
+                        "title": "Polynomials Class 9 One Shot Ganita Prakash",
+                        "published_at": "2026-12-15T00:00:00+00:00",
+                        "view_count": 2000,
+                    }
+                )
+                db.upsert_video(
+                    {
+                        "video_id": "v_multi",
+                        "channel_id": "UC1",
+                        "track_id": "class_9_maths",
+                        "title": "Lines and Angles + Triangles Marathon Class 9",
+                        "published_at": "2026-12-20T00:00:00+00:00",
+                        "view_count": 1000,
+                    }
+                )
+                db.upsert_video(
+                    {
+                        "video_id": "v_unmapped",
+                        "channel_id": "UC1",
+                        "track_id": "class_9_maths",
+                        "title": "How to score 95% in Maths Exam Strategy",
+                        "view_count": 500,
+                    }
+                )
+                db.upsert_transcript("v_single", status="ok", full_text="hello world")
+                db.upsert_transcript("v_multi", status="no_captions", error="none")
+                db.replace_video_comments(
+                    "v_single",
+                    [
+                        {
+                            "comment_id": "c1",
+                            "text": "Doubt in factor theorem pls explain",
+                            "like_count": 10,
+                            "category": "missing_or_request",
+                            "matched_signals": "req:doubt,req:explain",
+                            "signal_score": 5.0,
+                        }
+                    ],
+                )
+                # Manual override should survive re-tagging.
+                db.conn.execute(
+                    """
+                    INSERT INTO video_chapters (video_id, chapter_slug, syllabus_edition, match_source, confidence)
+                    VALUES ('v_unmapped', 'statistics', 'manual_ed', 'manual', 1.0)
+                    """
+                )
+                db.conn.commit()
+
+                res = tag_track_chapters(db, "class_9_maths", cfg)
+                self.assertEqual(res["total_videos"], 3)
+                self.assertEqual(res["mapped_videos"], 2)
+                self.assertEqual(res["unmapped_videos"], 1)
+                self.assertEqual(res["multi_chapter_videos"], 1)
+
+                manual_row = db.conn.execute(
+                    "SELECT chapter_slug, match_source FROM video_chapters WHERE video_id='v_unmapped'"
+                ).fetchone()
+                self.assertEqual(manual_row["chapter_slug"], "statistics")
+                self.assertEqual(manual_row["match_source"], "manual")
+
+                cov = query_db.get_chapter_coverage(db.conn, "class_9_maths")
+                self.assertEqual(cov["unmapped_videos"], 0)  # manual row covers v_unmapped
+                self.assertEqual(cov["multi_chapter_videos"], 1)
+                poly = next(c for c in cov["chapters"] if c["chapter_slug"] == "polynomials")
+                self.assertEqual(poly["captions_ok"], 1)
+                self.assertEqual(poly["request_comments"], 1)
+                self.assertIn("ganita_prakash", poly["editions"])
+                self.assertEqual(poly["top_subtags"]["concept_confusion"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

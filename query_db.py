@@ -110,6 +110,132 @@ def get_videos_with_metrics(
     return items[:limit]
 
 
+def get_chapter_coverage(conn: sqlite3.Connection, track_id: str) -> Dict[str, Any]:
+    """Return chapter-wise saturation, caption coverage, views velocity, and top request sub-tags."""
+    has_table = conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='video_chapters'"
+    ).fetchone()
+    if not has_table:
+        return {
+            "track_id": track_id,
+            "error": "video_chapters table not present yet; run migrations or python -m src.chapter_tagger",
+        }
+
+    total_videos = int(
+        conn.execute("SELECT COUNT(*) FROM videos WHERE track_id = ?", (track_id,)).fetchone()[0]
+    )
+    unmapped_videos = int(
+        conn.execute(
+            """
+            SELECT COUNT(*) FROM videos v
+            WHERE v.track_id = ?
+              AND NOT EXISTS (SELECT 1 FROM video_chapters vc WHERE vc.video_id = v.video_id)
+            """,
+            (track_id,),
+        ).fetchone()[0]
+    )
+    multi_chapter_videos = int(
+        conn.execute(
+            """
+            SELECT COUNT(*) FROM (
+                SELECT vc.video_id
+                FROM video_chapters vc
+                JOIN videos v ON v.video_id = vc.video_id
+                WHERE v.track_id = ?
+                GROUP BY vc.video_id
+                HAVING COUNT(DISTINCT vc.chapter_slug) > 1
+            )
+            """,
+            (track_id,),
+        ).fetchone()[0]
+    )
+
+    ch_rows = conn.execute(
+        """
+        SELECT vc.chapter_slug,
+               GROUP_CONCAT(DISTINCT vc.syllabus_edition) AS editions,
+               COUNT(DISTINCT v.video_id) AS video_count,
+               SUM(CASE WHEN t.status = 'ok' THEN 1 ELSE 0 END) AS captions_ok,
+               SUM(CASE WHEN t.status = 'no_captions' THEN 1 ELSE 0 END) AS no_captions,
+               SUM(COALESCE(v.view_count, 0)) AS total_views
+        FROM video_chapters vc
+        JOIN videos v ON v.video_id = vc.video_id
+        LEFT JOIN transcripts t ON t.video_id = v.video_id
+        WHERE v.track_id = ?
+        GROUP BY vc.chapter_slug
+        ORDER BY total_views DESC
+        """,
+        (track_id,),
+    ).fetchall()
+
+    # Pre-aggregate request comments & sub-tags per chapter.
+    req_rows = conn.execute(
+        """
+        SELECT vc.chapter_slug, c.matched_signals
+        FROM video_chapters vc
+        JOIN videos v ON v.video_id = vc.video_id
+        JOIN comments c ON c.video_id = v.video_id
+        WHERE v.track_id = ? AND c.category IN ('missing_or_request', 'both')
+        """,
+        (track_id,),
+    ).fetchall()
+    req_counts: Dict[str, int] = {}
+    subtag_counts: Dict[str, Dict[str, int]] = {}
+    for r in req_rows:
+        slug = r["chapter_slug"]
+        req_counts[slug] = req_counts.get(slug, 0) + 1
+        st_map = subtag_counts.setdefault(slug, {})
+        for st in derive_request_subtags(r["matched_signals"] or ""):
+            st_map[st] = st_map.get(st, 0) + 1
+
+    # Compute avg views_per_day per chapter.
+    v_rows = conn.execute(
+        """
+        SELECT DISTINCT vc.chapter_slug, v.video_id, v.view_count, v.published_at, v.fetched_at
+        FROM video_chapters vc
+        JOIN videos v ON v.video_id = vc.video_id
+        WHERE v.track_id = ?
+        """,
+        (track_id,),
+    ).fetchall()
+    vpd_map: Dict[str, List[float]] = {}
+    for r in v_rows:
+        vpd = compute_views_per_day(r["view_count"], r["published_at"], r["fetched_at"])
+        if vpd is not None:
+            vpd_map.setdefault(r["chapter_slug"], []).append(vpd)
+
+    chapters: List[Dict[str, Any]] = []
+    for r in ch_rows:
+        slug = r["chapter_slug"]
+        vpds = vpd_map.get(slug, [])
+        avg_vpd = round(sum(vpds) / len(vpds), 1) if vpds else None
+        top_st = dict(
+            sorted(subtag_counts.get(slug, {}).items(), key=lambda kv: (-kv[1], kv[0]))[:4]
+        )
+        chapters.append(
+            {
+                "chapter_slug": slug,
+                "videos": int(r["video_count"] or 0),
+                "captions_ok": int(r["captions_ok"] or 0),
+                "no_captions": int(r["no_captions"] or 0),
+                "total_views": int(r["total_views"] or 0),
+                "avg_views_per_day": avg_vpd,
+                "request_comments": req_counts.get(slug, 0),
+                "top_subtags": top_st,
+                "editions": sorted(set((r["editions"] or "unknown").split(","))),
+            }
+        )
+
+    return {
+        "track_id": track_id,
+        "total_videos": total_videos,
+        "mapped_videos": total_videos - unmapped_videos,
+        "unmapped_videos": unmapped_videos,
+        "multi_chapter_videos": multi_chapter_videos,
+        "chapters": chapters,
+    }
+
+
 def _connect(db_path: str) -> sqlite3.Connection:
     resolved = Path(db_path).resolve()
     conn = sqlite3.connect(f"{resolved.as_uri()}?mode=ro", uri=True)
@@ -196,7 +322,15 @@ def main() -> None:
         help="Print counts per derived request sub-tag for --track",
     )
     parser.add_argument("--top-liked", action="store_true", help="List top liked/both comments")
-    parser.add_argument("--limit", type=int, default=30, help="Row limit for comment queries")
+    parser.add_argument("--coverage", action="store_true", help="Show chapter-wise coverage and gap report")
+    parser.add_argument("--videos", action="store_true", help="List videos with derived packaging metrics")
+    parser.add_argument(
+        "--sort",
+        choices=["views", "views_per_day"],
+        default="views",
+        help="Sort order for --videos (default: views)",
+    )
+    parser.add_argument("--limit", type=int, default=30, help="Row limit for comment/video queries")
     parser.add_argument("--video", help="Video ID to inspect chapter index")
     parser.add_argument("--chapters", action="store_true", help="Show chapter table for --video")
     parser.add_argument("--chapter", nargs=2, metavar=("VIDEO_ID", "INDEX"), help="Print one chapter transcript")
@@ -272,6 +406,10 @@ def main() -> None:
                 (args.track,),
             ).fetchall()
             print(json.dumps([dict(r) for r in rows], indent=2, ensure_ascii=False))
+            return
+
+        if args.coverage:
+            print(json.dumps(get_chapter_coverage(conn, args.track), indent=2, ensure_ascii=False))
             return
 
         if args.videos:
