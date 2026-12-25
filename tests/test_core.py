@@ -6,6 +6,9 @@ import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
+
+import yaml
 
 from query_db import _connect as query_connect, get_subtag_breakdown, get_top_requests
 from src.comment_rules import classify_comment, derive_request_subtags
@@ -15,6 +18,7 @@ from src.reclassify import reclassify_comments
 from src.transcripts import (
     deduplicate_rolling_segments,
     parse_chapters_from_description,
+    run_transcripts,
     slice_transcript_into_chapters,
 )
 from src.videos import parse_iso_duration, run_videos
@@ -425,6 +429,80 @@ class TestPipelineCore(unittest.TestCase):
         self.assertIn("full_chapter", patterns)
         self.assertIn("ncert_solutions", patterns)
         self.assertIn("pyq", patterns)
+
+    def test_retry_no_captions_skips_ok_and_error(self) -> None:
+        cfg_path = Path(__file__).resolve().parent.parent / "config" / "tracks.yaml"
+        tracks_cfg = yaml.safe_load(cfg_path.read_text(encoding="utf-8"))["tracks"]
+        self.assertEqual(len(tracks_cfg), 5)
+        for tid, tcfg in tracks_cfg.items():
+            self.assertEqual(
+                tcfg["transcript_langs"],
+                ["en", "en-IN", "hi", "hi-IN"],
+                f"Expected hi-IN in transcript_langs for {tid}",
+            )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "ws4_retry.db"
+            with ResearchDB(db_path) as db:
+                db.upsert_track("class_9_maths", {"queries": ["test"]})
+                db.upsert_channel({"channel_id": "UC1", "title": "Ch1"})
+                for vid, views in [("vid_ok", 300), ("vid_err", 200), ("vid_nocap", 100)]:
+                    db.upsert_video(
+                        {
+                            "video_id": vid,
+                            "channel_id": "UC1",
+                            "track_id": "class_9_maths",
+                            "title": f"Video {vid}",
+                            "duration_sec": 600,
+                            "view_count": views,
+                        }
+                    )
+                db.upsert_transcript("vid_ok", status="ok", full_text="already fetched")
+                db.upsert_transcript("vid_err", status="error", error="network fail")
+                db.upsert_transcript("vid_nocap", status="no_captions", error="none")
+
+                self.assertEqual(
+                    db.get_video_ids_by_transcript_status("class_9_maths", ["ok", "error"]),
+                    {"vid_ok", "vid_err"},
+                )
+                self.assertEqual(
+                    db.get_video_ids_by_transcript_status("class_9_maths", ["no_captions"]),
+                    {"vid_nocap"},
+                )
+
+                called_ids = []
+
+                def fake_fetch(session, video_id, preferred_langs):
+                    called_ids.append((video_id, list(preferred_langs)))
+                    return {
+                        "status": "ok",
+                        "source": "innertube_android",
+                        "language": "hi-IN",
+                        "is_generated": True,
+                        "segments": [{"start": 0.0, "duration": 4.0, "text": "namaste students"}],
+                        "error": "",
+                    }
+
+                with patch("src.transcripts.fetch_video_transcript", side_effect=fake_fetch):
+                    res = run_transcripts(
+                        db,
+                        "class_9_maths",
+                        {"transcript_langs": ["en", "en-IN", "hi", "hi-IN"], "chunk_minutes": 10},
+                        refresh=False,
+                        retry_no_captions=True,
+                        sleep_sec=0,
+                    )
+
+                self.assertEqual(called_ids, [("vid_nocap", ["en", "en-IN", "hi", "hi-IN"])])
+                self.assertEqual(res["ok"], 1)
+                self.assertEqual(res["skipped"], 2)
+                self.assertEqual(res["no_captions"], 0)
+                self.assertEqual(res["errors"], 0)
+                row = db.conn.execute(
+                    "SELECT status, language FROM transcripts WHERE video_id = 'vid_nocap'"
+                ).fetchone()
+                self.assertEqual(row["status"], "ok")
+                self.assertEqual(row["language"], "hi-IN")
 
 
 if __name__ == "__main__":

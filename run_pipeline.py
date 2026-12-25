@@ -121,6 +121,11 @@ def parse_args(argv: List[str] | None = None) -> argparse.Namespace:
         help="Re-fetch comments/transcripts even if already present in DB",
     )
     parser.add_argument(
+        "--retry-no-captions",
+        action="store_true",
+        help="Retry transcripts previously marked no_captions (skipping ok and error)",
+    )
+    parser.add_argument(
         "--no-api",
         action="store_true",
         help="Skip YouTube Data API and use zero-quota yt-dlp fallback for videos/comments",
@@ -218,6 +223,7 @@ def main(argv: List[str] | None = None) -> int:
                     args.track,
                     config,
                     refresh=args.refresh,
+                    retry_no_captions=args.retry_no_captions,
                 )
             if "export" in stages:
                 summary["export"] = run_export(

@@ -393,6 +393,22 @@ class ResearchDB:
             )
         self.conn.commit()
 
+    def get_video_ids_by_transcript_status(self, track_id: str, statuses: Iterable[str]) -> Set[str]:
+        status_list = [s for s in statuses if s]
+        if not status_list:
+            return set()
+        placeholders = ",".join("?" for _ in status_list)
+        rows = self.conn.execute(
+            f"""
+            SELECT t.video_id
+            FROM transcripts t
+            JOIN videos v ON v.video_id = t.video_id
+            WHERE v.track_id = ? AND t.status IN ({placeholders})
+            """,
+            (track_id, *status_list),
+        ).fetchall()
+        return {r["video_id"] for r in rows}
+
     def get_video_ids_with_transcripts(self, track_id: str, include_failed: bool = False) -> Set[str]:
         if include_failed:
             rows = self.conn.execute(
@@ -404,17 +420,8 @@ class ResearchDB:
                 """,
                 (track_id,),
             ).fetchall()
-        else:
-            rows = self.conn.execute(
-                """
-                SELECT t.video_id
-                FROM transcripts t
-                JOIN videos v ON v.video_id = t.video_id
-                WHERE v.track_id = ? AND t.status IN ('ok', 'no_captions')
-                """,
-                (track_id,),
-            ).fetchall()
-        return {r["video_id"] for r in rows}
+            return {r["video_id"] for r in rows}
+        return self.get_video_ids_by_transcript_status(track_id, ("ok", "no_captions"))
 
     def upsert_transcript(
         self,
