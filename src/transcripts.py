@@ -491,12 +491,18 @@ def run_transcripts(
     track_id: str,
     config: Dict[str, Any],
     refresh: bool = False,
+    retry_no_captions: bool = False,
     sleep_sec: float = 0.5,
 ) -> Dict[str, Any]:
-    preferred_langs: List[str] = config.get("transcript_langs", ["en", "en-IN", "hi"])
+    preferred_langs: List[str] = config.get("transcript_langs", ["en", "en-IN", "hi", "hi-IN"])
     chunk_minutes = int(config.get("chunk_minutes", 10))
     videos = db.get_track_videos(track_id)
-    already_done = set() if refresh else db.get_video_ids_with_transcripts(track_id)
+    if refresh:
+        already_done = set()
+    elif retry_no_captions:
+        already_done = db.get_video_ids_by_transcript_status(track_id, ("ok", "error"))
+    else:
+        already_done = db.get_video_ids_with_transcripts(track_id)
 
     session = requests.Session()
     ok_count = 0

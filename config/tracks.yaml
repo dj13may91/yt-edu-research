@@ -42,7 +42,7 @@ tracks:
     min_duration_sec: 300
     top_comments: 50
     comments_fetch_pool: 150
-    transcript_langs: ["en", "en-IN", "hi"]
+    transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
     chunk_minutes: 10
 
   class_8_maths:
@@ -85,7 +85,7 @@ tracks:
     min_duration_sec: 300
     top_comments: 50
     comments_fetch_pool: 150
-    transcript_langs: ["en", "en-IN", "hi"]
+    transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
     chunk_minutes: 10
 
   class_9_maths:
@@ -130,7 +130,7 @@ tracks:
     min_duration_sec: 300
     top_comments: 50
     comments_fetch_pool: 150
-    transcript_langs: ["en", "en-IN", "hi"]
+    transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
     chunk_minutes: 10
 
   class_10_maths:
@@ -172,7 +172,7 @@ tracks:
     min_duration_sec: 300
     top_comments: 50
     comments_fetch_pool: 150
-    transcript_langs: ["en", "en-IN", "hi"]
+    transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
     chunk_minutes: 10
 
   class_10_physics:
@@ -212,5 +212,5 @@ tracks:
     min_duration_sec: 300
     top_comments: 50
     comments_fetch_pool: 150
-    transcript_langs: ["en", "en-IN", "hi"]
+    transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
     chunk_minutes: 10
