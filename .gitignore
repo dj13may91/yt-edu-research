@@ -1,10 +1,13 @@
 .venv/
+node_modules/
 __pycache__/
 *.pyc
 *.pyo
 .env
+.env*
 *.log
 tmp/
 *.db-wal
 *.db-shm
 .pytest_cache/
+public/app.js

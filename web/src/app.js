@@ -1,0 +1,800 @@
+import { onAuthStateChanged } from 'firebase/auth';
+import {
+  addDoc,
+  collection,
+  deleteDoc,
+  doc,
+  onSnapshot,
+  query,
+  setDoc,
+  updateDoc,
+  where,
+} from 'firebase/firestore';
+import { marked } from 'marked';
+import {
+  OperationType,
+  auth,
+  db,
+  getStandaloneUrl,
+  handleFirestoreError,
+  isEmbeddedIframe,
+  signInWithGoogle,
+  signOutUser,
+} from './firebase.js';
+
+marked.setOptions({ gfm: true, breaks: false });
+
+const state = {
+  tracks: [],
+  activeTrackId: null,
+  trackDetail: null,
+  activeTab: 'analysis',
+  user: null,
+  notes: [],
+  channelOverrides: new Map(), // key: `${trackId}::${channelKey}` -> doc
+  trackSettings: new Map(), // key: trackId -> doc
+  unsubs: [],
+  statusBanner: null,
+  authFallbackVisible: false,
+};
+
+function fmtTrackName(trackId) {
+  return trackId
+    .split('_')
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(' ');
+}
+
+function fmtNum(n) {
+  const v = Number(n || 0);
+  if (v >= 1_000_000) return `${(v / 1_000_000).toFixed(2)}M`;
+  if (v >= 1_000) return `${(v / 1_000).toFixed(1)}K`;
+  return String(v);
+}
+
+function fmtMin(sec) {
+  const m = Math.round(Number(sec || 0) / 60);
+  if (m >= 60) {
+    const h = Math.floor(m / 60);
+    const rem = m % 60;
+    return `${h}h ${rem}m`;
+  }
+  return `${m}m`;
+}
+
+function esc(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function setBanner(kind, message) {
+  state.statusBanner = message ? { kind, message } : null;
+  renderBanner();
+}
+
+function renderBanner() {
+  const el = document.getElementById('status-banner');
+  if (!el) return;
+  if (!state.statusBanner && !state.authFallbackVisible) {
+    el.innerHTML = '';
+    el.className = 'banner hidden';
+    return;
+  }
+  const parts = [];
+  if (state.statusBanner) {
+    parts.push(`<span>${esc(state.statusBanner.message)}</span>`);
+  }
+  if (state.authFallbackVisible) {
+    parts.push(
+      `<a class="btn-link" href="${esc(getStandaloneUrl())}" target="_blank" rel="noopener noreferrer">Open in Browser to Sign In</a>`
+    );
+  }
+  el.className = `banner ${state.statusBanner?.kind || 'info'}`;
+  el.innerHTML = parts.join(' ');
+}
+
+async function ensureSignedIn() {
+  if (auth.currentUser) return auth.currentUser;
+  if (isEmbeddedIframe()) {
+    state.authFallbackVisible = true;
+    setBanner('info', 'Sign-in popups are blocked inside embedded previews.');
+    return null;
+  }
+  try {
+    const user = await signInWithGoogle();
+    state.authFallbackVisible = false;
+    setBanner('ok', user ? `Signed in as ${user.email}` : null);
+    return user;
+  } catch (err) {
+    const code = err?.code || '';
+    if (
+      [
+        'auth/popup-blocked',
+        'auth/popup-closed-by-user',
+        'auth/cancelled-popup-request',
+        'auth/unauthorized-domain',
+      ].includes(code)
+    ) {
+      state.authFallbackVisible = true;
+      setBanner('error', `Sign-in could not complete (${code}). Open directly in a browser tab to sign in.`);
+    } else {
+      setBanner('error', `Sign-in failed: ${err?.message || String(err)}`);
+    }
+    return null;
+  }
+}
+
+function clearSubscriptions() {
+  for (const unsub of state.unsubs) {
+    try {
+      unsub();
+    } catch {
+      // ignore
+    }
+  }
+  state.unsubs = [];
+}
+
+function startUserSubscriptions(user) {
+  clearSubscriptions();
+  if (!user) {
+    state.notes = [];
+    state.channelOverrides.clear();
+    state.trackSettings.clear();
+    render();
+    return;
+  }
+
+  const notesQ = query(collection(db, 'research_notes'), where('ownerId', '==', user.uid));
+  const unsubNotes = onSnapshot(
+    notesQ,
+    (snap) => {
+      const list = [];
+      snap.forEach((d) => list.push({ id: d.id, ...d.data() }));
+      list.sort((a, b) => String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')));
+      state.notes = list;
+      if (state.activeTab === 'notes' || state.activeTab === 'analysis') renderMain();
+      renderSidebarCounts();
+    },
+    (err) => {
+      try {
+        handleFirestoreError(err, OperationType.LIST, 'research_notes');
+      } catch (e) {
+        setBanner('error', e.message);
+      }
+    }
+  );
+
+  const chQ = query(collection(db, 'channel_overrides'), where('ownerId', '==', user.uid));
+  const unsubCh = onSnapshot(
+    chQ,
+    (snap) => {
+      state.channelOverrides.clear();
+      snap.forEach((d) => {
+        const data = d.data();
+        state.channelOverrides.set(`${data.trackId}::${data.channelKey}`, { id: d.id, ...data });
+      });
+      if (state.activeTab === 'channels') renderMain();
+    },
+    (err) => {
+      try {
+        handleFirestoreError(err, OperationType.LIST, 'channel_overrides');
+      } catch (e) {
+        setBanner('error', e.message);
+      }
+    }
+  );
+
+  const setQ = query(collection(db, 'track_settings'), where('ownerId', '==', user.uid));
+  const unsubSet = onSnapshot(
+    setQ,
+    (snap) => {
+      state.trackSettings.clear();
+      snap.forEach((d) => {
+        const data = d.data();
+        state.trackSettings.set(data.trackId, { id: d.id, ...data });
+      });
+      if (state.activeTab === 'settings') renderMain();
+    },
+    (err) => {
+      try {
+        handleFirestoreError(err, OperationType.LIST, 'track_settings');
+      } catch (e) {
+        setBanner('error', e.message);
+      }
+    }
+  );
+
+  state.unsubs = [unsubNotes, unsubCh, unsubSet];
+}
+
+async function fetchTracks() {
+  const res = await fetch('/api/tracks');
+  if (!res.ok) throw new Error('Failed to load tracks');
+  const data = await res.json();
+  state.tracks = data.tracks || [];
+  if (!state.activeTrackId && state.tracks.length > 0) {
+    const withReport = state.tracks.find((t) => t.hasReport) || state.tracks[0];
+    state.activeTrackId = withReport.trackId;
+  }
+}
+
+async function selectTrack(trackId) {
+  state.activeTrackId = trackId;
+  state.trackDetail = null;
+  render();
+  const res = await fetch(`/api/tracks/${encodeURIComponent(trackId)}`);
+  if (res.ok) {
+    state.trackDetail = await res.json();
+  }
+  render();
+}
+
+function renderAuthBar() {
+  const el = document.getElementById('auth-controls');
+  if (!el) return;
+  if (state.user) {
+    el.innerHTML = `
+      <span class="user-email">${esc(state.user.email || state.user.displayName || 'Signed in')}</span>
+      <button id="btn-signout" class="btn btn-secondary">Sign out</button>
+    `;
+    document.getElementById('btn-signout')?.addEventListener('click', async () => {
+      await signOutUser();
+      setBanner('info', 'Signed out.');
+    });
+  } else {
+    el.innerHTML = `<button id="btn-signin" class="btn btn-primary">Sign in with Google</button>`;
+    document.getElementById('btn-signin')?.addEventListener('click', () => {
+      ensureSignedIn();
+    });
+  }
+}
+
+function renderSidebarCounts() {
+  const listEl = document.getElementById('track-list');
+  if (!listEl) return;
+  listEl.innerHTML = state.tracks
+    .map((t) => {
+      const active = t.trackId === state.activeTrackId ? 'active' : '';
+      const noteCount = state.notes.filter((n) => n.trackId === t.trackId && n.status !== 'archived').length;
+      const meta = t.stats ? `${t.stats.videos} vids · ${fmtNum(t.stats.comments_total)} comments` : 'Not collected yet';
+      return `
+        <button class="track-item ${active}" data-track="${esc(t.trackId)}">
+          <div class="track-item-head">
+            <span class="track-name">${esc(fmtTrackName(t.trackId))}</span>
+            ${noteCount > 0 ? `<span class="pill">${noteCount}</span>` : ''}
+          </div>
+          <div class="track-meta">${esc(meta)}</div>
+        </button>
+      `;
+    })
+    .join('');
+
+  listEl.querySelectorAll('.track-item').forEach((btn) => {
+    btn.addEventListener('click', () => selectTrack(btn.dataset.track));
+  });
+}
+
+function renderTabs() {
+  const tabs = [
+    { id: 'analysis', label: 'Analysis' },
+    { id: 'notes', label: 'My Notes' },
+    { id: 'channels', label: 'Channels' },
+    { id: 'settings', label: 'Settings' },
+  ];
+  const el = document.getElementById('tabs');
+  if (!el) return;
+  el.innerHTML = tabs
+    .map(
+      (t) =>
+        `<button class="tab ${state.activeTab === t.id ? 'active' : ''}" data-tab="${t.id}">${t.label}</button>`
+    )
+    .join('');
+  el.querySelectorAll('.tab').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.activeTab = btn.dataset.tab;
+      renderTabs();
+      renderMain();
+    });
+  });
+}
+
+function renderAnalysisTab(detail) {
+  const stats = detail.stats;
+  const statsHtml = stats
+    ? `
+      <div class="stats-grid">
+        <div class="stat-card"><div class="stat-val">${stats.top_channels}</div><div class="stat-lbl">Top Channels</div></div>
+        <div class="stat-card"><div class="stat-val">${stats.videos}</div><div class="stat-lbl">Videos</div></div>
+        <div class="stat-card"><div class="stat-val">${fmtNum(stats.comments_total)}</div><div class="stat-lbl">Comments</div></div>
+        <div class="stat-card"><div class="stat-val">${stats.transcripts_ok}/${stats.videos}</div><div class="stat-lbl">Transcripts</div></div>
+      </div>
+    `
+    : '<p class="muted">No dataset collected for this track yet.</p>';
+
+  const md = detail.reportMd || detail.summaryMd;
+  const reportHtml = md
+    ? `<article class="prose">${marked.parse(md)}</article>`
+    : '<div class="card"><p class="muted">No analysis report generated for this track yet.</p></div>';
+
+  const topVidsHtml =
+    detail.topVideos && detail.topVideos.length > 0
+      ? `
+      <details class="card mt-16">
+        <summary class="summary-toggle">Top ${detail.topVideos.length} Collected Videos (click to expand)</summary>
+        <div class="table-wrap mt-12">
+          <table>
+            <thead>
+              <tr><th>Channel</th><th>Title</th><th>Duration</th><th>Views</th><th>Chapters</th></tr>
+            </thead>
+            <tbody>
+              ${detail.topVideos
+                .map(
+                  (v) => `
+                <tr>
+                  <td>${esc(v.channelTitle)}</td>
+                  <td><a href="https://www.youtube.com/watch?v=${esc(v.videoId)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a></td>
+                  <td>${fmtMin(v.durationSec)}</td>
+                  <td>${fmtNum(v.viewCount)}</td>
+                  <td>${v.chapterCount}</td>
+                </tr>
+              `
+                )
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </details>
+    `
+      : '';
+
+  return `${statsHtml}${reportHtml}${topVidsHtml}`;
+}
+
+function renderNotesTab(detail) {
+  const trackNotes = state.notes.filter((n) => n.trackId === detail.trackId);
+  const authHint = state.user
+    ? ''
+    : '<p class="muted small">Sign in with Google when saving your first note so your notes persist across sessions.</p>';
+
+  const listHtml =
+    trackNotes.length === 0
+      ? '<p class="muted">No notes for this track yet. Add your observations, priorities, or instructions below.</p>'
+      : trackNotes
+          .map(
+            (n) => `
+          <div class="note-card ${n.status === 'archived' ? 'note-archived' : ''}">
+            <div class="note-head">
+              <div>
+                ${n.topic ? `<span class="tag">${esc(n.topic)}</span>` : ''}
+                <span class="tag tag-status">${esc(n.status || 'open')}</span>
+                <span class="muted small">${esc((n.updatedAt || '').slice(0, 16).replace('T', ' '))}</span>
+              </div>
+              <div class="note-actions">
+                <button class="btn-xs" data-note-toggle="${esc(n.id)}" data-status="${esc(n.status || 'open')}">
+                  ${n.status === 'reviewed' ? 'Reopen' : 'Mark Reviewed'}
+                </button>
+                <button class="btn-xs btn-danger" data-note-del="${esc(n.id)}">Delete</button>
+              </div>
+            </div>
+            <p class="note-body">${esc(n.text)}</p>
+          </div>
+        `
+          )
+          .join('');
+
+  return `
+    <div class="card">
+      <h3>Add a Research Note for ${esc(fmtTrackName(detail.trackId))}</h3>
+      ${authHint}
+      <form id="note-form" class="form-stack">
+        <input id="note-topic" type="text" maxlength="120" placeholder="Optional chapter / topic (e.g. Triangles, Short hooks, Ganita Manjari)" />
+        <textarea id="note-text" rows="4" maxlength="4000" required placeholder="Write your comment, idea, or instruction..."></textarea>
+        <div>
+          <button type="submit" class="btn btn-primary">Save Note</button>
+        </div>
+      </form>
+    </div>
+    <div class="mt-16">
+      <h3>Saved Notes (${trackNotes.length})</h3>
+      ${listHtml}
+    </div>
+  `;
+}
+
+function buildMergedChannels(detail) {
+  const merged = [];
+  const seenKeys = new Set();
+
+  for (const ch of detail.channels || []) {
+    const key = ch.channel_id || ch.handle || ch.title;
+    seenKeys.add(key);
+    const ov = state.channelOverrides.get(`${detail.trackId}::${key}`);
+    if (ov?.removed) continue;
+    merged.push({
+      channelKey: key,
+      title: ov?.title || ch.title || key,
+      handle: ov?.handle || ch.handle || '',
+      role: ch.role || 'similar',
+      enabled: ov ? Boolean(ov.enabled) : Boolean(ch.defaultEnabled),
+      source: ov?.source || 'discovered',
+      subscribers: ch.subscriber_count || 0,
+      score: ch.relevance_score || 0,
+      hasOverride: Boolean(ov),
+    });
+  }
+
+  for (const [, ov] of state.channelOverrides.entries()) {
+    if (ov.trackId !== detail.trackId || ov.removed) continue;
+    if (seenKeys.has(ov.channelKey)) continue;
+    merged.push({
+      channelKey: ov.channelKey,
+      title: ov.title || ov.channelKey,
+      handle: ov.handle || '',
+      role: 'custom',
+      enabled: Boolean(ov.enabled),
+      source: 'custom',
+      subscribers: 0,
+      score: 0,
+      hasOverride: true,
+    });
+  }
+
+  merged.sort((a, b) => Number(b.enabled) - Number(a.enabled) || (b.score || 0) - (a.score || 0));
+  return merged;
+}
+
+function renderChannelsTab(detail) {
+  const rows = buildMergedChannels(detail);
+  const enabledCount = rows.filter((r) => r.enabled).length;
+
+  return `
+    <div class="card">
+      <h3>Add Channel to ${esc(fmtTrackName(detail.trackId))}</h3>
+      <form id="add-channel-form" class="form-row">
+        <input id="ch-title" type="text" maxlength="160" required placeholder="Channel name (e.g. Dear Sir)" />
+        <input id="ch-handle" type="text" maxlength="120" required placeholder="@handle or Channel ID (e.g. @DearSir)" />
+        <button type="submit" class="btn btn-primary">Add Channel</button>
+      </form>
+    </div>
+
+    <div class="card mt-16">
+      <div class="card-head">
+        <h3>Tracked Channels (${enabledCount} enabled / ${rows.length} shown)</h3>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Status</th><th>Channel</th><th>Handle</th><th>Type</th><th>Action</th></tr>
+          </thead>
+          <tbody>
+            ${rows
+              .map(
+                (r) => `
+              <tr class="${r.enabled ? '' : 'row-muted'}">
+                <td>
+                  <button class="toggle-btn ${r.enabled ? 'on' : 'off'}"
+                    data-ch-toggle="${esc(r.channelKey)}"
+                    data-ch-title="${esc(r.title)}"
+                    data-ch-handle="${esc(r.handle)}"
+                    data-ch-source="${esc(r.source)}"
+                    data-ch-enabled="${r.enabled ? '1' : '0'}">
+                    ${r.enabled ? 'Enabled' : 'Disabled'}
+                  </button>
+                </td>
+                <td>${esc(r.title)}</td>
+                <td class="mono small">${esc(r.handle || r.channelKey)}</td>
+                <td><span class="tag">${esc(r.role)}</span></td>
+                <td>
+                  <button class="btn-xs btn-danger"
+                    data-ch-remove="${esc(r.channelKey)}"
+                    data-ch-title="${esc(r.title)}"
+                    data-ch-handle="${esc(r.handle)}"
+                    data-ch-source="${esc(r.source)}">
+                    Remove
+                  </button>
+                </td>
+              </tr>
+            `
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+function renderSettingsTab(detail) {
+  const saved = state.trackSettings.get(detail.trackId);
+  const def = detail.defaultSettings || {};
+  const videosPerChannel = saved?.videosPerChannel ?? def.videosPerChannel ?? 15;
+  const topComments = saved?.topComments ?? def.topComments ?? 50;
+  const minDurationSec = saved?.minDurationSec ?? def.minDurationSec ?? 300;
+  const queries = saved?.queries ?? def.queries ?? [];
+
+  return `
+    <div class="card">
+      <h3>Pipeline Settings — ${esc(fmtTrackName(detail.trackId))}</h3>
+      <p class="muted small">
+        ${saved ? `Custom settings saved (${esc((saved.updatedAt || '').slice(0, 16).replace('T', ' '))}).` : 'Showing default settings from config/tracks.yaml.'}
+      </p>
+      <form id="settings-form" class="form-stack mt-12">
+        <div class="form-grid">
+          <label>
+            <span>Videos per channel</span>
+            <input id="set-vpc" type="number" min="1" max="100" value="${Number(videosPerChannel)}" required />
+          </label>
+          <label>
+            <span>Top comments per video</span>
+            <input id="set-comments" type="number" min="10" max="200" value="${Number(topComments)}" required />
+          </label>
+          <label>
+            <span>Min video duration (seconds)</span>
+            <input id="set-mindur" type="number" min="60" max="7200" value="${Number(minDurationSec)}" required />
+          </label>
+        </div>
+        <label>
+          <span>Discovery search queries (one per line)</span>
+          <textarea id="set-queries" rows="5" required>${esc(queries.join('\n'))}</textarea>
+        </label>
+        <div>
+          <button type="submit" class="btn btn-primary">Save Settings</button>
+        </div>
+      </form>
+    </div>
+  `;
+}
+
+function attachMainHandlers(detail) {
+  // Notes handlers
+  const noteForm = document.getElementById('note-form');
+  if (noteForm) {
+    noteForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const user = await ensureSignedIn();
+      if (!user) return;
+      const topic = document.getElementById('note-topic').value.trim();
+      const text = document.getElementById('note-text').value.trim();
+      if (!text) return;
+      const now = new Date().toISOString();
+      try {
+        await addDoc(collection(db, 'research_notes'), {
+          ownerId: user.uid,
+          trackId: detail.trackId,
+          topic,
+          text,
+          status: 'open',
+          createdAt: now,
+          updatedAt: now,
+        });
+        noteForm.reset();
+        setBanner('ok', 'Note saved.');
+      } catch (err) {
+        try {
+          handleFirestoreError(err, OperationType.CREATE, 'research_notes');
+        } catch (wrapped) {
+          setBanner('error', wrapped.message);
+        }
+      }
+    });
+  }
+
+  document.querySelectorAll('[data-note-toggle]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const user = await ensureSignedIn();
+      if (!user) return;
+      const id = btn.dataset.noteToggle;
+      const nextStatus = btn.dataset.status === 'reviewed' ? 'open' : 'reviewed';
+      try {
+        await updateDoc(doc(db, 'research_notes', id), {
+          status: nextStatus,
+          updatedAt: new Date().toISOString(),
+        });
+      } catch (err) {
+        try {
+          handleFirestoreError(err, OperationType.UPDATE, `research_notes/${id}`);
+        } catch (wrapped) {
+          setBanner('error', wrapped.message);
+        }
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-note-del]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const user = await ensureSignedIn();
+      if (!user) return;
+      const id = btn.dataset.noteDel;
+      try {
+        await deleteDoc(doc(db, 'research_notes', id));
+        setBanner('info', 'Note deleted.');
+      } catch (err) {
+        try {
+          handleFirestoreError(err, OperationType.DELETE, `research_notes/${id}`);
+        } catch (wrapped) {
+          setBanner('error', wrapped.message);
+        }
+      }
+    });
+  });
+
+  // Channel handlers
+  const addChForm = document.getElementById('add-channel-form');
+  if (addChForm) {
+    addChForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const user = await ensureSignedIn();
+      if (!user) return;
+      const title = document.getElementById('ch-title').value.trim();
+      const handleRaw = document.getElementById('ch-handle').value.trim();
+      if (!title || !handleRaw) return;
+      const channelKey = handleRaw.replace(/[^a-zA-Z0-9_@-]/g, '');
+      const docId = `${user.uid}_${detail.trackId}_${channelKey.replace(/[^a-zA-Z0-9_-]/g, '_')}`.slice(0, 120);
+      try {
+        await setDoc(doc(db, 'channel_overrides', docId), {
+          ownerId: user.uid,
+          trackId: detail.trackId,
+          channelKey,
+          title,
+          handle: handleRaw.startsWith('@') || handleRaw.startsWith('UC') ? handleRaw : `@${handleRaw}`,
+          enabled: true,
+          removed: false,
+          source: 'custom',
+          updatedAt: new Date().toISOString(),
+        });
+        addChForm.reset();
+        setBanner('ok', `Added channel ${title}.`);
+      } catch (err) {
+        try {
+          handleFirestoreError(err, OperationType.WRITE, `channel_overrides/${docId}`);
+        } catch (wrapped) {
+          setBanner('error', wrapped.message);
+        }
+      }
+    });
+  }
+
+  document.querySelectorAll('[data-ch-toggle]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const user = await ensureSignedIn();
+      if (!user) return;
+      const channelKey = btn.dataset.chToggle;
+      const nextEnabled = btn.dataset.chEnabled !== '1';
+      const docId = `${user.uid}_${detail.trackId}_${channelKey.replace(/[^a-zA-Z0-9_-]/g, '_')}`.slice(0, 120);
+      try {
+        await setDoc(doc(db, 'channel_overrides', docId), {
+          ownerId: user.uid,
+          trackId: detail.trackId,
+          channelKey,
+          title: btn.dataset.chTitle || channelKey,
+          handle: btn.dataset.chHandle || '',
+          enabled: nextEnabled,
+          removed: false,
+          source: btn.dataset.chSource || 'discovered',
+          updatedAt: new Date().toISOString(),
+        });
+        setBanner('ok', `${btn.dataset.chTitle}: ${nextEnabled ? 'Enabled' : 'Disabled'}`);
+      } catch (err) {
+        try {
+          handleFirestoreError(err, OperationType.WRITE, `channel_overrides/${docId}`);
+        } catch (wrapped) {
+          setBanner('error', wrapped.message);
+        }
+      }
+    });
+  });
+
+  document.querySelectorAll('[data-ch-remove]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const user = await ensureSignedIn();
+      if (!user) return;
+      const channelKey = btn.dataset.chRemove;
+      const docId = `${user.uid}_${detail.trackId}_${channelKey.replace(/[^a-zA-Z0-9_-]/g, '_')}`.slice(0, 120);
+      try {
+        await setDoc(doc(db, 'channel_overrides', docId), {
+          ownerId: user.uid,
+          trackId: detail.trackId,
+          channelKey,
+          title: btn.dataset.chTitle || channelKey,
+          handle: btn.dataset.chHandle || '',
+          enabled: false,
+          removed: true,
+          source: btn.dataset.chSource || 'discovered',
+          updatedAt: new Date().toISOString(),
+        });
+        setBanner('info', `Removed ${btn.dataset.chTitle} from this track.`);
+      } catch (err) {
+        try {
+          handleFirestoreError(err, OperationType.WRITE, `channel_overrides/${docId}`);
+        } catch (wrapped) {
+          setBanner('error', wrapped.message);
+        }
+      }
+    });
+  });
+
+  // Settings handler
+  const settingsForm = document.getElementById('settings-form');
+  if (settingsForm) {
+    settingsForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const user = await ensureSignedIn();
+      if (!user) return;
+      const videosPerChannel = Number(document.getElementById('set-vpc').value);
+      const topComments = Number(document.getElementById('set-comments').value);
+      const minDurationSec = Number(document.getElementById('set-mindur').value);
+      const queries = document
+        .getElementById('set-queries')
+        .value.split('\n')
+        .map((q) => q.trim())
+        .filter(Boolean)
+        .slice(0, 20);
+      const docId = `${user.uid}_${detail.trackId}`;
+      try {
+        await setDoc(doc(db, 'track_settings', docId), {
+          ownerId: user.uid,
+          trackId: detail.trackId,
+          videosPerChannel,
+          topComments,
+          minDurationSec,
+          queries,
+          updatedAt: new Date().toISOString(),
+        });
+        setBanner('ok', 'Settings saved.');
+      } catch (err) {
+        try {
+          handleFirestoreError(err, OperationType.WRITE, `track_settings/${docId}`);
+        } catch (wrapped) {
+          setBanner('error', wrapped.message);
+        }
+      }
+    });
+  }
+}
+
+function renderMain() {
+  const el = document.getElementById('main-content');
+  if (!el) return;
+  if (!state.trackDetail) {
+    el.innerHTML = '<div class="card"><p class="muted">Loading track data…</p></div>';
+    return;
+  }
+  const detail = state.trackDetail;
+  if (state.activeTab === 'analysis') el.innerHTML = renderAnalysisTab(detail);
+  else if (state.activeTab === 'notes') el.innerHTML = renderNotesTab(detail);
+  else if (state.activeTab === 'channels') el.innerHTML = renderChannelsTab(detail);
+  else if (state.activeTab === 'settings') el.innerHTML = renderSettingsTab(detail);
+  attachMainHandlers(detail);
+}
+
+function render() {
+  renderAuthBar();
+  renderSidebarCounts();
+  renderTabs();
+  renderBanner();
+  renderMain();
+}
+
+async function init() {
+  onAuthStateChanged(auth, (user) => {
+    state.user = user;
+    renderAuthBar();
+    startUserSubscriptions(user);
+  });
+
+  try {
+    await fetchTracks();
+    render();
+    if (state.activeTrackId) {
+      await selectTrack(state.activeTrackId);
+    }
+  } catch (err) {
+    setBanner('error', `Failed to load research data: ${err?.message || String(err)}`);
+  }
+}
+
+init();

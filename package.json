@@ -1,0 +1,21 @@
+{
+  "name": "yt-edu-research-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild web/src/app.js --bundle --format=esm --platform=browser --outfile=public/app.js --minify",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "firebase": "^11.3.1",
+    "js-yaml": "^4.1.0",
+    "marked": "^15.0.7"
+  },
+  "devDependencies": {
+    "@firebase/eslint-plugin-security-rules": "0.0.2",
+    "esbuild": "^0.25.0",
+    "eslint": "^9.0.0"
+  }
+}

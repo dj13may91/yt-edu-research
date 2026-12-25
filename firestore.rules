@@ -1,0 +1,112 @@
+rules_version = '2';
+
+// Assumed Data Model:
+// - Collection research_notes (auto ID) -> ownerId: string (req, immutable, <=128), trackId: string (req, immutable, ^[a-z0-9_]+$, <=64), topic: string (opt, <=120), text: string (req, 1..4000), status: string (req, in ['open','reviewed','archived']), createdAt: string (req, immutable, <=40), updatedAt: string (req, <=40)
+// - Collection channel_overrides (ID: uid_track_channel) -> ownerId: string (req, immutable, <=128), trackId: string (req, immutable, ^[a-z0-9_]+$, <=64), channelKey: string (req, immutable, 1..120), title: string (req, 1..160), handle: string (req, <=120), enabled: bool (req), removed: bool (req), source: string (req, in ['discovered','custom']), updatedAt: string (req, <=40)
+// - Collection track_settings (ID: uid_track) -> ownerId: string (req, immutable, <=128), trackId: string (req, immutable, ^[a-z0-9_]+$, <=64), videosPerChannel: int (req, 1..100), topComments: int (req, 10..200), minDurationSec: int (req, 60..7200), queries: list (req, size 1..20), updatedAt: string (req, <=40)
+//
+// Access Matrix:
+// - research_notes -> get/list/delete: owner (resource.data.ownerId == request.auth.uid); create: authenticated owner (request.resource.data.ownerId == request.auth.uid, status == 'open'); update: owner -> mutable fields [topic, text, status, updatedAt]
+// - channel_overrides -> get/list/delete: owner; create: authenticated owner; update: owner -> mutable fields [title, handle, enabled, removed, source, updatedAt]
+// - track_settings -> get/list/delete: owner; create: authenticated owner; update: owner -> mutable fields [videosPerChannel, topComments, minDurationSec, queries, updatedAt]
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isDocOwner() {
+      return isAuthenticated() && resource.data.ownerId == request.auth.uid;
+    }
+
+    function isIncomingOwner() {
+      return isAuthenticated() && request.resource.data.ownerId == request.auth.uid;
+    }
+
+    function areImmutableFieldsUnchanged(fields) {
+      return !request.resource.data.diff(resource.data).affectedKeys().hasAny(fields);
+    }
+
+    function isValidTrackId(val) {
+      return val is string && val.size() >= 1 && val.size() <= 64 && val.matches("^[a-z0-9_]+$");
+    }
+
+    function isValidIsoTimestamp(val) {
+      return val is string && val.size() >= 10 && val.size() <= 40;
+    }
+
+    function isValidResearchNote(data) {
+      return data.keys().hasAll(['ownerId', 'trackId', 'text', 'status', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'trackId', 'topic', 'text', 'status', 'createdAt', 'updatedAt'])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && isValidTrackId(data.trackId)
+        && (!('topic' in data) || (data.topic is string && data.topic.size() <= 120))
+        && data.text is string && data.text.size() >= 1 && data.text.size() <= 4000
+        && data.status is string && data.status in ['open', 'reviewed', 'archived']
+        && isValidIsoTimestamp(data.createdAt)
+        && isValidIsoTimestamp(data.updatedAt);
+    }
+
+    function isValidChannelOverride(data) {
+      return data.keys().hasAll(['ownerId', 'trackId', 'channelKey', 'title', 'handle', 'enabled', 'removed', 'source', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'trackId', 'channelKey', 'title', 'handle', 'enabled', 'removed', 'source', 'updatedAt'])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && isValidTrackId(data.trackId)
+        && data.channelKey is string && data.channelKey.size() >= 1 && data.channelKey.size() <= 120
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && data.handle is string && data.handle.size() <= 120
+        && data.enabled is bool
+        && data.removed is bool
+        && data.source is string && data.source in ['discovered', 'custom']
+        && isValidIsoTimestamp(data.updatedAt);
+    }
+
+    function isValidTrackSetting(data) {
+      return data.keys().hasAll(['ownerId', 'trackId', 'videosPerChannel', 'topComments', 'minDurationSec', 'queries', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'trackId', 'videosPerChannel', 'topComments', 'minDurationSec', 'queries', 'updatedAt'])
+        && data.ownerId is string && data.ownerId.size() >= 1 && data.ownerId.size() <= 128
+        && isValidTrackId(data.trackId)
+        && data.videosPerChannel is int && data.videosPerChannel >= 1 && data.videosPerChannel <= 100
+        && data.topComments is int && data.topComments >= 10 && data.topComments <= 200
+        && data.minDurationSec is int && data.minDurationSec >= 60 && data.minDurationSec <= 7200
+        && data.queries is list && data.queries.size() >= 1 && data.queries.size() <= 20
+        && isValidIsoTimestamp(data.updatedAt);
+    }
+
+    match /research_notes/{noteId} {
+      allow get, list: if isDocOwner();
+      allow create: if isIncomingOwner()
+        && isValidResearchNote(request.resource.data)
+        && request.resource.data.status == 'open';
+      allow update: if isDocOwner()
+        && isValidResearchNote(request.resource.data)
+        && areImmutableFieldsUnchanged(['ownerId', 'trackId', 'createdAt']);
+      allow delete: if isDocOwner();
+    }
+
+    match /channel_overrides/{overrideId} {
+      allow get, list: if isDocOwner();
+      allow create: if isIncomingOwner()
+        && isValidChannelOverride(request.resource.data);
+      allow update: if isDocOwner()
+        && isValidChannelOverride(request.resource.data)
+        && areImmutableFieldsUnchanged(['ownerId', 'trackId', 'channelKey']);
+      allow delete: if isDocOwner();
+    }
+
+    match /track_settings/{settingId} {
+      allow get, list: if isDocOwner();
+      allow create: if isIncomingOwner()
+        && isValidTrackSetting(request.resource.data);
+      allow update: if isDocOwner()
+        && isValidTrackSetting(request.resource.data)
+        && areImmutableFieldsUnchanged(['ownerId', 'trackId']);
+      allow delete: if isDocOwner();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

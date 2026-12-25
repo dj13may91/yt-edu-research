@@ -1,0 +1,154 @@
+{
+  "entities": {
+    "ResearchNote": {
+      "title": "Research Note",
+      "description": "User comment or research note attached to a subject track and optional topic/chapter",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the note author",
+          "maxLength": 128
+        },
+        "trackId": {
+          "type": "string",
+          "description": "Track identifier such as class_9_maths",
+          "maxLength": 64,
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "topic": {
+          "type": "string",
+          "description": "Optional chapter or topic label",
+          "maxLength": 120
+        },
+        "text": {
+          "type": "string",
+          "description": "Note body written by the researcher",
+          "maxLength": 4000
+        },
+        "status": {
+          "type": "string",
+          "description": "Note status: open, reviewed, or archived",
+          "maxLength": 20
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "ISO-8601 creation timestamp",
+          "maxLength": 40
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "ISO-8601 update timestamp",
+          "maxLength": 40
+        }
+      },
+      "required": ["ownerId", "trackId", "text", "status", "createdAt", "updatedAt"]
+    },
+    "ChannelOverride": {
+      "title": "Channel Override",
+      "description": "Per-user channel enable/disable, add, or remove state for a track",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner",
+          "maxLength": 128
+        },
+        "trackId": {
+          "type": "string",
+          "description": "Track identifier",
+          "maxLength": 64,
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "channelKey": {
+          "type": "string",
+          "description": "Channel ID or normalized handle",
+          "maxLength": 120
+        },
+        "title": {
+          "type": "string",
+          "description": "Channel display name",
+          "maxLength": 160
+        },
+        "handle": {
+          "type": "string",
+          "description": "YouTube @handle",
+          "maxLength": 120
+        },
+        "enabled": {
+          "type": "boolean",
+          "description": "Whether the channel is active for research"
+        },
+        "removed": {
+          "type": "boolean",
+          "description": "Whether the channel has been hidden/removed"
+        },
+        "source": {
+          "type": "string",
+          "description": "discovered or custom",
+          "maxLength": 20
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "ISO-8601 update timestamp",
+          "maxLength": 40
+        }
+      },
+      "required": ["ownerId", "trackId", "channelKey", "title", "enabled", "removed", "source", "updatedAt"]
+    },
+    "TrackSetting": {
+      "title": "Track Setting",
+      "description": "Per-user pipeline settings override for a subject track",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the owner",
+          "maxLength": 128
+        },
+        "trackId": {
+          "type": "string",
+          "description": "Track identifier",
+          "maxLength": 64,
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "videosPerChannel": {
+          "type": "integer",
+          "description": "Target videos to collect per channel"
+        },
+        "topComments": {
+          "type": "integer",
+          "description": "Top comments to keep per video"
+        },
+        "minDurationSec": {
+          "type": "integer",
+          "description": "Minimum video length in seconds"
+        },
+        "queries": {
+          "type": "array",
+          "description": "Search queries for discovering channels"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "ISO-8601 update timestamp",
+          "maxLength": 40
+        }
+      },
+      "required": ["ownerId", "trackId", "videosPerChannel", "topComments", "minDurationSec", "queries", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/research_notes/{noteId}": {
+      "schema": "ResearchNote",
+      "description": "User research notes and comments per track"
+    },
+    "/channel_overrides/{overrideId}": {
+      "schema": "ChannelOverride",
+      "description": "Channel enable/disable/add/remove overrides per track"
+    },
+    "/track_settings/{settingId}": {
+      "schema": "TrackSetting",
+      "description": "Track pipeline settings overrides"
+    }
+  }
+}
