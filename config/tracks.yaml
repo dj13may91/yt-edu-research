@@ -1,0 +1,123 @@
+tracks:
+  class_9_maths:
+    queries:
+      - "Class 9 Maths NCERT full chapter"
+      - "Class 9 Maths CBSE number system"
+      - "Class 9 Maths polynomials one shot"
+      - "Class 9 Maths triangles NCERT"
+      - "Class 9 Maths NCERT solutions"
+    grade_patterns:
+      - "class\\s*[-]?\\s*9\\b"
+      - "\\b9th\\b"
+      - "\\bclass\\s*ix\\b"
+    subject_patterns:
+      - "math"
+      - "number\\s*system"
+      - "polynomial"
+      - "coordinate"
+      - "linear\\s*equation"
+      - "euclid"
+      - "lines\\s*and\\s*angles"
+      - "triangle"
+      - "quadrilateral"
+      - "circle"
+      - "heron"
+      - "surface\\s*area"
+      - "statistics"
+      - "probability"
+      - "ncert"
+    other_grade_patterns:
+      - "class\\s*[-]?\\s*(6|7|8|10|11|12)\\b"
+      - "\\b(6|7|8|10|11|12)th\\b"
+    seed_channels: []
+    top_channels: 5
+    similar_channels_limit: 20
+    videos_per_channel: 15
+    max_uploads_scan: 200
+    min_duration_sec: 300
+    top_comments: 50
+    comments_fetch_pool: 150
+    transcript_langs: ["en", "en-IN", "hi"]
+    chunk_minutes: 10
+
+  class_10_maths:
+    queries:
+      - "Class 10 Maths NCERT full chapter"
+      - "Class 10 Maths CBSE trigonometry one shot"
+      - "Class 10 Maths quadratic equations"
+      - "Class 10 Maths triangles NCERT"
+      - "Class 10 Maths NCERT solutions"
+    grade_patterns:
+      - "class\\s*[-]?\\s*10\\b"
+      - "\\b10th\\b"
+      - "\\bclass\\s*x\\b"
+    subject_patterns:
+      - "math"
+      - "real\\s*number"
+      - "polynomial"
+      - "linear\\s*equation"
+      - "quadratic"
+      - "arithmetic\\s*progression"
+      - "\\bap\\b"
+      - "triangle"
+      - "coordinate"
+      - "trigonometr"
+      - "circle"
+      - "area\\s*related"
+      - "surface\\s*area"
+      - "statistics"
+      - "probability"
+      - "ncert"
+    other_grade_patterns:
+      - "class\\s*[-]?\\s*(6|7|8|9|11|12)\\b"
+      - "\\b(6|7|8|9|11|12)th\\b"
+    seed_channels: []
+    top_channels: 5
+    similar_channels_limit: 20
+    videos_per_channel: 15
+    max_uploads_scan: 200
+    min_duration_sec: 300
+    top_comments: 50
+    comments_fetch_pool: 150
+    transcript_langs: ["en", "en-IN", "hi"]
+    chunk_minutes: 10
+
+  class_10_physics:
+    queries:
+      - "Class 10 Physics NCERT full chapter"
+      - "Class 10 Physics electricity one shot"
+      - "Class 10 Physics light reflection refraction"
+      - "Class 10 Physics magnetic effects"
+      - "Class 10 Science Physics CBSE"
+    grade_patterns:
+      - "class\\s*[-]?\\s*10\\b"
+      - "\\b10th\\b"
+      - "\\bclass\\s*x\\b"
+    subject_patterns:
+      - "physics"
+      - "light"
+      - "reflection"
+      - "refraction"
+      - "human\\s*eye"
+      - "electricity"
+      - "ohm"
+      - "circuit"
+      - "magnetic"
+      - "electromagnet"
+      - "current"
+      - "lens"
+      - "mirror"
+      - "ncert"
+    other_grade_patterns:
+      - "class\\s*[-]?\\s*(6|7|8|9|11|12)\\b"
+      - "\\b(6|7|8|9|11|12)th\\b"
+    seed_channels: []
+    top_channels: 5
+    similar_channels_limit: 20
+    videos_per_channel: 15
+    max_uploads_scan: 200
+    min_duration_sec: 300
+    top_comments: 50
+    comments_fetch_pool: 150
+    transcript_langs: ["en", "en-IN", "hi"]
+    chunk_minutes: 10

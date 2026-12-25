@@ -1,0 +1,456 @@
+"""SQLite storage layer configured for single-file Git-friendly persistence."""
+
+from __future__ import annotations
+
+import json
+import sqlite3
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, Iterable, List, Optional, Set
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+SCHEMA_SQL = """
+CREATE TABLE IF NOT EXISTS tracks (
+    track_id TEXT PRIMARY KEY,
+    config_json TEXT NOT NULL,
+    updated_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS channels (
+    channel_id TEXT PRIMARY KEY,
+    handle TEXT,
+    title TEXT,
+    description TEXT,
+    country TEXT,
+    subscriber_count INTEGER,
+    view_count INTEGER,
+    video_count INTEGER,
+    uploads_playlist_id TEXT,
+    fetched_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS track_channels (
+    track_id TEXT NOT NULL,
+    channel_id TEXT NOT NULL,
+    role TEXT NOT NULL,
+    rank INTEGER NOT NULL,
+    relevance_score REAL NOT NULL,
+    matched_queries TEXT,
+    discovered_at TEXT NOT NULL,
+    PRIMARY KEY (track_id, channel_id),
+    FOREIGN KEY (track_id) REFERENCES tracks(track_id),
+    FOREIGN KEY (channel_id) REFERENCES channels(channel_id)
+);
+
+CREATE TABLE IF NOT EXISTS videos (
+    video_id TEXT PRIMARY KEY,
+    channel_id TEXT NOT NULL,
+    track_id TEXT NOT NULL,
+    title TEXT,
+    description TEXT,
+    published_at TEXT,
+    duration_sec INTEGER,
+    view_count INTEGER,
+    like_count INTEGER,
+    comment_count INTEGER,
+    tags_json TEXT,
+    default_audio_lang TEXT,
+    fetched_at TEXT NOT NULL,
+    FOREIGN KEY (channel_id) REFERENCES channels(channel_id),
+    FOREIGN KEY (track_id) REFERENCES tracks(track_id)
+);
+
+CREATE TABLE IF NOT EXISTS comments (
+    comment_id TEXT PRIMARY KEY,
+    video_id TEXT NOT NULL,
+    author TEXT,
+    text TEXT,
+    like_count INTEGER,
+    reply_count INTEGER,
+    published_at TEXT,
+    category TEXT NOT NULL,
+    matched_signals TEXT,
+    signal_score REAL NOT NULL,
+    fetched_at TEXT NOT NULL,
+    FOREIGN KEY (video_id) REFERENCES videos(video_id)
+);
+
+CREATE TABLE IF NOT EXISTS transcripts (
+    video_id TEXT PRIMARY KEY,
+    language TEXT,
+    is_generated INTEGER,
+    source TEXT,
+    status TEXT NOT NULL,
+    char_count INTEGER DEFAULT 0,
+    word_count INTEGER DEFAULT 0,
+    est_tokens INTEGER DEFAULT 0,
+    full_text TEXT,
+    error TEXT,
+    fetched_at TEXT NOT NULL,
+    FOREIGN KEY (video_id) REFERENCES videos(video_id)
+);
+
+CREATE TABLE IF NOT EXISTS transcript_chapters (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    video_id TEXT NOT NULL,
+    chapter_index INTEGER NOT NULL,
+    title TEXT,
+    start_sec INTEGER NOT NULL,
+    end_sec INTEGER NOT NULL,
+    word_count INTEGER NOT NULL,
+    est_tokens INTEGER NOT NULL,
+    text TEXT,
+    UNIQUE (video_id, chapter_index),
+    FOREIGN KEY (video_id) REFERENCES videos(video_id)
+);
+
+CREATE TABLE IF NOT EXISTS pipeline_runs (
+    run_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    track_id TEXT NOT NULL,
+    stages TEXT NOT NULL,
+    started_at TEXT NOT NULL,
+    finished_at TEXT,
+    quota_units INTEGER DEFAULT 0,
+    summary_json TEXT
+);
+
+CREATE INDEX IF NOT EXISTS idx_videos_track ON videos(track_id, channel_id);
+CREATE INDEX IF NOT EXISTS idx_comments_video ON comments(video_id, category);
+CREATE INDEX IF NOT EXISTS idx_chapters_video ON transcript_chapters(video_id, chapter_index);
+"""
+
+
+class ResearchDB:
+    """SQLite database helper using journal_mode=DELETE for clean single-file Git sync."""
+
+    def __init__(self, db_path: str | Path) -> None:
+        self.db_path = Path(db_path)
+        self.db_path.parent.mkdir(parents=True, exist_ok=True)
+        self.conn = sqlite3.connect(str(self.db_path))
+        self.conn.row_factory = sqlite3.Row
+        self.conn.execute("PRAGMA journal_mode=DELETE;")
+        self.conn.execute("PRAGMA foreign_keys=ON;")
+        self.conn.executescript(SCHEMA_SQL)
+        self.conn.commit()
+
+    def close(self) -> None:
+        self.conn.commit()
+        self.conn.close()
+
+    def __enter__(self) -> "ResearchDB":
+        return self
+
+    def __exit__(self, exc_type: Any, exc: Any, tb: Any) -> None:
+        self.close()
+
+    def upsert_track(self, track_id: str, config: Dict[str, Any]) -> None:
+        self.conn.execute(
+            """
+            INSERT INTO tracks (track_id, config_json, updated_at)
+            VALUES (?, ?, ?)
+            ON CONFLICT(track_id) DO UPDATE SET
+                config_json = excluded.config_json,
+                updated_at = excluded.updated_at
+            """,
+            (track_id, json.dumps(config, ensure_ascii=False), utc_now()),
+        )
+        self.conn.commit()
+
+    def upsert_channel(self, channel: Dict[str, Any]) -> None:
+        self.conn.execute(
+            """
+            INSERT INTO channels (
+                channel_id, handle, title, description, country,
+                subscriber_count, view_count, video_count, uploads_playlist_id, fetched_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(channel_id) DO UPDATE SET
+                handle = excluded.handle,
+                title = excluded.title,
+                description = excluded.description,
+                country = excluded.country,
+                subscriber_count = excluded.subscriber_count,
+                view_count = excluded.view_count,
+                video_count = excluded.video_count,
+                uploads_playlist_id = excluded.uploads_playlist_id,
+                fetched_at = excluded.fetched_at
+            """,
+            (
+                channel["channel_id"],
+                channel.get("handle", ""),
+                channel.get("title", ""),
+                channel.get("description", ""),
+                channel.get("country", ""),
+                int(channel.get("subscriber_count", 0)),
+                int(channel.get("view_count", 0)),
+                int(channel.get("video_count", 0)),
+                channel.get("uploads_playlist_id", ""),
+                utc_now(),
+            ),
+        )
+
+    def replace_track_channels(self, track_id: str, entries: Iterable[Dict[str, Any]]) -> None:
+        now = utc_now()
+        self.conn.execute("DELETE FROM track_channels WHERE track_id = ?", (track_id,))
+        self.conn.executemany(
+            """
+            INSERT INTO track_channels (
+                track_id, channel_id, role, rank, relevance_score, matched_queries, discovered_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?)
+            """,
+            [
+                (
+                    track_id,
+                    e["channel_id"],
+                    e["role"],
+                    int(e["rank"]),
+                    float(e["relevance_score"]),
+                    json.dumps(e.get("matched_queries", []), ensure_ascii=False),
+                    now,
+                )
+                for e in entries
+            ],
+        )
+        self.conn.commit()
+
+    def get_track_channels(self, track_id: str, role: Optional[str] = None) -> List[sqlite3.Row]:
+        if role:
+            cur = self.conn.execute(
+                """
+                SELECT tc.*, c.handle, c.title, c.description, c.country,
+                       c.subscriber_count, c.view_count, c.video_count, c.uploads_playlist_id
+                FROM track_channels tc
+                JOIN channels c ON c.channel_id = tc.channel_id
+                WHERE tc.track_id = ? AND tc.role = ?
+                ORDER BY tc.rank ASC
+                """,
+                (track_id, role),
+            )
+        else:
+            cur = self.conn.execute(
+                """
+                SELECT tc.*, c.handle, c.title, c.description, c.country,
+                       c.subscriber_count, c.view_count, c.video_count, c.uploads_playlist_id
+                FROM track_channels tc
+                JOIN channels c ON c.channel_id = tc.channel_id
+                WHERE tc.track_id = ?
+                ORDER BY tc.rank ASC
+                """,
+                (track_id,),
+            )
+        return cur.fetchall()
+
+    def upsert_video(self, video: Dict[str, Any]) -> None:
+        self.conn.execute(
+            """
+            INSERT INTO videos (
+                video_id, channel_id, track_id, title, description, published_at,
+                duration_sec, view_count, like_count, comment_count, tags_json,
+                default_audio_lang, fetched_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(video_id) DO UPDATE SET
+                channel_id = excluded.channel_id,
+                track_id = excluded.track_id,
+                title = excluded.title,
+                description = excluded.description,
+                published_at = excluded.published_at,
+                duration_sec = excluded.duration_sec,
+                view_count = excluded.view_count,
+                like_count = excluded.like_count,
+                comment_count = excluded.comment_count,
+                tags_json = excluded.tags_json,
+                default_audio_lang = excluded.default_audio_lang,
+                fetched_at = excluded.fetched_at
+            """,
+            (
+                video["video_id"],
+                video["channel_id"],
+                video["track_id"],
+                video.get("title", ""),
+                video.get("description", ""),
+                video.get("published_at", ""),
+                int(video.get("duration_sec", 0)),
+                int(video.get("view_count", 0)),
+                int(video.get("like_count", 0)),
+                int(video.get("comment_count", 0)),
+                json.dumps(video.get("tags", []), ensure_ascii=False),
+                video.get("default_audio_lang", ""),
+                utc_now(),
+            ),
+        )
+
+    def get_track_videos(self, track_id: str) -> List[sqlite3.Row]:
+        return self.conn.execute(
+            """
+            SELECT v.*, c.title AS channel_title, c.handle AS channel_handle
+            FROM videos v
+            JOIN channels c ON c.channel_id = v.channel_id
+            WHERE v.track_id = ?
+            ORDER BY v.view_count DESC
+            """,
+            (track_id,),
+        ).fetchall()
+
+    def get_video_ids_with_comments(self, track_id: str) -> Set[str]:
+        rows = self.conn.execute(
+            """
+            SELECT DISTINCT c.video_id
+            FROM comments c
+            JOIN videos v ON v.video_id = c.video_id
+            WHERE v.track_id = ?
+            """,
+            (track_id,),
+        ).fetchall()
+        return {r["video_id"] for r in rows}
+
+    def replace_video_comments(self, video_id: str, comments: List[Dict[str, Any]]) -> None:
+        now = utc_now()
+        self.conn.execute("DELETE FROM comments WHERE video_id = ?", (video_id,))
+        if comments:
+            self.conn.executemany(
+                """
+                INSERT INTO comments (
+                    comment_id, video_id, author, text, like_count, reply_count,
+                    published_at, category, matched_signals, signal_score, fetched_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                [
+                    (
+                        c["comment_id"],
+                        video_id,
+                        c.get("author", ""),
+                        c.get("text", ""),
+                        int(c.get("like_count", 0)),
+                        int(c.get("reply_count", 0)),
+                        c.get("published_at", ""),
+                        c["category"],
+                        c.get("matched_signals", ""),
+                        float(c.get("signal_score", 0.0)),
+                        now,
+                    )
+                    for c in comments
+                ],
+            )
+        self.conn.commit()
+
+    def get_video_ids_with_transcripts(self, track_id: str, include_failed: bool = False) -> Set[str]:
+        if include_failed:
+            rows = self.conn.execute(
+                """
+                SELECT t.video_id
+                FROM transcripts t
+                JOIN videos v ON v.video_id = t.video_id
+                WHERE v.track_id = ?
+                """,
+                (track_id,),
+            ).fetchall()
+        else:
+            rows = self.conn.execute(
+                """
+                SELECT t.video_id
+                FROM transcripts t
+                JOIN videos v ON v.video_id = t.video_id
+                WHERE v.track_id = ? AND t.status IN ('ok', 'no_captions')
+                """,
+                (track_id,),
+            ).fetchall()
+        return {r["video_id"] for r in rows}
+
+    def upsert_transcript(
+        self,
+        video_id: str,
+        *,
+        language: str = "",
+        is_generated: Optional[bool] = None,
+        source: str = "",
+        status: str,
+        full_text: str = "",
+        error: str = "",
+        chapters: Optional[List[Dict[str, Any]]] = None,
+    ) -> None:
+        words = full_text.split()
+        word_count = len(words)
+        char_count = len(full_text)
+        est_tokens = int(round(word_count * 1.3))
+        is_gen_int = None if is_generated is None else int(bool(is_generated))
+
+        self.conn.execute(
+            """
+            INSERT INTO transcripts (
+                video_id, language, is_generated, source, status,
+                char_count, word_count, est_tokens, full_text, error, fetched_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            ON CONFLICT(video_id) DO UPDATE SET
+                language = excluded.language,
+                is_generated = excluded.is_generated,
+                source = excluded.source,
+                status = excluded.status,
+                char_count = excluded.char_count,
+                word_count = excluded.word_count,
+                est_tokens = excluded.est_tokens,
+                full_text = excluded.full_text,
+                error = excluded.error,
+                fetched_at = excluded.fetched_at
+            """,
+            (
+                video_id,
+                language,
+                is_gen_int,
+                source,
+                status,
+                char_count,
+                word_count,
+                est_tokens,
+                full_text,
+                error,
+                utc_now(),
+            ),
+        )
+        self.conn.execute("DELETE FROM transcript_chapters WHERE video_id = ?", (video_id,))
+        if chapters:
+            self.conn.executemany(
+                """
+                INSERT INTO transcript_chapters (
+                    video_id, chapter_index, title, start_sec, end_sec, word_count, est_tokens, text
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                [
+                    (
+                        video_id,
+                        int(ch["chapter_index"]),
+                        ch.get("title", ""),
+                        int(ch["start_sec"]),
+                        int(ch["end_sec"]),
+                        int(ch["word_count"]),
+                        int(ch["est_tokens"]),
+                        ch.get("text", ""),
+                    )
+                    for ch in chapters
+                ],
+            )
+        self.conn.commit()
+
+    def start_run(self, track_id: str, stages: List[str]) -> int:
+        cur = self.conn.execute(
+            """
+            INSERT INTO pipeline_runs (track_id, stages, started_at)
+            VALUES (?, ?, ?)
+            """,
+            (track_id, ",".join(stages), utc_now()),
+        )
+        self.conn.commit()
+        return int(cur.lastrowid)
+
+    def finish_run(self, run_id: int, quota_units: int, summary: Dict[str, Any]) -> None:
+        self.conn.execute(
+            """
+            UPDATE pipeline_runs
+            SET finished_at = ?, quota_units = ?, summary_json = ?
+            WHERE run_id = ?
+            """,
+            (utc_now(), int(quota_units), json.dumps(summary, ensure_ascii=False), run_id),
+        )
+        self.conn.commit()
