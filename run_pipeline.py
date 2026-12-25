@@ -91,6 +91,11 @@ def parse_args(argv: List[str] | None = None) -> argparse.Namespace:
         help="Re-fetch comments/transcripts even if already present in DB",
     )
     parser.add_argument(
+        "--no-api",
+        action="store_true",
+        help="Skip YouTube Data API and use zero-quota yt-dlp fallback for videos/comments",
+    )
+    parser.add_argument(
         "--git-sync",
         action="store_true",
         help="Commit and push code + SQLite DB + exports to origin main",
@@ -124,7 +129,15 @@ def main(argv: List[str] | None = None) -> int:
         config["videos_per_channel"] = args.videos_per_channel
 
     need_yt_api = any(s in stages for s in ("discover", "videos", "comments"))
-    client = YouTubeClient() if need_yt_api else None
+    client: YouTubeClient | None = None
+    if need_yt_api and not args.no_api:
+        try:
+            client = YouTubeClient()
+        except Exception as exc:
+            if "discover" in stages:
+                raise
+            logging.warning("YouTube API unavailable (%s); continuing with zero-quota yt-dlp fallback", exc)
+            client = None
 
     summary: Dict[str, Any] = {}
     with ResearchDB(db_path) as db:
@@ -133,19 +146,19 @@ def main(argv: List[str] | None = None) -> int:
 
         try:
             if "discover" in stages:
-                assert client is not None
+                if client is None:
+                    raise SystemExit("discover stage requires YouTube Data API (omit --no-api).")
                 summary["discover"] = run_discover(client, db, args.track, config)
             if "videos" in stages:
-                assert client is not None
                 summary["videos"] = run_videos(
                     client,
                     db,
                     args.track,
                     config,
                     videos_per_channel_override=args.videos_per_channel,
+                    refresh=args.refresh,
                 )
             if "comments" in stages:
-                assert client is not None
                 summary["comments"] = run_comments(
                     client,
                     db,

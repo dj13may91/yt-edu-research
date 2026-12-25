@@ -14,7 +14,14 @@ from src.transcripts import (
     parse_chapters_from_description,
     slice_transcript_into_chapters,
 )
-from src.videos import parse_iso_duration
+from src.videos import parse_iso_duration, run_videos
+from src.yt_dlp_fallback import (
+    _is_playlist_id,
+    _is_video_id,
+    format_upload_date,
+    normalize_yt_dlp_comments,
+    normalize_yt_dlp_video,
+)
 
 
 class TestPipelineCore(unittest.TestCase):
@@ -93,7 +100,45 @@ class TestPipelineCore(unittest.TestCase):
         joined = " ".join(s["text"] for s in deduped)
         self.assertEqual(joined, "hello students welcome to class nine maths")
 
-    def test_db_journal_mode_and_upserts(self) -> None:
+    def test_yt_dlp_normalization_helpers(self) -> None:
+        self.assertEqual(format_upload_date("20261225"), "2026-12-25")
+        self.assertEqual(format_upload_date(""), "")
+        self.assertTrue(_is_video_id("gi2jovZ7UGs"))
+        self.assertFalse(_is_video_id("PLVLoWQFkZbhWcuTEpX04Be5CmPqGwrjxR"))
+        self.assertTrue(_is_playlist_id("PLVLoWQFkZbhWcuTEpX04Be5CmPqGwrjxR"))
+        self.assertFalse(_is_playlist_id("gi2jovZ7UGs"))
+
+        v = normalize_yt_dlp_video(
+            {
+                "id": "gi2jovZ7UGs",
+                "title": "Number Systems Class 9",
+                "description": "00:00 Intro",
+                "upload_date": "20250401",
+                "duration": 4314,
+                "view_count": 1000,
+                "like_count": 50,
+                "comment_count": 10,
+                "tags": ["ncert"],
+                "language": "en",
+            },
+            channel_id="UC123",
+            track_id="class_9_maths",
+        )
+        self.assertEqual(v["published_at"], "2025-04-01")
+        self.assertEqual(v["duration_sec"], 4314)
+        self.assertEqual(v["channel_id"], "UC123")
+
+        comms = normalize_yt_dlp_comments(
+            [
+                {"id": "c1", "parent": "root", "author": "A", "text": "Great!", "like_count": 5, "timestamp": 1700000000},
+                {"id": "c2", "parent": "c1", "author": "B", "text": "Reply", "like_count": 1},
+                {"id": "c3", "author": "C", "text": "Top no parent", "like_count": 2},
+            ]
+        )
+        self.assertEqual([c["comment_id"] for c in comms], ["c1", "c3"])
+        self.assertTrue(comms[0]["published_at"].startswith("2023-"))
+
+    def test_db_journal_mode_upserts_and_resume_skip(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             db_path = Path(tmp) / "test.db"
             with ResearchDB(db_path) as db:
@@ -155,6 +200,17 @@ class TestPipelineCore(unittest.TestCase):
                 )
                 self.assertEqual(len(db.get_track_videos("class_9_maths")), 1)
                 self.assertIn("vid1", db.get_video_ids_with_transcripts("class_9_maths"))
+
+                # Resume skip: channel already has 1 video >= videos_per_channel=1.
+                res = run_videos(
+                    client=None,
+                    db=db,
+                    track_id="class_9_maths",
+                    config={"videos_per_channel": 1},
+                    refresh=False,
+                )
+                self.assertEqual(res["skipped_channels"], 1)
+                self.assertEqual(res["videos_saved"], 0)
 
 
 if __name__ == "__main__":
