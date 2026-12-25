@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Block direct commits to protected branches (main / master).
+# Merge commits (--no-ff) and explicit bypasses remain possible when merging a PR/branch.
+set -euo pipefail
+
+branch="$(git rev-parse --abbrev-ref HEAD)"
+if [[ "$branch" == "main" || "$branch" == "master" ]]; then
+  # Allow merge commits finishing a `git merge --no-ff <branch>`
+  if [[ -f "$(git rev-parse --git-dir)/MERGE_HEAD" ]]; then
+    exit 0
+  fi
+  echo "ERROR: Direct commits to '$branch' are blocked." >&2
+  echo "Create a feature branch first: git checkout -b feat/<name>" >&2
+  exit 1
+fi

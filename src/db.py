@@ -148,6 +148,13 @@ class ResearchDB:
         self.close()
 
     def upsert_track(self, track_id: str, config: Dict[str, Any]) -> None:
+        config_json = json.dumps(config, ensure_ascii=False, sort_keys=True)
+        existing = self.conn.execute(
+            "SELECT config_json FROM tracks WHERE track_id = ?",
+            (track_id,),
+        ).fetchone()
+        if existing is not None and existing["config_json"] == config_json:
+            return
         self.conn.execute(
             """
             INSERT INTO tracks (track_id, config_json, updated_at)
@@ -156,7 +163,7 @@ class ResearchDB:
                 config_json = excluded.config_json,
                 updated_at = excluded.updated_at
             """,
-            (track_id, json.dumps(config, ensure_ascii=False), utc_now()),
+            (track_id, config_json, utc_now()),
         )
         self.conn.commit()
 

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Block direct pushes to protected branches (main / master) unless explicitly allowed.
+# Usage for merging a reviewed branch to main: ALLOW_PROTECTED_PUSH=1 git push origin main
+set -euo pipefail
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+  if [[ "$remote_ref" == "refs/heads/main" || "$remote_ref" == "refs/heads/master" ]]; then
+    if [[ "${ALLOW_PROTECTED_PUSH:-0}" != "1" ]]; then
+      echo "ERROR: Direct push to '${remote_ref#refs/heads/}' is blocked by .githooks/pre-push." >&2
+      echo "Push a feature branch and open a PR, or after merging with --no-ff run:" >&2
+      echo "  ALLOW_PROTECTED_PUSH=1 git push origin ${remote_ref#refs/heads/}" >&2
+      exit 1
+    fi
+  fi
+done
