@@ -80,6 +80,7 @@ app.get('/api/tracks/:trackId', (req, res) => {
   const cfg = tracksCfg[trackId];
   const trackDir = path.join(EXPORTS_DIR, trackId);
   const idx = readJsonSafe(path.join(trackDir, 'dataset_index.json'));
+  const autocomplete = readJsonSafe(path.join(trackDir, 'autocomplete.json'));
   const reportMd = readTextSafe(path.join(trackDir, 'analysis_report.md'));
   const summaryMd = readTextSafe(path.join(trackDir, 'summary.md'));
 
@@ -98,6 +99,9 @@ app.get('/api/tracks/:trackId', (req, res) => {
     trackId,
     exportedAt: idx?.exported_at || null,
     stats: idx?.stats || null,
+    subtagBreakdown: idx?.subtag_breakdown || null,
+    chapterCoverage: idx?.chapter_coverage || null,
+    autocomplete: autocomplete || null,
     reportMd,
     summaryMd,
     channels: [...topChannels, ...similarChannels],
@@ -106,8 +110,13 @@ app.get('/api/tracks/:trackId', (req, res) => {
       title: v.title,
       channelTitle: v.channel_title,
       durationSec: v.duration_sec,
+      durationBucket: v.duration_bucket || null,
       viewCount: v.view_count,
+      viewsPerDay: v.views_per_day ?? null,
       likeCount: v.like_count,
+      titlePatterns: v.title_patterns || [],
+      chapterSlugs: v.chapter_slugs || [],
+      thumbnailUrl: v.thumbnail_url || `https://i.ytimg.com/vi/${v.video_id}/hqdefault.jpg`,
       commentBuckets: v.comment_buckets || {},
       chapterCount: v.transcript?.chapter_count || 0,
     })),

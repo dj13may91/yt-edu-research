@@ -7,6 +7,7 @@ import logging
 from pathlib import Path
 from typing import Any, Dict, List
 
+import query_db
 from src.db import ResearchDB, utc_now
 
 logger = logging.getLogger(__name__)
@@ -81,6 +82,30 @@ def run_export(
     for r in ch_rows:
         chapters_by_video.setdefault(r["video_id"], []).append(dict(r))
 
+    # Optional video_chapters mapping (from WS-3/WS-5).
+    chapter_slugs_by_video: Dict[str, List[str]] = {}
+    has_vc = db.conn.execute(
+        "SELECT 1 FROM sqlite_master WHERE type='table' AND name='video_chapters'"
+    ).fetchone()
+    if has_vc:
+        vc_rows = db.conn.execute(
+            """
+            SELECT vc.video_id, vc.chapter_slug
+            FROM video_chapters vc
+            JOIN videos v ON v.video_id = vc.video_id
+            WHERE v.track_id = ?
+            ORDER BY vc.video_id, vc.chapter_slug
+            """,
+            (track_id,),
+        ).fetchall()
+        for r in vc_rows:
+            chapter_slugs_by_video.setdefault(r["video_id"], [])
+            if r["chapter_slug"] not in chapter_slugs_by_video[r["video_id"]]:
+                chapter_slugs_by_video[r["video_id"]].append(r["chapter_slug"])
+
+    subtag_breakdown = query_db.get_subtag_breakdown(db.conn, track_id)
+    chapter_coverage = query_db.get_chapter_coverage(db.conn, track_id) if has_vc else None
+
     dur_buckets = {"under_30m": 0, "30m_to_1h": 0, "1h_to_2h": 0, "over_2h": 0}
     video_index: List[Dict[str, Any]] = []
     tr_ok = 0
@@ -118,9 +143,16 @@ def run_export(
                 "title": v["title"],
                 "published_at": v["published_at"],
                 "duration_sec": dur,
+                "duration_bucket": query_db.duration_bucket(dur),
                 "view_count": int(v["view_count"] or 0),
+                "views_per_day": query_db.compute_views_per_day(
+                    int(v["view_count"] or 0), v["published_at"], v["fetched_at"]
+                ),
                 "like_count": int(v["like_count"] or 0),
                 "comment_count": int(v["comment_count"] or 0),
+                "title_patterns": query_db.extract_title_patterns(v["title"]),
+                "thumbnail_url": query_db.thumbnail_url(vid),
+                "chapter_slugs": chapter_slugs_by_video.get(vid, []),
                 "comment_buckets": comment_by_video.get(vid, {}),
                 "transcript": (
                     {
@@ -154,6 +186,8 @@ def run_export(
             "transcripts_error": tr_err,
             "total_transcript_est_tokens": total_est_tokens,
         },
+        "subtag_breakdown": subtag_breakdown,
+        "chapter_coverage": chapter_coverage,
         "top_channels": [
             {
                 "rank": r["rank"],
