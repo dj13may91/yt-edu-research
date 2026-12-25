@@ -591,6 +591,148 @@ class TestPipelineCore(unittest.TestCase):
                 self.assertIn("ganita_prakash", poly["editions"])
                 self.assertEqual(poly["top_subtags"]["concept_confusion"], 1)
 
+    def test_parse_suggest_payload(self) -> None:
+        from src.autocomplete import parse_suggest_payload
+
+        self.assertEqual(
+            parse_suggest_payload(
+                ["class 9 maths", ["class 9 maths one shot", "  class 9 maths ncert ", "class 9 maths one shot", "", 42]]
+            ),
+            ["class 9 maths one shot", "class 9 maths ncert"],
+        )
+        self.assertEqual(
+            parse_suggest_payload('["q", ["alpha", "beta"]]'),
+            ["alpha", "beta"],
+        )
+        self.assertEqual(parse_suggest_payload(b'["q", ["gamma"]]'), ["gamma"])
+        self.assertEqual(parse_suggest_payload(None), [])
+        self.assertEqual(parse_suggest_payload({}), [])
+        self.assertEqual(parse_suggest_payload([]), [])
+        self.assertEqual(parse_suggest_payload(["only_query"]), [])
+        self.assertEqual(parse_suggest_payload(["q", "not-a-list"]), [])
+        self.assertEqual(parse_suggest_payload("{invalid-json"), [])
+
+    def test_capture_track_autocomplete_mocked_and_fallback(self) -> None:
+        import json
+        from unittest.mock import MagicMock
+
+        import requests
+
+        from src.autocomplete import SUGGEST_URL, capture_track_autocomplete
+
+        chapters_cfg = {
+            "tracks": {
+                "class_9_maths": {
+                    "chapters": [
+                        {"slug": "number_systems", "queries": ["Class 9 Number System"]},
+                        {"slug": "polynomials", "queries": ["Class 9 Polynomials"]},
+                    ]
+                }
+            }
+        }
+        tracks_cfg = {
+            "tracks": {
+                "class_7_maths": {
+                    "queries": ["Class 7 Maths NCERT"],
+                }
+            }
+        }
+
+        calls = []
+
+        def fake_get(url, params=None, timeout=None):
+            calls.append((url, dict(params or {})))
+            q = (params or {}).get("q", "")
+            if "ncert" in q.lower() and "Number System" in q:
+                raise requests.ConnectionError("transient network failure")
+            resp = MagicMock()
+            resp.raise_for_status.return_value = None
+            resp.json.return_value = [
+                q,
+                [f"{q} lecture", f"{q} important", "shared suggestion"],
+            ]
+            return resp
+
+        mock_session = MagicMock(spec=requests.Session)
+        mock_session.get.side_effect = fake_get
+
+        with tempfile.TemporaryDirectory() as tmp:
+            exports_root = Path(tmp) / "exports"
+
+            # Dry-run should not call HTTP or write files.
+            dry = capture_track_autocomplete(
+                "class_9_maths",
+                chapters_config=chapters_cfg,
+                tracks_config=tracks_cfg,
+                exports_root=exports_root,
+                modifiers=("", "ncert"),
+                limit_chapters=1,
+                dry_run=True,
+                session=mock_session,
+            )
+            self.assertTrue(dry["dry_run"])
+            self.assertEqual(dry["chapters_count"], 1)
+            self.assertEqual(dry["seed_count"], 2)
+            self.assertEqual(len(calls), 0)
+            self.assertFalse((exports_root / "class_9_maths" / "autocomplete.json").exists())
+
+            # Full capture with mocked HTTP + graceful network error handling.
+            with self.assertLogs("src.autocomplete", level="WARNING"):
+                res = capture_track_autocomplete(
+                    "class_9_maths",
+                    chapters_config=chapters_cfg,
+                    tracks_config=tracks_cfg,
+                    exports_root=exports_root,
+                    modifiers=("", "ncert"),
+                    sleep_sec=0.0,
+                    session=mock_session,
+                )
+
+            self.assertEqual(res["track_id"], "class_9_maths")
+            self.assertEqual(res["seed_count"], 4)
+            self.assertEqual(res["errors"], 1)
+            self.assertTrue(all(u == SUGGEST_URL for u, _ in calls))
+            self.assertTrue(all(p["client"] == "firefox" and p["ds"] == "yt" and p["gl"] == "IN" for _, p in calls))
+
+            out_file = exports_root / "class_9_maths" / "autocomplete.json"
+            self.assertTrue(out_file.exists())
+            disk = json.loads(out_file.read_text(encoding="utf-8"))
+            self.assertEqual(set(disk.keys()), {"track_id", "fetched_at", "seed_count", "chapters"})
+            self.assertEqual(disk["track_id"], "class_9_maths")
+            self.assertEqual(disk["seed_count"], 4)
+            self.assertEqual(
+                disk["chapters"]["number_systems"],
+                sorted([
+                    "Class 9 Number System important",
+                    "Class 9 Number System lecture",
+                    "shared suggestion",
+                ]),
+            )
+            self.assertEqual(
+                disk["chapters"]["polynomials"],
+                sorted([
+                    "Class 9 Polynomials important",
+                    "Class 9 Polynomials lecture",
+                    "Class 9 Polynomials ncert important",
+                    "Class 9 Polynomials ncert lecture",
+                    "shared suggestion",
+                ]),
+            )
+
+            # Fallback to tracks.yaml when track has no chapters in chapters.yaml.
+            fb = capture_track_autocomplete(
+                "class_7_maths",
+                chapters_config=chapters_cfg,
+                tracks_config=tracks_cfg,
+                exports_root=exports_root,
+                modifiers=("", "one shot"),
+                sleep_sec=0.0,
+                session=mock_session,
+            )
+            self.assertEqual(fb["seed_count"], 2)
+            self.assertIn("general", fb["chapters"])
+            self.assertTrue((exports_root / "class_7_maths" / "autocomplete.json").exists())
+
 
 if __name__ == "__main__":
     unittest.main()
