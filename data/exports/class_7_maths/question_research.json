@@ -1,0 +1,2606 @@
+{
+  "track_id": "class_7_maths",
+  "generated_at": "2026-12-26T10:54:12+00:00",
+  "overview": {
+    "channels_with_videos": 15,
+    "videos_scanned": 263,
+    "formats": {
+      "long": 225,
+      "micro": 21,
+      "short": 17
+    },
+    "transcripts_scanned": 75,
+    "comments_scanned": 3126,
+    "video_signal_rows": 679,
+    "comment_signal_rows": 163
+  },
+  "books_summary": [
+    {
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "supply_videos": 193,
+      "supply_explicit_meta": 192,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 167,
+        "micro": 15,
+        "short": 11
+      },
+      "supply_channels": 13,
+      "supply_views": 43194930,
+      "demand_comments": 40,
+      "demand_requests": 37,
+      "demand_request_likes": 224,
+      "autocomplete_hits": 1,
+      "gap_score": 13.3
+    },
+    {
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "supply_videos": 22,
+      "supply_explicit_meta": 21,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 15,
+        "micro": 5,
+        "short": 2
+      },
+      "supply_channels": 4,
+      "supply_views": 177857,
+      "demand_comments": 4,
+      "demand_requests": 3,
+      "demand_request_likes": 31,
+      "autocomplete_hits": 10,
+      "gap_score": 5.67
+    },
+    {
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "supply_videos": 3,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 2,
+      "supply_by_format": {
+        "long": 3,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 3,
+      "supply_views": 1566301,
+      "demand_comments": 18,
+      "demand_requests": 5,
+      "demand_request_likes": 1607,
+      "autocomplete_hits": 0,
+      "gap_score": 12.45
+    },
+    {
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "supply_videos": 3,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 2,
+      "supply_by_format": {
+        "long": 3,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 2328738,
+      "demand_comments": 3,
+      "demand_requests": 2,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 9.45
+    },
+    {
+      "slug": "oswaal",
+      "label": "Oswaal",
+      "supply_videos": 2,
+      "supply_explicit_meta": 2,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 2
+      },
+      "supply_channels": 1,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "supply_videos": 1,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 1096433,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 5,
+      "gap_score": 8.0
+    },
+    {
+      "slug": "arihant",
+      "label": "Arihant / All-in-One",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 452701,
+      "demand_comments": 1,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "rs_aggarwal",
+      "label": "RS Aggarwal",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 3,
+      "demand_requests": 3,
+      "demand_request_likes": 6,
+      "autocomplete_hits": 10,
+      "gap_score": 20.92
+    },
+    {
+      "slug": "mtg",
+      "label": "MTG / Foundation",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 3.04
+    },
+    {
+      "slug": "s_chand_lakhmir",
+      "label": "S. Chand / Lakhmir Singh",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 2.0
+    }
+  ],
+  "question_types_summary": [
+    {
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "supply_videos": 55,
+      "supply_explicit_meta": 54,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 45,
+        "micro": 10,
+        "short": 0
+      },
+      "supply_channels": 9,
+      "supply_views": 20622616,
+      "demand_comments": 21,
+      "demand_requests": 21,
+      "demand_request_likes": 209,
+      "autocomplete_hits": 1,
+      "gap_score": 10.23
+    },
+    {
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "supply_videos": 26,
+      "supply_explicit_meta": 25,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 21,
+        "micro": 5,
+        "short": 0
+      },
+      "supply_channels": 6,
+      "supply_views": 820283,
+      "demand_comments": 30,
+      "demand_requests": 12,
+      "demand_request_likes": 97,
+      "autocomplete_hits": 21,
+      "gap_score": 13.17
+    },
+    {
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "supply_videos": 25,
+      "supply_explicit_meta": 19,
+      "supply_transcript_only": 6,
+      "supply_by_format": {
+        "long": 20,
+        "micro": 5,
+        "short": 0
+      },
+      "supply_channels": 3,
+      "supply_views": 1959652,
+      "demand_comments": 1,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 3.0
+    },
+    {
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "supply_videos": 20,
+      "supply_explicit_meta": 17,
+      "supply_transcript_only": 3,
+      "supply_by_format": {
+        "long": 18,
+        "micro": 1,
+        "short": 1
+      },
+      "supply_channels": 4,
+      "supply_views": 3362094,
+      "demand_comments": 20,
+      "demand_requests": 19,
+      "demand_request_likes": 22,
+      "autocomplete_hits": 19,
+      "gap_score": 16.84
+    },
+    {
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "supply_videos": 20,
+      "supply_explicit_meta": 17,
+      "supply_transcript_only": 3,
+      "supply_by_format": {
+        "long": 19,
+        "micro": 0,
+        "short": 1
+      },
+      "supply_channels": 6,
+      "supply_views": 6535708,
+      "demand_comments": 9,
+      "demand_requests": 1,
+      "demand_request_likes": 2,
+      "autocomplete_hits": 0,
+      "gap_score": 0.94
+    },
+    {
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "supply_videos": 18,
+      "supply_explicit_meta": 18,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 13,
+        "micro": 5,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 82675,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 0.91
+    },
+    {
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "supply_videos": 13,
+      "supply_explicit_meta": 8,
+      "supply_transcript_only": 5,
+      "supply_by_format": {
+        "long": 13,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 5,
+      "supply_views": 5978195,
+      "demand_comments": 3,
+      "demand_requests": 3,
+      "demand_request_likes": 8,
+      "autocomplete_hits": 1,
+      "gap_score": 3.28
+    },
+    {
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "supply_videos": 9,
+      "supply_explicit_meta": 3,
+      "supply_transcript_only": 6,
+      "supply_by_format": {
+        "long": 9,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 4,
+      "supply_views": 3279053,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "word_problems",
+      "label": "Word Problems / Applications",
+      "supply_videos": 6,
+      "supply_explicit_meta": 5,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 6,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 4,
+      "supply_views": 6067290,
+      "demand_comments": 2,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "hots_tricky",
+      "label": "HOTS / Hard / Tricky Questions",
+      "supply_videos": 3,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 2,
+      "supply_by_format": {
+        "long": 3,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 2,
+      "supply_views": 199496,
+      "demand_comments": 2,
+      "demand_requests": 2,
+      "demand_request_likes": 20,
+      "autocomplete_hits": 3,
+      "gap_score": 7.19
+    },
+    {
+      "slug": "olympiad_foundation",
+      "label": "Olympiad / JEE / NEET Foundation",
+      "supply_videos": 2,
+      "supply_explicit_meta": 2,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 1457577,
+      "demand_comments": 3,
+      "demand_requests": 1,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.95
+    },
+    {
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "supply_videos": 2,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 2,
+      "supply_by_format": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 194732,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 3.6
+    }
+  ],
+  "channel_matrix": [
+    {
+      "channel_id": "UChqNc09kRGBohHir7p3G7uA",
+      "channel_title": "knkg learn easy",
+      "videos_total": 23,
+      "formats": {
+        "long": 15,
+        "micro": 4,
+        "short": 4
+      },
+      "views_total": 565324,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCkvAw9vZlHKoD5abvkH2c1A",
+      "channel_title": "Xylem CBSE Class 7",
+      "videos_total": 21,
+      "formats": {
+        "long": 15,
+        "micro": 5,
+        "short": 1
+      },
+      "views_total": 64189,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 16
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 5
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 2
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        },
+        {
+          "slug": "hots_tricky",
+          "label": "HOTS / Hard / Tricky Questions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCIULpu38rn17KjiRXY0-TOQ",
+      "channel_title": "Ranveer Maths 7",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 5,
+        "short": 0
+      },
+      "views_total": 6647595,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 20
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 19
+        }
+      ]
+    },
+    {
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 2,
+        "short": 3
+      },
+      "views_total": 2767760,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 20
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 1
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 11
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 6
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 5
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 4
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 4
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 3
+        }
+      ]
+    },
+    {
+      "channel_id": "UCaEojug2LXylY1dfFVE4xGw",
+      "channel_title": "@ Kaliyaan Tv",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 5
+      },
+      "views_total": 1038736,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 18
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 1
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCcdlZGFCT-pJv3-SQwAQ-5Q",
+      "channel_title": "Mathematics Class VII",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 5,
+        "short": 0
+      },
+      "views_total": 88146,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 19
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 18
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "pyq",
+          "label": "PYQs (Previous Year Questions)",
+          "videos": 18
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 18
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 18
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 17
+        }
+      ]
+    },
+    {
+      "channel_id": "UCOtpCsZxYQNtUtQi6NVRIFg",
+      "channel_title": "CBSE Worldz",
+      "videos_total": 19,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 4
+      },
+      "views_total": 844000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 19
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 2
+        },
+        {
+          "slug": "oswaal",
+          "label": "Oswaal",
+          "videos": 2
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 15071251,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        },
+        {
+          "slug": "rd_sharma",
+          "label": "RD Sharma",
+          "videos": 3
+        },
+        {
+          "slug": "ncert_exemplar",
+          "label": "NCERT Exemplar",
+          "videos": 1
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 10
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 2
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 2
+        },
+        {
+          "slug": "word_problems",
+          "label": "Word Problems / Applications",
+          "videos": 1
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 1
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 10395006,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 4
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 3
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        },
+        {
+          "slug": "word_problems",
+          "label": "Word Problems / Applications",
+          "videos": 2
+        },
+        {
+          "slug": "olympiad_foundation",
+          "label": "Olympiad / JEE / NEET Foundation",
+          "videos": 2
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 2
+        }
+      ]
+    },
+    {
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 5454313,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 9
+        },
+        {
+          "slug": "arihant",
+          "label": "Arihant / All-in-One",
+          "videos": 1
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 7
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 3
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 2
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 2
+        },
+        {
+          "slug": "word_problems",
+          "label": "Word Problems / Applications",
+          "videos": 2
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 2580118,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 11
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCQ60JFypHS_hvZadpnjdGbQ",
+      "channel_title": "The Teachers Guild",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 605000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 13
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 2
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        }
+      ]
+    },
+    {
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 507700,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCi-J9CCaQ8w427GPHmoQGHA",
+      "channel_title": "Vedantu CBSE Foundation",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 109715,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 10
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCWVVNI7ePdOUipYw_mt3hDA",
+      "channel_title": "CARB ACADEMY",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 19938,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 8
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        }
+      ]
+    }
+  ],
+  "chapter_matrix": [],
+  "autocomplete_demand": {
+    "captured_at": "2026-12-26T10:54:12+00:00",
+    "base_query": "class 7 maths",
+    "queries": [
+      {
+        "query": "class 7 maths important questions",
+        "suggestions": [
+          "class 7 maths important questions",
+          "class 7 maths important questions onam exam",
+          "class 7 maths important questions for annual exam 2026",
+          "class 7 maths important questions for half yearly exam 2026",
+          "class 7 maths important questions for onam exam 2026",
+          "class 7 maths important questions for christmas exam",
+          "class 7 maths important questions for final exam 2026",
+          "class 7 maths important questions 2026",
+          "class 7 maths important questions and answers",
+          "class 7 maths important questions for quarterly exam"
+        ]
+      },
+      {
+        "query": "class 7 maths ncert exemplar",
+        "suggestions": [
+          "ncert exemplar class 7 maths",
+          "class 10 maths ch 7 ncert exemplar",
+          "ncert exemplar class 7 maths book review",
+          "class 10 maths chapter 7 ncert exemplar",
+          "class 7 maths exemplar chapter 1"
+        ]
+      },
+      {
+        "query": "class 7 maths rd sharma",
+        "suggestions": [
+          "class 7 maths rd sharma",
+          "class 7 maths rd sharma ch 8",
+          "class 7 maths rd sharma lines and angles",
+          "class 7 maths rd sharma chapter 1",
+          "class 7th maths rd sharma",
+          "magnet brains class 7 maths rd sharma",
+          "class 7 maths chapter 3 rd sharma",
+          "class 7th rd sharma maths book",
+          "class 10 maths chapter 7 rd sharma",
+          "class 11 maths rd sharma chapter 7 exercise 7.1"
+        ]
+      },
+      {
+        "query": "class 7 maths rs aggarwal",
+        "suggestions": [
+          "class 7 maths rs aggarwal",
+          "class 7 maths rs aggarwal chapter 5 exercise 5c",
+          "class 7 maths rs aggarwal part 2 chapter 1",
+          "class 7 maths rs aggarwal chapter 5 exercise 5a",
+          "class 7 maths rs aggarwal chapter 3 exercise 3b",
+          "class 7 maths rs aggarwal chapter 1 book 2",
+          "class 7 maths rs aggarwal chapter 1",
+          "class 7 maths rs aggarwal chapter 5 exercise 5b",
+          "class 7 maths rs aggarwal chapter 7 exercise 7a",
+          "class 7 maths rs aggarwal chapter 6 exercise 6a"
+        ]
+      },
+      {
+        "query": "class 7 maths mcq",
+        "suggestions": [
+          "class 7 maths mcq questions",
+          "class 7 maths mcq",
+          "class 7 math mcq suggestion",
+          "class 7 math mcq chapter 1",
+          "class 7 math mcq final exam",
+          "class 7 math mcq solve",
+          "class 7 math mcq chapter 2",
+          "class 7 math mcq chapter 3",
+          "class 7th maths mcq",
+          "class 7 math mcq chapter 5"
+        ]
+      },
+      {
+        "query": "class 7 maths case study questions",
+        "suggestions": [
+          "class 7 maths case study based questions",
+          "class 7 case study questions maths",
+          "class 10 maths chapter 7 case study questions"
+        ]
+      },
+      {
+        "query": "class 7 maths sample paper",
+        "suggestions": [
+          "class 7 maths sample paper",
+          "class 7 maths sample paper half yearly",
+          "class 7 maths sample paper 2026",
+          "class 7 maths sample paper pt 1",
+          "class 7 maths sample paper kv teachers guild",
+          "class 7 maths sample paper pt 1 2026",
+          "class 7 maths sample paper hindi medium",
+          "class 7 maths sample paper mid term 2026",
+          "class 7 maths sample paper half yearly 2026",
+          "class 7 maths sample paper solution"
+        ]
+      },
+      {
+        "query": "class 7 maths extra questions",
+        "suggestions": [
+          "class 7 maths extra questions",
+          "class 7 maths important questions",
+          "class 7 maths important questions onam exam",
+          "class 7 maths important questions for annual exam 2026",
+          "class 7 maths important questions for half yearly exam 2026",
+          "class 7 maths important questions for christmas exam",
+          "class 7 maths important questions 2026",
+          "class 7 maths important questions for onam exam 2026",
+          "class 7 maths important questions for half yearly exam 2025",
+          "class 7 maths important questions and answers"
+        ]
+      },
+      {
+        "query": "class 7 maths hots questions",
+        "suggestions": [
+          "dav class 7 maths chapter 8 hots questions",
+          "dav class 7 maths chapter 9 hots and enrichment questions",
+          "maths hots questions class 10"
+        ]
+      },
+      {
+        "query": "class 7 maths previous year questions",
+        "suggestions": [
+          "class 7 maths previous year question paper onam exam",
+          "class 7 maths previous year question paper christmas exam",
+          "class 7 maths previous question paper",
+          "class 7 maths previous year question paper"
+        ]
+      },
+      {
+        "query": "best book for class 7 maths",
+        "suggestions": [
+          "best book for class 7 maths",
+          "best book for class 7th maths",
+          "best maths book for class 7 icse",
+          "best mathematics book for class 7"
+        ]
+      },
+      {
+        "query": "class 7 maths best reference book",
+        "suggestions": [
+          "best reference book for class 7",
+          "class 10 maths best reference book"
+        ]
+      },
+      {
+        "query": "class 7 maths which book is best",
+        "suggestions": []
+      }
+    ],
+    "book_suggestion_hits": {
+      "rd_sharma": 10,
+      "rs_aggarwal": 10,
+      "question_bank_sample_paper": 10,
+      "ncert_exemplar": 5,
+      "ncert": 1
+    },
+    "question_type_suggestion_hits": {
+      "sample_paper_exam": 21,
+      "important_repeated": 19,
+      "mcq_objective": 10,
+      "case_study": 3,
+      "hots_tricky": 3,
+      "pyq": 3,
+      "ncert_exercise": 1,
+      "practice_extra_numericals": 1
+    }
+  },
+  "evidence": {
+    "top_book_and_question_requests": [
+      {
+        "comment_id": "Ugyd49RPPmdyOUEYNiV4AaABAg",
+        "video_id": "8H5xsT9Q6P8",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "video_title": "Perimeter and Area || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "like_count": 1300,
+        "signal_score": 7.171,
+        "books": [
+          "together_with_full_marks"
+        ],
+        "question_types": [],
+        "text": "dont take risk !\nlike if you want full marks.\nMERI KAALI JABAN HAI"
+      },
+      {
+        "comment_id": "UgwGnjLqAtTFMEggAJR4AaABAg",
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+        "like_count": 298,
+        "signal_score": 15.214,
+        "books": [
+          "together_with_full_marks"
+        ],
+        "question_types": [],
+        "text": "Exams are near😰\nNothing is clear❌\nBut don't worry😌\nNo need to fear😇\nWhen our legendary maths sir is here😎\n\n( By the way thank you so much sir this helped me a lot I didn't understand anything from this chapter in the class but when I saw your video lecture my all concepts are clear now and this helped me in scoring ful"
+      },
+      {
+        "comment_id": "Ugx595z1imJOFJlxyQF4AaABAg",
+        "video_id": "1IMynH1SagY",
+        "channel_title": "Magnet Brains",
+        "video_title": "Fractions Class 7 Chapter 2 | Fractions and Decimals | Class 7 Maths",
+        "like_count": 93,
+        "signal_score": 11.86,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Get Notes Here:- https://www.pabbly.com/out/magnet-brains\r\nPrevious Video : NCERT Ex 1.1/ Ex 1.2/ Ex 1.3/ Ex 1.4 (Complete Solutions) - https://www.youtube.com/watch?v=7MC7vnGs7T0\r\nNext Video : Fraction and Decimals ( Part-2) - https://www.youtube.com/watch?v=nH4c5k-YSLQ"
+      },
+      {
+        "comment_id": "UgwN_Fk1AEpE5-Z3vuh4AaABAg",
+        "video_id": "7MC7vnGs7T0",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 1 - NCERT Ex 1.1/ Ex 1.2/ Ex 1.3/ Ex 1.4 (Complete Solutions) | Class 7 Maths",
+        "like_count": 33,
+        "signal_score": 5.497,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir in question 1 of exercise 1.3 what is the answer of g part btw thank you sir nice explaination 🙏"
+      },
+      {
+        "comment_id": "UgyVJGg0C45MhmlDqUB4AaABAg",
+        "video_id": "I3OxyGWbI44",
+        "channel_title": "PW Class 7",
+        "video_title": "Parallel and Intersecting Lines Class 7 One Shot || Maths || Priyanshu Sir",
+        "like_count": 21,
+        "signal_score": 8.814,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Sir please make a sample paper of this chapter 🙏🙏"
+      },
+      {
+        "comment_id": "UgxJZSmw_5UdHdm2ocJ4AaABAg",
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+        "like_count": 13,
+        "signal_score": 10.019,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Doubt: Sir exercise 5.1 q8 mai bola gaya hai ki angle 45° se bada hai naki equal toh other angle 45° se less than hoga sir please sir take seriously"
+      },
+      {
+        "comment_id": "UgzbC3ZVz3qfGNHiCaZ4AaABAg",
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+        "like_count": 10,
+        "signal_score": 3.562,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Exercise 5.2 question iii \nInterior angles on the same side of transversal the sum of the angles are 180°"
+      },
+      {
+        "comment_id": "UgxCRJBEOUDxnb-6Cp54AaABAg",
+        "video_id": "76YiKcI7IVs",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 9 Exercise 9.2 | Rational Numbers | NCERT Class 7 Maths",
+        "like_count": 9,
+        "signal_score": 5.0,
+        "books": [
+          "together_with_full_marks"
+        ],
+        "question_types": [],
+        "text": "I hope i got full marks tomorrow\nPlease pin me 🎉🎉🎉"
+      },
+      {
+        "comment_id": "Ugyf_9f6xhQXCGXOgv54AaABAg",
+        "video_id": "N0x9BypQgM0",
+        "channel_title": "Magnet Brains",
+        "video_title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Profit & Loss |Class 7 Maths",
+        "like_count": 9,
+        "signal_score": 4.0,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [],
+        "text": "@Magnet Brains Sir app topic se related Question Bank bhi provide karate h kya?\nPlease sir answer me i am a student i always watch your vedios for clearing my concepts, but please sir kya app Questions bhi provide karate h kya?"
+      },
+      {
+        "comment_id": "UgyZNTAPXSQrAVh1qXp4AaABAg",
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+        "like_count": 8,
+        "signal_score": 7.631,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Ex 5.1 no 8 = less than 8 . sir has got a mistake 😅. but anyways he thought so much about mathematics lessons and concepts and everyone gets atleast one mistake in his life . thank you sir ❤ mb and ❤ sir ."
+      },
+      {
+        "comment_id": "Ugw5xjl6rnhH6_HSny94AaABAg",
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+        "like_count": 7,
+        "signal_score": 6.355,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Exercise 5.1 question number 8 the answer is wrong 1:03:02 . The answer will be smaller than 45 degree because if the complement is greater than 45 degree  than the other complement needs be smaller than 45 because otherwise it will be greater than 90. For e.g if the complement is 60 than the other complement will be 3"
+      },
+      {
+        "comment_id": "UgxpMGT-0Nhr4nAHGHV4AaABAg",
+        "video_id": "iMfHrB7pSbc",
+        "channel_title": "Magnet Brains",
+        "video_title": "Comparing Quantities - Ex 8.3 | NCERT Maths Class 7 Chapter 8",
+        "like_count": 7,
+        "signal_score": 4.555,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Thank you 😊 sir apne Ex 8.3  ke saare douts clear kar de thank you  sir🤗🤗"
+      },
+      {
+        "comment_id": "UgwkTw8DqCVD3Cbdmpl4AaABAg",
+        "video_id": "76YiKcI7IVs",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 9 Exercise 9.2 | Rational Numbers | NCERT Class 7 Maths",
+        "like_count": 6,
+        "signal_score": 6.268,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "sir ex 9.2 in q 1 (iv,v,vi) parts are missing"
+      },
+      {
+        "comment_id": "UgzKKWg2yBhzZ1Vuplt4AaABAg",
+        "video_id": "yrFohEJhFoo",
+        "channel_title": "Mathematics Class VII",
+        "video_title": "Introduction - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+        "like_count": 5,
+        "signal_score": 14.267,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Mam aapne itne easy way se padhaya hai ki ab mujhe koi doubt nahi hai class mein jab teacher padhate hai toh bhi samjh nahi aata lekin aapke padhane se sab samajh aa gaya now I hope ki mai exam mein top karungi pichhle baar bhi mere achhe Mark's aaye the maine aapki hi vedios dekhi thi but mam ch 7 ex7.2 q 6 aapke samj"
+      },
+      {
+        "comment_id": "UgzYJsHVGz164PHPzo94AaABAg",
+        "video_id": "Wa3ZBo-_XH0",
+        "channel_title": "PW Class 7",
+        "video_title": "A Tale Of Three Intersecting Lines Class 7  Chapter 7 Maths || One Shot",
+        "like_count": 5,
+        "signal_score": 7.767,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir ganita prakash part 2 is come please 🙏 use padha do"
+      },
+      {
+        "comment_id": "Ugz15fo1qGubj_MozKR4AaABAg",
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+        "like_count": 5,
+        "signal_score": 3.167,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "👇\n\n\n\n\n\n0:00 Introduction\r\n6:42 Complementary Angles\r\n8:54 Supplementary Angles\r\n11:33 Adjacent Angles\r\n17:16 Linear Pair\r\n23:27 Vertically Opposite Angles\r\n26:34 Pairs of Lines\r\n43:48 Angles made by a Transversal\r\n47:43 Exercise 5.1: Question - 1 to 7 \r\n1:02:54 Question - 8 to 10\r\n1:12:07 Question - 11 to 14\r\n1:26:36 E"
+      },
+      {
+        "comment_id": "UgxUXPxn7vsip7GGJdJ4AaABAg",
+        "video_id": "N0x9BypQgM0",
+        "channel_title": "Magnet Brains",
+        "video_title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Profit & Loss |Class 7 Maths",
+        "like_count": 4,
+        "signal_score": 7.848,
+        "books": [
+          "rs_aggarwal"
+        ],
+        "question_types": [],
+        "text": "Sir please make videos of question solving of Profit loss chapter of RS AGARWAL book Class 7"
+      },
+      {
+        "comment_id": "UgzlAh9OFUA5tF3nokN4AaABAg",
+        "video_id": "TQtk3VBoftU",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "Class 7 Science Chapter 4 | The World of Metals And Non Metals | One Shot🔥 l New NCERT #cbse #class8",
+        "like_count": 4,
+        "signal_score": 7.648,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Class 8 sst new ncert part 2 one shots please"
+      },
+      {
+        "comment_id": "UgySu3nRPs3inV53QXF4AaABAg",
+        "video_id": "ri-xzVitzkM",
+        "channel_title": "PW Class 7",
+        "video_title": "Geometric Twins Class 7 One Shot || Maths Ganita Prakash Part 2 || Priyanshu Sir",
+        "like_count": 4,
+        "signal_score": 7.648,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir pt me ganita prakash part2 ka ch7 aa raha hai finding the unknown pls uska explanation video send kar dijiye. Paper is day after tomorrow😢"
+      },
+      {
+        "comment_id": "Ugyg8vr-k8vX76EgiIh4AaABAg",
+        "video_id": "7MC7vnGs7T0",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 1 - NCERT Ex 1.1/ Ex 1.2/ Ex 1.3/ Ex 1.4 (Complete Solutions) | Class 7 Maths",
+        "like_count": 4,
+        "signal_score": 6.248,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir your class is very very nice thanks @magnet brains to explain the first ex 1.1 thanks"
+      },
+      {
+        "comment_id": "UgwLKbCoSnxKPvVbNTZ4AaABAg",
+        "video_id": "wZV1FFYb9k8",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles - Introduction | NCERT Class 7 Maths",
+        "like_count": 4,
+        "signal_score": 4.248,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Thank you sir i was not knowing a little also maths from exercise 2.2, 2.3,till 3.2"
+      },
+      {
+        "comment_id": "UgyqGcJJwHfxxTH0aHV4AaABAg",
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+        "like_count": 4,
+        "signal_score": 3.048,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Exercise 5.1 ka 8th question rong hai sar usmein less than 45° aaega jis jis ko yahan Sahi lagta hai vahan"
+      },
+      {
+        "comment_id": "Ugx27yYxS_IAR5kpy254AaABAg",
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+        "like_count": 4,
+        "signal_score": 3.048,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir I have a question Ex 5.1 Q5. Ans can be 40 + 40 = 180."
+      },
+      {
+        "comment_id": "UgzwYk3fQ7kJfBIb0kR4AaABAg",
+        "video_id": "ppBK3sk0fiU",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "CLASS 7 HALF YEARLY 🚨 ये Questions छोड़ना मत! | Most Imp. Questions | Science, Maths & SST 🔥#class7",
+        "like_count": 2,
+        "signal_score": 6.016,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "6:33  old ncert ? Pls"
+      },
+      {
+        "comment_id": "UgyA1f0ys-J7tpjUdIx4AaABAg",
+        "video_id": "SbRPJdyexJE",
+        "channel_title": "PW Class 7",
+        "video_title": "A Peek Beyond the Point | Class 7 Maths | One Shot by Priyanshu Sir",
+        "like_count": 2,
+        "signal_score": 3.516,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir NCERT ko aapse sikhna chahiye\n\nI will only like because no one else will 😢"
+      },
+      {
+        "comment_id": "Ugw0LQE1SCJghV6CTIl4AaABAg",
+        "video_id": "N0x9BypQgM0",
+        "channel_title": "Magnet Brains",
+        "video_title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Profit & Loss |Class 7 Maths",
+        "like_count": 2,
+        "signal_score": 2.916,
+        "books": [
+          "rs_aggarwal"
+        ],
+        "question_types": [],
+        "text": "Thanks sir i had some doubts on this topic now my doubts are cleared and sir can you make vids of rs aggarwal pls"
+      },
+      {
+        "comment_id": "Ugzh_MFvaiEEmrtxgmR4AaABAg",
+        "video_id": "k9ZqiYEJ58c",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "Class 7 Periodic Test 2 | 4 Subjects in 2 Hours 🔥 Most Important NCERT Questions #class7",
+        "like_count": 1,
+        "signal_score": 7.752,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Class 7th ke Periodic Test 2 (PT-2) ke liye NCERT khol li… ab samajh nahi aa raha ki important kya hai aur paper mein kya aane wala hai? 👀\r\n\r\nMaths, Science, SST aur English ke ALL SUBJECTS PAPER OUT ho chuke hain! Ab apne question papers check karo aur dekho ki exam mein kis tarah ke questions pooche gaye hain.\r\n\r\n📐 M"
+      },
+      {
+        "comment_id": "Ugz1fox-2flY_qMXh8Z4AaABAg",
+        "video_id": "ppBK3sk0fiU",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "CLASS 7 HALF YEARLY 🚨 ये Questions छोड़ना मत! | Most Imp. Questions | Science, Maths & SST 🔥#class7",
+        "like_count": 1,
+        "signal_score": 7.252,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "mam its class 8 pls upload the videos of some natural phenomena chapter fast before 10 sept and pls uupload test of friction and other chapters of old ncert"
+      },
+      {
+        "comment_id": "UgwYzcp_wHkXZHKv-J14AaABAg",
+        "video_id": "d2JbM1ySxnA",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "video_title": "Exponents And Powers | Cheat Sheet Series For Class 7th",
+        "like_count": 1,
+        "signal_score": 4.252,
+        "books": [
+          "mtg"
+        ],
+        "question_types": [],
+        "text": "Sir mara school wala na foundation lagwa rakhi usme bhaut advance question ha plz mtg ki book ki bhi banao video plzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzplzzzzzzzzzzzzzzz"
+      },
+      {
+        "comment_id": "UgwaZIM4DYfZXeiIKQp4AaABAg",
+        "video_id": "4TviKWiNWiY",
+        "channel_title": "Mathematics Class VII",
+        "video_title": "Q 4(e to j), Ex 11.3 - Exponents & Powers - Chapter 11, Maths Class 7th - NCERT",
+        "like_count": 1,
+        "signal_score": 4.252,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Ma’am please class 7 ganita prakash"
+      },
+      {
+        "comment_id": "UgwhXZ3d7TUguzssch94AaABAg",
+        "video_id": "F0p742ng3-M",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "Class 7 Science Chapter 2 | Acids, Bases & Neutral | Full Chapter in One Shot l New NCERT",
+        "like_count": 1,
+        "signal_score": 4.252,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Please mam make video for class 6th new NCERT . 🙏"
+      },
+      {
+        "comment_id": "UgxluIz20HwTXnCyNLd4AaABAg",
+        "video_id": "k9ZqiYEJ58c",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "Class 7 Periodic Test 2 | 4 Subjects in 2 Hours 🔥 Most Important NCERT Questions #class7",
+        "like_count": 1,
+        "signal_score": 3.052,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [],
+        "text": "Mam next Topper juniors ka question bank handwritten notes"
+      },
+      {
+        "comment_id": "UgzDcKDRVmcWkcQyRiB4AaABAg",
+        "video_id": "4TviKWiNWiY",
+        "channel_title": "Mathematics Class VII",
+        "video_title": "Q 4(e to j), Ex 11.3 - Exponents & Powers - Chapter 11, Maths Class 7th - NCERT",
+        "like_count": 0,
+        "signal_score": 6.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Please teach class 7 new ncert"
+      },
+      {
+        "comment_id": "UgwLJUQa8rCmipb4ps14AaABAg",
+        "video_id": "76YiKcI7IVs",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 9 Exercise 9.2 | Rational Numbers | NCERT Class 7 Maths",
+        "like_count": 0,
+        "signal_score": 6.2,
+        "books": [
+          "together_with_full_marks"
+        ],
+        "question_types": [],
+        "text": "Thanks sir to clear my all doubt and I will get full marks in the exam"
+      },
+      {
+        "comment_id": "UgzhmjXRnin3A2_s-Ud4AaABAg",
+        "video_id": "A78t_loRqN4",
+        "channel_title": "Mathematics Class VII",
+        "video_title": "Q 8(a & b), Ex 2.2 - Fractions & Decimals - Chapter 2, Maths Class 7th - NCERT",
+        "like_count": 0,
+        "signal_score": 5.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sorry to say this but,Actually Mam you are teaching Wrong book the updated book of class 7 is ganita prakash"
+      },
+      {
+        "comment_id": "UgySFKORHDymSAq7IQB4AaABAg",
+        "video_id": "ppBK3sk0fiU",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "CLASS 7 HALF YEARLY 🚨 ये Questions छोड़ना मत! | Most Imp. Questions | Science, Maths & SST 🔥#class7",
+        "like_count": 0,
+        "signal_score": 5.6,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Pranav sir hamari new ncert me part2 bhi , aapke padhane ka wait karenge"
+      },
+      {
+        "comment_id": "Ugwc2VkO51aSpdry7mB4AaABAg",
+        "video_id": "ppBK3sk0fiU",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "CLASS 7 HALF YEARLY 🚨 ये Questions छोड़ना मत! | Most Imp. Questions | Science, Maths & SST 🔥#class7",
+        "like_count": 0,
+        "signal_score": 5.6,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Bhaiya new ncert ka part 2 nahi ka rahe kya jo part 1 me hai 7 chapter usme 5 chapter to aa rahe hai"
+      },
+      {
+        "comment_id": "UgyS_sdKbTgzcm0SkA94AaABAg",
+        "video_id": "wZV1FFYb9k8",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 7 Maths Chapter 5 | Lines and Angles - Introduction | NCERT Class 7 Maths",
+        "like_count": 0,
+        "signal_score": 4.6,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir you explained very nice of chapter 5 Lines and Angles and you give notes also of this chapter 5 Lines and And Angles Exercise 5.2"
+      },
+      {
+        "comment_id": "UgwOOk-VHeOmebC-3IF4AaABAg",
+        "video_id": "YaJr-xSk3n4",
+        "channel_title": "Magnet Brains",
+        "video_title": "Percentage Chapter 11 Rd Sharma Solutions | Rd Sharma Class 7 Maths | Maths Class 7",
+        "like_count": 0,
+        "signal_score": 4.0,
+        "books": [
+          "rd_sharma",
+          "rs_aggarwal"
+        ],
+        "question_types": [
+          "hots_tricky"
+        ],
+        "text": "Understood everything but RS AGARWAL have more hard question then RD sharma please make a video of RS Agarwal class 7th ch-10 percentage 🙏"
+      },
+      {
+        "comment_id": "UgzKgFVF9SB7LxQ24W94AaABAg",
+        "video_id": "A78t_loRqN4",
+        "channel_title": "Mathematics Class VII",
+        "video_title": "Q 8(a & b), Ex 2.2 - Fractions & Decimals - Chapter 2, Maths Class 7th - NCERT",
+        "like_count": 0,
+        "signal_score": 3.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Mam Ncert ki new book aayi hai class 7th ki ganita Parkash plz wo study karwaya"
+      },
+      {
+        "comment_id": "UgxyL1ql_qyePNbeYtZ4AaABAg",
+        "video_id": "vaGnZsigCoY",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "Class 7 Science Chapter 5 |  Changes Around Us: Physical & Chemical🧪 | One Shot🔥l New NCERT #class8",
+        "like_count": 0,
+        "signal_score": 3.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Please Old ncert classes class 7"
+      },
+      {
+        "comment_id": "UgwAvrOxMC8tYjO2j454AaABAg",
+        "video_id": "HBPceiu5POY",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "video_title": "Arithmetic Expressions Class 7 One Shot || Maths",
+        "like_count": 0,
+        "signal_score": 3.0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sar uska NCERT exercise 2.2 ka first wala ek number ka jo homework diya tha uska 142 answer aaega  kya answer sahi hai uska reply de Sar please"
+      },
+      {
+        "comment_id": "Ugx0NuCbLP_ZGbYnzMl4AaABAg",
+        "video_id": "A78t_loRqN4",
+        "channel_title": "Mathematics Class VII",
+        "video_title": "Q 8(a & b), Ex 2.2 - Fractions & Decimals - Chapter 2, Maths Class 7th - NCERT",
+        "like_count": 0,
+        "signal_score": 3.0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Mam please ex 2.3 , 2.4 , 2.5"
+      },
+      {
+        "comment_id": "Ugw0zer-CPIVOzMCyWB4AaABAg",
+        "video_id": "4TviKWiNWiY",
+        "channel_title": "Mathematics Class VII",
+        "video_title": "Q 4(e to j), Ex 11.3 - Exponents & Powers - Chapter 11, Maths Class 7th - NCERT",
+        "like_count": 0,
+        "signal_score": 2.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Mam plss class 7 new ganita prakash chapter 1 large number around ua plsss mam"
+      },
+      {
+        "comment_id": "UgybzmVzkmDZ-FW7Ejh4AaABAg",
+        "video_id": "4TviKWiNWiY",
+        "channel_title": "Mathematics Class VII",
+        "video_title": "Q 4(e to j), Ex 11.3 - Exponents & Powers - Chapter 11, Maths Class 7th - NCERT",
+        "like_count": 0,
+        "signal_score": 2.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Mam plss class 7 new book ganita prakash plss"
+      },
+      {
+        "comment_id": "UgwuRCUwiO9dene2wh94AaABAg",
+        "video_id": "ppBK3sk0fiU",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "CLASS 7 HALF YEARLY 🚨 ये Questions छोड़ना मत! | Most Imp. Questions | Science, Maths & SST 🔥#class7",
+        "like_count": 0,
+        "signal_score": 2.6,
+        "books": [
+          "ncert_exemplar",
+          "rd_sharma",
+          "s_chand_lakhmir"
+        ],
+        "question_types": [],
+        "text": "sir humari teacher exemplar lakhmir singh rds rsa se questions utha ke dete h"
+      },
+      {
+        "comment_id": "UgxgvgHY1mindDDXUf94AaABAg",
+        "video_id": "YaJr-xSk3n4",
+        "channel_title": "Magnet Brains",
+        "video_title": "Percentage Chapter 11 Rd Sharma Solutions | Rd Sharma Class 7 Maths | Maths Class 7",
+        "like_count": 0,
+        "signal_score": 2.0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir question no. 13,14 and 15 also in exercise 11.6"
+      },
+      {
+        "comment_id": "Ugy5Ek69w9kxE4bjgQR4AaABAg",
+        "video_id": "paTLQde3PbA",
+        "channel_title": "Mathematics Class VII",
+        "video_title": "Q 5, Ex 9.2 - Perimeter & Area - Chapter 9, Maths Class 7th - NCERT, CBSE",
+        "like_count": 0,
+        "signal_score": 2.0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Excuse me exercise 11.1 nahi hai 9.2 hai"
+      },
+      {
+        "comment_id": "UgwylN58jkGzEpvhnph4AaABAg",
+        "video_id": "nFPEpTdMyno",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "Class 7 SST Part 2 🔥 New NCERT Complete Book Analysis | Next Toppers #class7 #class7sst #newncertsst",
+        "like_count": 0,
+        "signal_score": 1.5,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "NCERT ki books change hui haii kya.. ??"
+      },
+      {
+        "comment_id": "UgxoTw5Zyu2STOX3lhB4AaABAg",
+        "video_id": "ZxZtQbwp9o4",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "Indian and Her Neighbours🏡 l Class 7 SST l One Shot🔥Chapter 2 l New NCERT Term 2 #class7 #cbse #sst",
+        "like_count": 0,
+        "signal_score": 1.0,
+        "books": [
+          "together_with_full_marks"
+        ],
+        "question_types": [],
+        "text": "Mam golden guide ke hisab se pdhao na plz"
+      }
+    ],
+    "top_question_videos": [
+      {
+        "video_id": "7MC7vnGs7T0",
+        "channel_title": "Magnet Brains",
+        "title": "Class 7 Maths Chapter 1 - NCERT Ex 1.1/ Ex 1.2/ Ex 1.3/ Ex 1.4 (Complete Solutions) | Class 7 Maths",
+        "format_bucket": "long",
+        "duration_sec": 12027,
+        "view_count": 3966154,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "word_problems"
+        ]
+      },
+      {
+        "video_id": "3tjGLyfjVKU",
+        "channel_title": "Next Toppers Juniors",
+        "title": "Next toppers Lame jokes Ep 1🤣#nexttoppers #class8 #class7 #cbse #lamejokes #funny #ncert #relatable",
+        "format_bucket": "micro",
+        "duration_sec": 85,
+        "view_count": 1370495,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "YKBsYF2RtnQ",
+        "channel_title": "Magnet Brains",
+        "title": "Integers - Introduction | Class 7 Maths Chapter 1",
+        "format_bucket": "long",
+        "duration_sec": 3984,
+        "view_count": 1319020,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "mcq_objective",
+          "ncert_exercise",
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "iUKNyQiSzAQ",
+        "channel_title": "Magnet Brains",
+        "title": "Class 7 Maths Chapter 5 Exercise 5.1 | Lines and Angles | NCERT Class 7 Maths",
+        "format_bucket": "long",
+        "duration_sec": 2383,
+        "view_count": 1259145,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "7QjhVrz60So",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Integers || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 5003,
+        "view_count": 1107263,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "iMfHrB7pSbc",
+        "channel_title": "Magnet Brains",
+        "title": "Comparing Quantities - Ex 8.3 | NCERT Maths Class 7 Chapter 8",
+        "format_bucket": "long",
+        "duration_sec": 2814,
+        "view_count": 1096433,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "title": "Class 7 Maths Chapter 5 | Lines and Angles Full Chapter Explanation & NCERT Solutions",
+        "format_bucket": "long",
+        "duration_sec": 7980,
+        "view_count": 1070280,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "wZV1FFYb9k8",
+        "channel_title": "Magnet Brains",
+        "title": "Class 7 Maths Chapter 5 | Lines and Angles - Introduction | NCERT Class 7 Maths",
+        "format_bucket": "long",
+        "duration_sec": 2931,
+        "view_count": 1016204,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "tLS6vLIYOso",
+        "channel_title": "Magnet Brains",
+        "title": "Class 7 Maths Chapter 5 Exercise 5.2 | Lines and Angles | NCERT Class 7 Maths",
+        "format_bucket": "long",
+        "duration_sec": 2821,
+        "view_count": 948484,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "PjgaO6e065A",
+        "channel_title": "Magnet Brains",
+        "title": "Perimeter and Area - Ex 11.1 | NCERT Maths Class 7 Chapter 11",
+        "format_bucket": "long",
+        "duration_sec": 2078,
+        "view_count": 922228,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "ZMzs7BNN0YA",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "The Triangle and its Properties || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 3677,
+        "view_count": 829692,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "ReFvzq8GUqU",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Large Number Around Us Class 7 One Shot || Maths || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 5600,
+        "view_count": 784258,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "trick_shortcut",
+          "word_problems"
+        ]
+      },
+      {
+        "video_id": "76YiKcI7IVs",
+        "channel_title": "Magnet Brains",
+        "title": "Class 7 Maths Chapter 9 Exercise 9.2 | Rational Numbers | NCERT Class 7 Maths",
+        "format_bucket": "long",
+        "duration_sec": 1551,
+        "view_count": 780127,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "uu6NtmP4zEo",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Lines and Angles || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 3563,
+        "view_count": 769393,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "ri-xzVitzkM",
+        "channel_title": "PW Class 7",
+        "title": "Geometric Twins Class 7 One Shot || Maths Ganita Prakash Part 2 || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 4189,
+        "view_count": 764887,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "iLSzMsXcvlQ",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Rational Numbers in One Shot | Cheat Sheet For Class 7th",
+        "format_bucket": "long",
+        "duration_sec": 1317,
+        "view_count": 761734,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated",
+          "olympiad_foundation",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "HBPceiu5POY",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Arithmetic Expressions Class 7 One Shot || Maths",
+        "format_bucket": "long",
+        "duration_sec": 4940,
+        "view_count": 718421,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "word_problems"
+        ]
+      },
+      {
+        "video_id": "8H5xsT9Q6P8",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Perimeter and Area || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 4356,
+        "view_count": 716252,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "d2JbM1ySxnA",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Exponents And Powers | Cheat Sheet Series For Class 7th",
+        "format_bucket": "long",
+        "duration_sec": 743,
+        "view_count": 695843,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated",
+          "olympiad_foundation",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "PiXQA_5hmT4",
+        "channel_title": "Ranveer Maths 7",
+        "title": "Q.2 (i-vi), Ex.11.2 Chapter:11 Exponents And Powers | Ncert Maths Class 7 | Cbse",
+        "format_bucket": "long",
+        "duration_sec": 777,
+        "view_count": 692375,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "I3OxyGWbI44",
+        "channel_title": "PW Class 7",
+        "title": "Parallel and Intersecting Lines Class 7 One Shot || Maths || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 3991,
+        "view_count": 672981,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "pbt8Rz5_YQ8",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Algebraic Expressions || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 3817,
+        "view_count": 668229,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "Er9hvYcriNI",
+        "channel_title": "Magnet Brains",
+        "title": "Class 7 Maths Chapter 6 Exercise 6.1 | The Triangle & its Properties | NCERT Class 7 Maths",
+        "format_bucket": "long",
+        "duration_sec": 1281,
+        "view_count": 633721,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "9Zst3TGb4xQ",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Expressions Using Letter Numbers Class 7 One Shot || Maths || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 5032,
+        "view_count": 622706,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "practice_extra_numericals",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "e-Nqno00_Bo",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Rational Numbers || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 4494,
+        "view_count": 563190,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "VIo-8mKkYTI",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Exponents and Powers || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 3570,
+        "view_count": 560790,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "1IMynH1SagY",
+        "channel_title": "Magnet Brains",
+        "title": "Fractions Class 7 Chapter 2 | Fractions and Decimals | Class 7 Maths",
+        "format_bucket": "long",
+        "duration_sec": 3802,
+        "view_count": 556391,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "gbYrmz1ccSY",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Comparing Quantities || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 4084,
+        "view_count": 542508,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "L0FqcY88ers",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Fractions and Decimals || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 3945,
+        "view_count": 541916,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "9OjUFRf_HjE",
+        "channel_title": "Ranveer Maths 7",
+        "title": "Q.1, Ex.11.2 Chapter:11 Exponents And Powers | New Ncert Maths Class 7 | Cbse",
+        "format_bucket": "long",
+        "duration_sec": 570,
+        "view_count": 520728,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "T6j94-iG3z8",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "title": "Simple Equations || Full Chapter in 1 Video || Class 7th Maths || Junoon Batch",
+        "format_bucket": "long",
+        "duration_sec": 3129,
+        "view_count": 512811,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "lu0d1MxCTlI",
+        "channel_title": "PW Class 7",
+        "title": "Operations With Integers Class 7 One Shot || Maths Ganita Prakash Part 2 || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 4897,
+        "view_count": 480278,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "practice_extra_numericals",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "Ux8kRHkev1o",
+        "channel_title": "Ranveer Maths 7",
+        "title": "Q.3, Ex.12.2 Chapter:12 Algebraic Expressions | Ncert Maths Class 7 | Cbse",
+        "format_bucket": "long",
+        "duration_sec": 797,
+        "view_count": 475985,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "X1Rid83aBhY",
+        "channel_title": "Magnet Brains",
+        "title": "Comparing Quantities Class 7 Maths Chapter 8 (NCERT) | Introduction to Percentage | Class 7 Maths",
+        "format_bucket": "long",
+        "duration_sec": 1982,
+        "view_count": 466866,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "52AOvU5MixQ",
+        "channel_title": "PW Class 7",
+        "title": "Number Play Class 7 One Shot || Maths || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 3882,
+        "view_count": 464446,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "Wa3ZBo-_XH0",
+        "channel_title": "PW Class 7",
+        "title": "A Tale Of Three Intersecting Lines Class 7  Chapter 7 Maths || One Shot",
+        "format_bucket": "long",
+        "duration_sec": 3497,
+        "view_count": 452701,
+        "books": [
+          "arihant"
+        ],
+        "question_types": [
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "xknRPaetoFk",
+        "channel_title": "PW Class 7",
+        "title": "Working With Fractions Class 7 One Shot || Maths || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 3940,
+        "view_count": 445934,
+        "books": [
+          "ncert",
+          "together_with_full_marks"
+        ],
+        "question_types": [
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "qltBLt8BveQ",
+        "channel_title": "Ranveer Maths 7",
+        "title": "Q.1 (i ii iii ), Ex.12.2 Chapter:12 Algebraic Expressions | Ncert Maths Class 7 | Cbse",
+        "format_bucket": "long",
+        "duration_sec": 490,
+        "view_count": 432419,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "WGB8lGOSBFA",
+        "channel_title": "Ranveer Maths 7",
+        "title": "Q.2 (i-v) , Ex.12.2 Chapter:12 Algebraic Expressions | Ncert Maths Class 7 | Cbse",
+        "format_bucket": "long",
+        "duration_sec": 847,
+        "view_count": 429590,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "j8PUADwL65I",
+        "channel_title": "Ranveer Maths 7",
+        "title": "Q.3, Ex.9.2 Chapter:9 Perimeter And Area | New Ncert Maths Class 7 | Cbse",
+        "format_bucket": "long",
+        "duration_sec": 366,
+        "view_count": 395695,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      }
+    ],
+    "untagged_high_demand_requests": [
+      {
+        "comment_id": "UgwGr2UvjEHk8KrEDZN4AaABAg",
+        "video_id": "ZMzs7BNN0YA",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "like_count": 471,
+        "signal_score": 6.611,
+        "text": "Enrollment Link of Class 7th JUNOON Batch: https://bit.ly/3KhnFYv\r\n\r\n📝 This batch is specifically for class 7th and you can also watch this lecture on the App along with our Class Notes\r\n📲PW App Link - https://bit.ly/YTAI_foundation\r\n🌐PW Website - https://www.pw.live"
+      },
+      {
+        "comment_id": "UgwyvvLjimxrg4nKe414AaABAg",
+        "video_id": "7MC7vnGs7T0",
+        "channel_title": "Magnet Brains",
+        "like_count": 361,
+        "signal_score": 6.438,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "UgzNUPWu4oJqJvdFF7p4AaABAg",
+        "video_id": "8H5xsT9Q6P8",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "like_count": 331,
+        "signal_score": 6.382,
+        "text": "Enrollment Link of Class 7th JUNOON Batch: https://bit.ly/3KhnFYv\r\n\r\n📝 This batch is specifically for class 7th and you can also watch this lecture on the App along with our Class Notes\r\n📲PW App Link - https://bit.ly/YTAI_foundation\r\n🌐PW Website - https://www.pw.live"
+      },
+      {
+        "comment_id": "UgxB6FusBWooiQ4tMeF4AaABAg",
+        "video_id": "VIo-8mKkYTI",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "like_count": 292,
+        "signal_score": 6.3,
+        "text": "Junoon batch - Class 7th link: https://bit.ly/3KhnFYv\r\nThis batch is specifically for class 7th and you can also watch this lecture on app along with our class notes\r\n📲PW App Link - https://bit.ly/YTAI_foundation\r\n🌐PW Website - https://www.pw.live"
+      },
+      {
+        "comment_id": "UgzQXtB-Nz_vfuCnWtx4AaABAg",
+        "video_id": "e-Nqno00_Bo",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "like_count": 285,
+        "signal_score": 6.285,
+        "text": "Enrollment Link of Class 7th JUNOON Batch: https://bit.ly/3KhnFYv\r\n\r\n📝 This batch is specifically for class 7th and you can also watch this lecture on the App along with our Class Notes\r\n📲PW App Link - https://bit.ly/YTAI_foundation\r\n🌐PW Website - https://www.pw.live"
+      },
+      {
+        "comment_id": "UgysddBa8j3RsB85FNB4AaABAg",
+        "video_id": "pNYUzZRJJgU",
+        "channel_title": "Magnet Brains",
+        "like_count": 273,
+        "signal_score": 6.257,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "Ugwa-4h-79G0toWXNA14AaABAg",
+        "video_id": "N0x9BypQgM0",
+        "channel_title": "Magnet Brains",
+        "like_count": 254,
+        "signal_score": 6.41,
+        "text": "Sir magnet BRAIN  channel  is great but apko iska ek app bhi banana chahiye"
+      },
+      {
+        "comment_id": "UgyNti1nffg9sAZLAt54AaABAg",
+        "video_id": "d2JbM1ySxnA",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "like_count": 224,
+        "signal_score": 6.128,
+        "text": "Cheat Sheet For Class 7th 👉 https://physicswallah.onelink.me/ZAZB/p3ezjmk1\nJoin Telegram For Notes 👉 https://t.me/pwlittlechamps\n\n📲 PW App/Website: https://physicswallah.onelink.me/ZAZB/PWAppWEb\n📚 PW Store: https://physicswallah.onelink.me/ZAZB/qqee0bv4"
+      },
+      {
+        "comment_id": "UgzFjnyNc3H-B4YiCHF4AaABAg",
+        "video_id": "e-Nqno00_Bo",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "like_count": 221,
+        "signal_score": 7.02,
+        "text": "Mam really like your teaching way , cuz u have power in your voice. Our school's math teachers are like merpeople we don't understand anything\nPlease like those who agree"
+      },
+      {
+        "comment_id": "UgxasoITq9hftE9qO0x4AaABAg",
+        "video_id": "VIo-8mKkYTI",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "like_count": 211,
+        "signal_score": 4.99,
+        "text": "Anyone in 2026?????"
+      },
+      {
+        "comment_id": "UgyQJcACsfuCc3yeHHB4AaABAg",
+        "video_id": "I3OxyGWbI44",
+        "channel_title": "PW Class 7",
+        "like_count": 191,
+        "signal_score": 4.425,
+        "text": "Voting please ☺️ exam ke ek din pehle Wale ke liye hai bas\n👇"
+      },
+      {
+        "comment_id": "Ugx6jD8POkVUcA0eExd4AaABAg",
+        "video_id": "gbYrmz1ccSY",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "like_count": 168,
+        "signal_score": 5.942,
+        "text": "Enrollment Link of Class 7th JUNOON Batch: https://bit.ly/3KhnFYv\r\n\r\n📝 This batch is specifically for class 7th and you can also watch this lecture on the App along with our Class Notes\r\n📲PW App Link - https://bit.ly/YTAI_foundation\r\n🌐PW Website - https://www.pw.live"
+      },
+      {
+        "comment_id": "UgzzRpUV7U824x_EZfl4AaABAg",
+        "video_id": "iMfHrB7pSbc",
+        "channel_title": "Magnet Brains",
+        "like_count": 164,
+        "signal_score": 5.926,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "Ugy4b22mZMlvjcXKvyt4AaABAg",
+        "video_id": "iUKNyQiSzAQ",
+        "channel_title": "Magnet Brains",
+        "like_count": 154,
+        "signal_score": 5.885,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "Ugw1vKpGeeARNmd5Red4AaABAg",
+        "video_id": "tLS6vLIYOso",
+        "channel_title": "Magnet Brains",
+        "like_count": 153,
+        "signal_score": 5.881,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "UgzddGOdeaqGlDhAG8J4AaABAg",
+        "video_id": "PjgaO6e065A",
+        "channel_title": "Magnet Brains",
+        "like_count": 153,
+        "signal_score": 5.881,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "Ugy8lKD4ng1QXGUjyDd4AaABAg",
+        "video_id": "L0FqcY88ers",
+        "channel_title": "PW Little Champs 6th, 7th & 8th",
+        "like_count": 137,
+        "signal_score": 4.71,
+        "text": "Sunshine and understood!!\n\nAnd tell who watched this video before 1 day prior to your exam.??🤔🤔"
+      },
+      {
+        "comment_id": "Ugz5lHdSlql5KvEZiz54AaABAg",
+        "video_id": "YaJr-xSk3n4",
+        "channel_title": "Magnet Brains",
+        "like_count": 126,
+        "signal_score": 5.156,
+        "text": "Q.4 (1) question you write  25 upon 100 there will be 25 upon thousand and answer will be 1 ratio 40"
+      },
+      {
+        "comment_id": "UgxlmvROiCow6qgtC514AaABAg",
+        "video_id": "Er9hvYcriNI",
+        "channel_title": "Magnet Brains",
+        "like_count": 117,
+        "signal_score": 4.108,
+        "text": "Please like if you are watching this video before exam😅😅"
+      },
+      {
+        "comment_id": "UgynFkOqb9Lmzyq25Sl4AaABAg",
+        "video_id": "wZV1FFYb9k8",
+        "channel_title": "Magnet Brains",
+        "like_count": 109,
+        "signal_score": 5.662,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "UgzyAsQHv3aNpfCkvVl4AaABAg",
+        "video_id": "76YiKcI7IVs",
+        "channel_title": "Magnet Brains",
+        "like_count": 106,
+        "signal_score": 5.644,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "Ugy0Anf8vYf7hbSpnCF4AaABAg",
+        "video_id": "ri-xzVitzkM",
+        "channel_title": "PW Class 7",
+        "like_count": 76,
+        "signal_score": 5.63,
+        "text": "Sir aapke jaise teachers to school mein hone chahiye 🥹💗"
+      },
+      {
+        "comment_id": "UgzGgr3VEOihrZrrqeB4AaABAg",
+        "video_id": "7MC7vnGs7T0",
+        "channel_title": "Magnet Brains",
+        "like_count": 72,
+        "signal_score": 3.795,
+        "text": "2024 attendance please 😂"
+      },
+      {
+        "comment_id": "UgwXipYrF1UhWiKBaHV4AaABAg",
+        "video_id": "YKBsYF2RtnQ",
+        "channel_title": "Magnet Brains",
+        "like_count": 70,
+        "signal_score": 6.377,
+        "text": "it's not easy to stand along and explain continuously for 1 hour straight, respect for you sir."
+      },
+      {
+        "comment_id": "Ugx2zJu2MAR9nrTsvxh4AaABAg",
+        "video_id": "YKBsYF2RtnQ",
+        "channel_title": "Magnet Brains",
+        "like_count": 68,
+        "signal_score": 5.358,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      }
+    ]
+  }
+}

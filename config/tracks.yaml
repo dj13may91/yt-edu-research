@@ -35,9 +35,11 @@ tracks:
       - "class\\s*[-]?\\s*(5|6|8|9|10|11|12)\\b"
       - "\\b(5|6|8|9|10|11|12)th\\b"
     seed_channels: []
-    top_channels: 5
+    top_channels: 15
     similar_channels_limit: 20
     videos_per_channel: 15
+    shorts_per_channel: 5
+    micro_per_channel: 5
     max_uploads_scan: 200
     min_duration_sec: 300
     top_comments: 50
@@ -78,9 +80,11 @@ tracks:
       - "class\\s*[-]?\\s*(5|6|7|9|10|11|12)\\b"
       - "\\b(5|6|7|9|10|11|12)th\\b"
     seed_channels: []
-    top_channels: 5
+    top_channels: 15
     similar_channels_limit: 20
     videos_per_channel: 15
+    shorts_per_channel: 5
+    micro_per_channel: 5
     max_uploads_scan: 200
     min_duration_sec: 300
     top_comments: 50
@@ -167,9 +171,11 @@ tracks:
       - "class\\s*[-]?\\s*(6|7|8|9|11|12)\\b"
       - "\\b(6|7|8|9|11|12)th\\b"
     seed_channels: []
-    top_channels: 5
+    top_channels: 15
     similar_channels_limit: 20
     videos_per_channel: 15
+    shorts_per_channel: 5
+    micro_per_channel: 5
     max_uploads_scan: 200
     min_duration_sec: 300
     top_comments: 50

@@ -1,15 +1,15 @@
 {
   "track_id": "class_8_maths",
-  "exported_at": "2026-12-25T20:25:52+00:00",
+  "exported_at": "2026-12-26T10:49:16+00:00",
   "stats": {
-    "top_channels": 5,
-    "similar_channels": 20,
-    "videos": 74,
+    "top_channels": 15,
+    "similar_channels": 10,
+    "videos": 235,
     "duration_buckets": {
-      "under_30m": 31,
-      "30m_to_1h": 9,
-      "1h_to_2h": 24,
-      "over_2h": 10
+      "under_30m": 110,
+      "30m_to_1h": 56,
+      "1h_to_2h": 55,
+      "over_2h": 14
     },
     "comments_total": 2595,
     "comment_categories": {
@@ -41,9 +41,9 @@
   },
   "chapter_coverage": {
     "track_id": "class_8_maths",
-    "total_videos": 74,
+    "total_videos": 235,
     "mapped_videos": 0,
-    "unmapped_videos": 74,
+    "unmapped_videos": 235,
     "multi_chapter_videos": 0,
     "chapters": []
   },
@@ -97,9 +97,7 @@
       "view_count": 34219464,
       "video_count": 0,
       "relevance_score": 229.343
-    }
-  ],
-  "similar_channels": [
+    },
     {
       "rank": 6,
       "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
@@ -107,6 +105,7 @@
       "title": "Next Toppers Juniors",
       "subscriber_count": 0,
       "view_count": 1667126,
+      "video_count": 0,
       "relevance_score": 167.22
     },
     {
@@ -116,6 +115,7 @@
       "title": "BYJU'S - Class 6, 7 & 8",
       "subscriber_count": 0,
       "view_count": 769285,
+      "video_count": 0,
       "relevance_score": 144.861
     },
     {
@@ -125,6 +125,7 @@
       "title": "Ranveer Maths Juniors",
       "subscriber_count": 0,
       "view_count": 380819,
+      "video_count": 0,
       "relevance_score": 129.807
     },
     {
@@ -134,6 +135,7 @@
       "title": "PW ICSE Class 6, 7 & 8",
       "subscriber_count": 0,
       "view_count": 96713,
+      "video_count": 0,
       "relevance_score": 123.855
     },
     {
@@ -143,6 +145,7 @@
       "title": "Learning Notebook",
       "subscriber_count": 0,
       "view_count": 113749,
+      "video_count": 0,
       "relevance_score": 118.559
     },
     {
@@ -152,6 +155,7 @@
       "title": "Learn With Mansi Juniors ",
       "subscriber_count": 0,
       "view_count": 866955,
+      "video_count": 0,
       "relevance_score": 102.38
     },
     {
@@ -161,6 +165,7 @@
       "title": "Math Mantra",
       "subscriber_count": 0,
       "view_count": 465589,
+      "video_count": 0,
       "relevance_score": 87.68
     },
     {
@@ -170,6 +175,7 @@
       "title": "Crack the Concept ",
       "subscriber_count": 0,
       "view_count": 403144,
+      "video_count": 0,
       "relevance_score": 87.055
     },
     {
@@ -179,6 +185,7 @@
       "title": "JR Tutorials",
       "subscriber_count": 0,
       "view_count": 342530,
+      "video_count": 0,
       "relevance_score": 86.347
     },
     {
@@ -188,8 +195,11 @@
       "title": "PW Little Champs 6th, 7th & 8th",
       "subscriber_count": 0,
       "view_count": 259451,
+      "video_count": 0,
       "relevance_score": 85.141
-    },
+    }
+  ],
+  "similar_channels": [
     {
       "rank": 16,
       "channel_id": "UCyRKCTZf6Eh7yRZIHopAuLA",
@@ -290,6 +300,7 @@
       "published_at": "2022-01-12",
       "duration_sec": 5237,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 5353812,
       "views_per_day": 2959.9,
       "like_count": 119339,
@@ -405,6 +416,7 @@
       "published_at": "2022-02-19",
       "duration_sec": 7452,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4518549,
       "views_per_day": 2551.7,
       "like_count": 97172,
@@ -556,6 +568,7 @@
       "published_at": "2022-02-16",
       "duration_sec": 6319,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4125251,
       "views_per_day": 2325.7,
       "like_count": 93093,
@@ -687,6 +700,7 @@
       "published_at": "2022-01-29",
       "duration_sec": 5781,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4093516,
       "views_per_day": 2284.6,
       "like_count": 82131,
@@ -811,6 +825,7 @@
       "published_at": "2022-01-19",
       "duration_sec": 5244,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4070073,
       "views_per_day": 2258.9,
       "like_count": 87517,
@@ -926,6 +941,7 @@
       "published_at": "2022-01-15",
       "duration_sec": 4696,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4065787,
       "views_per_day": 2251.5,
       "like_count": 107013,
@@ -1032,6 +1048,7 @@
       "published_at": "2022-03-11",
       "duration_sec": 6036,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3554712,
       "views_per_day": 2030.3,
       "like_count": 78585,
@@ -1165,6 +1182,7 @@
       "published_at": "2022-02-23",
       "duration_sec": 6834,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3476560,
       "views_per_day": 1967.7,
       "like_count": 63755,
@@ -1307,6 +1325,7 @@
       "published_at": "2022-01-22",
       "duration_sec": 5340,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3372284,
       "views_per_day": 1874.7,
       "like_count": 81495,
@@ -1422,6 +1441,7 @@
       "published_at": "2022-02-26",
       "duration_sec": 4967,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2324110,
       "views_per_day": 1317.7,
       "like_count": 55680,
@@ -1531,6 +1551,27 @@
       }
     },
     {
+      "video_id": "nU0gr9T3PN4",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 1 Rational & Irrational Numbers | Lecture 1 By Rahul sir | Maharashtra Board",
+      "published_at": "2020-06-29",
+      "duration_sec": 840,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1765687,
+      "views_per_day": 744.6,
+      "like_count": 49887,
+      "comment_count": 4100,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/nU0gr9T3PN4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "ypYpi2QSpao",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -1538,6 +1579,7 @@
       "published_at": "2022-02-12",
       "duration_sec": 6714,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1700749,
       "views_per_day": 956.7,
       "like_count": 33646,
@@ -1680,6 +1722,7 @@
       "published_at": "2022-02-24",
       "duration_sec": 6135,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1668385,
       "views_per_day": 944.8,
       "like_count": 31973,
@@ -1813,6 +1856,7 @@
       "published_at": "2022-03-12",
       "duration_sec": 4161,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1540323,
       "views_per_day": 880.3,
       "like_count": 36728,
@@ -1910,6 +1954,7 @@
       "published_at": "2022-03-09",
       "duration_sec": 6078,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1502639,
       "views_per_day": 857.3,
       "like_count": 34019,
@@ -2036,6 +2081,27 @@
       }
     },
     {
+      "video_id": "3tjGLyfjVKU",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Next toppers Lame jokes Ep 1🤣#nexttoppers #class8 #class7 #cbse #lamejokes #funny #ncert #relatable",
+      "published_at": "2026-12-14",
+      "duration_sec": 85,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1370195,
+      "views_per_day": 110072.2,
+      "like_count": 27271,
+      "comment_count": 224,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/3tjGLyfjVKU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "877YmPOZxhU",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -2043,6 +2109,7 @@
       "published_at": "2021-11-05",
       "duration_sec": 12981,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1037021,
       "views_per_day": 552.5,
       "like_count": 14450,
@@ -2204,6 +2271,7 @@
       "published_at": "2022-01-01",
       "duration_sec": 20051,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 969755,
       "views_per_day": 532.9,
       "like_count": 13272,
@@ -2437,6 +2505,7 @@
       "published_at": "2019-12-17",
       "duration_sec": 398,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 928250,
       "views_per_day": 361.8,
       "like_count": 18146,
@@ -2468,6 +2537,7 @@
       "published_at": "2024-04-18",
       "duration_sec": 3038,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 906714,
       "views_per_day": 923.5,
       "like_count": 13577,
@@ -2539,6 +2609,7 @@
       "published_at": "2022-03-02",
       "duration_sec": 6235,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 905715,
       "views_per_day": 514.7,
       "like_count": 18507,
@@ -2672,6 +2743,7 @@
       "published_at": "2021-02-04",
       "duration_sec": 9076,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 888114,
       "views_per_day": 412.9,
       "like_count": 16244,
@@ -2797,6 +2869,7 @@
       "published_at": "2022-01-31",
       "duration_sec": 24294,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 872477,
       "views_per_day": 487.5,
       "like_count": 12800,
@@ -3102,6 +3175,7 @@
       "published_at": "2022-02-23",
       "duration_sec": 18106,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 821919,
       "views_per_day": 465.2,
       "like_count": 11722,
@@ -3335,6 +3409,7 @@
       "published_at": "2026-02-24",
       "duration_sec": 5425,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 793598,
       "views_per_day": 2603.7,
       "like_count": 8902,
@@ -3458,6 +3533,7 @@
       "published_at": "2025-08-16",
       "duration_sec": 5531,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 787717,
       "views_per_day": 1585.6,
       "like_count": 15730,
@@ -3582,6 +3658,7 @@
       "published_at": "2025-11-03",
       "duration_sec": 4943,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 725752,
       "views_per_day": 1737.1,
       "like_count": 13720,
@@ -3697,6 +3774,7 @@
       "published_at": "2025-12-30",
       "duration_sec": 2540,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 696279,
       "views_per_day": 1929.8,
       "like_count": 10080,
@@ -3776,6 +3854,7 @@
       "published_at": "2025-11-29",
       "duration_sec": 1698,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 667249,
       "views_per_day": 1703.0,
       "like_count": 7233,
@@ -3830,6 +3909,29 @@
       }
     },
     {
+      "video_id": "1CECPkW44rc",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "A Square and A Cube | Part 1 | Class 8 Maths |  Chapter 1 | Ganita Prakash",
+      "published_at": "2025-08-19",
+      "duration_sec": 1594,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 628179,
+      "views_per_day": 1270.5,
+      "like_count": 7255,
+      "comment_count": 744,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1CECPkW44rc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "H9wEht1QmRo",
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "channel_title": "PW Class 8 ",
@@ -3837,6 +3939,7 @@
       "published_at": "2026-08-08",
       "duration_sec": 6532,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 626390,
       "views_per_day": 4480.6,
       "like_count": 0,
@@ -3971,6 +4074,7 @@
       "published_at": "2025-08-25",
       "duration_sec": 4656,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 626199,
       "views_per_day": 1283.7,
       "like_count": 10329,
@@ -4070,6 +4174,29 @@
       }
     },
     {
+      "video_id": "zozh0SsQZ-Q",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 Science | The Invisible Living World — Beyond Our Naked Eye | One Shot | NCERT",
+      "published_at": "2026-01-26",
+      "duration_sec": 6247,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 600579,
+      "views_per_day": 1795.7,
+      "like_count": 8699,
+      "comment_count": 2200,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zozh0SsQZ-Q/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "JOHJnngMZd8",
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "channel_title": "PW Class 8 ",
@@ -4077,6 +4204,7 @@
       "published_at": "2026-06-03",
       "duration_sec": 5466,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 600284,
       "views_per_day": 2916.8,
       "like_count": 11753,
@@ -4202,6 +4330,7 @@
       "published_at": "2025-10-16",
       "duration_sec": 3156,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 588915,
       "views_per_day": 1351.3,
       "like_count": 9528,
@@ -4283,6 +4412,29 @@
       }
     },
     {
+      "video_id": "uN1ON4wUh0s",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 SST Chapter 2 | Reshaping India’s Political Map | One Shot | New NCERT l Next Toppers",
+      "published_at": "2026-01-29",
+      "duration_sec": 4838,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 580719,
+      "views_per_day": 1752.1,
+      "like_count": 8165,
+      "comment_count": 3000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/uN1ON4wUh0s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "vdNsPwOcGpo",
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "channel_title": "PW Class 8 ",
@@ -4290,6 +4442,7 @@
       "published_at": "2026-10-21",
       "duration_sec": 5934,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 580126,
       "views_per_day": 8816.4,
       "like_count": 0,
@@ -4468,6 +4621,7 @@
       "published_at": "2022-12-07",
       "duration_sec": 10699,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 577828,
       "views_per_day": 390.5,
       "like_count": 8676,
@@ -4647,6 +4801,7 @@
       "published_at": "2024-04-09",
       "duration_sec": 659,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 575923,
       "views_per_day": 581.3,
       "like_count": 9005,
@@ -4702,6 +4857,29 @@
       }
     },
     {
+      "video_id": "jsz4Sa_2C_g",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 Maths Chapter 1 | A Square and a Cube | One Shot l New NCERTl Next Toppers",
+      "published_at": "2026-01-23",
+      "duration_sec": 6388,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 569554,
+      "views_per_day": 1687.8,
+      "like_count": 10423,
+      "comment_count": 2900,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/jsz4Sa_2C_g/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "es6RKnLLY9E",
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "channel_title": "PW Class 8 ",
@@ -4709,6 +4887,7 @@
       "published_at": "2026-01-17",
       "duration_sec": 1138,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 562089,
       "views_per_day": 1639.7,
       "like_count": 6548,
@@ -4755,6 +4934,29 @@
       }
     },
     {
+      "video_id": "BIjekKoY9qA",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 Maths Chapter 4 – Quadrilaterals | One Shot | New NCERT l Next Toppers",
+      "published_at": "2026-01-29",
+      "duration_sec": 6797,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 558360,
+      "views_per_day": 1684.6,
+      "like_count": 8921,
+      "comment_count": 1600,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BIjekKoY9qA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "e4oHWSb12eY",
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "channel_title": "PW Class 8 ",
@@ -4762,6 +4964,7 @@
       "published_at": "2025-11-22",
       "duration_sec": 3681,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 552010,
       "views_per_day": 1384.2,
       "like_count": 8309,
@@ -4859,6 +5062,7 @@
       "published_at": "2025-12-04",
       "duration_sec": 3452,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 545534,
       "views_per_day": 1410.4,
       "like_count": 8960,
@@ -4946,6 +5150,7 @@
       "published_at": "2021-10-18",
       "duration_sec": 2779,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 544502,
       "views_per_day": 287.4,
       "like_count": 10730,
@@ -4998,6 +5203,7 @@
       "published_at": "2025-08-21",
       "duration_sec": 7197,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 543719,
       "views_per_day": 1105.6,
       "like_count": 8677,
@@ -5194,6 +5400,29 @@
       }
     },
     {
+      "video_id": "hQBdMYTTNXc",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 English Grammar | Tenses l One Shot l NCERT | CBSE l Next Toppers",
+      "published_at": "2026-02-05",
+      "duration_sec": 2967,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 537700,
+      "views_per_day": 1657.3,
+      "like_count": 7129,
+      "comment_count": 1300,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hQBdMYTTNXc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "LOqkR4L0gw8",
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "channel_title": "PW Class 8 ",
@@ -5201,6 +5430,7 @@
       "published_at": "2026-02-27",
       "duration_sec": 4605,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 533109,
       "views_per_day": 1766.4,
       "like_count": 5607,
@@ -5298,6 +5528,115 @@
       }
     },
     {
+      "video_id": "LnDLVB2_WKk",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 10 | Division of Polynomials | Practice Set 10.1 | Lecture 1 | Maharashtra Board",
+      "published_at": "2024-11-08",
+      "duration_sec": 2038,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 515281,
+      "views_per_day": 661.9,
+      "like_count": 8660,
+      "comment_count": 2100,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/LnDLVB2_WKk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "mUMVuwqbb8w",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 15 | Area | Lecture 1 |  maharashtra board |",
+      "published_at": "2021-01-28",
+      "duration_sec": 829,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 507711,
+      "views_per_day": 235.2,
+      "like_count": 13920,
+      "comment_count": 2800,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/mUMVuwqbb8w/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "OMH18UmK-Ak",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Quadrilaterals | Part 9 | Class 8 Maths | Chapter 4 | Ganita Prakash",
+      "published_at": "2025-10-29",
+      "duration_sec": 1992,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 495121,
+      "views_per_day": 1169.3,
+      "like_count": 2434,
+      "comment_count": 303,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/OMH18UmK-Ak/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "TJxnHZhldVY",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 SST | Chapter 4 l Colonial Era in India l One Shot 🔥 New NCERT | Next Toppers",
+      "published_at": "2026-02-10",
+      "duration_sec": 3254,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 469570,
+      "views_per_day": 1469.9,
+      "like_count": 5600,
+      "comment_count": 1000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/TJxnHZhldVY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "lgHy-vZP7vU",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Class 8 Maths | Chapter 3 | Introduction  | Understanding Quadrilaterals | NCERT",
+      "published_at": "2023-06-07",
+      "duration_sec": 2043,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 466347,
+      "views_per_day": 359.2,
+      "like_count": 7292,
+      "comment_count": 1000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/lgHy-vZP7vU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "mPUQjcSMHPY",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -5305,6 +5644,7 @@
       "published_at": "2021-10-31",
       "duration_sec": 15336,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 455380,
       "views_per_day": 242.0,
       "like_count": 7212,
@@ -5522,6 +5862,96 @@
       }
     },
     {
+      "video_id": "SmxYv_aFkq0",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 l SST Chapter 1 | Natural Resources and Their Use | One Shot l New NCERTl",
+      "published_at": "2026-01-24",
+      "duration_sec": 3797,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 453698,
+      "views_per_day": 1348.5,
+      "like_count": 7425,
+      "comment_count": 2200,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/SmxYv_aFkq0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Z7vmpgMiT3E",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 SST | Chapter 3 l Rise of the Marathas l One Shot 🔥 New NCERT | Next Toppers",
+      "published_at": "2026-02-01",
+      "duration_sec": 3627,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 452391,
+      "views_per_day": 1377.4,
+      "like_count": 6243,
+      "comment_count": 1600,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Z7vmpgMiT3E/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "LoZM1L2Mtq4",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Verify Algebraic Identity a+b^2 || Class 8, 9, 10 Maths Activity, Project, TLM",
+      "published_at": "2021-05-20",
+      "duration_sec": 563,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 451342,
+      "views_per_day": 220.5,
+      "like_count": 6607,
+      "comment_count": 276,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/LoZM1L2Mtq4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "o3oa1_iFi1g",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.9.1 Q1 to Q11 (Mensuration) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-10-29",
+      "duration_sec": 2810,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 448352,
+      "views_per_day": 568.7,
+      "like_count": 6296,
+      "comment_count": 985,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/o3oa1_iFi1g/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "3VslfWuNARI",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -5529,6 +5959,7 @@
       "published_at": "2024-09-12",
       "duration_sec": 3001,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 448195,
       "views_per_day": 536.9,
       "like_count": 6585,
@@ -5601,6 +6032,29 @@
       }
     },
     {
+      "video_id": "G4CuRDfBMP8",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Ex 2.2 Q1 to Q6 New Book | Class 8 Maths | Ch 2 | Linear Equations in One Variable | NCERT",
+      "published_at": "2023-06-03",
+      "duration_sec": 1129,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 428821,
+      "views_per_day": 329.2,
+      "like_count": 5670,
+      "comment_count": 1000,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/G4CuRDfBMP8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "Ql2rFWyoFGg",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -5608,6 +6062,7 @@
       "published_at": "2021-11-07",
       "duration_sec": 7469,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 424782,
       "views_per_day": 226.6,
       "like_count": 7516,
@@ -5806,6 +6261,184 @@
       }
     },
     {
+      "video_id": "bNUZ7WL1Ga4",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Number Play | Part 11 | Class 8 Maths | Chapter 5 | Ganita Prakash",
+      "published_at": "2025-12-04",
+      "duration_sec": 2382,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 419816,
+      "views_per_day": 1083.5,
+      "like_count": 1851,
+      "comment_count": 282,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bNUZ7WL1Ga4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "N3d3BPXYhUI",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Fractions In Disguise | Part 15 | Class 8 Maths | Chapter 1 | Ganita Parkash Part 2",
+      "published_at": "2026-02-22",
+      "duration_sec": 2579,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 409610,
+      "views_per_day": 1332.3,
+      "like_count": 1449,
+      "comment_count": 144,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/N3d3BPXYhUI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "swe1tHjMwfw",
+      "channel_id": "UCftNVndYgJ5EebXaScGW5sg",
+      "channel_title": "Crack the Concept ",
+      "title": "SPLITTING THE MIDDLE TERM | FACTORISATION | CLASS 8, 9, 10",
+      "published_at": "2023-07-20",
+      "duration_sec": 699,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 403428,
+      "views_per_day": 321.3,
+      "like_count": 8920,
+      "comment_count": 809,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/swe1tHjMwfw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ORogVarzeWc",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 English | English Grammar l One Shot l NCERT | CBSE l Next Toppers",
+      "published_at": "2026-02-12",
+      "duration_sec": 5616,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 392085,
+      "views_per_day": 1235.1,
+      "like_count": 4504,
+      "comment_count": 834,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ORogVarzeWc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "HrzlIv3yOPA",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Power Play | Part 13 | Class 8 Maths | Chapter 2 | Ganita Prakash",
+      "published_at": "2025-09-27",
+      "duration_sec": 2001,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 384462,
+      "views_per_day": 844.1,
+      "like_count": 4374,
+      "comment_count": 610,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/HrzlIv3yOPA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "GBG9HsPX4Ao",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 12 | Equation in One Variable | Practice Set 12.1 | Lecture 1 | JR Tutorials |",
+      "published_at": "2024-11-23",
+      "duration_sec": 1739,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 382351,
+      "views_per_day": 500.8,
+      "like_count": 6002,
+      "comment_count": 1300,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/GBG9HsPX4Ao/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "80ajUjKSwBA",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 SST | Chapter 5: Universal Franchise and India's Electoral System l One Shot 🔥 New NCERT",
+      "published_at": "2026-02-12",
+      "duration_sec": 3262,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 381845,
+      "views_per_day": 1202.9,
+      "like_count": 4993,
+      "comment_count": 1300,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/80ajUjKSwBA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gWNoChuMXuM",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "World Geography: Some Glimpses🌍| Class 8 SST Part 2: Chapter 1 | ONE SHOT | New Ncert 📔#class8 #cbse",
+      "published_at": "2026-10-28",
+      "duration_sec": 5157,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 381243,
+      "views_per_day": 6413.1,
+      "like_count": 3487,
+      "comment_count": 1300,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gWNoChuMXuM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "Z4jqwTikSBM",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -5813,6 +6446,7 @@
       "published_at": "2024-07-06",
       "duration_sec": 1811,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 377089,
       "views_per_day": 417.7,
       "like_count": 6378,
@@ -5876,6 +6510,339 @@
       }
     },
     {
+      "video_id": "YUT2yqNxGFY",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 16  | Surface Area & Volume  | Lecture 1 |  maharashtra board |",
+      "published_at": "2021-02-17",
+      "duration_sec": 1156,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 376431,
+      "views_per_day": 176.0,
+      "like_count": 10751,
+      "comment_count": 1200,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/YUT2yqNxGFY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "EazEKAAKm0o",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 Science Chapter 8 | Nature of Matter: Elements, Compounds, and Mixtures | OneShot | NewNCERT",
+      "published_at": "2026-02-11",
+      "duration_sec": 4253,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 373613,
+      "views_per_day": 1173.2,
+      "like_count": 3531,
+      "comment_count": 634,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/EazEKAAKm0o/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bOINwdBt5gw",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 maths Chapter 1 Properties of Rational Numbers",
+      "published_at": "2022-06-09",
+      "duration_sec": 3473,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 362058,
+      "views_per_day": 217.9,
+      "like_count": 5261,
+      "comment_count": 583,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/bOINwdBt5gw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "CcSYcv7hFhA",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 1 | Rational & Irrational Numbers | Practice Set 1 | Lecture 1 | New Batch |",
+      "published_at": "2024-07-04",
+      "duration_sec": 1983,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 360329,
+      "views_per_day": 398.0,
+      "like_count": 9320,
+      "comment_count": 1000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/CcSYcv7hFhA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RaSlN72K8q4",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "India's Long Road to Independence🛣️ l Class 8 SST l One Shot🔥Chapter 2 l New NCERT Term 2 #class8",
+      "published_at": "2026-11-03",
+      "duration_sec": 6518,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 359692,
+      "views_per_day": 6729.8,
+      "like_count": 2914,
+      "comment_count": 543,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/RaSlN72K8q4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "jeoNO6MIorA",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Quadrilaterals | Part 1 | Class 8 Maths | Chapter 4 | Ganita Prakash",
+      "published_at": "2025-10-14",
+      "duration_sec": 1550,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 356133,
+      "views_per_day": 812.3,
+      "like_count": 4802,
+      "comment_count": 515,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/jeoNO6MIorA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "4GPg2hMJfCw",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 | Maths Chapter 8 | Fraction in Disguise | One Shot | CBSE NEW NCERT | Nexttopers",
+      "published_at": "2026-02-11",
+      "duration_sec": 4516,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 352067,
+      "views_per_day": 1105.6,
+      "like_count": 3944,
+      "comment_count": 1400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/4GPg2hMJfCw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9N_-GZXi4J4",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 5 | Expansion Formulae | Practice Set 5.1 | Lecture 1 | Maharashtra Board |",
+      "published_at": "2024-08-30",
+      "duration_sec": 1429,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 347992,
+      "views_per_day": 410.2,
+      "like_count": 6976,
+      "comment_count": 1700,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/9N_-GZXi4J4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "nZgtZ9qLWCw",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 Science l Chapter 4 l Electricity, Magnetism & Heating Effect | One Shot | New NCERT",
+      "published_at": "2026-01-30",
+      "duration_sec": 2897,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 346724,
+      "views_per_day": 1049.3,
+      "like_count": 4631,
+      "comment_count": 1000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nZgtZ9qLWCw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "nalxrV2EpnI",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 6 | Factorisation of Algebraic Expressions| Practice Set 6.1 | Maharashtra Board",
+      "published_at": "2024-09-19",
+      "duration_sec": 1844,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 342550,
+      "views_per_day": 413.5,
+      "like_count": 6696,
+      "comment_count": 2700,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/nalxrV2EpnI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "zbHumXCkuNU",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.9.2 Q1 to Q10 (Mensuration) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-11-16",
+      "duration_sec": 2540,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 320318,
+      "views_per_day": 415.8,
+      "like_count": 3764,
+      "comment_count": 756,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zbHumXCkuNU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eNibgsD0NrI",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "A Story Of Numbers | Part 1 | Class 8 Maths |  Chapter 3 | Ganita Prakash",
+      "published_at": "2025-10-06",
+      "duration_sec": 2690,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 316852,
+      "views_per_day": 709.7,
+      "like_count": 2718,
+      "comment_count": 350,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eNibgsD0NrI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "mCv0sg_OxfY",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 4 | Altitudes & Median of Triangle | Practice Set 4.1 | Maharashtra Board |",
+      "published_at": "2024-08-18",
+      "duration_sec": 2845,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 297231,
+      "views_per_day": 345.4,
+      "like_count": 4562,
+      "comment_count": 734,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/mCv0sg_OxfY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "LEy3tKLq9G0",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "We Distribute Yet Things Multiply | Part 9 | Class 8 Maths | Chapter 6 | Ganita Prakash",
+      "published_at": "2026-01-11",
+      "duration_sec": 1418,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 294549,
+      "views_per_day": 842.9,
+      "like_count": 1353,
+      "comment_count": 235,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/LEy3tKLq9G0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "I3wr7B-3LMs",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.7.1 Q1 to Q6 (Comparing Quantities) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-09-11",
+      "duration_sec": 1064,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 291799,
+      "views_per_day": 348.9,
+      "like_count": 3326,
+      "comment_count": 429,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/I3wr7B-3LMs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "P-RBDUg-CGc",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -5883,6 +6850,7 @@
       "published_at": "2022-11-26",
       "duration_sec": 25732,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 288936,
       "views_per_day": 193.8,
       "like_count": 3395,
@@ -5992,6 +6960,1651 @@
       }
     },
     {
+      "video_id": "apgDB0z9rI4",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Exercise 2.1 New Book | Class 8 Maths | Ch 2 | Linear Equations in One Variable | NCERT",
+      "published_at": "2023-06-02",
+      "duration_sec": 1330,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 284447,
+      "views_per_day": 218.2,
+      "like_count": 4492,
+      "comment_count": 796,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/apgDB0z9rI4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RSaD7uidsY0",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 2 | Parallel Lines & Transversal | Exercise 2.2 | Lecture 2 | Maharashtra Board",
+      "published_at": "2024-07-20",
+      "duration_sec": 2563,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 281568,
+      "views_per_day": 316.6,
+      "like_count": 5124,
+      "comment_count": 1900,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/RSaD7uidsY0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "AsMqffQomH4",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Number Play | Part 5 | Class 8 Maths | Chapter 5 | Ganita Prakash",
+      "published_at": "2025-11-26",
+      "duration_sec": 2615,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 280623,
+      "views_per_day": 709.6,
+      "like_count": 3533,
+      "comment_count": 462,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/AsMqffQomH4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "i3LQImMfrjk",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Quadrilaterals | Part 4 | Class 8 Maths | Chapter 4 | Ganita Prakash",
+      "published_at": "2025-10-23",
+      "duration_sec": 1184,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 274203,
+      "views_per_day": 638.5,
+      "like_count": 2695,
+      "comment_count": 263,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/i3LQImMfrjk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ZIoTIrZen3Y",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Proportional Reasoning - 1 | Part 6 | Class 8 Maths | Chapter 7 | Ganita Prakash",
+      "published_at": "2026-02-05",
+      "duration_sec": 2409,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 272980,
+      "views_per_day": 841.4,
+      "like_count": 1501,
+      "comment_count": 242,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZIoTIrZen3Y/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "BW5yhrz7YWk",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.7.2 Q1 to Q5 (Comparing Quantities) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-09-13",
+      "duration_sec": 1174,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 270176,
+      "views_per_day": 323.8,
+      "like_count": 3557,
+      "comment_count": 707,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BW5yhrz7YWk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eGY9i5L9SSM",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Rational Numbers - Rapid Revision in 20 Minutes🔥|| Maths, Class 8th 📚",
+      "published_at": "2024-09-17",
+      "duration_sec": 1582,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 262691,
+      "views_per_day": 316.3,
+      "like_count": 4265,
+      "comment_count": 1000,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eGY9i5L9SSM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "IxRlLsDjAV0",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Understanding Quadrilateral - Rapid Revision in 20 Minutes🔥|| Maths, Class 8th 📚",
+      "published_at": "2024-09-21",
+      "duration_sec": 1292,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 259480,
+      "views_per_day": 314.0,
+      "like_count": 4823,
+      "comment_count": 716,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IxRlLsDjAV0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "s4LZkbQWtHw",
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "title": "Squares and Square Roots | Class 8 Maths | Chapter 5 | Introduction | NCERT",
+      "published_at": "2023-06-24",
+      "duration_sec": 2212,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 254006,
+      "views_per_day": 198.2,
+      "like_count": 3314,
+      "comment_count": 415,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/s4LZkbQWtHw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "HRj1w9m3Wxo",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.11.1 Q1 to Q10 (Direct And Inverse Proportions) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-12-18",
+      "duration_sec": 2877,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 248804,
+      "views_per_day": 336.9,
+      "like_count": 3281,
+      "comment_count": 533,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/HRj1w9m3Wxo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "77JMHdIiQwE",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.10.1 Q1 to Q7 (Exponents And Powers) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-11-26",
+      "duration_sec": 1866,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 247517,
+      "views_per_day": 325.5,
+      "like_count": 3310,
+      "comment_count": 633,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/77JMHdIiQwE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oBv-qc3JPfA",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 2 | Parallel Lines & Transversal | Exercise 2.1 | Lecture 1 | Maharashtra Board",
+      "published_at": "2024-07-19",
+      "duration_sec": 1335,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 247486,
+      "views_per_day": 277.9,
+      "like_count": 6028,
+      "comment_count": 762,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oBv-qc3JPfA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "kC-zI5CzSUc",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Comparing Quantities Class 8 Maths in One Shot | NCERT Class 8 Maths Chapter 8 | BYJU'S",
+      "published_at": "2022-08-29",
+      "duration_sec": 3321,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 221123,
+      "views_per_day": 139.9,
+      "like_count": 3405,
+      "comment_count": 846,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kC-zI5CzSUc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "6xgV6xPHVhI",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 1 | Rational & Irrational Numbers | Practice Set 1.4 | Lecture 4 | New Batch |",
+      "published_at": "2024-07-08",
+      "duration_sec": 1370,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 218664,
+      "views_per_day": 242.6,
+      "like_count": 3600,
+      "comment_count": 588,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/6xgV6xPHVhI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "05m94d35j3o",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Page 107 - 109, FIGURE IT OUT Ganita Prakash 8 | Class 8 Chapter 4 Quadrilaterals  | Ranveer Maths 8",
+      "published_at": "2025-09-21",
+      "duration_sec": 5885,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 212589,
+      "views_per_day": 460.7,
+      "like_count": 2281,
+      "comment_count": 271,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/05m94d35j3o/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "yOQ-LnjU5No",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.9.3 Q1 to Q8 (Mensuration) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-11-21",
+      "duration_sec": 2275,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 207114,
+      "views_per_day": 270.6,
+      "like_count": 2640,
+      "comment_count": 396,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/yOQ-LnjU5No/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "en0MTv62XI0",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.5.3 (Squares And Square Roots) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-08-24",
+      "duration_sec": 4055,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 204675,
+      "views_per_day": 239.5,
+      "like_count": 2952,
+      "comment_count": 335,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/en0MTv62XI0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0SlMxNCLHw0",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.7.3 Q1 to Q3 (Comparing Quantities) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-09-15",
+      "duration_sec": 1344,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 198423,
+      "views_per_day": 238.4,
+      "like_count": 2881,
+      "comment_count": 563,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0SlMxNCLHw0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wDuC9Ohgzl0",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 11 | Statistics | Practice Set 11.1 | Lecture 1 | Maharashtra Board |",
+      "published_at": "2024-11-14",
+      "duration_sec": 1777,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 197292,
+      "views_per_day": 255.4,
+      "like_count": 3053,
+      "comment_count": 690,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/wDuC9Ohgzl0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MT_EUPkf4HU",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Squares and Square Roots Class 8 Maths in One shot with Formula Cheat Sheet | BYJU'S - Class 8",
+      "published_at": "2022-08-04",
+      "duration_sec": 3385,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 197158,
+      "views_per_day": 122.8,
+      "like_count": 3017,
+      "comment_count": 691,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MT_EUPkf4HU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "FjkmN74lZcA",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Class 8 Maths Rational Numbers - Complete Chapter | Class 8 Maths Chapter 1 | BYJU'S Class 8",
+      "published_at": "2022-05-09",
+      "duration_sec": 2576,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 196516,
+      "views_per_day": 116.1,
+      "like_count": 2325,
+      "comment_count": 759,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/FjkmN74lZcA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "tUoZQ1agjtk",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Page 44,45 FIGURE IT OUT Ganita Prakash 8 | Chapter 2 Power Play | Class 8 ncert | Ranveer Maths 8",
+      "published_at": "2025-08-25",
+      "duration_sec": 4971,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 186382,
+      "views_per_day": 381.6,
+      "like_count": 2530,
+      "comment_count": 471,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tUoZQ1agjtk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "IBlw3MtLglY",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.5.4  (Squares And Square Roots) | New Ncert | Ranveer Maths 8",
+      "published_at": "2024-08-28",
+      "duration_sec": 4051,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 185021,
+      "views_per_day": 217.6,
+      "like_count": 2685,
+      "comment_count": 311,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IBlw3MtLglY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "FhR6DEUfcQs",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 12 | Equations in One Variable | Practice Set 12.2 | Lecture 3 | JR Tutorials |",
+      "published_at": "2024-12-07",
+      "duration_sec": 950,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 184267,
+      "views_per_day": 245.9,
+      "like_count": 3113,
+      "comment_count": 487,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/FhR6DEUfcQs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "h_d8rSkwgXg",
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "title": "8th Maths | Chapter 1 | Rational & Irrational Numbers | Practice Set 1.2 | Lecture 2 | New Batch |",
+      "published_at": "2024-07-05",
+      "duration_sec": 1305,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 179789,
+      "views_per_day": 198.8,
+      "like_count": 4243,
+      "comment_count": 584,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/h_d8rSkwgXg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "D8hvWrwrvAA",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.8.3 Q1 to Q5 (Algebraic Expressions And Identities) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-10-18",
+      "duration_sec": 2234,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 173464,
+      "views_per_day": 217.0,
+      "like_count": 2287,
+      "comment_count": 430,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/D8hvWrwrvAA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "G1FBH-xGpaQ",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.6.1 Q1 to Q4 (Cubes And Cube Roots) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-08-31",
+      "duration_sec": 1511,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 173284,
+      "views_per_day": 204.5,
+      "like_count": 2151,
+      "comment_count": 222,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/G1FBH-xGpaQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9HTzs4VYSvE",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Complete Maths Revision Class 8 | NCERT Questions Marathon 🎯 तैयारी Exam की",
+      "published_at": "2023-02-26",
+      "duration_sec": 14023,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 167645,
+      "views_per_day": 119.8,
+      "like_count": 4322,
+      "comment_count": 730,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9HTzs4VYSvE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "L3Wzru4PC0c",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Mensuration Class 8 Maths (Chapter 11) in One Shot | Mensuration Class 8 Formulas | BYJU'S",
+      "published_at": "2022-10-16",
+      "duration_sec": 6365,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 164864,
+      "views_per_day": 107.6,
+      "like_count": 4153,
+      "comment_count": 539,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/L3Wzru4PC0c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "dIB28ncCIaQ",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Factorisation Class 8 Maths in One Shot (Chapter 14) | BYJU'S - Class 8",
+      "published_at": "2022-11-05",
+      "duration_sec": 4808,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 163390,
+      "views_per_day": 108.0,
+      "like_count": 3952,
+      "comment_count": 568,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/dIB28ncCIaQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "7UPptOC5oow",
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "title": "Class 8 Maths , Ex.8.1 Q1, Q2 (Algebraic Expressions And Identities) New Ncert | Ranveer Maths 8",
+      "published_at": "2024-10-13",
+      "duration_sec": 761,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 158953,
+      "views_per_day": 197.6,
+      "like_count": 1870,
+      "comment_count": 297,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7UPptOC5oow/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wf-BWYmOdTE",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 Maths A Square and A Cube - Class 8 Maths Ganita Prakash Chapter 1",
+      "published_at": "2025-08-31",
+      "duration_sec": 3495,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 151459,
+      "views_per_day": 313.9,
+      "like_count": 2265,
+      "comment_count": 237,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wf-BWYmOdTE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "u2XSeFeheP0",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Algebraic Expressions and Identities Class 8 Maths in One Shot | NCERT Class 8 Maths Chapter 9",
+      "published_at": "2022-09-12",
+      "duration_sec": 2952,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 150306,
+      "views_per_day": 96.0,
+      "like_count": 3222,
+      "comment_count": 715,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/u2XSeFeheP0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0_vdk8exgwI",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Linear Equation - Rapid Revision in 20 Minutes🔥|| Maths, Class 8th 📚",
+      "published_at": "2024-09-18",
+      "duration_sec": 1179,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 145061,
+      "views_per_day": 174.9,
+      "like_count": 2264,
+      "comment_count": 768,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0_vdk8exgwI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Wp57M0CA9gI",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Mensuration | ONE SHOT | Chapter 9 | Class 8 | BYJU's",
+      "published_at": "2023-10-24",
+      "duration_sec": 5464,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 135578,
+      "views_per_day": 116.9,
+      "like_count": 2293,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Wp57M0CA9gI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "aWQ1HeuwJvA",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Understanding Quadrilaterals | ONE SHOT | Revision + Practice | Class 8 - Chapter 3",
+      "published_at": "2023-01-31",
+      "duration_sec": 6303,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 125116,
+      "views_per_day": 87.8,
+      "like_count": 1971,
+      "comment_count": 326,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/aWQ1HeuwJvA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9x_nK1MO6Uo",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Algebraic Expressions |  One Shot | Chapter 8 | Class 8 | Maths | BYJU'S",
+      "published_at": "2023-10-17",
+      "duration_sec": 2812,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 124107,
+      "views_per_day": 106.4,
+      "like_count": 2266,
+      "comment_count": 626,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9x_nK1MO6Uo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "iEeiLDgaMQ8",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Data Handling - Rapid Revision in 20 Minutes🔥|| Maths, Class 8th 📚",
+      "published_at": "2024-09-26",
+      "duration_sec": 1262,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 120273,
+      "views_per_day": 146.4,
+      "like_count": 1905,
+      "comment_count": 376,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iEeiLDgaMQ8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "270ClbnvwEI",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Something BIG Is Coming…🔥Guess What?🤔👀#exams #class8 #class7 #cbse #comingsoon #nexttoppers #ncert",
+      "published_at": "2026-12-12",
+      "duration_sec": 10,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 110663,
+      "views_per_day": 7659.3,
+      "like_count": 3129,
+      "comment_count": 374,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/270ClbnvwEI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "mIGBi-lmYQg",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Simple and Compound Interest | Maths | One Shot Revision | ICSE Class 8th | Exam Preparation",
+      "published_at": "2026-08-31",
+      "duration_sec": 3926,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 106837,
+      "views_per_day": 909.6,
+      "like_count": 1073,
+      "comment_count": 163,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mIGBi-lmYQg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wOgn74jXk_Q",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Complete Maths Mid Term Syllabus || Mid Term Marathon🔥|| Class 8th 📚",
+      "published_at": "2024-08-28",
+      "duration_sec": 11426,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 99425,
+      "views_per_day": 116.9,
+      "like_count": 2493,
+      "comment_count": 485,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wOgn74jXk_Q/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "WjhKpMEAHC0",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Comparing Quantities | Profit, Loss, and Discount | Class 8 | Class 7 | Maths | BYJU'S",
+      "published_at": "2023-08-08",
+      "duration_sec": 3238,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 99396,
+      "views_per_day": 80.4,
+      "like_count": 2095,
+      "comment_count": 516,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/WjhKpMEAHC0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "BjLB9jnVV0s",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Class 8th Big Update! 📚 NCERT Books Changed? 🚨 #importantupdate",
+      "published_at": "2025-07-17",
+      "duration_sec": 370,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 99127,
+      "views_per_day": 187.9,
+      "like_count": 1622,
+      "comment_count": 509,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/BjLB9jnVV0s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "hlBPEUWqrcw",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Linear Equations in one variable | Class 8 | Introduction | CHAMPS 2024 | BYJU'S",
+      "published_at": "2023-04-12",
+      "duration_sec": 3498,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 98777,
+      "views_per_day": 72.9,
+      "like_count": 1845,
+      "comment_count": 551,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/hlBPEUWqrcw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "liw56D5czTs",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Exponents and Powers Class 8 Maths (Chapter 12) in One Shot | BYJU'S - Class 8",
+      "published_at": "2022-10-09",
+      "duration_sec": 5543,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 93015,
+      "views_per_day": 60.4,
+      "like_count": 2388,
+      "comment_count": 322,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/liw56D5czTs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qUlb28Mexgg",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Percent and Percentage | Maths | One Shot Revision | ICSE Class 8th | Exam Preparation",
+      "published_at": "2026-08-25",
+      "duration_sec": 6431,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 90377,
+      "views_per_day": 732.1,
+      "like_count": 773,
+      "comment_count": 122,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/qUlb28Mexgg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "jSlUyzxvaho",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Profit and Loss | Maths | One Shot Revision | ICSE Class 8th | Exam Preparation",
+      "published_at": "2026-08-29",
+      "duration_sec": 3571,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 88775,
+      "views_per_day": 743.2,
+      "like_count": 980,
+      "comment_count": 539,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/jSlUyzxvaho/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "C_pVYSHv0mk",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Comparing Quantities | Full Chapter Explanation - Concept + Quiz | Class 8 | Maths | BYJU'S",
+      "published_at": "2023-08-23",
+      "duration_sec": 3327,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 87118,
+      "views_per_day": 71.3,
+      "like_count": 1376,
+      "comment_count": 317,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/C_pVYSHv0mk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "m55P2_FRwbc",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 Maths Chapter 4 Quadrilaterals | Class 8 Maths Ganita Prakash Chapter 4",
+      "published_at": "2026-05-25",
+      "duration_sec": 2934,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 77133,
+      "views_per_day": 358.0,
+      "like_count": 874,
+      "comment_count": 114,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/m55P2_FRwbc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "LRHS64pHbus",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 Maths Number Play - Class 8 Maths Ganita Prakash Chapter 5",
+      "published_at": "2026-01-09",
+      "duration_sec": 3387,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 74205,
+      "views_per_day": 211.1,
+      "like_count": 740,
+      "comment_count": 99,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/LRHS64pHbus/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0nc5M0YC7Ls",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Cubes and Cube Roots in One shot | NCERT Solutions Class 8 Maths Chapter 7 | BYJU'S - Class 8",
+      "published_at": "2022-08-11",
+      "duration_sec": 2019,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 74034,
+      "views_per_day": 46.3,
+      "like_count": 1014,
+      "comment_count": 255,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0nc5M0YC7Ls/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "trZYbgqH_ro",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 Rational Numbers | Class 8 maths chapter 1 rational numbers",
+      "published_at": "2022-05-28",
+      "duration_sec": 4380,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 66124,
+      "views_per_day": 39.5,
+      "like_count": 994,
+      "comment_count": 79,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/trZYbgqH_ro/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "zTXeIkwbtzs",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 Understanding Quadrilaterals | Class 8 maths chapter 3 understanding quadrilaterals",
+      "published_at": "2024-04-07",
+      "duration_sec": 2404,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 62531,
+      "views_per_day": 62.9,
+      "like_count": 914,
+      "comment_count": 74,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/zTXeIkwbtzs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "dT4pCTXH5Y8",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 Maths Chapter 1 Number Line",
+      "published_at": "2022-06-17",
+      "duration_sec": 638,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 58763,
+      "views_per_day": 35.5,
+      "like_count": 661,
+      "comment_count": 33,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/dT4pCTXH5Y8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "uulPNGoKYWA",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 Linear Equations in one Variable | Class 8 maths chapter 2 linear equations in one variable",
+      "published_at": "2024-03-30",
+      "duration_sec": 1599,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 57881,
+      "views_per_day": 57.8,
+      "like_count": 799,
+      "comment_count": 81,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/uulPNGoKYWA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "PTJKBb1qs_E",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Complete Maths, Part-2 Mid Term Syllabus || Mid Term Marathon🔥|| Class 8th 📚",
+      "published_at": "2024-09-01",
+      "duration_sec": 12549,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 55254,
+      "views_per_day": 65.3,
+      "like_count": 1160,
+      "comment_count": 210,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/PTJKBb1qs_E/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "SFD9ih6clh8",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 maths Square and Square Roots | Class 8 maths chapter 5 square and square roots",
+      "published_at": "2024-05-05",
+      "duration_sec": 5073,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 54299,
+      "views_per_day": 56.2,
+      "like_count": 794,
+      "comment_count": 94,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/SFD9ih6clh8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Oenj1OyYX_8",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 maths Mensuration | Class 8 maths chapter 9 mensuration",
+      "published_at": "2024-02-01",
+      "duration_sec": 3790,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 53415,
+      "views_per_day": 50.4,
+      "like_count": 678,
+      "comment_count": 72,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Oenj1OyYX_8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oaoLl6tltiw",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 Maths Power Play | Class 8 Maths Ganita Prakash Chapter 2",
+      "published_at": "2026-05-16",
+      "duration_sec": 2748,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 51454,
+      "views_per_day": 229.2,
+      "like_count": 713,
+      "comment_count": 131,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oaoLl6tltiw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "USFD1pJeMdg",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Closure Property of Rational Numbers Class 8",
+      "published_at": "2020-10-13",
+      "duration_sec": 429,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 49989,
+      "views_per_day": 22.1,
+      "like_count": 596,
+      "comment_count": 48,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/USFD1pJeMdg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Tvh7QCP4GN4",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Ab Kaunsa Padhein? 📖 Class 8th Maths Old Book or New One? @class_8_pw",
+      "published_at": "2025-07-25",
+      "duration_sec": 553,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 49741,
+      "views_per_day": 95.8,
+      "like_count": 896,
+      "comment_count": 885,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Tvh7QCP4GN4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "SGVVOmDYFSY",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 Square root by division method",
+      "published_at": "2024-05-12",
+      "duration_sec": 1707,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 45614,
+      "views_per_day": 47.6,
+      "like_count": 594,
+      "comment_count": 67,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/SGVVOmDYFSY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_dVwdq0I21s",
+      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
+      "channel_title": "PW Class 8 ",
+      "title": "Who Will Win the Maths Rapid Fire Challenge?😱 #class8 #pw #pwclass8",
+      "published_at": "2026-12-03",
+      "duration_sec": 82,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 44260,
+      "views_per_day": 1887.6,
+      "like_count": 0,
+      "comment_count": 28,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/_dVwdq0I21s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xKVr-k1C_RE",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 8 We Distribute Yet Things Multiply | Class 8 Maths Ganita Prakash Chapter 6",
+      "published_at": "2026-08-18",
+      "duration_sec": 2519,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 44127,
+      "views_per_day": 338.3,
+      "like_count": 446,
+      "comment_count": 64,
+      "title_patterns": [
+        "ganita_prakash"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xKVr-k1C_RE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "7cDoqvqzoJg",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Squares and Square Roots in 1 Shot || Class 8th Maths || Pariksha Abhyas",
+      "published_at": "2023-02-23",
+      "duration_sec": 10183,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 43367,
+      "views_per_day": 30.9,
+      "like_count": 968,
+      "comment_count": 221,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/7cDoqvqzoJg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "53aIXoXHoqw",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Nature of Matter in 1-Minute Quick Revision!🔥Important Q&A #science #ncert #cbse #revision #class8",
+      "published_at": "2026-12-10",
+      "duration_sec": 86,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 38772,
+      "views_per_day": 2357.2,
+      "like_count": 1388,
+      "comment_count": 100,
+      "title_patterns": [
+        "important_questions",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/53aIXoXHoqw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "WZ_ndgVZKVw",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Are you an Extrovert or an Omnivert?😂#english #grammar #nexttoppers #cbse #ncert #class8 #class7",
+      "published_at": "2026-12-19",
+      "duration_sec": 50,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 36812,
+      "views_per_day": 4942.4,
+      "like_count": 1092,
+      "comment_count": 79,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/WZ_ndgVZKVw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "XcAGXjMHqw0",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Direct and Inverse Variation | One Shot Revision | Class 8th Maths | Exam Preparation",
+      "published_at": "2026-09-04",
+      "duration_sec": 2898,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 36564,
+      "views_per_day": 322.3,
+      "like_count": 389,
+      "comment_count": 84,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/XcAGXjMHqw0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "w6-apeyBi0g",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 Maths Chapter 2 Sirf 1 Minute Mein Khatam! 😱#class8 #cbse #maths #ncert #nexttoppers",
+      "published_at": "2026-12-16",
+      "duration_sec": 70,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 33123,
+      "views_per_day": 3170.2,
+      "like_count": 903,
+      "comment_count": 57,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/w6-apeyBi0g/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ch9gxoyNPdI",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Algebraic Expressions in One Shot 🔥 | ICSE Class 8 Maths | Complete Chapter",
+      "published_at": "2026-09-13",
+      "duration_sec": 4315,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 29315,
+      "views_per_day": 280.7,
+      "like_count": 246,
+      "comment_count": 37,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ch9gxoyNPdI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "VfVF3-phRhU",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Sets | Maths | One Shot Revision | ICSE Class 8th | Exam Preparation",
+      "published_at": "2026-08-27",
+      "duration_sec": 5135,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 27936,
+      "views_per_day": 230.0,
+      "like_count": 353,
+      "comment_count": 159,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VfVF3-phRhU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "AAQgVKK_Dgg",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Rational Numbers | ICSE Class 8 Maths | One Shot By Ankita Ma'am",
+      "published_at": "2026-06-11",
+      "duration_sec": 5957,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 18621,
+      "views_per_day": 93.8,
+      "like_count": 281,
+      "comment_count": 97,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/AAQgVKK_Dgg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "zeaQ3Cag1w4",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Squares and Square Roots | ICSE Class 8 Maths | One Shot By Ankita Ma'am",
+      "published_at": "2026-07-14",
+      "duration_sec": 3380,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 16098,
+      "views_per_day": 97.3,
+      "like_count": 203,
+      "comment_count": 113,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zeaQ3Cag1w4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "vquyGqd6WRQ",
       "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
       "channel_title": "Mathematics Class 8",
@@ -5999,6 +8612,7 @@
       "published_at": "2026-02-02",
       "duration_sec": 415,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 15931,
       "views_per_day": 48.7,
       "like_count": 104,
@@ -6036,6 +8650,29 @@
       }
     },
     {
+      "video_id": "OgPzxSWEQSg",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Exponents Powers | ICSE Class 8 Maths | One Shot By Ankita Ma'am",
+      "published_at": "2026-06-23",
+      "duration_sec": 3314,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 15469,
+      "views_per_day": 83.0,
+      "like_count": 242,
+      "comment_count": 71,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/OgPzxSWEQSg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "30_5SqKvK8w",
       "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
       "channel_title": "Xylem class 8 CBSE",
@@ -6043,8 +8680,9 @@
       "published_at": "2026-06-15",
       "duration_sec": 594,
       "duration_bucket": "5-15m",
-      "view_count": 15379,
-      "views_per_day": 79.4,
+      "format_bucket": "long",
+      "view_count": 15380,
+      "views_per_day": 79.1,
       "like_count": 213,
       "comment_count": 99,
       "title_patterns": [],
@@ -6077,6 +8715,95 @@
       }
     },
     {
+      "video_id": "y6RNf_43-8A",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Representation of Geographical Features | ICSE Class 8 Geography | One Shot By Neha Ma'am",
+      "published_at": "2026-08-06",
+      "duration_sec": 3645,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 14600,
+      "views_per_day": 102.5,
+      "like_count": 160,
+      "comment_count": 34,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/y6RNf_43-8A/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ID92Cx0blzw",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 8 Social Science: World Geography Quick Summary | Oceans, Continents & Maps",
+      "published_at": "2026-12-17",
+      "duration_sec": 81,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 13407,
+      "views_per_day": 1419.1,
+      "like_count": 377,
+      "comment_count": 2,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ID92Cx0blzw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_P1VXd-uaYs",
+      "channel_id": "UCftNVndYgJ5EebXaScGW5sg",
+      "channel_title": "Crack the Concept ",
+      "title": "Under Roots | Middle Term Splitting | FACTORISATION | CLASS 8, 9, 10",
+      "published_at": "2025-07-18",
+      "duration_sec": 1680,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 12595,
+      "views_per_day": 23.9,
+      "like_count": 414,
+      "comment_count": 34,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/_P1VXd-uaYs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bFl9rBGUeqk",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Playing with Numbers | Maths | One Shot Revision | ICSE Class 8th | Exam Preparation",
+      "published_at": "2026-08-18",
+      "duration_sec": 4943,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 12132,
+      "views_per_day": 93.0,
+      "like_count": 126,
+      "comment_count": 107,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bFl9rBGUeqk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "ivfEy9kl2YM",
       "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
       "channel_title": "Xylem class 8 CBSE",
@@ -6084,8 +8811,9 @@
       "published_at": "2026-09-17",
       "duration_sec": 812,
       "duration_bucket": "5-15m",
-      "view_count": 11911,
-      "views_per_day": 119.3,
+      "format_bucket": "long",
+      "view_count": 11923,
+      "views_per_day": 118.7,
       "like_count": 123,
       "comment_count": 18,
       "title_patterns": [
@@ -6129,6 +8857,53 @@
       }
     },
     {
+      "video_id": "K4DCWtcVmGs",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Squares and Square Roots | ICSE Class 8 Maths | One Shot By Ankita Ma'am",
+      "published_at": "2026-07-29",
+      "duration_sec": 1788,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 11295,
+      "views_per_day": 75.1,
+      "like_count": 136,
+      "comment_count": 39,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/K4DCWtcVmGs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bwEQOu2WX7s",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Factorisation in One Shot 🔥 | Class 8 Maths | Term 2 Exam Revision",
+      "published_at": "2026-11-12",
+      "duration_sec": 4215,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 10606,
+      "views_per_day": 238.6,
+      "like_count": 107,
+      "comment_count": 51,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bwEQOu2WX7s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "GTZbIl5I-7Y",
       "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
       "channel_title": "Xylem class 8 CBSE",
@@ -6136,8 +8911,9 @@
       "published_at": "2026-08-06",
       "duration_sec": 1652,
       "duration_bucket": "15-30m",
-      "view_count": 10430,
-      "views_per_day": 73.6,
+      "format_bucket": "long",
+      "view_count": 10433,
+      "views_per_day": 73.2,
       "like_count": 137,
       "comment_count": 35,
       "title_patterns": [
@@ -6191,6 +8967,52 @@
       }
     },
     {
+      "video_id": "IQcVtdI9qyI",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Cubes and Cube Roots | Class 8 ICSE  | Maths | Ankita Ma'am | Complete Chapter",
+      "published_at": "2026-08-03",
+      "duration_sec": 3579,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 10131,
+      "views_per_day": 69.7,
+      "like_count": 128,
+      "comment_count": 78,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IQcVtdI9qyI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "sIR9wu6Wg4s",
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "title": "Class 8 CBSE Maths  Fractions in Disguise - Important Question. | Xylem Class 8 CBSE",
+      "published_at": "2026-11-04",
+      "duration_sec": 92,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 7996,
+      "views_per_day": 152.5,
+      "like_count": 84,
+      "comment_count": 5,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/sIR9wu6Wg4s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "HPxuK-nsCUk",
       "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
       "channel_title": "Mathematics Class 8",
@@ -6198,6 +9020,7 @@
       "published_at": "2025-07-24",
       "duration_sec": 2575,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 6844,
       "views_per_day": 13.2,
       "like_count": 85,
@@ -6275,6 +9098,7 @@
       "published_at": "2025-11-16",
       "duration_sec": 605,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 6254,
       "views_per_day": 15.4,
       "like_count": 73,
@@ -6311,6 +9135,30 @@
       }
     },
     {
+      "video_id": "3aVeokAUYrw",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "title": "Composition and Paragraph Writing | One Shot Revision | ICSE Class 8th English Grammar | Exam",
+      "published_at": "2026-09-06",
+      "duration_sec": 1285,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 6089,
+      "views_per_day": 54.6,
+      "like_count": 42,
+      "comment_count": 11,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3aVeokAUYrw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "3WwYhaI6cmQ",
       "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
       "channel_title": "Xylem class 8 CBSE",
@@ -6318,8 +9166,9 @@
       "published_at": "2026-11-11",
       "duration_sec": 897,
       "duration_bucket": "5-15m",
-      "view_count": 5922,
-      "views_per_day": 132.2,
+      "format_bucket": "long",
+      "view_count": 5941,
+      "views_per_day": 130.7,
       "like_count": 60,
       "comment_count": 9,
       "title_patterns": [],
@@ -6360,6 +9209,29 @@
       }
     },
     {
+      "video_id": "s_wKTDuam18",
+      "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
+      "channel_title": "Mathematics Class 8",
+      "title": "Q 3 - Ex 7.3 - Comparing Quantities - Maths Class 8th - Chapter 7, CBSE",
+      "published_at": "2025-07-23",
+      "duration_sec": 263,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 5940,
+      "views_per_day": 11.4,
+      "like_count": 56,
+      "comment_count": 7,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/s_wKTDuam18/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "u9PubA9D9ho",
       "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
       "channel_title": "Xylem class 8 CBSE",
@@ -6367,8 +9239,9 @@
       "published_at": "2026-07-02",
       "duration_sec": 600,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 5916,
-      "views_per_day": 33.5,
+      "views_per_day": 33.3,
       "like_count": 88,
       "comment_count": 6,
       "title_patterns": [],
@@ -6407,6 +9280,7 @@
       "published_at": "2026-01-22",
       "duration_sec": 1117,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 5715,
       "views_per_day": 16.9,
       "like_count": 83,
@@ -6458,8 +9332,9 @@
       "published_at": "2026-06-02",
       "duration_sec": 1084,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 5701,
-      "views_per_day": 27.6,
+      "views_per_day": 27.5,
       "like_count": 95,
       "comment_count": 8,
       "title_patterns": [],
@@ -6508,8 +9383,9 @@
       "published_at": "2026-07-24",
       "duration_sec": 368,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 5610,
-      "views_per_day": 36.2,
+      "views_per_day": 36.1,
       "like_count": 67,
       "comment_count": 27,
       "title_patterns": [],
@@ -6549,7 +9425,8 @@
       "published_at": "2026-03-21",
       "duration_sec": 866,
       "duration_bucket": "5-15m",
-      "view_count": 5095,
+      "format_bucket": "long",
+      "view_count": 5101,
       "views_per_day": 18.2,
       "like_count": 48,
       "comment_count": 10,
@@ -6599,6 +9476,7 @@
       "published_at": "2025-11-13",
       "duration_sec": 1038,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 4876,
       "views_per_day": 12.0,
       "like_count": 57,
@@ -6651,6 +9529,7 @@
       "published_at": "2025-07-21",
       "duration_sec": 513,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 4650,
       "views_per_day": 8.9,
       "like_count": 60,
@@ -6686,6 +9565,29 @@
       }
     },
     {
+      "video_id": "1eQw5xjMEg0",
+      "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
+      "channel_title": "Mathematics Class 8",
+      "title": "Q 4 - Ex 7.2 - Comparing Quantities - Maths Class 8th - Chapter 7, CBSE",
+      "published_at": "2025-07-19",
+      "duration_sec": 266,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 4380,
+      "views_per_day": 8.3,
+      "like_count": 46,
+      "comment_count": 12,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1eQw5xjMEg0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "U8bM4zMySzM",
       "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
       "channel_title": "Mathematics Class 8",
@@ -6693,6 +9595,7 @@
       "published_at": "2025-11-12",
       "duration_sec": 823,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 4155,
       "views_per_day": 10.2,
       "like_count": 70,
@@ -6745,6 +9648,7 @@
       "published_at": "2025-11-14",
       "duration_sec": 907,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 4028,
       "views_per_day": 9.9,
       "like_count": 52,
@@ -6791,6 +9695,29 @@
       }
     },
     {
+      "video_id": "NeOALb-C-yU",
+      "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
+      "channel_title": "Mathematics Class 8",
+      "title": "Q 2 - Ex 7.3 - Comparing Quantities - Maths Class 8th - Chapter 7, CBSE",
+      "published_at": "2025-07-22",
+      "duration_sec": 230,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 4010,
+      "views_per_day": 7.7,
+      "like_count": 38,
+      "comment_count": 3,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NeOALb-C-yU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "sG9KEGcoXKQ",
       "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
       "channel_title": "Mathematics Class 8",
@@ -6798,6 +9725,7 @@
       "published_at": "2025-11-08",
       "duration_sec": 2170,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 3902,
       "views_per_day": 9.5,
       "like_count": 66,
@@ -6866,8 +9794,9 @@
       "published_at": "2026-11-04",
       "duration_sec": 419,
       "duration_bucket": "5-15m",
-      "view_count": 3763,
-      "views_per_day": 72.6,
+      "format_bucket": "long",
+      "view_count": 3768,
+      "views_per_day": 71.8,
       "like_count": 29,
       "comment_count": 4,
       "title_patterns": [],
@@ -6899,6 +9828,29 @@
       }
     },
     {
+      "video_id": "kwFCzgOfT5Y",
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "title": "World Geography: Some Glimpses—Important Questions",
+      "published_at": "2026-11-21",
+      "duration_sec": 92,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 3705,
+      "views_per_day": 104.5,
+      "like_count": 45,
+      "comment_count": 13,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kwFCzgOfT5Y/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "F-l-XL8I1YI",
       "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
       "channel_title": "Mathematics Class 8",
@@ -6906,6 +9858,7 @@
       "published_at": "2025-11-09",
       "duration_sec": 1035,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 3685,
       "views_per_day": 8.9,
       "like_count": 43,
@@ -6958,6 +9911,7 @@
       "published_at": "2025-07-31",
       "duration_sec": 329,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 3491,
       "views_per_day": 6.8,
       "like_count": 38,
@@ -7000,6 +9954,7 @@
       "published_at": "2025-11-10",
       "duration_sec": 975,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 3488,
       "views_per_day": 8.5,
       "like_count": 36,
@@ -7052,6 +10007,7 @@
       "published_at": "2025-08-20",
       "duration_sec": 379,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 3471,
       "views_per_day": 7.0,
       "like_count": 35,
@@ -7122,6 +10078,7 @@
       "published_at": "2025-06-21",
       "duration_sec": 1119,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 3457,
       "views_per_day": 6.3,
       "like_count": 49,
@@ -7174,6 +10131,7 @@
       "published_at": "2025-06-04",
       "duration_sec": 1636,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 3418,
       "views_per_day": 6.0,
       "like_count": 60,
@@ -7232,8 +10190,9 @@
       "published_at": "2026-08-20",
       "duration_sec": 459,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 3304,
-      "views_per_day": 25.9,
+      "views_per_day": 25.7,
       "like_count": 40,
       "comment_count": 3,
       "title_patterns": [
@@ -7274,6 +10233,7 @@
       "published_at": "2026-03-21",
       "duration_sec": 1122,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 3111,
       "views_per_day": 11.1,
       "like_count": 27,
@@ -7317,6 +10277,52 @@
       }
     },
     {
+      "video_id": "5ZgFbwQMm14",
+      "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
+      "channel_title": "Mathematics Class 8",
+      "title": "Q 6 - Ex 7.1 - Comparing Quantities - Maths Class 8th - Chapter 7, CBSE",
+      "published_at": "2025-07-15",
+      "duration_sec": 297,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 3110,
+      "views_per_day": 5.9,
+      "like_count": 38,
+      "comment_count": 15,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5ZgFbwQMm14/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "kHnbELhbDgY",
+      "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
+      "channel_title": "Mathematics Class 8",
+      "title": "Q 1 - Ex 11.1 - Directs & Inverse Proportions - Maths Class 8th - Chapter 11, CBSE",
+      "published_at": "2025-10-13",
+      "duration_sec": 260,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 3012,
+      "views_per_day": 6.9,
+      "like_count": 27,
+      "comment_count": 9,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kHnbELhbDgY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "jCXUWwOqF_4",
       "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
       "channel_title": "Xylem class 8 CBSE",
@@ -7324,6 +10330,7 @@
       "published_at": "2026-04-10",
       "duration_sec": 460,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 2757,
       "views_per_day": 10.6,
       "like_count": 34,
@@ -7357,6 +10364,29 @@
       }
     },
     {
+      "video_id": "rsUgHpdzNJc",
+      "channel_id": "UCftNVndYgJ5EebXaScGW5sg",
+      "channel_title": "Crack the Concept ",
+      "title": "Q 1 - Ex 1.1 - Rational Numbers - NCERT Maths Class 8th - Chapter 1",
+      "published_at": "2021-05-08",
+      "duration_sec": 694,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 2064,
+      "views_per_day": 1.0,
+      "like_count": 36,
+      "comment_count": 2,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/rsUgHpdzNJc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "XtGfCMKnoQ8",
       "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
       "channel_title": "Xylem class 8 CBSE",
@@ -7364,8 +10394,9 @@
       "published_at": "2026-12-01",
       "duration_sec": 611,
       "duration_bucket": "5-15m",
-      "view_count": 1794,
-      "views_per_day": 72.3,
+      "format_bucket": "long",
+      "view_count": 1800,
+      "views_per_day": 70.7,
       "like_count": 18,
       "comment_count": 10,
       "title_patterns": [],
@@ -7413,8 +10444,9 @@
       "published_at": "2026-05-13",
       "duration_sec": 369,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 1737,
-      "views_per_day": 7.7,
+      "views_per_day": 7.6,
       "like_count": 40,
       "comment_count": 6,
       "title_patterns": [],
@@ -7443,6 +10475,680 @@
             "est_tokens": 1304
           }
         ]
+      }
+    },
+    {
+      "video_id": "D2ooA97Se8Y",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 2 Exercise 2.2 Question 8 | Linear Equations in One Variable | Math Mantra",
+      "published_at": "2025-07-08",
+      "duration_sec": 156,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1185,
+      "views_per_day": 2.2,
+      "like_count": 11,
+      "comment_count": 1,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/D2ooA97Se8Y/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "iqyW8gJoTFc",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 2 Exercise 2.2 Question 9 | Linear Equations in One Variable | Math Mantra",
+      "published_at": "2025-07-09",
+      "duration_sec": 201,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1021,
+      "views_per_day": 1.9,
+      "like_count": 5,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iqyW8gJoTFc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "T9l9zAWBLyM",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 2 Exercise 2.2 Q2 | Linear Equations in One Variable | Math Mantra",
+      "published_at": "2025-06-28",
+      "duration_sec": 188,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1007,
+      "views_per_day": 1.8,
+      "like_count": 7,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/T9l9zAWBLyM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "XruSDp6uPT8",
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "title": "Class 8 CBSE Maths: THE BAUDHAYANA PYTHAGORAS THEOREM: LOTUS FLOWER PROBLEM | Xylem Class 8 CBSE",
+      "published_at": "2026-12-02",
+      "duration_sec": 299,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1000,
+      "views_per_day": 40.9,
+      "like_count": 9,
+      "comment_count": 2,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/XruSDp6uPT8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0fznIIJPdPQ",
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "title": "Maths-ലെ Important Question!! | Xylem Class 8 CBSE",
+      "published_at": "2026-11-12",
+      "duration_sec": 80,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 937,
+      "views_per_day": 21.1,
+      "like_count": 13,
+      "comment_count": 0,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0fznIIJPdPQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9ZYpix2IeV8",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 8 Ex 8.2 Q1 | Algebraic Expressions and Identities | Math Mantra",
+      "published_at": "2025-06-05",
+      "duration_sec": 212,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 890,
+      "views_per_day": 1.6,
+      "like_count": 5,
+      "comment_count": 1,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9ZYpix2IeV8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bnprrdFCtqE",
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "title": "Class 8 CBSE Maths | Important Concept: POWER PLAY - Don't miss it | Xylem Class 8 CBSE",
+      "published_at": "2026-08-10",
+      "duration_sec": 248,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 857,
+      "views_per_day": 6.2,
+      "like_count": 18,
+      "comment_count": 7,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/bnprrdFCtqE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "PUDK_Ixz0Cg",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 2 Exercise 2.2 Question 10 | Linear Equations in One Variable | Math Mantra",
+      "published_at": "2025-07-11",
+      "duration_sec": 244,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 821,
+      "views_per_day": 1.5,
+      "like_count": 4,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/PUDK_Ixz0Cg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5jiJqOv6WGg",
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "title": "Class 8 CBSE Maths | Proportional Reasoning :  Important Portion !! | Xylem",
+      "published_at": "2026-12-16",
+      "duration_sec": 159,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 728,
+      "views_per_day": 69.7,
+      "like_count": 14,
+      "comment_count": 1,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/5jiJqOv6WGg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gSz0ojMO3rc",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 2 Exercise 2.2 | Linear Equations in One Variable | Math Mantra",
+      "published_at": "2025-07-05",
+      "duration_sec": 1737,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 693,
+      "views_per_day": 1.3,
+      "like_count": 15,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gSz0ojMO3rc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_oop7KIDw0w",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 8 Exercise 8.4 Q1 | Algebraic Expressions and Identities | Math Mantra",
+      "published_at": "2025-06-17",
+      "duration_sec": 747,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 634,
+      "views_per_day": 1.1,
+      "like_count": 8,
+      "comment_count": 9,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_oop7KIDw0w/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gC7PXtpluCI",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 2 Exercise 2.1 | Linear Equation In One Variable | Math Mantra",
+      "published_at": "2025-06-21",
+      "duration_sec": 1022,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 526,
+      "views_per_day": 1.0,
+      "like_count": 8,
+      "comment_count": 1,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gC7PXtpluCI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "K6jGFFlBwTM",
+      "channel_id": "UCftNVndYgJ5EebXaScGW5sg",
+      "channel_title": "Crack the Concept ",
+      "title": "Introduction Rational Numbers Class 8 Commutative Associative Properties",
+      "published_at": "2021-05-05",
+      "duration_sec": 834,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 463,
+      "views_per_day": 0.2,
+      "like_count": 32,
+      "comment_count": 8,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/K6jGFFlBwTM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oQOscbqVCaU",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 12 Factorisation Ex 12.3 Q2 | Step-by-Step Guide & Tips | Math Mantra",
+      "published_at": "2025-05-27",
+      "duration_sec": 530,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 360,
+      "views_per_day": 0.6,
+      "like_count": 5,
+      "comment_count": 4,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oQOscbqVCaU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "YusgYZpd1Nk",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 8 Exercise 8.4 Q3 | Algebraic Expressions and Identities | Math Mantra",
+      "published_at": "2025-06-19",
+      "duration_sec": 1010,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 356,
+      "views_per_day": 0.6,
+      "like_count": 7,
+      "comment_count": 1,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YusgYZpd1Nk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "h3ZVKDAAF0s",
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "title": "Class 8 CBSE Maths : Important MCQ Question !! | Xylem Class 8 CBSE",
+      "published_at": "2026-12-09",
+      "duration_sec": 116,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 333,
+      "views_per_day": 19.1,
+      "like_count": 12,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/h3ZVKDAAF0s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "q_BGFa1kX-g",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 2 Exercise 2.2 | Linear Equation In One Variable | Math Mantra",
+      "published_at": "2025-06-26",
+      "duration_sec": 922,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 320,
+      "views_per_day": 0.6,
+      "like_count": 4,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/q_BGFa1kX-g/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "4TBc2-anbCI",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Simplify The Following | Simplification of Fractions | Class 8 Maths | Easy Tricks",
+      "published_at": "2026-10-16",
+      "duration_sec": 303,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 293,
+      "views_per_day": 4.1,
+      "like_count": 2,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/4TBc2-anbCI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "vFEHzgLijbs",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 12 Factorisation Exercise 12.3 | NCERT Solutions Step-by-Step | Math Mantra",
+      "published_at": "2025-05-24",
+      "duration_sec": 3354,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 277,
+      "views_per_day": 0.5,
+      "like_count": 2,
+      "comment_count": 2,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vFEHzgLijbs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9l7gQU1rczk",
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "title": "Mathematics എങ്ങനെ Easy ആയി പഠിക്കാം? | Xylem Class 8 CBSE",
+      "published_at": "2026-08-13",
+      "duration_sec": 272,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 273,
+      "views_per_day": 2.0,
+      "like_count": 10,
+      "comment_count": 1,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/9l7gQU1rczk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "a-qEYKks5N4",
+      "channel_id": "UCftNVndYgJ5EebXaScGW5sg",
+      "channel_title": "Crack the Concept ",
+      "title": "Q 4 - Ex 1.1 - Rational Numbers - Class 8th - Chapter 1 NCERT solutions",
+      "published_at": "2021-05-09",
+      "duration_sec": 446,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 249,
+      "views_per_day": 0.1,
+      "like_count": 18,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/a-qEYKks5N4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "UG8f7ftcvuw",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Ex. 10.1 Q. 7 Chapter 10 | Exponents and Powers Class 8 | Ncert Maths In Hindi | Math Mantra",
+      "published_at": "2025-07-23",
+      "duration_sec": 328,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 249,
+      "views_per_day": 0.5,
+      "like_count": 4,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UG8f7ftcvuw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "giY1NsmuQgE",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 12 Exercise 12.1 Question Number 2 | ch 12 ex 12.1 q 2 | Factorisation",
+      "published_at": "2025-05-14",
+      "duration_sec": 608,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 230,
+      "views_per_day": 0.4,
+      "like_count": 5,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/giY1NsmuQgE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "CddPNTNfHfY",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 2 Exercise 2.2 | Linear Equation In One Variable | Math Mantra",
+      "published_at": "2025-07-02",
+      "duration_sec": 902,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 218,
+      "views_per_day": 0.4,
+      "like_count": 2,
+      "comment_count": 4,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CddPNTNfHfY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Dv5FfM29Q9w",
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "title": "Class 8 CBSE Geography | The Story of Punjab | Xylem Class 8 CBSE",
+      "published_at": "2026-07-26",
+      "duration_sec": 188,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 207,
+      "views_per_day": 1.3,
+      "like_count": 7,
+      "comment_count": 3,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Dv5FfM29Q9w/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1_6nj2y7JGE",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths | Chapter 8 | Exercise 8.4 | Algebraic Expressions and Identities | Math Mantra",
+      "published_at": "2025-06-14",
+      "duration_sec": 2077,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 183,
+      "views_per_day": 0.3,
+      "like_count": 3,
+      "comment_count": 2,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1_6nj2y7JGE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_67h_AnXkmw",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Ex. 10.1 Q. 1 Chapter 10 | Exponents and Powers Class 8 | Ncert Maths In Hindi | Math Mantra",
+      "published_at": "2025-07-20",
+      "duration_sec": 325,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 174,
+      "views_per_day": 0.3,
+      "like_count": 2,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_67h_AnXkmw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "kt3-ak_Fv6c",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 8 Exercise 8.4 Q2 | Algebraic Expressions and Identities | Math Mantra",
+      "published_at": "2025-06-18",
+      "duration_sec": 352,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 158,
+      "views_per_day": 0.3,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kt3-ak_Fv6c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Qr89OBWxqPQ",
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "title": "Class 8 Maths Chapter 12 Exercise 12.2 Question Number 1 | ch 12 ex 12.2 q 1 | factorisation | CBSE",
+      "published_at": "2025-05-18",
+      "duration_sec": 769,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 155,
+      "views_per_day": 0.3,
+      "like_count": 4,
+      "comment_count": 1,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Qr89OBWxqPQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "3OB-JrLvObA",
+      "channel_id": "UCftNVndYgJ5EebXaScGW5sg",
+      "channel_title": "Crack the Concept ",
+      "title": "find numbers between two rational numbers | Class 8 | NCERT Solutions | CBSE",
+      "published_at": "2021-05-15",
+      "duration_sec": 512,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 146,
+      "views_per_day": 0.1,
+      "like_count": 17,
+      "comment_count": 1,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3OB-JrLvObA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
       }
     }
   ]

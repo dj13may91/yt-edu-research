@@ -1,11 +1,11 @@
 # Track Summary: `class_7_maths`
 
-Exported at: 2026-12-25T20:25:52+00:00
+Exported at: 2026-12-26T10:54:12+00:00
 
 ## Overview
-- **Top channels:** 5
-- **Similar channels:** 20
-- **Videos:** 75 (`<30m`: 25, `30m-1h`: 21, `1h-2h`: 26, `>2h`: 3)
+- **Top channels:** 15
+- **Similar channels:** 10
+- **Videos:** 263 (`<30m`: 132, `30m-1h`: 72, `1h-2h`: 48, `>2h`: 11)
 - **Comments stored:** 3126 (`missing_or_request`: 852, `liked`: 1758, `both`: 212, `other`: 304)
 - **Transcripts:** 75 ok, 0 no captions, 0 errors (~820,536 est. tokens total across full transcripts)
 
@@ -17,20 +17,20 @@ Exported at: 2026-12-25T20:25:52+00:00
 | 3 | PW Little Champs 6th, 7th & 8th | @PWLittleChamps | 0 | 6,620,440 | 234.2 |
 | 4 | Mathematics Class VII | @MathematicsClassVII | 0 | 22,540,779 | 196.5 |
 | 5 | Next Toppers Juniors | @NextToppers.Juniors | 0 | 448,713 | 185.5 |
+| 6 | Xylem CBSE Class 7 | @XylemCBSEClass7-ey3re | 0 | 191,569 | 126.8 |
+| 7 | Ranveer Maths 7 | @RanveerMaths7 | 0 | 654,266 | 126.2 |
+| 8 | Learning Notebook | @LearningNotebook | 0 | 631,105 | 126.0 |
+| 9 | PW ICSE Class 6, 7 & 8 | @pwicse_class6-7-8 | 0 | 573,667 | 118.6 |
+| 10 | CBSE Worldz | @cbseworldz | 0 | 79,830 | 111.0 |
+| 11 | Vedantu CBSE Foundation | @Vedantu_CBSE_Foundation | 0 | 3,198 | 90.0 |
+| 12 | CARB ACADEMY | @carbacademy | 0 | 598,512 | 88.8 |
+| 13 | @ Kaliyaan Tv | @KaliyaanTv | 0 | 12,348 | 83.9 |
+| 14 | knkg learn easy | @knkglearneasy4440 | 0 | 99,843 | 81.0 |
+| 15 | The Teachers Guild | @TeachersGuild | 0 | 84,623 | 80.3 |
 
 ## Similar / Competitor Channels
 | Rank | Channel | Handle | Subscribers | Score |
 | ---: | --- | --- | ---: | ---: |
-| 6 | Xylem CBSE Class 7 | @XylemCBSEClass7-ey3re | 0 | 126.8 |
-| 7 | Ranveer Maths 7 | @RanveerMaths7 | 0 | 126.2 |
-| 8 | Learning Notebook | @LearningNotebook | 0 | 126.0 |
-| 9 | PW ICSE Class 6, 7 & 8 | @pwicse_class6-7-8 | 0 | 118.6 |
-| 10 | CBSE Worldz | @cbseworldz | 0 | 111.0 |
-| 11 | Vedantu CBSE Foundation | @Vedantu_CBSE_Foundation | 0 | 90.0 |
-| 12 | CARB ACADEMY | @carbacademy | 0 | 88.8 |
-| 13 | @ Kaliyaan Tv | @KaliyaanTv | 0 | 83.9 |
-| 14 | knkg learn easy | @knkglearneasy4440 | 0 | 81.0 |
-| 15 | The Teachers Guild | @TeachersGuild | 0 | 80.3 |
 | 16 | CuriousJr (Powered by PW) | @pwcuriousjr | 0 | 79.6 |
 | 17 | LearnFatafat | @Learnfatafat | 0 | 77.5 |
 | 18 | BYJU'S - Class 6, 7 & 8 | @byjus-class-678 | 0 | 77.5 |
@@ -46,6 +46,7 @@ Exported at: 2026-12-25T20:25:52+00:00
 | Video ID | Channel | Title | Duration | Views | Transcript | Chapters |
 | --- | --- | --- | ---: | ---: | --- | ---: |
 | `7MC7vnGs7T0` | Magnet Brains | Class 7 Maths Chapter 1 - NCERT Ex 1.1/ Ex 1.2/ Ex 1.3/ Ex 1 | 3h20m | 3,966,154 | ok (33,453 tok) | 5 |
+| `3tjGLyfjVKU` | Next Toppers Juniors | Next toppers Lame jokes Ep 1🤣#nexttoppers #class8 #class7 #c | 1m25s | 1,370,495 | missing | 0 |
 | `YKBsYF2RtnQ` | Magnet Brains | Integers - Introduction / Class 7 Maths Chapter 1 | 1h06m | 1,319,020 | ok (10,539 tok) | 10 |
 | `iUKNyQiSzAQ` | Magnet Brains | Class 7 Maths Chapter 5 Exercise 5.1 / Lines and Angles / NC | 39m43s | 1,259,145 | ok (7,232 tok) | 3 |
 | `7QjhVrz60So` | PW Little Champs 6th, 7th & 8th | Integers // Full Chapter in 1 Video // Class 7th Maths // Ju | 1h23m | 1,107,263 | ok (6,261 tok) | 7 |
@@ -59,4 +60,3 @@ Exported at: 2026-12-25T20:25:52+00:00
 | `76YiKcI7IVs` | Magnet Brains | Class 7 Maths Chapter 9 Exercise 9.2 / Rational Numbers / NC | 25m51s | 780,127 | ok (4,703 tok) | 3 |
 | `uu6NtmP4zEo` | PW Little Champs 6th, 7th & 8th | Lines and Angles // Full Chapter in 1 Video // Class 7th Mat | 59m23s | 769,393 | ok (13,058 tok) | 10 |
 | `ri-xzVitzkM` | PW Class 7 | Geometric Twins Class 7 One Shot // Maths Ganita Prakash Par | 1h09m | 764,887 | ok (17,438 tok) | 7 |
-| `iLSzMsXcvlQ` | PW Little Champs 6th, 7th & 8th | Rational Numbers in One Shot / Cheat Sheet For Class 7th | 21m57s | 761,734 | ok (4,889 tok) | 3 |

@@ -1,0 +1,2656 @@
+{
+  "track_id": "class_8_maths",
+  "generated_at": "2026-12-26T10:49:16+00:00",
+  "overview": {
+    "channels_with_videos": 15,
+    "videos_scanned": 235,
+    "formats": {
+      "long": 209,
+      "micro": 23,
+      "short": 3
+    },
+    "transcripts_scanned": 73,
+    "comments_scanned": 2595,
+    "video_signal_rows": 771,
+    "comment_signal_rows": 166
+  },
+  "books_summary": [
+    {
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "supply_videos": 186,
+      "supply_explicit_meta": 186,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 163,
+        "micro": 21,
+        "short": 2
+      },
+      "supply_channels": 14,
+      "supply_views": 84490129,
+      "demand_comments": 53,
+      "demand_requests": 49,
+      "demand_request_likes": 730,
+      "autocomplete_hits": 7,
+      "gap_score": 18.66
+    },
+    {
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "supply_videos": 21,
+      "supply_explicit_meta": 21,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 16,
+        "micro": 5,
+        "short": 0
+      },
+      "supply_channels": 2,
+      "supply_views": 1863504,
+      "demand_comments": 1,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 2.93
+    },
+    {
+      "slug": "selina_ml_aggarwal",
+      "label": "Selina / ML Aggarwal (ICSE)",
+      "supply_videos": 3,
+      "supply_explicit_meta": 3,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 3,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 46014,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "supply_videos": 2,
+      "supply_explicit_meta": 2,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 328254,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 5.72
+    },
+    {
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 10131,
+      "demand_comments": 11,
+      "demand_requests": 2,
+      "demand_request_likes": 7,
+      "autocomplete_hits": 0,
+      "gap_score": 4.2
+    },
+    {
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 146,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 2.13
+    },
+    {
+      "slug": "arihant",
+      "label": "Arihant / All-in-One",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 1765687,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "oswaal",
+      "label": "Oswaal",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 3,
+      "demand_requests": 3,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 6.0
+    },
+    {
+      "slug": "rs_aggarwal",
+      "label": "RS Aggarwal",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    }
+  ],
+  "question_types_summary": [
+    {
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "supply_videos": 81,
+      "supply_explicit_meta": 80,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 71,
+        "micro": 10,
+        "short": 0
+      },
+      "supply_channels": 11,
+      "supply_views": 19417839,
+      "demand_comments": 34,
+      "demand_requests": 32,
+      "demand_request_likes": 535,
+      "autocomplete_hits": 6,
+      "gap_score": 14.95
+    },
+    {
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "supply_videos": 31,
+      "supply_explicit_meta": 30,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 31,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 8,
+      "supply_views": 10672479,
+      "demand_comments": 14,
+      "demand_requests": 6,
+      "demand_request_likes": 296,
+      "autocomplete_hits": 0,
+      "gap_score": 4.63
+    },
+    {
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "supply_videos": 27,
+      "supply_explicit_meta": 27,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 22,
+        "micro": 5,
+        "short": 0
+      },
+      "supply_channels": 8,
+      "supply_views": 8726935,
+      "demand_comments": 6,
+      "demand_requests": 6,
+      "demand_request_likes": 192,
+      "autocomplete_hits": 19,
+      "gap_score": 9.86
+    },
+    {
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "supply_videos": 26,
+      "supply_explicit_meta": 26,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 21,
+        "micro": 5,
+        "short": 0
+      },
+      "supply_channels": 6,
+      "supply_views": 2656445,
+      "demand_comments": 23,
+      "demand_requests": 8,
+      "demand_request_likes": 121,
+      "autocomplete_hits": 18,
+      "gap_score": 10.43
+    },
+    {
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "supply_videos": 26,
+      "supply_explicit_meta": 25,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 20,
+        "micro": 6,
+        "short": 0
+      },
+      "supply_channels": 5,
+      "supply_views": 3534583,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 3.29
+    },
+    {
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "supply_videos": 12,
+      "supply_explicit_meta": 12,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 12,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 8,
+      "supply_views": 5814181,
+      "demand_comments": 4,
+      "demand_requests": 4,
+      "demand_request_likes": 12,
+      "autocomplete_hits": 1,
+      "gap_score": 3.66
+    },
+    {
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "supply_videos": 8,
+      "supply_explicit_meta": 8,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 5,
+        "micro": 3,
+        "short": 0
+      },
+      "supply_channels": 5,
+      "supply_views": 1985954,
+      "demand_comments": 6,
+      "demand_requests": 5,
+      "demand_request_likes": 55,
+      "autocomplete_hits": 0,
+      "gap_score": 5.02
+    },
+    {
+      "slug": "word_problems",
+      "label": "Word Problems / Applications",
+      "supply_videos": 7,
+      "supply_explicit_meta": 7,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 7,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 4,
+      "supply_views": 665668,
+      "demand_comments": 3,
+      "demand_requests": 2,
+      "demand_request_likes": 35,
+      "autocomplete_hits": 0,
+      "gap_score": 3.04
+    },
+    {
+      "slug": "olympiad_foundation",
+      "label": "Olympiad / JEE / NEET Foundation",
+      "supply_videos": 3,
+      "supply_explicit_meta": 3,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 3,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 2,
+      "supply_views": 316163,
+      "demand_comments": 1,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 0.5
+    },
+    {
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "supply_videos": 2,
+      "supply_explicit_meta": 2,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 2,
+      "supply_views": 2311221,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 3,
+      "autocomplete_hits": 1,
+      "gap_score": 2.52
+    },
+    {
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 544502,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 2.13
+    },
+    {
+      "slug": "hots_tricky",
+      "label": "HOTS / Hard / Tricky Questions",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 4,
+      "demand_requests": 2,
+      "demand_request_likes": 4,
+      "autocomplete_hits": 6,
+      "gap_score": 13.61
+    }
+  ],
+  "channel_matrix": [
+    {
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "channel_title": "Xylem class 8 CBSE",
+      "videos_total": 23,
+      "formats": {
+        "long": 14,
+        "micro": 9,
+        "short": 0
+      },
+      "views_total": 98518,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 22
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 7
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 3
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 1
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 3,
+        "short": 2
+      },
+      "views_total": 8399405,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 20
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 5
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 2
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 1
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCEZrGzfVHP7AhNWa_NKra8g",
+      "channel_title": "Mathematics Class 8",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 5,
+        "short": 0
+      },
+      "views_total": 97817,
+      "top_books": [
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 20
+        },
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 19
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 20
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 20
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 17
+        }
+      ]
+    },
+    {
+      "channel_id": "UChyIP2m-CSWzpxOlB60VFZQ",
+      "channel_title": "Math Mantra",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 5,
+        "short": 0
+      },
+      "views_total": 9750,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 19
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 19
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 6
+        },
+        {
+          "slug": "word_problems",
+          "label": "Word Problems / Applications",
+          "videos": 3
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 1
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "videos_total": 16,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 1
+      },
+      "views_total": 10130292,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 14
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 3
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 3
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 1
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 1
+        },
+        {
+          "slug": "case_study",
+          "label": "Case-Study / Competency-Based",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
+      "channel_title": "PW Class 8 ",
+      "videos_total": 16,
+      "formats": {
+        "long": 15,
+        "micro": 1,
+        "short": 0
+      },
+      "views_total": 9473230,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 10
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 7
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 7
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 2
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        },
+        {
+          "slug": "pyq",
+          "label": "PYQs (Previous Year Questions)",
+          "videos": 1
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 46272465,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCnRAMJhTu7s77QjkJcYpAcQ",
+      "channel_title": "JR Tutorials",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 6204629,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 2
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 1
+        },
+        {
+          "slug": "arihant",
+          "label": "Arihant / All-in-One",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        },
+        {
+          "slug": "pyq",
+          "label": "PYQs (Previous Year Questions)",
+          "videos": 1
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 1
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCgMcNLo2bcBv-HjLk8QlhAg",
+      "channel_title": "Learn With Mansi Juniors ",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 5566149,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        }
+      ]
+    },
+    {
+      "channel_id": "UC7WkckfXzl534sepan5E6ug",
+      "channel_title": "Ranveer Maths Juniors",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 3526871,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 13
+        }
+      ]
+    },
+    {
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 2098143,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 10
+        },
+        {
+          "slug": "rd_sharma",
+          "label": "RD Sharma",
+          "videos": 2
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 5
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 5
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 2
+        },
+        {
+          "slug": "olympiad_foundation",
+          "label": "Olympiad / JEE / NEET Foundation",
+          "videos": 2
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 1
+        },
+        {
+          "slug": "word_problems",
+          "label": "Word Problems / Applications",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 1660394,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 12
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 2
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "channel_title": "PW ICSE Class 6, 7 & 8",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 494845,
+      "top_books": [
+        {
+          "slug": "selina_ml_aggarwal",
+          "label": "Selina / ML Aggarwal (ICSE)",
+          "videos": 3
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 8
+        },
+        {
+          "slug": "word_problems",
+          "label": "Word Problems / Applications",
+          "videos": 2
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 2
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 2
+        }
+      ]
+    },
+    {
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "videos_total": 9,
+      "formats": {
+        "long": 9,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 1134419,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 6
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 2
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 2
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 1
+        },
+        {
+          "slug": "olympiad_foundation",
+          "label": "Olympiad / JEE / NEET Foundation",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCftNVndYgJ5EebXaScGW5sg",
+      "channel_title": "Crack the Concept ",
+      "videos_total": 6,
+      "formats": {
+        "long": 6,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 418945,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 6
+        },
+        {
+          "slug": "ncert_exemplar",
+          "label": "NCERT Exemplar",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 5
+        }
+      ]
+    }
+  ],
+  "chapter_matrix": [],
+  "autocomplete_demand": {
+    "captured_at": "2026-12-26T10:49:16+00:00",
+    "base_query": "class 8 maths",
+    "queries": [
+      {
+        "query": "class 8 maths important questions",
+        "suggestions": [
+          "class 8 maths important questions",
+          "class 8 maths important questions for half yearly exam",
+          "class 8 maths important questions for half yearly exam 2026",
+          "class 8 maths important questions for onam exam",
+          "class 8 maths important questions 2026",
+          "class 8 maths important questions chapter 1",
+          "class 8 maths important questions chapter wise",
+          "class 8 maths important questions chapter 2",
+          "class 8 maths important questions for final exam 2026",
+          "class 8 maths important questions 3rd term"
+        ]
+      },
+      {
+        "query": "class 8 maths ncert exemplar",
+        "suggestions": [
+          "class 8 maths ncert exemplar",
+          "class 8 ncert maths exemplar book",
+          "class 10 maths chapter 8 ncert exemplar"
+        ]
+      },
+      {
+        "query": "class 8 maths rd sharma",
+        "suggestions": [
+          "class 8 maths rd sharma",
+          "class 8 maths rd sharma chapter 1 exercise 1.1",
+          "class 8 maths rd sharma chapter 1 exercise 1.2",
+          "class 8 maths rd sharma part 2",
+          "class 8 maths rd sharma chapter 2 exercise 2.2",
+          "class 8 maths rd sharma chapter 1",
+          "class 8 maths rd sharma chapter 2 exercise 2.1",
+          "class 8 maths rd sharma chapter 4 ex 4.1",
+          "class 8 maths rd sharma number play",
+          "class 8 maths rd sharma chapter 1 exercise 1.5"
+        ]
+      },
+      {
+        "query": "class 8 maths rs aggarwal",
+        "suggestions": [
+          "class 8 maths rs aggarwal",
+          "class 8 maths rs aggarwal chapter 5 exercise 5a",
+          "class 8 maths rs aggarwal book 2 chapter 1",
+          "class 8 maths rs aggarwal chapter 6 exercise 6a",
+          "class 8 maths rs aggarwal part 2 chapter 1",
+          "class 8 maths rs aggarwal chapter 7 exercise 7c",
+          "class 8 maths rs aggarwal chapter 3 exercise 3a",
+          "class 8 maths rs aggarwal chapter 7 exercise 7a",
+          "class 8 maths rs aggarwal chapter 5 exercise 5b",
+          "class 8 maths rs aggarwal chapter 1"
+        ]
+      },
+      {
+        "query": "class 8 maths mcq",
+        "suggestions": [
+          "class 8 maths mcq",
+          "class 8 maths mcq question answer",
+          "class 8 maths mcq assamese medium",
+          "class 8 maths mcq questions",
+          "class 8 maths mcq chapter 1",
+          "class 8 math mcq suggestion",
+          "class 8 math mcq one shot",
+          "class 8 math mcq chapter 2",
+          "class 8th maths mcq questions",
+          "class 8 mathematics mcq"
+        ]
+      },
+      {
+        "query": "class 8 maths case study questions",
+        "suggestions": [
+          "class 8 maths case study based questions",
+          "cbse class 8 maths case study questions",
+          "class 8 case study questions maths"
+        ]
+      },
+      {
+        "query": "class 8 maths sample paper",
+        "suggestions": [
+          "class 8 maths sample paper",
+          "class 8 maths sample paper 2026",
+          "class 8 maths sample paper half yearly",
+          "class 8 maths sample paper solution",
+          "class 8 maths sample paper solve",
+          "class 8 maths sample paper 2026-27",
+          "class 8 maths sample paper hindi medium",
+          "class 8 maths sample paper english medium",
+          "class 8 maths sample paper in hindi",
+          "class 8 maths sample paper 2025 half yearly"
+        ]
+      },
+      {
+        "query": "class 8 maths extra questions",
+        "suggestions": [
+          "class 8 maths extra questions",
+          "class 8 maths important questions",
+          "class 8 maths important questions for half yearly exam",
+          "class 8 maths important questions for half yearly exam 2026",
+          "class 8 maths important questions for onam exam",
+          "class 8 maths important questions 2026",
+          "class 8 maths important questions chapter 1",
+          "class 8 maths important questions 3rd term",
+          "class 8 maths important questions for final exam 2026",
+          "class 8 maths important questions for christmas exam"
+        ]
+      },
+      {
+        "query": "class 8 maths hots questions",
+        "suggestions": [
+          "dav class 8 maths chapter 10 hots questions",
+          "dav class 8 maths ch 1 hots and enrichment questions",
+          "dav class 8 maths ch 3 hots and enrichment questions",
+          "dav class 8 maths ch 2 hots and enrichment questions",
+          "dav class 8 maths ch 10 hots and enrichment questions",
+          "dav class 7 maths chapter 8 hots questions"
+        ]
+      },
+      {
+        "query": "class 8 maths previous year questions",
+        "suggestions": [
+          "class 8 maths previous year question paper",
+          "class 8 maths previous question paper"
+        ]
+      },
+      {
+        "query": "best book for class 8 maths",
+        "suggestions": [
+          "best book for class 8 maths",
+          "best reference book for class 8 maths",
+          "best maths book for class 8th",
+          "best maths practice book for class 8",
+          "best book for maths olympiad class 8",
+          "best icse maths book for class 8",
+          "best mathematics book for class 8"
+        ]
+      },
+      {
+        "query": "class 8 maths best reference book",
+        "suggestions": [
+          "best reference book for class 8 maths",
+          "class 8 maths reference book",
+          "class 8 best reference book",
+          "best reference book for maths"
+        ]
+      },
+      {
+        "query": "class 8 maths which book is best",
+        "suggestions": [
+          "class 8 maths best book"
+        ]
+      }
+    ],
+    "book_suggestion_hits": {
+      "rd_sharma": 10,
+      "rs_aggarwal": 10,
+      "question_bank_sample_paper": 10,
+      "ncert": 7,
+      "ncert_exemplar": 3
+    },
+    "question_type_suggestion_hits": {
+      "important_repeated": 19,
+      "sample_paper_exam": 18,
+      "mcq_objective": 10,
+      "ncert_exercise": 6,
+      "hots_tricky": 6,
+      "case_study": 3,
+      "practice_extra_numericals": 1,
+      "pyq": 1,
+      "olympiad_foundation": 1
+    }
+  },
+  "evidence": {
+    "top_book_and_question_requests": [
+      {
+        "comment_id": "UgyJ63WbNccZxeNMEyp4AaABAg",
+        "video_id": "HU29TTJ81vA",
+        "channel_title": "Magnet Brains",
+        "video_title": "Compound Interest - Comparing Quantities | Class 8 Maths",
+        "like_count": 171,
+        "signal_score": 11.253,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Previous Video: Comparing Quantities | Ncert Exercise 8.2 - Q 11: \nhttps://www.youtube.com/watch?v=M0Pz8W9bfuM\t\nNext Video: Simple Interest | Ncert Example 10: \nhttps://www.youtube.com/watch?v=BCDGzQeEfs8"
+      },
+      {
+        "comment_id": "UgyVw6wcoip4z3MynBl4AaABAg",
+        "video_id": "YpP6XEV0B34",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Mensuration in One Shot (Part 1) | Maths - Class 8th | Umang | Physics Wallah",
+        "like_count": 91,
+        "signal_score": 5.946,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Physics Wallah\nSir i request you to please post ncert exercise solutions too with explanation so each student will come to your channel for every study material they can get. I want ritik sir to explain us all the exercises like he explains theory, So that we don't have to search another channel for exercise solutions "
+      },
+      {
+        "comment_id": "Ugz3dnbF3WGvTQKXAIF4AaABAg",
+        "video_id": "mPUQjcSMHPY",
+        "channel_title": "Magnet Brains",
+        "video_title": "Data Handling - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 5",
+        "like_count": 76,
+        "signal_score": 4.83,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir in exercise 5.3 Q.5 While finding P(green) How it comes 5/7, In My opinion There Should be 3/5 Because Green Is 3 not 5 and Non-Blue Should be 4/5. Time = 3:57:18"
+      },
+      {
+        "comment_id": "Ugw1sSTdV4n_kDan6fh4AaABAg",
+        "video_id": "aB9uHBGVfSc",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Fraction In Disguise Class 8 Maths || Ganit Prakash Part - 2",
+        "like_count": 58,
+        "signal_score": 6.456,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "New ncert toppers toli please 🙏🏼"
+      },
+      {
+        "comment_id": "UgyXn5zwD4fjzz-ZJOJ4AaABAg",
+        "video_id": "zzZfihe0TSg",
+        "channel_title": "Magnet Brains",
+        "video_title": "Comparing Quantities - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 8",
+        "like_count": 52,
+        "signal_score": 5.586,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir apne jo exercise 8.1 karaya ha usme questions number 2 galt hai  kyu ki NCERT Book mei answer dusara aa raha hai   please check this answer"
+      },
+      {
+        "comment_id": "UgwhfRduIIvHhruqfp54AaABAg",
+        "video_id": "GJnvCdnrgqQ",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Rational Number in One Shot | Maths - Class 8th | Umang | Physics Wallah",
+        "like_count": 37,
+        "signal_score": 4.17,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "As a senior ...I can definitely assure all of you that you can rely on him with all your trust \n Just be consistent and solve the questions which he is uploading on telegram as well along with NCERT Exempler ( in case you have time after doing NCERT ) and you are done with class 8th ( Maths )  ....😃😃\n\nAll the best ..🌞🌞"
+      },
+      {
+        "comment_id": "Ugz96_0RcZn3ZOBUUg54AaABAg",
+        "video_id": "aB9uHBGVfSc",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Fraction In Disguise Class 8 Maths || Ganit Prakash Part - 2",
+        "like_count": 17,
+        "signal_score": 5.883,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Thanks sir for ganita prakash 2"
+      },
+      {
+        "comment_id": "UgwKAJCnJ8aYUUBDjQJ4AaABAg",
+        "video_id": "8AJU-oA0b0o",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Natural Resources and Their Use Class 8 || NEW NCERT || SST || Complete Chapter",
+        "like_count": 15,
+        "signal_score": 2.806,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir can you give a lecture on\" disaster management\" NCERT please 🥺🙏"
+      },
+      {
+        "comment_id": "UgwjPf4wsbbITTLQbex4AaABAg",
+        "video_id": "_ffqUqyUzmg",
+        "channel_title": "PW Class 8 ",
+        "video_title": "A Square And A Cube Class 8 Maths Chapter 1 | New NCERT Maths Class 8 | Physics Wallah",
+        "like_count": 14,
+        "signal_score": 8.364,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir aur chapter bhi padhte rahiye sir please new NCERT ka pls 🙏🙏🙏🙏"
+      },
+      {
+        "comment_id": "UgzQqy-dkCZimB-XZc94AaABAg",
+        "video_id": "mPUQjcSMHPY",
+        "channel_title": "Magnet Brains",
+        "video_title": "Data Handling - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 5",
+        "like_count": 12,
+        "signal_score": 8.171,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "In exercise 5.3 question number 5 you said there are 5 green balls but the question says there are 3 , did you add them all ( red , blue , green) or was that a mistake?"
+      },
+      {
+        "comment_id": "Ugy6LLGr__vb8hJSSt54AaABAg",
+        "video_id": "JrUbN26vgDU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Factorisation -  Full Chapter Explanation & Exercise | Class 8 Maths Chapter 14",
+        "like_count": 12,
+        "signal_score": 7.671,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir, I have a doubt. In 2nd question of exercise 14.1, (58:15) why can't we put  minus sign on 4?? Like -16z = -4   ×   4 ??"
+      },
+      {
+        "comment_id": "Ugz_HmxouUtIrJ8nsLx4AaABAg",
+        "video_id": "zzZfihe0TSg",
+        "channel_title": "Magnet Brains",
+        "video_title": "Comparing Quantities - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 8",
+        "like_count": 12,
+        "signal_score": 4.671,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir recheck your exercise 8.3 \nQuestion 10\nIn 2nd part \n27*21*21=11907\nYou give the answer 59535 how is is possible\nPlease check 54000*21/20*21/20\nBuy cutting we get\n135*21*21\nThen we can write the answer 59535"
+      },
+      {
+        "comment_id": "UgwNcTAlxpWcF-yLqpR4AaABAg",
+        "video_id": "s71xsxycp34",
+        "channel_title": "Magnet Brains",
+        "video_title": "Rational Numbers - Full Chapter Explanation NCERT Solutions | Class 8 Chapter 1",
+        "like_count": 12,
+        "signal_score": 4.671,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Mam in Exercise 1.2 in (i) question you have multipled 10,but i have multipled 5 it will be correct or not please tell and can  we write random numbers between the following rational numbers."
+      },
+      {
+        "comment_id": "Ugym1yRfeM6Hr8pN9vZ4AaABAg",
+        "video_id": "_ffqUqyUzmg",
+        "channel_title": "PW Class 8 ",
+        "video_title": "A Square And A Cube Class 8 Maths Chapter 1 | New NCERT Maths Class 8 | Physics Wallah",
+        "like_count": 11,
+        "signal_score": 7.419,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Thank you so much sir you are great and understanding best helping sir thanks a lot for teaching new ncert 🙏🙏🙏✨️✨️✨️❤❤❤❤❤😊😊😊🔥🔥"
+      },
+      {
+        "comment_id": "UgwkgKqQYAoTj2jRSyJ4AaABAg",
+        "video_id": "JrUbN26vgDU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Factorisation -  Full Chapter Explanation & Exercise | Class 8 Maths Chapter 14",
+        "like_count": 11,
+        "signal_score": 3.619,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Good morning sir ,sir in exercise 14.2 que 4 sum 4 there is (x-z) square=x square +z square - 2xz"
+      },
+      {
+        "comment_id": "UgzQ0H0jL7BErdJp5ud4AaABAg",
+        "video_id": "2CcPzhRT1Ck",
+        "channel_title": "Magnet Brains",
+        "video_title": "Rational Numbers - Exercise 1.1 | Class 8 Mathematics Chapter 1 | CBSE 2024-25",
+        "like_count": 11,
+        "signal_score": 3.619,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Mam par ex 1.1  mere alag question hai aur board pe alag😢😢"
+      },
+      {
+        "comment_id": "UgyxbgFFanjtXoERtZ54AaABAg",
+        "video_id": "Tfkk4GwyGXo",
+        "channel_title": "Magnet Brains",
+        "video_title": "Linear Equations in One Variable - Exercise 2.1 | Class 8 Maths Chapter 2 | CBSE 2024-25",
+        "like_count": 10,
+        "signal_score": 5.562,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Thank mam dhundh dhundh  kar preshan ho gya tha new ncert tabhi aapki video mele😊😊😂😂"
+      },
+      {
+        "comment_id": "Ugygvem6uVG5Kh5DokB4AaABAg",
+        "video_id": "zzZfihe0TSg",
+        "channel_title": "Magnet Brains",
+        "video_title": "Comparing Quantities - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 8",
+        "like_count": 10,
+        "signal_score": 4.762,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Omg!!! This explanation is soo good... this ch was very confusing but he explained it so nicely... every single question of ncert .... thanks🎉"
+      },
+      {
+        "comment_id": "Ugw2hNnPsq3jsDnFNAl4AaABAg",
+        "video_id": "_ffqUqyUzmg",
+        "channel_title": "PW Class 8 ",
+        "video_title": "A Square And A Cube Class 8 Maths Chapter 1 | New NCERT Maths Class 8 | Physics Wallah",
+        "like_count": 9,
+        "signal_score": 11.1,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir please upload a video of number play of new NCERT book. Please sir my exam are so close. It is from 4th of September. It is a humble request with you sir please sir 🙏🏻🙏🏻😢😢🥺"
+      },
+      {
+        "comment_id": "Ugx7JWuvpM5a7wZxXmJ4AaABAg",
+        "video_id": "aB9uHBGVfSc",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Fraction In Disguise Class 8 Maths || Ganit Prakash Part - 2",
+        "like_count": 9,
+        "signal_score": 5.5,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Thanks sir new ncert ganita prakash ll lane  ke liye"
+      },
+      {
+        "comment_id": "UgzfsJQlqFzBY_qnRKt4AaABAg",
+        "video_id": "V5fJA748QGc",
+        "channel_title": "Magnet Brains",
+        "video_title": "Exponents and Powers - Full Chapter Explanation and NCERT Solutions | Class 8 Maths Chapter 12",
+        "like_count": 8,
+        "signal_score": 3.431,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "============\n00:00 Introduction: Exponents and Powers - Full Chapter Explanation and NCERT Solutions \n02:53 12.1 Introduction:\n09:40 12.2 Powers With Negative Exponents:\n24:01 Try These: Find the multiplicative inverse of the following.\n31:24 Try These: Expand the following numbers using exponents.\n36:26 12.3 Laws of E"
+      },
+      {
+        "comment_id": "Ugz4-wapL30Wd10JERd4AaABAg",
+        "video_id": "2CcPzhRT1Ck",
+        "channel_title": "Magnet Brains",
+        "video_title": "Rational Numbers - Exercise 1.1 | Class 8 Mathematics Chapter 1 | CBSE 2024-25",
+        "like_count": 8,
+        "signal_score": 3.431,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Im on needed Ex 1.2 😢"
+      },
+      {
+        "comment_id": "Ugwofm9Pn62kv7xflF94AaABAg",
+        "video_id": "-aV_XNYkAVM",
+        "channel_title": "Magnet Brains",
+        "video_title": "Squares and Square Roots - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 6",
+        "like_count": 6,
+        "signal_score": 8.168,
+        "books": [
+          "ncert",
+          "together_with_full_marks"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir we not need to find square root by prime factorisation this method will give me full marks of that question ( of the no. we have after multiplin Q5 ex 6.3"
+      },
+      {
+        "comment_id": "Ugz-6B6R_8JJgUaEDqR4AaABAg",
+        "video_id": "FdS7KIVfks0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Linear Equations in One Variable in One Shot | Maths - Class 8th | Umang | Physics Wallah",
+        "like_count": 6,
+        "signal_score": 7.268,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "word_problems"
+        ],
+        "text": "Sirr plzzz make a video on exercise 2.2 there r many word problems there which r very confusing 😢\nYour explanation here is called ✨PERFECTION✨ so plzz sir this is my humble request plzzz explain exercises too mainly exercise 2.2 it has many word problems😢😢"
+      },
+      {
+        "comment_id": "UgyAnwrnJCf_i0TqDNp4AaABAg",
+        "video_id": "-aV_XNYkAVM",
+        "channel_title": "Magnet Brains",
+        "video_title": "Squares and Square Roots - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 6",
+        "like_count": 6,
+        "signal_score": 6.268,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir you did a mistake in question no. 5 of ex. 6.3 (iii) plzz check it once btw you are a really good mentor"
+      },
+      {
+        "comment_id": "UgydQWHDdSkEFmzGuvR4AaABAg",
+        "video_id": "8AJU-oA0b0o",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Natural Resources and Their Use Class 8 || NEW NCERT || SST || Complete Chapter",
+        "like_count": 6,
+        "signal_score": 5.068,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Adi bhai please half yearly sst important diagram of new ncert"
+      },
+      {
+        "comment_id": "Ugy8jSmX429Kd8Tv35t4AaABAg",
+        "video_id": "mPUQjcSMHPY",
+        "channel_title": "Magnet Brains",
+        "video_title": "Data Handling - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 5",
+        "like_count": 5,
+        "signal_score": 3.167,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "sir in exercise 5.3 Q4 KA (iii)  answer 4/10 and when we simplyfy it the ans is 2/5 not 1/2"
+      },
+      {
+        "comment_id": "UgwhW0Lpt3Ln1TzoWxB4AaABAg",
+        "video_id": "mPUQjcSMHPY",
+        "channel_title": "Magnet Brains",
+        "video_title": "Data Handling - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 5",
+        "like_count": 5,
+        "signal_score": 3.167,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Exercise 5.3 \nQuestion no. 5 green sector is 3 not 5"
+      },
+      {
+        "comment_id": "UgxHTaNQcntSlU4C0ZB4AaABAg",
+        "video_id": "es6RKnLLY9E",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Electricity: Magnetic And Heating Effects Class 8 || NEW NCERT || Science || Complete Chapter",
+        "like_count": 4,
+        "signal_score": 9.348,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Mam what about old syllabus?? \nWhen will you upload rapid revision videos of old ncert??\nMy final exams are coming soon. Please upload them."
+      },
+      {
+        "comment_id": "Ugy3htnwML_fFPcCJKJ4AaABAg",
+        "video_id": "mPUQjcSMHPY",
+        "channel_title": "Magnet Brains",
+        "video_title": "Data Handling - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 5",
+        "like_count": 4,
+        "signal_score": 3.048,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "sir ex 5.3 ka question 5 me green 3 ha na ke 5"
+      },
+      {
+        "comment_id": "Ugy5UqEDHq9J9iKAScN4AaABAg",
+        "video_id": "JrUbN26vgDU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Factorisation -  Full Chapter Explanation & Exercise | Class 8 Maths Chapter 14",
+        "like_count": 3,
+        "signal_score": 5.903,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Exercise 14.2\nSir you did a mistake in no. 4. Iv. x⁴ – (x – z)⁴ at 2:43:59\n\nIn there you put +2xz but it should be -2xz according to a² +b² -2ab"
+      },
+      {
+        "comment_id": "UgxDLSszP41oWzjSMkl4AaABAg",
+        "video_id": "V5fJA748QGc",
+        "channel_title": "Magnet Brains",
+        "video_title": "Exponents and Powers - Full Chapter Explanation and NCERT Solutions | Class 8 Maths Chapter 12",
+        "like_count": 3,
+        "signal_score": 2.903,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir in ex 12.1 4th Roman first sum can we do 5power3 × 2 power 4 divided by 8=125 × 16 by 8 .  8 &16is cancelled so 125×2=250 can we do like this sir"
+      },
+      {
+        "comment_id": "UgwOWFxY2bv0JSuVYBR4AaABAg",
+        "video_id": "P-RBDUg-CGc",
+        "channel_title": "Magnet Brains",
+        "video_title": "Linear Equation in One Variable - Full Chapter Explanation NCERT Solutions | Class 8 Maths Chapter 2",
+        "like_count": 3,
+        "signal_score": 2.903,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Class 6th ex 5.4 live class mam plzz"
+      },
+      {
+        "comment_id": "UgzEcxA1NZXRWlDbnfl4AaABAg",
+        "video_id": "_ffqUqyUzmg",
+        "channel_title": "PW Class 8 ",
+        "video_title": "A Square And A Cube Class 8 Maths Chapter 1 | New NCERT Maths Class 8 | Physics Wallah",
+        "like_count": 2,
+        "signal_score": 7.516,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Please make video of other subjects history science new ncert"
+      },
+      {
+        "comment_id": "UgyZtR_MvxwmEj7D27V4AaABAg",
+        "video_id": "vdNsPwOcGpo",
+        "channel_title": "PW Class 8 ",
+        "video_title": "World Geography: Some Glimpses in One Shot 🔥 | Class 8 SST | Term 2 Exam Preparation",
+        "like_count": 2,
+        "signal_score": 7.316,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir NCERT part 2 ka, history ka ch 1 ka one shot chahiye tha urgent pls sir.😢"
+      },
+      {
+        "comment_id": "Ugy2R5x0RIHctzZZfTd4AaABAg",
+        "video_id": "vquyGqd6WRQ",
+        "channel_title": "Mathematics Class 8",
+        "video_title": "Q 2(i) & (ii) - Ex 13.2 - Introduction To Graphs - Maths Class 8th - Chapter 13, CBSE",
+        "like_count": 2,
+        "signal_score": 4.516,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Mam the book is changed can you please tell me about ganita Prakash book and the questions solving and I am English medium please 🥺"
+      },
+      {
+        "comment_id": "UgzVqEDmMnJLDLwUS7l4AaABAg",
+        "video_id": "JrUbN26vgDU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Factorisation -  Full Chapter Explanation & Exercise | Class 8 Maths Chapter 14",
+        "like_count": 2,
+        "signal_score": 3.716,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir at\nEx 14.3\nQuestion 5\n6 part answer is 3(9x-16y)(3-4) also plz tell me"
+      },
+      {
+        "comment_id": "UgzJ8GA1aevmdAa0ytN4AaABAg",
+        "video_id": "Ql2rFWyoFGg",
+        "channel_title": "Magnet Brains",
+        "video_title": "Cubes and Cube Roots - Full Chapter Explanation | Class 8 Maths Chapter 7",
+        "like_count": 1,
+        "signal_score": 5.452,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir is incorrect on ex 7.2 q2 (iii) it's false because for eg. 15 square is 225 but 15 cube is 3375."
+      },
+      {
+        "comment_id": "UgwyPi7F8GJyp_xd00h4AaABAg",
+        "video_id": "LOqkR4L0gw8",
+        "channel_title": "PW Class 8 ",
+        "video_title": "The Baudhayana Pythagoras Theorem Class 8 Maths || Ganit Prakash Part - 2",
+        "like_count": 1,
+        "signal_score": 4.252,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir please also give the video of NCERT questions solving in that video"
+      },
+      {
+        "comment_id": "UgxJmOGMOSQPPpTKWTF4AaABAg",
+        "video_id": "HPxuK-nsCUk",
+        "channel_title": "Mathematics Class 8",
+        "video_title": "Introduction - Algebraic Expressions & Identities - Ch 8 - Class 8th Maths",
+        "like_count": 1,
+        "signal_score": 3.252,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "class 8 new maths book name_ ganita prakash"
+      },
+      {
+        "comment_id": "UgwAgekNiE85qNZCiUd4AaABAg",
+        "video_id": "V5fJA748QGc",
+        "channel_title": "Magnet Brains",
+        "video_title": "Exponents and Powers - Full Chapter Explanation and NCERT Solutions | Class 8 Maths Chapter 12",
+        "like_count": 1,
+        "signal_score": 2.452,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir ex12.1 ka question 2 ma exponent positive ma Kara tha"
+      },
+      {
+        "comment_id": "UgzeHj6KDUz9w5Dx1kN4AaABAg",
+        "video_id": "Ql2rFWyoFGg",
+        "channel_title": "Magnet Brains",
+        "video_title": "Cubes and Cube Roots - Full Chapter Explanation | Class 8 Maths Chapter 7",
+        "like_count": 1,
+        "signal_score": 2.452,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir in ex 7.2 Question no. 2 (iii) part it is false because 15² = 225 15³ = 3375. 15's square ends in 5 but it's square does not ends in 25"
+      },
+      {
+        "comment_id": "Ugyd2JlrqbjgzpcAjwV4AaABAg",
+        "video_id": "877YmPOZxhU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 8 Maths Chapter 1 | Rational Numbers Full Chapter Explanation & Exercise",
+        "like_count": 1,
+        "signal_score": 1.452,
+        "books": [
+          "together_with_full_marks"
+        ],
+        "question_types": [],
+        "text": "Sir app together with e mathematics buzz !  Class 8 ki like banana do please"
+      },
+      {
+        "comment_id": "UgxdPeTS0vqmcp81J_R4AaABAg",
+        "video_id": "LOqkR4L0gw8",
+        "channel_title": "PW Class 8 ",
+        "video_title": "The Baudhayana Pythagoras Theorem Class 8 Maths || Ganit Prakash Part - 2",
+        "like_count": 0,
+        "signal_score": 9.4,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir pls ganita prakash part 2 ka 3rd chapter karwado jaldii Kal Mera exam hai"
+      },
+      {
+        "comment_id": "UgwV8Y0BxjYyB_io6gZ4AaABAg",
+        "video_id": "JrUbN26vgDU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Factorisation -  Full Chapter Explanation & Exercise | Class 8 Maths Chapter 14",
+        "like_count": 0,
+        "signal_score": 8.9,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "00:00 Factorisation  Introduction: Full Chapter Explanation & Exercise\n01:26 Factors Of Natural Numbers\n05:04 Factors Of Algebraic Expressions\n08:34 What Is Factorisation ?\n12:41 Method Of Common Factors\n24:47 Try These: Method Of Common Factors\n27:53 Factorisation By Regrouping Terms\n42:43 Questions 1-3: Exercise 14.1"
+      },
+      {
+        "comment_id": "Ugxte_pIuiTAcMhKufB4AaABAg",
+        "video_id": "_ffqUqyUzmg",
+        "channel_title": "PW Class 8 ",
+        "video_title": "A Square And A Cube Class 8 Maths Chapter 1 | New NCERT Maths Class 8 | Physics Wallah",
+        "like_count": 0,
+        "signal_score": 6.6,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir please apload video for ch 3 a story of number new ncert book ganita prakash because my maths exam is very near"
+      },
+      {
+        "comment_id": "UgzXxG0DuYsUA072f1p4AaABAg",
+        "video_id": "iNVFyCQQNTI",
+        "channel_title": "Mathematics Class 8",
+        "video_title": "Q 2(i) to (iv) - Ex 8.4 - Algebric Expressions & Indentities - Maths Class 8th - Chapter 8, CBSE",
+        "like_count": 0,
+        "signal_score": 2.0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Questions3 kab karvan hai aapne mujhe sirf aap se hi samaj me aata hai ager aap kal nahi lekar aye na exercise 8.4 ka 3 question to mai khabi bhi aapse nahi samjungi ok samaj lo"
+      },
+      {
+        "comment_id": "UgzrrjrM7lRRa8gNJyV4AaABAg",
+        "video_id": "2CcPzhRT1Ck",
+        "channel_title": "Magnet Brains",
+        "video_title": "Rational Numbers - Exercise 1.1 | Class 8 Mathematics Chapter 1 | CBSE 2024-25",
+        "like_count": 0,
+        "signal_score": 1.5,
+        "books": [
+          "ncert",
+          "oswaal"
+        ],
+        "question_types": [],
+        "text": "Ace Class 8 with Oswaal Book – chapter-wise exercises, revision, and solutions to strengthen concepts and boost your scores! click Here :- https://oswaalbooks.com/collections/one-for-all-question-bank-ncert-cbse-class-8?utm_source=magnet-brains&utm_medium=class-8&utm_campaign=mbob"
+      },
+      {
+        "comment_id": "UgwxWJvJ1feUwPgEVqt4AaABAg",
+        "video_id": "3VslfWuNARI",
+        "channel_title": "Magnet Brains",
+        "video_title": "Factorisation - Exercise 12.1 | Class 8 Maths Chapter 12 | CBSE 2024-25",
+        "like_count": 0,
+        "signal_score": 1.5,
+        "books": [
+          "ncert",
+          "oswaal"
+        ],
+        "question_types": [],
+        "text": "Ace Class 8 with Oswaal Book – chapter-wise exercises, revision, and solutions to strengthen concepts and boost your scores! click Here :- https://oswaalbooks.com/collections/one-for-all-question-bank-ncert-cbse-class-8?utm_source=magnet-brains&utm_medium=class-8&utm_campaign=mbob"
+      },
+      {
+        "comment_id": "Ugw5XtTn-zuSs4zORR94AaABAg",
+        "video_id": "Z4jqwTikSBM",
+        "channel_title": "Magnet Brains",
+        "video_title": "Algebraic Expressions and Identities - Exercise 8.1 | Class 8 Maths Chapter 8 | CBSE 2024-25",
+        "like_count": 0,
+        "signal_score": 1.5,
+        "books": [
+          "ncert",
+          "oswaal"
+        ],
+        "question_types": [],
+        "text": "Ace Class 8 with Oswaal Book – chapter-wise exercises, revision, and solutions to strengthen concepts and boost your scores! click Here :- https://oswaalbooks.com/collections/one-for-all-question-bank-ncert-cbse-class-8?utm_source=magnet-brains&utm_medium=class-8&utm_campaign=mbob"
+      }
+    ],
+    "top_question_videos": [
+      {
+        "video_id": "GJnvCdnrgqQ",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Rational Number in One Shot | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 5237,
+        "view_count": 5353812,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "HD3z0c9obrA",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Factorization in One Shot | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 7452,
+        "view_count": 4518549,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "GQqQPY2wEQA",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Algebraic Expression and Identities | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 6319,
+        "view_count": 4125251,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "YpP6XEV0B34",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Mensuration in One Shot (Part 1) | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 5781,
+        "view_count": 4093516,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "I3vp_4WIiVo",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Understanding Quadrilateral in One Shot | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 5244,
+        "view_count": 4070073,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "FdS7KIVfks0",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Linear Equations in One Variable in One Shot | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 4696,
+        "view_count": 4065787,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "7iqAutdX2gs",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Square and Square Roots in One Shot  | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 6036,
+        "view_count": 3554712,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "7I7Z_ddhUhE",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Comparing Quantities in One Shot (Part 1) | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 6834,
+        "view_count": 3476560,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "nfC8ihzSG58",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Exponents and Powers in One Shot | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 5340,
+        "view_count": 3372284,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "oCx6f3wNP1w",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Direct and Inverse Proportions in One Shot | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 4967,
+        "view_count": 2324110,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "nU0gr9T3PN4",
+        "channel_title": "JR Tutorials",
+        "title": "8th Maths | Chapter 1 Rational & Irrational Numbers | Lecture 1 By Rahul sir | Maharashtra Board",
+        "format_bucket": "long",
+        "duration_sec": 840,
+        "view_count": 1765687,
+        "books": [
+          "arihant",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "important_repeated",
+          "mcq_objective",
+          "practice_extra_numericals",
+          "pyq",
+          "sample_paper_exam"
+        ]
+      },
+      {
+        "video_id": "ypYpi2QSpao",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Mensuration in One Shot (Part 2) | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 6714,
+        "view_count": 1700749,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "F2Gd_idGHOs",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Comparing Quantities in One Shot (Part 2) | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 6135,
+        "view_count": 1668385,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "3nZvOWZhPjQ",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Cube and Cube Roots in One Shot  | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 4161,
+        "view_count": 1540323,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "01nxKH9PNIs",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Data Handling in One Shot  | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 6078,
+        "view_count": 1502639,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "3tjGLyfjVKU",
+        "channel_title": "Next Toppers Juniors",
+        "title": "Next toppers Lame jokes Ep 1🤣#nexttoppers #class8 #class7 #cbse #lamejokes #funny #ncert #relatable",
+        "format_bucket": "micro",
+        "duration_sec": 85,
+        "view_count": 1370195,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "877YmPOZxhU",
+        "channel_title": "Magnet Brains",
+        "title": "Class 8 Maths Chapter 1 | Rational Numbers Full Chapter Explanation & Exercise",
+        "format_bucket": "long",
+        "duration_sec": 12981,
+        "view_count": 1037021,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "zzZfihe0TSg",
+        "channel_title": "Magnet Brains",
+        "title": "Comparing Quantities - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 8",
+        "format_bucket": "long",
+        "duration_sec": 20051,
+        "view_count": 969755,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "HU29TTJ81vA",
+        "channel_title": "Magnet Brains",
+        "title": "Compound Interest - Comparing Quantities | Class 8 Maths",
+        "format_bucket": "long",
+        "duration_sec": 398,
+        "view_count": 928250,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "Tfkk4GwyGXo",
+        "channel_title": "Magnet Brains",
+        "title": "Linear Equations in One Variable - Exercise 2.1 | Class 8 Maths Chapter 2 | CBSE 2024-25",
+        "format_bucket": "long",
+        "duration_sec": 3038,
+        "view_count": 906714,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "vSDZAMsIaZI",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Introduction to Graph in One Shot | Maths - Class 8th | Umang | Physics Wallah",
+        "format_bucket": "long",
+        "duration_sec": 6235,
+        "view_count": 905715,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "s71xsxycp34",
+        "channel_title": "Magnet Brains",
+        "title": "Rational Numbers - Full Chapter Explanation NCERT Solutions | Class 8 Chapter 1",
+        "format_bucket": "long",
+        "duration_sec": 9076,
+        "view_count": 888114,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "-aV_XNYkAVM",
+        "channel_title": "Magnet Brains",
+        "title": "Squares and Square Roots - Full Chapter Explanation & Exercise | Class 8 Maths Chapter 6",
+        "format_bucket": "long",
+        "duration_sec": 24294,
+        "view_count": 872477,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "JrUbN26vgDU",
+        "channel_title": "Magnet Brains",
+        "title": "Factorisation -  Full Chapter Explanation & Exercise | Class 8 Maths Chapter 14",
+        "format_bucket": "long",
+        "duration_sec": 18106,
+        "view_count": 821919,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "aB9uHBGVfSc",
+        "channel_title": "PW Class 8 ",
+        "title": "Fraction In Disguise Class 8 Maths || Ganit Prakash Part - 2",
+        "format_bucket": "long",
+        "duration_sec": 5425,
+        "view_count": 793598,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "KkUPmbL0F-Q",
+        "channel_title": "PW Class 8 ",
+        "title": "Rational Number Class 8 One Shot || Maths || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 5531,
+        "view_count": 787717,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "goU7A8M1xQc",
+        "channel_title": "PW Class 8 ",
+        "title": "Mensuration Class 8 One Shot || Maths || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 4943,
+        "view_count": 725752,
+        "books": [],
+        "question_types": [
+          "important_repeated",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "8AJU-oA0b0o",
+        "channel_title": "PW Class 8 ",
+        "title": "Natural Resources and Their Use Class 8 || NEW NCERT || SST || Complete Chapter",
+        "format_bucket": "long",
+        "duration_sec": 2540,
+        "view_count": 696279,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "EKmYIm2y5xY",
+        "channel_title": "PW Class 8 ",
+        "title": "Nature of Matter: Elements, Compounds & Mixtures Class 8 || NEW NCERT || Science || Complete Chapter",
+        "format_bucket": "long",
+        "duration_sec": 1698,
+        "view_count": 667249,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "1CECPkW44rc",
+        "channel_title": "Learn With Mansi Juniors ",
+        "title": "A Square and A Cube | Part 1 | Class 8 Maths |  Chapter 1 | Ganita Prakash",
+        "format_bucket": "long",
+        "duration_sec": 1594,
+        "view_count": 628179,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "H9wEht1QmRo",
+        "channel_title": "PW Class 8 ",
+        "title": "Quadrilaterals | Maths | One Shot Revision | Class 8th | Exam Preparation",
+        "format_bucket": "long",
+        "duration_sec": 6532,
+        "view_count": 626390,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "4iau4z-NUCA",
+        "channel_title": "PW Class 8 ",
+        "title": "Comparing Quantities Class 8 One Shot || Maths || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 4656,
+        "view_count": 626199,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "zozh0SsQZ-Q",
+        "channel_title": "Next Toppers Juniors",
+        "title": "Class 8 Science | The Invisible Living World — Beyond Our Naked Eye | One Shot | NCERT",
+        "format_bucket": "long",
+        "duration_sec": 6247,
+        "view_count": 600579,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "JOHJnngMZd8",
+        "channel_title": "PW Class 8 ",
+        "title": "A Square And A Cube | Maths Class 8 | One Shot By Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 5466,
+        "view_count": 600284,
+        "books": [],
+        "question_types": [
+          "important_repeated",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "wWCyY8pK7x4",
+        "channel_title": "PW Class 8 ",
+        "title": "Algebraic Expressions and Identities Class 8 One Shot || Maths || Priyanshu Sir",
+        "format_bucket": "long",
+        "duration_sec": 3156,
+        "view_count": 588915,
+        "books": [],
+        "question_types": [
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "uN1ON4wUh0s",
+        "channel_title": "Next Toppers Juniors",
+        "title": "Class 8 SST Chapter 2 | Reshaping India’s Political Map | One Shot | New NCERT l Next Toppers",
+        "format_bucket": "long",
+        "duration_sec": 4838,
+        "view_count": 580719,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "V5fJA748QGc",
+        "channel_title": "Magnet Brains",
+        "title": "Exponents and Powers - Full Chapter Explanation and NCERT Solutions | Class 8 Maths Chapter 12",
+        "format_bucket": "long",
+        "duration_sec": 10699,
+        "view_count": 577828,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "mcq_objective",
+          "ncert_exercise",
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "2CcPzhRT1Ck",
+        "channel_title": "Magnet Brains",
+        "title": "Rational Numbers - Exercise 1.1 | Class 8 Mathematics Chapter 1 | CBSE 2024-25",
+        "format_bucket": "long",
+        "duration_sec": 659,
+        "view_count": 575923,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "jsz4Sa_2C_g",
+        "channel_title": "Next Toppers Juniors",
+        "title": "Class 8 Maths Chapter 1 | A Square and a Cube | One Shot l New NCERTl Next Toppers",
+        "format_bucket": "long",
+        "duration_sec": 6388,
+        "view_count": 569554,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "es6RKnLLY9E",
+        "channel_title": "PW Class 8 ",
+        "title": "Electricity: Magnetic And Heating Effects Class 8 || NEW NCERT || Science || Complete Chapter",
+        "format_bucket": "long",
+        "duration_sec": 1138,
+        "view_count": 562089,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      }
+    ],
+    "untagged_high_demand_requests": [
+      {
+        "comment_id": "UgwDxLOuSRvpxI4c4ip4AaABAg",
+        "video_id": "I3vp_4WIiVo",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 7500,
+        "signal_score": 7.313,
+        "text": "📌Class 8th Channel -\nhttps://youtube.com/@pwclass8th?si=oMh5uxO-Cyk04XZq\n\n📌Umang 2.0 2026 -\nhttps://physicswallah.onelink.me/ZAZB/n7l3t7yu\n\n53:40, It's 200 not hundred and accordingly x ki value 100 aajayegi and not 50. Galti maaf dosto 🙌\n-By Ritik Sir"
+      },
+      {
+        "comment_id": "UgzFmyzRzycOHZ1-blt4AaABAg",
+        "video_id": "FdS7KIVfks0",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 5800,
+        "signal_score": 7.145,
+        "text": "📌Class 8th Channel -\nhttps://youtube.com/@pwclass8th?si=oMh5uxO-Cyk04XZq\n\n📌Umang 2.0 2026 -\nhttps://physicswallah.onelink.me/ZAZB/n7l3t7yu\n\nTime stamp 47:50\n99x ki jagah it's 90x and accordingly answer aajaega\n-By Ritik Misra sir"
+      },
+      {
+        "comment_id": "UgxLUZfRLgKmxs92GEt4AaABAg",
+        "video_id": "YpP6XEV0B34",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 4500,
+        "signal_score": 8.48,
+        "text": "if you were my maths teacher, i would never skip any of my offline/online class. you are great"
+      },
+      {
+        "comment_id": "UgyTd4fcBiyT6fNx4Ch4AaABAg",
+        "video_id": "GQqQPY2wEQA",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 3900,
+        "signal_score": 6.387,
+        "text": "Whoever is in 8th cLass please take my advice learn your algebra’s properly. Here I am after completing my masters coming back here because every competitive exams have this quantitative aptitude. Take my advice you will succeed much easier than others."
+      },
+      {
+        "comment_id": "UgzTUoyGuMNryzhmbIh4AaABAg",
+        "video_id": "I3vp_4WIiVo",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 2800,
+        "signal_score": 6.671,
+        "text": "Let's make the one school for all Indian childrens who want this expert mathematician sir 😭💓>> and sir ur humble request to join our dream school😂👍🏻.....do u guys agree? Let me know🤧"
+      },
+      {
+        "comment_id": "Ugy0nPmUgnPPvT0XdBl4AaABAg",
+        "video_id": "YpP6XEV0B34",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 2500,
+        "signal_score": 6.597,
+        "text": "Anyone in 2025?\nEdit- omg 1.7k likes"
+      },
+      {
+        "comment_id": "UgwO3EmcgbrpyVnb40l4AaABAg",
+        "video_id": "7I7Z_ddhUhE",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 1900,
+        "signal_score": 6.418,
+        "text": "How many of you are watching after PT 2 Exam ?? 😂"
+      },
+      {
+        "comment_id": "UgwfmvpNqqzp8MfEfah4AaABAg",
+        "video_id": "oCx6f3wNP1w",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 1800,
+        "signal_score": 10.383,
+        "text": "1. Bro face\r\n2. Bro voice  \r\n3. Bro content  \r\n4. Bro subscribers  \r\n5. Bro energy  \r\n6. Bro hustle  \r\n7. Bro squad  \r\n8. Bro flex  \r\n9. Bro vibes  \r\n10. Bro attitude  \r\n11. Bro style  \r\n12. Bro goals  \r\n13. Bro skills  \r\n14. Bro grind  \r\n15. Bro dreams  \r\n16. Bro mindset  \r\n17. "
+      },
+      {
+        "comment_id": "UgypkMnuR2-xEgKQTWV4AaABAg",
+        "video_id": "HD3z0c9obrA",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 1800,
+        "signal_score": 6.383,
+        "text": "Anyone in 2025? 😂"
+      },
+      {
+        "comment_id": "UgziRKVlLxQpAIvcUqN4AaABAg",
+        "video_id": "nfC8ihzSG58",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 1600,
+        "signal_score": 5.807,
+        "text": "11th JEE attendence Please 😅"
+      },
+      {
+        "comment_id": "Ugy5Xtw7q6smqjSqy0R4AaABAg",
+        "video_id": "vSDZAMsIaZI",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 1500,
+        "signal_score": 6.265,
+        "text": "Kon ye video exam ke ek din pehle  dekh raha hai ? Kyuki mai dekh hu 😅🤣😂"
+      },
+      {
+        "comment_id": "UgwEmwrEm2tfGhEaTIJ4AaABAg",
+        "video_id": "01nxKH9PNIs",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 1200,
+        "signal_score": 5.619,
+        "text": "U r our hero sir , please never leave us 🤍🙏💯"
+      },
+      {
+        "comment_id": "Ugz6F0ntYKzX24B_1iB4AaABAg",
+        "video_id": "YpP6XEV0B34",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 1100,
+        "signal_score": 7.063,
+        "text": "I think YouTube teachers are more energetic than offline teachers because my maths teacher have no voice while he is teaching.😂"
+      },
+      {
+        "comment_id": "UgyKrLmGn9Au189MdYF4AaABAg",
+        "video_id": "nfC8ihzSG58",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 1000,
+        "signal_score": 5.501,
+        "text": "Attendance pls , otherwise you are going to fail😅"
+      },
+      {
+        "comment_id": "Ugw_8aUzthtY1tm71Nd4AaABAg",
+        "video_id": "H9wEht1QmRo",
+        "channel_title": "PW Class 8 ",
+        "like_count": 793,
+        "signal_score": 8.15,
+        "text": "Sir please half-yearly exams aane wale hain! 🙏 Hum sabhi students ki humble request hai ki ek grand Half-Yearly Revision Marathon Class karwa do. Poore syllabus ka quick revision ho jayega, saare important topics cover ho jayenge, aur hamare saare doubts bhi ek saath clear ho jay"
+      },
+      {
+        "comment_id": "UgyjSS-AG5cGq6hPUQp4AaABAg",
+        "video_id": "wWCyY8pK7x4",
+        "channel_title": "PW Class 8 ",
+        "like_count": 719,
+        "signal_score": 6.486,
+        "text": "If you respect priyanshu sir ,vote  please\nEdit :- thanks for 500+ likes"
+      },
+      {
+        "comment_id": "UgxOt4Yark_bU1wztYp4AaABAg",
+        "video_id": "JrUbN26vgDU",
+        "channel_title": "Magnet Brains",
+        "like_count": 692,
+        "signal_score": 7.561,
+        "text": "\"Kya aapko ye samaajh me aaya? Yess sir\" is the best part 😂"
+      },
+      {
+        "comment_id": "UgxogZAKIPxrSumAiNR4AaABAg",
+        "video_id": "7iqAutdX2gs",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 598,
+        "signal_score": 5.166,
+        "text": "04:00 - Understanding perfect square and square numbers\n11:40 - Understanding perfect square numbers\n15:37 - Understanding squares and square roots\n23:52 - Explanation of perfect square numbers with prime factorization\n27:19 - Understanding square and square roots\n34:52 - Underst"
+      },
+      {
+        "comment_id": "Ugwtz8wWcvVwMH1IdF54AaABAg",
+        "video_id": "I3vp_4WIiVo",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 568,
+        "signal_score": 5.633,
+        "text": "Kon kon ye July Mai dekh Raha h ?? 😂😂"
+      },
+      {
+        "comment_id": "Ugyfoh0dBrEVfypYpkt4AaABAg",
+        "video_id": "GQqQPY2wEQA",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 536,
+        "signal_score": 5.595,
+        "text": "2 yrs old isnt it? but the value of educational videos are still latest"
+      },
+      {
+        "comment_id": "UgyqSYSEaiZYGUpzwJx4AaABAg",
+        "video_id": "F2Gd_idGHOs",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 447,
+        "signal_score": 8.277,
+        "text": "If someone sees this video without audio it seems like Ritik sir is dancing.... 😂😂😂 . Apart from joke he is the best maths teacher ever known to me on this Earth..... ❤️❤️"
+      },
+      {
+        "comment_id": "Ugx0MsYttbxr-qovAMZ4AaABAg",
+        "video_id": "7iqAutdX2gs",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 423,
+        "signal_score": 5.441,
+        "text": "Anyone in September 😅? Btw it's October now 😭👍🌚"
+      },
+      {
+        "comment_id": "UgyGd4Wj29_wt6yOJBB4AaABAg",
+        "video_id": "7iqAutdX2gs",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 410,
+        "signal_score": 5.421,
+        "text": "📌Class 8th Channel -\nhttps://youtube.com/@pwclass8th?si=oMh5uxO-Cyk04XZq\n\n📌Umang 2.0 2026 -\nhttps://physicswallah.onelink.me/ZAZB/n7l3t7yu"
+      },
+      {
+        "comment_id": "UgzHijsyvd_pOYIDGEp4AaABAg",
+        "video_id": "vSDZAMsIaZI",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 395,
+        "signal_score": 5.397,
+        "text": "Anybody in 2025😅?"
+      },
+      {
+        "comment_id": "UgxP-gybYMEsWtcu_D14AaABAg",
+        "video_id": "H9wEht1QmRo",
+        "channel_title": "PW Class 8 ",
+        "like_count": 383,
+        "signal_score": 4.876,
+        "text": "i wish you all pass with 100 percentage god please"
+      }
+    ]
+  }
+}
