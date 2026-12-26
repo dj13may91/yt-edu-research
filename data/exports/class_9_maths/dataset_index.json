@@ -1,15 +1,15 @@
 {
   "track_id": "class_9_maths",
-  "exported_at": "2026-12-25T20:25:53+00:00",
+  "exported_at": "2026-12-26T09:35:16+00:00",
   "stats": {
-    "top_channels": 9,
-    "similar_channels": 16,
-    "videos": 128,
+    "top_channels": 15,
+    "similar_channels": 10,
+    "videos": 254,
     "duration_buckets": {
-      "under_30m": 24,
-      "30m_to_1h": 39,
-      "1h_to_2h": 36,
-      "over_2h": 29
+      "under_30m": 85,
+      "30m_to_1h": 67,
+      "1h_to_2h": 55,
+      "over_2h": 47
     },
     "comments_total": 6386,
     "comment_categories": {
@@ -41,18 +41,18 @@
   },
   "chapter_coverage": {
     "track_id": "class_9_maths",
-    "total_videos": 128,
-    "mapped_videos": 103,
-    "unmapped_videos": 25,
-    "multi_chapter_videos": 26,
+    "total_videos": 254,
+    "mapped_videos": 138,
+    "unmapped_videos": 116,
+    "multi_chapter_videos": 30,
     "chapters": [
       {
         "chapter_slug": "number_systems",
-        "videos": 24,
+        "videos": 35,
         "captions_ok": 15,
         "no_captions": 9,
-        "total_views": 51928399,
-        "avg_views_per_day": 2373.2,
+        "total_views": 60409475,
+        "avg_views_per_day": 4008.1,
         "request_comments": 337,
         "top_subtags": {
           "concept_confusion": 78,
@@ -67,11 +67,11 @@
       },
       {
         "chapter_slug": "triangles",
-        "videos": 29,
+        "videos": 32,
         "captions_ok": 18,
         "no_captions": 11,
-        "total_views": 45848010,
-        "avg_views_per_day": 1736.0,
+        "total_views": 50224814,
+        "avg_views_per_day": 1892.9,
         "request_comments": 438,
         "top_subtags": {
           "concept_confusion": 78,
@@ -86,11 +86,11 @@
       },
       {
         "chapter_slug": "polynomials",
-        "videos": 28,
+        "videos": 33,
         "captions_ok": 18,
         "no_captions": 10,
-        "total_views": 39641303,
-        "avg_views_per_day": 2463.4,
+        "total_views": 42004759,
+        "avg_views_per_day": 2512.1,
         "request_comments": 376,
         "top_subtags": {
           "concept_confusion": 70,
@@ -105,11 +105,11 @@
       },
       {
         "chapter_slug": "quadrilaterals",
-        "videos": 23,
+        "videos": 26,
         "captions_ok": 12,
         "no_captions": 11,
-        "total_views": 31525439,
-        "avg_views_per_day": 2386.3,
+        "total_views": 34270170,
+        "avg_views_per_day": 2522.7,
         "request_comments": 342,
         "top_subtags": {
           "concept_confusion": 49,
@@ -125,10 +125,10 @@
       },
       {
         "chapter_slug": "lines_and_angles",
-        "videos": 22,
+        "videos": 25,
         "captions_ok": 13,
         "no_captions": 9,
-        "total_views": 27987982,
+        "total_views": 30130174,
         "avg_views_per_day": 1390.2,
         "request_comments": 279,
         "top_subtags": {
@@ -144,11 +144,11 @@
       },
       {
         "chapter_slug": "coordinate_geometry",
-        "videos": 27,
+        "videos": 31,
         "captions_ok": 14,
         "no_captions": 13,
-        "total_views": 26999629,
-        "avg_views_per_day": 2285.1,
+        "total_views": 28391811,
+        "avg_views_per_day": 2342.0,
         "request_comments": 445,
         "top_subtags": {
           "concept_confusion": 77,
@@ -164,11 +164,11 @@
       },
       {
         "chapter_slug": "circles",
-        "videos": 17,
+        "videos": 21,
         "captions_ok": 9,
         "no_captions": 8,
-        "total_views": 21743790,
-        "avg_views_per_day": 1412.2,
+        "total_views": 24088975,
+        "avg_views_per_day": 1648.3,
         "request_comments": 223,
         "top_subtags": {
           "concept_confusion": 47,
@@ -183,10 +183,10 @@
       },
       {
         "chapter_slug": "linear_equations_two_variables",
-        "videos": 21,
+        "videos": 22,
         "captions_ok": 11,
         "no_captions": 10,
-        "total_views": 19485390,
+        "total_views": 19502390,
         "avg_views_per_day": 1163.1,
         "request_comments": 243,
         "top_subtags": {
@@ -202,11 +202,11 @@
       },
       {
         "chapter_slug": "euclids_geometry",
-        "videos": 17,
+        "videos": 21,
         "captions_ok": 8,
         "no_captions": 9,
-        "total_views": 14403024,
-        "avg_views_per_day": 1190.4,
+        "total_views": 17064872,
+        "avg_views_per_day": 1339.6,
         "request_comments": 193,
         "top_subtags": {
           "concept_confusion": 35,
@@ -221,11 +221,11 @@
       },
       {
         "chapter_slug": "surface_areas_volumes",
-        "videos": 18,
+        "videos": 20,
         "captions_ok": 10,
         "no_captions": 8,
-        "total_views": 13050356,
-        "avg_views_per_day": 1091.3,
+        "total_views": 15037466,
+        "avg_views_per_day": 1238.0,
         "request_comments": 300,
         "top_subtags": {
           "missing_example_or_pyq": 47,
@@ -241,11 +241,11 @@
       },
       {
         "chapter_slug": "herons_formula",
-        "videos": 14,
+        "videos": 16,
         "captions_ok": 8,
         "no_captions": 6,
-        "total_views": 11173728,
-        "avg_views_per_day": 1053.1,
+        "total_views": 12492971,
+        "avg_views_per_day": 1241.4,
         "request_comments": 202,
         "top_subtags": {
           "concept_confusion": 27,
@@ -260,11 +260,11 @@
       },
       {
         "chapter_slug": "statistics",
-        "videos": 10,
+        "videos": 11,
         "captions_ok": 4,
         "no_captions": 6,
-        "total_views": 10257246,
-        "avg_views_per_day": 1597.1,
+        "total_views": 12082418,
+        "avg_views_per_day": 1966.6,
         "request_comments": 187,
         "top_subtags": {
           "concept_confusion": 24,
@@ -362,24 +362,13 @@
       "relevance_score": 214.969
     },
     {
-      "rank": 12,
-      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
-      "handle": "@vedantucbseclass",
-      "title": "Vedantu CBSE 9th",
-      "subscriber_count": 244000,
-      "view_count": 87611838,
-      "video_count": 5195,
-      "relevance_score": 191.927
-    }
-  ],
-  "similar_channels": [
-    {
       "rank": 9,
       "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
       "handle": "@magnetbrainshindimedium",
       "title": "Magnet Brains Hindi Medium",
       "subscriber_count": 1370000,
       "view_count": 289333331,
+      "video_count": 14265,
       "relevance_score": 199.478
     },
     {
@@ -389,6 +378,7 @@
       "title": "Pankaj study centre",
       "subscriber_count": 3200000,
       "view_count": 426090743,
+      "video_count": 2878,
       "relevance_score": 192.93
     },
     {
@@ -398,7 +388,18 @@
       "title": "Mathematics Analysis",
       "subscriber_count": 2670000,
       "view_count": 441036911,
+      "video_count": 8107,
       "relevance_score": 192.346
+    },
+    {
+      "rank": 12,
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "handle": "@vedantucbseclass",
+      "title": "Vedantu CBSE 9th",
+      "subscriber_count": 244000,
+      "view_count": 87611838,
+      "video_count": 5195,
+      "relevance_score": 191.927
     },
     {
       "rank": 13,
@@ -407,6 +408,7 @@
       "title": "eSaral Class 8, 9 & 10",
       "subscriber_count": 694000,
       "view_count": 267892430,
+      "video_count": 1971,
       "relevance_score": 177.015
     },
     {
@@ -416,6 +418,7 @@
       "title": "Physics Wallah Foundation",
       "subscriber_count": 6800000,
       "view_count": 2470932442,
+      "video_count": 4235,
       "relevance_score": 172.839
     },
     {
@@ -425,8 +428,11 @@
       "title": "PW UP BOARD 9&10th",
       "subscriber_count": 820000,
       "view_count": 139038297,
+      "video_count": 2050,
       "relevance_score": 146.74
-    },
+    }
+  ],
+  "similar_channels": [
     {
       "rank": 16,
       "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
@@ -527,6 +533,7 @@
       "published_at": "2024-05-13T13:00:08Z",
       "duration_sec": 7364,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 14555404,
       "views_per_day": 15221.9,
       "like_count": 317959,
@@ -681,6 +688,7 @@
       "published_at": "2024-05-31T12:30:06Z",
       "duration_sec": 9980,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 12521320,
       "views_per_day": 13345.6,
       "like_count": 271361,
@@ -872,6 +880,7 @@
       "published_at": "2023-12-29T13:00:10Z",
       "duration_sec": 11402,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 11449502,
       "views_per_day": 10482.8,
       "like_count": 190260,
@@ -1188,6 +1197,7 @@
       "published_at": "2023-10-13T15:08:26Z",
       "duration_sec": 10349,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 10455706,
       "views_per_day": 8943.2,
       "like_count": 206787,
@@ -1452,6 +1462,7 @@
       "published_at": "2023-09-06T12:47:00Z",
       "duration_sec": 7925,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 9890867,
       "views_per_day": 8199.9,
       "like_count": 218326,
@@ -1616,6 +1627,7 @@
       "published_at": "2023-09-01T13:46:29Z",
       "duration_sec": 9441,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 9293985,
       "views_per_day": 7673.5,
       "like_count": 224607,
@@ -1878,6 +1890,7 @@
       "published_at": "2024-09-02",
       "duration_sec": 14362,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 6618395,
       "views_per_day": 7834.6,
       "like_count": 144481,
@@ -2059,6 +2072,7 @@
       "published_at": "2024-07-10T12:30:06Z",
       "duration_sec": 3716,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4878021,
       "views_per_day": 5430.7,
       "like_count": 135903,
@@ -2160,6 +2174,7 @@
       "published_at": "2024-09-06T14:15:07Z",
       "duration_sec": 776,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 4759347,
       "views_per_day": 5664.8,
       "like_count": 122358,
@@ -2216,6 +2231,7 @@
       "published_at": "2026-05-22",
       "duration_sec": 12259,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4356050,
       "views_per_day": 20003.9,
       "like_count": 60867,
@@ -2379,6 +2395,7 @@
       "published_at": "2024-07-18T13:30:08Z",
       "duration_sec": 4030,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4033642,
       "views_per_day": 4531.2,
       "like_count": 103447,
@@ -2479,6 +2496,7 @@
       "published_at": "2024-09-17T13:00:07Z",
       "duration_sec": 3102,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 3950829,
       "views_per_day": 4764.5,
       "like_count": 105805,
@@ -2571,6 +2589,7 @@
       "published_at": "2024-09-26",
       "duration_sec": 12470,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3423697,
       "views_per_day": 4171.4,
       "like_count": 71867,
@@ -2716,6 +2735,7 @@
       "published_at": "2024-11-27",
       "duration_sec": 14007,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3378177,
       "views_per_day": 4452.2,
       "like_count": 90229,
@@ -2981,6 +3001,7 @@
       "published_at": "2025-09-12",
       "duration_sec": 10136,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3220611,
       "views_per_day": 6855.9,
       "like_count": 88124,
@@ -3161,6 +3182,7 @@
       "published_at": "2024-12-12",
       "duration_sec": 4414,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3198793,
       "views_per_day": 4300.8,
       "like_count": 114771,
@@ -3271,6 +3293,7 @@
       "published_at": "2024-02-11T20:17:44Z",
       "duration_sec": 19483,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3189572,
       "views_per_day": 3043.7,
       "like_count": 76059,
@@ -3337,6 +3360,7 @@
       "published_at": "2026-09-08T20:28:15Z",
       "duration_sec": 23927,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3167544,
       "views_per_day": 29355.0,
       "like_count": 39175,
@@ -3731,6 +3755,7 @@
       "published_at": "2026-07-26",
       "duration_sec": 17147,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3013273,
       "views_per_day": 19725.5,
       "like_count": 19594,
@@ -3938,6 +3963,7 @@
       "published_at": "2025-01-15",
       "duration_sec": 5397,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2926213,
       "views_per_day": 4122.8,
       "like_count": 86172,
@@ -4022,6 +4048,29 @@
       }
     },
     {
+      "video_id": "3KnwD1dolBo",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Number System 01 | Real Numbers | Rational & Irrational Numbers | Class 9 | NCERT | Sprint",
+      "published_at": "",
+      "duration_sec": 3264,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 2750216,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/3KnwD1dolBo/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "JchrIviEP-k",
       "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
       "channel_title": "PW Class 9 - NEEV",
@@ -4029,6 +4078,7 @@
       "published_at": "2024-10-30",
       "duration_sec": 10086,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2711473,
       "views_per_day": 3446.4,
       "like_count": 81002,
@@ -4138,6 +4188,7 @@
       "published_at": "2025-08-20",
       "duration_sec": 11298,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2706344,
       "views_per_day": 5492.2,
       "like_count": 78456,
@@ -4345,6 +4396,7 @@
       "published_at": "2024-10-04",
       "duration_sec": 3802,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2633499,
       "views_per_day": 3240.2,
       "like_count": 128925,
@@ -4445,6 +4497,7 @@
       "published_at": "2024-02-13T21:34:12Z",
       "duration_sec": 21076,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2599485,
       "views_per_day": 2485.5,
       "like_count": 61480,
@@ -4529,6 +4582,7 @@
       "published_at": "2026-09-11T18:51:15Z",
       "duration_sec": 18275,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2578549,
       "views_per_day": 24564.1,
       "like_count": 31747,
@@ -4835,6 +4889,29 @@
       }
     },
     {
+      "video_id": "JEMzhM9kLQA",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Maths Class 9th - 25 Most Expected Questions 🔥 | Next Toppers",
+      "published_at": "2025-02-03",
+      "duration_sec": 2204,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 2502288,
+      "views_per_day": 3619.2,
+      "like_count": 103856,
+      "comment_count": 6100,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JEMzhM9kLQA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "QqXVzmnx9ak",
       "channel_id": "UCQ6plIcys-J_YsTKYzjVXEg",
       "channel_title": "Shobhit Nirwan - 9th",
@@ -4842,6 +4919,7 @@
       "published_at": "2023-05-19T13:16:07Z",
       "duration_sec": 1034,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 2457623,
       "views_per_day": 1867.2,
       "like_count": 91519,
@@ -4892,6 +4970,7 @@
       "published_at": "2024-11-29",
       "duration_sec": 4463,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2435766,
       "views_per_day": 3218.7,
       "like_count": 89284,
@@ -4966,6 +5045,7 @@
       "published_at": "2024-10-26",
       "duration_sec": 12408,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2405814,
       "views_per_day": 3042.4,
       "like_count": 101445,
@@ -5193,6 +5273,7 @@
       "published_at": "2025-11-04",
       "duration_sec": 5303,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2403676,
       "views_per_day": 5767.5,
       "like_count": 59014,
@@ -5427,6 +5508,7 @@
       "published_at": "2024-09-22",
       "duration_sec": 2200,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 2380840,
       "views_per_day": 2886.7,
       "like_count": 101062,
@@ -5494,6 +5576,52 @@
       }
     },
     {
+      "video_id": "fcRD7NDQAGg",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Motion 06 | NCERT Numerical Practice | Previous Year Questions | Important Concepts | Class 9",
+      "published_at": "",
+      "duration_sec": 2894,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 2351098,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "pyq"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/fcRD7NDQAGg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "maBsothyGsk",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Maths Class 9th - 25 Most Expected Questions 🔥 | Part- 2 | Next Toppers",
+      "published_at": "2025-02-04",
+      "duration_sec": 10544,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2343892,
+      "views_per_day": 3395.0,
+      "like_count": 73072,
+      "comment_count": 6400,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/maBsothyGsk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "XwNKoPg_8mo",
       "channel_id": "UCvc7GHr7u6l7Af4t78z790A",
       "channel_title": "Ritik Mishra - 9th & 10th",
@@ -5501,6 +5629,7 @@
       "published_at": "2025-09-30",
       "duration_sec": 2580,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 2181941,
       "views_per_day": 4829.9,
       "like_count": 54114,
@@ -5753,6 +5882,7 @@
       "published_at": "2025-12-28",
       "duration_sec": 11876,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2105961,
       "views_per_day": 5805.4,
       "like_count": 36144,
@@ -5953,6 +6083,30 @@
       }
     },
     {
+      "video_id": "8eI1Btc3nDA",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th : Maths Antim Prahar 🔥 | Lines & Angles | Triangles | Number Systems",
+      "published_at": "2026-02-06",
+      "duration_sec": 15820,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2083897,
+      "views_per_day": 6443.9,
+      "like_count": 60450,
+      "comment_count": 7500,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/8eI1Btc3nDA/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "3EJr11lHVG8",
       "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
       "channel_title": "MKR Class 9th",
@@ -5960,6 +6114,7 @@
       "published_at": "2024-09-26",
       "duration_sec": 3438,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 2013849,
       "views_per_day": 2453.6,
       "like_count": 24006,
@@ -6049,6 +6204,7 @@
       "published_at": "2024-01-13",
       "duration_sec": 2351,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 2011206,
       "views_per_day": 1866.1,
       "like_count": 28181,
@@ -6157,6 +6313,7 @@
       "published_at": "2024-07-10",
       "duration_sec": 5236,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1973636,
       "views_per_day": 2196.0,
       "like_count": 22267,
@@ -6328,6 +6485,7 @@
       "published_at": "2025-12-17",
       "duration_sec": 8757,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1894842,
       "views_per_day": 5069.7,
       "like_count": 34049,
@@ -6643,6 +6801,7 @@
       "published_at": "2024-11-22",
       "duration_sec": 13899,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1861442,
       "views_per_day": 2437.2,
       "like_count": 48013,
@@ -6835,6 +6994,29 @@
       }
     },
     {
+      "video_id": "35IP0ggmkjM",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Complete Class 9th MATHS in 1 Shot | Final Marathon 🎯",
+      "published_at": "",
+      "duration_sec": 24346,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1852712,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/35IP0ggmkjM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "iEGxWjpNHG4",
       "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
       "channel_title": "MKR Class 9th",
@@ -6842,6 +7024,7 @@
       "published_at": "2023-05-19",
       "duration_sec": 1848,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 1833402,
       "views_per_day": 1392.4,
       "like_count": 24718,
@@ -6934,6 +7117,31 @@
       }
     },
     {
+      "video_id": "Chkn_wuXko0",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th : Maths Antim Prahar 🔥 | Quadrilaterals | Circles | Statistics",
+      "published_at": "2026-02-07",
+      "duration_sec": 14220,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1825172,
+      "views_per_day": 5661.3,
+      "like_count": 46905,
+      "comment_count": 8600,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Chkn_wuXko0/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "quadrilaterals",
+        "statistics"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "42u_1PKQ1gM",
       "channel_id": "UCvc7GHr7u6l7Af4t78z790A",
       "channel_title": "Ritik Mishra - 9th & 10th",
@@ -6941,6 +7149,7 @@
       "published_at": "2025-12-09",
       "duration_sec": 9482,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1806997,
       "views_per_day": 4733.3,
       "like_count": 36399,
@@ -7229,6 +7438,7 @@
       "published_at": "2022-05-14",
       "duration_sec": 5039,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1777808,
       "views_per_day": 1054.0,
       "like_count": 30176,
@@ -7292,6 +7502,7 @@
       "published_at": "2024-07-11",
       "duration_sec": 6500,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1757664,
       "views_per_day": 1957.8,
       "like_count": 17525,
@@ -7411,6 +7622,29 @@
       }
     },
     {
+      "video_id": "-fPrObmpL68",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Class 10th Maths: Complete Basics in One Video | Class 9 → 10 Bridge Course 🔥",
+      "published_at": "",
+      "duration_sec": 5930,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1681781,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-fPrObmpL68/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "BSQZsVZruoY",
       "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
       "channel_title": "PW Class 9 - NEEV",
@@ -7418,6 +7652,7 @@
       "published_at": "2024-10-17",
       "duration_sec": 4173,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1670642,
       "views_per_day": 2088.9,
       "like_count": 80338,
@@ -7554,6 +7789,7 @@
       "published_at": "2024-09-04",
       "duration_sec": 3041,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 1646370,
       "views_per_day": 1953.5,
       "like_count": 19739,
@@ -7643,6 +7879,7 @@
       "published_at": "2024-10-18",
       "duration_sec": 2976,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 1627389,
       "views_per_day": 2037.4,
       "like_count": 15724,
@@ -7716,6 +7953,29 @@
       }
     },
     {
+      "video_id": "EIkxF2532HI",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Triangles 01 | Congruent Triangles | Class 9 | NCERT | Sprint",
+      "published_at": "",
+      "duration_sec": 3999,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1559171,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/EIkxF2532HI/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "Ka84T-0m3cc",
       "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
       "channel_title": "MKR Class 9th",
@@ -7723,6 +7983,7 @@
       "published_at": "2024-11-06",
       "duration_sec": 2850,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 1493987,
       "views_per_day": 1916.0,
       "like_count": 16671,
@@ -7803,6 +8064,7 @@
       "published_at": "2025-10-14",
       "duration_sec": 3896,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1478714,
       "views_per_day": 3377.9,
       "like_count": 30779,
@@ -8019,6 +8281,7 @@
       "published_at": "2022-07-18",
       "duration_sec": 5848,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1465180,
       "views_per_day": 903.5,
       "like_count": 24951,
@@ -8075,6 +8338,51 @@
       }
     },
     {
+      "video_id": "R5dHIQ1o3uw",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th : Maths Backlog Marathon 🔥 | Next Toppers",
+      "published_at": "2026-07-08",
+      "duration_sec": 18577,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1463622,
+      "views_per_day": 8539.6,
+      "like_count": 26759,
+      "comment_count": 4400,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/R5dHIQ1o3uw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "GR_5rAq23Oc",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Class 9th Maths Most Important Questions By Ritik Sir | One Shot | Race Series 2026",
+      "published_at": "",
+      "duration_sec": 12588,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1457719,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/GR_5rAq23Oc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "dPUKaG_dky4",
       "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
       "channel_title": "PW Class 9 - NEEV",
@@ -8082,6 +8390,7 @@
       "published_at": "2026-05-30",
       "duration_sec": 11218,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1401193,
       "views_per_day": 6680.0,
       "like_count": 11091,
@@ -8237,9 +8546,10 @@
       "published_at": "2024-07-30",
       "duration_sec": 3923,
       "duration_bucket": "1h+",
-      "view_count": 1372305,
-      "views_per_day": 1561.6,
-      "like_count": 41905,
+      "format_bucket": "long",
+      "view_count": 1372404,
+      "views_per_day": 1560.6,
+      "like_count": 41903,
       "comment_count": 2400,
       "title_patterns": [
         "important_questions"
@@ -8329,6 +8639,52 @@
       }
     },
     {
+      "video_id": "oXgOQX-knP0",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Force and Laws of Motion 04 | Numerical Practice Session | Class 9 | NCERT | Sprint",
+      "published_at": "",
+      "duration_sec": 1978,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 1338055,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/oXgOQX-knP0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "dSAnb3_6-v4",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Complete The World of Numbers Class 9 in One Shot Revision in 15 Min | Class 9 Maths Chapter 3",
+      "published_at": "",
+      "duration_sec": 1220,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1337340,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/dSAnb3_6-v4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "1oCPG6WhXuM",
       "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
       "channel_title": "MKR Class 9th",
@@ -8336,6 +8692,7 @@
       "published_at": "2024-01-15",
       "duration_sec": 1840,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 1302324,
       "views_per_day": 1210.6,
       "like_count": 16210,
@@ -8435,6 +8792,7 @@
       "published_at": "2024-03-31",
       "duration_sec": 3031,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 1261168,
       "views_per_day": 1261.5,
       "like_count": 21868,
@@ -8516,6 +8874,33 @@
       }
     },
     {
+      "video_id": "wqrYDTcbQ3M",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th : Maths Antim Prahar 🔥 | Surface Areas & Volumes | Polynomials | Linear Eq. In 2 Variables",
+      "published_at": "2026-02-08",
+      "duration_sec": 8876,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1246176,
+      "views_per_day": 3877.4,
+      "like_count": 33540,
+      "comment_count": 9600,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/wqrYDTcbQ3M/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry",
+        "euclids_geometry",
+        "herons_formula",
+        "polynomials",
+        "surface_areas_volumes"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "QnmQ35RYb28",
       "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
       "channel_title": "MKR Class 9th",
@@ -8523,6 +8908,7 @@
       "published_at": "2023-07-12",
       "duration_sec": 3261,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 1227260,
       "views_per_day": 971.9,
       "like_count": 11967,
@@ -8609,6 +8995,7 @@
       "published_at": "2022-05-12",
       "duration_sec": 1134,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 1223210,
       "views_per_day": 724.3,
       "like_count": 22329,
@@ -8663,6 +9050,7 @@
       "published_at": "2026-01-30",
       "duration_sec": 5073,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1211238,
       "views_per_day": 3673.1,
       "like_count": 35400,
@@ -8836,6 +9224,31 @@
       }
     },
     {
+      "video_id": "eHWfSoyosRQ",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Lines And Angles 01 | All about Angles | Ex. 6.1 | Class 9 | NCERT | Sprint",
+      "published_at": "",
+      "duration_sec": 4084,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1208293,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eHWfSoyosRQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "eLpSP7s6tB8",
       "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
       "channel_title": "MKR Class 9th",
@@ -8843,6 +9256,7 @@
       "published_at": "2023-03-31",
       "duration_sec": 6684,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1201173,
       "views_per_day": 879.5,
       "like_count": 17804,
@@ -8984,6 +9398,7 @@
       "published_at": "2024-10-01",
       "duration_sec": 3207,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 1186437,
       "views_per_day": 1454.4,
       "like_count": 12068,
@@ -9073,6 +9488,7 @@
       "published_at": "2024-11-20",
       "duration_sec": 5040,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1185092,
       "views_per_day": 1547.6,
       "like_count": 11738,
@@ -9191,6 +9607,7 @@
       "published_at": "2022-06-24",
       "duration_sec": 3714,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1184037,
       "views_per_day": 719.4,
       "like_count": 24819,
@@ -9254,6 +9671,7 @@
       "published_at": "2026-05-24",
       "duration_sec": 7046,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1164659,
       "views_per_day": 5397.9,
       "like_count": 7644,
@@ -9371,6 +9789,7 @@
       "published_at": "2023-08-09",
       "duration_sec": 1649,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 1160943,
       "views_per_day": 940.2,
       "like_count": 20515,
@@ -9433,6 +9852,7 @@
       "published_at": "2026-10-13",
       "duration_sec": 5338,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1127740,
       "views_per_day": 15289.2,
       "like_count": 6649,
@@ -9575,6 +9995,7 @@
       "published_at": "2026-11-26",
       "duration_sec": 9769,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1083276,
       "views_per_day": 36400.2,
       "like_count": 9195,
@@ -9755,6 +10176,142 @@
       }
     },
     {
+      "video_id": "TN4yzAvyTyA",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Introduction to EUCLID'S GEOMETRY in 1 Video | Class 9th Term 1",
+      "published_at": "",
+      "duration_sec": 2762,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 1064407,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/TN4yzAvyTyA/hqdefault.jpg",
+      "chapter_slugs": [
+        "euclids_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "esuOYvGGIaQ",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th : Maths Backlog Marathon 🔥 | Next Toppers",
+      "published_at": "2025-07-06",
+      "duration_sec": 25747,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1020328,
+      "views_per_day": 1895.1,
+      "like_count": 22919,
+      "comment_count": 2300,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/esuOYvGGIaQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "b6bvy2l9pNY",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Resistance and Resilience (1000–1700 CE) ONE SHOT 🔥 | Class 9 SST | New NCERT 2026-27",
+      "published_at": "",
+      "duration_sec": 8458,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 993000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/b6bvy2l9pNY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "UWvbUDaUHqI",
+      "channel_id": "UCQ6plIcys-J_YsTKYzjVXEg",
+      "channel_title": "Shobhit Nirwan - 9th",
+      "title": "Class 9th Maths Formula Sheet🔥| All Formulas of Maths Class 9th | Shobhit Nirwan",
+      "published_at": "",
+      "duration_sec": 156,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 981000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/UWvbUDaUHqI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wFVwqC3j_3s",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Aarambh 2027 9th Maths - 1st FREE Class | New NCERT Chapter - 1 | Check Description",
+      "published_at": "2026-05-12",
+      "duration_sec": 4238,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 975836,
+      "views_per_day": 4272.6,
+      "like_count": 28674,
+      "comment_count": 4500,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/wFVwqC3j_3s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-rkj1R7XXyM",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Complete Polynomials Class 9 🔥 | One Shot Revision in 15 Min | Class 9 Maths Chapter 2",
+      "published_at": "",
+      "duration_sec": 1217,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 932504,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-rkj1R7XXyM/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "F3fcCtB-jLE",
       "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
       "channel_title": "MD Sir Class 9",
@@ -9762,6 +10319,7 @@
       "published_at": "2024-06-27",
       "duration_sec": 3277,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 917392,
       "views_per_day": 1006.2,
       "like_count": 15017,
@@ -9797,6 +10355,101 @@
       }
     },
     {
+      "video_id": "xy5-dN_F1EY",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Co-ordinate Geometry | Complete Chapter in 1 Shot | Class 9 | NCERT | Sprint",
+      "published_at": "",
+      "duration_sec": 1770,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 841983,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xy5-dN_F1EY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "lB_6GRqA0HQ",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Number System 02 | Real Numbers and their Decimal Expansion | Class 9 | NCERT | Sprint",
+      "published_at": "",
+      "duration_sec": 4390,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 839519,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/lB_6GRqA0HQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "alu4pDm5Wrw",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Oceans and Life ONE SHOT 🔥 | Class 9 SST | New NCERT 2026-27",
+      "published_at": "",
+      "duration_sec": 5767,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 834000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/alu4pDm5Wrw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "fTu41yTrvLQ",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Lines And Angles Class 9 One Shot Revision in 15 Min | Class 9 Maths Chapter 6",
+      "published_at": "",
+      "duration_sec": 963,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 767899,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/fTu41yTrvLQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "azHNS8IstiY",
       "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
       "channel_title": "Next Toppers",
@@ -9804,8 +10457,9 @@
       "published_at": "2025-01-21",
       "duration_sec": 499,
       "duration_bucket": "5-15m",
-      "view_count": 763786,
-      "views_per_day": 1085.3,
+      "format_bucket": "long",
+      "view_count": 763925,
+      "views_per_day": 1084.5,
       "like_count": 32185,
       "comment_count": 2500,
       "title_patterns": [],
@@ -9845,6 +10499,7 @@
       "published_at": "2023-10-14",
       "duration_sec": 4089,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 761115,
       "views_per_day": 651.2,
       "like_count": 10554,
@@ -9910,6 +10565,102 @@
       }
     },
     {
+      "video_id": "FH_ImgGxtVY",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Ritik Sir Maths Marathon🔥 | Starting from 29th January | Official Trailer  @RitikMishraClass9-10",
+      "published_at": "",
+      "duration_sec": 94,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 742000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/FH_ImgGxtVY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "IVxZtD_5NGE",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Surface Areas And Volumes 01 | Cuboid | Cube | Right Circular Cylinder | Class 9 | NCERT | Sprint",
+      "published_at": "",
+      "duration_sec": 4728,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 740934,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/IVxZtD_5NGE/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gRnugEmmMwY",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Quadrilateral Class 9 One Shot Revision in 15 Min | Class 9 Maths Chapter 8",
+      "published_at": "",
+      "duration_sec": 1005,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 740704,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gRnugEmmMwY/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "opM7P7qbxBc",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Triangles Class 9 One Shot Revision in 15 Min | Class 9 Maths Chapter 7",
+      "published_at": "",
+      "duration_sec": 1068,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 733736,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/opM7P7qbxBc/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "s92vOdtS36c",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -9917,6 +10668,7 @@
       "published_at": "2022-02-09",
       "duration_sec": 18058,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 725670,
       "views_per_day": 407.5,
       "like_count": 13840,
@@ -10142,6 +10894,7 @@
       "published_at": "2022-07-19",
       "duration_sec": 3233,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 721328,
       "views_per_day": 445.1,
       "like_count": 12030,
@@ -10196,6 +10949,7 @@
       "published_at": "2026-01-05",
       "duration_sec": 4769,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 711411,
       "views_per_day": 2005.3,
       "like_count": 8819,
@@ -10271,6 +11025,50 @@
       }
     },
     {
+      "video_id": "wIz237OBcM0",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Abhay'26 Batch 9th Maths - 1st FREE Class | Number System - Lecture 1 | Check Desc.",
+      "published_at": "2025-12-02",
+      "duration_sec": 4868,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 705015,
+      "views_per_day": 1810.6,
+      "like_count": 20295,
+      "comment_count": 1300,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/wIz237OBcM0/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "aw31DBqMRKY",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Choose your MATHS Faculty🔥😎 || Class 11th - Arjuna JEE 2027 @AlakhSir-Class9.10  || Official Trailer",
+      "published_at": "",
+      "duration_sec": 91,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 691000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/aw31DBqMRKY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "9ziI1fqpJ4o",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -10278,6 +11076,7 @@
       "published_at": "2022-01-26",
       "duration_sec": 3039,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 684407,
       "views_per_day": 381.3,
       "like_count": 14707,
@@ -10359,6 +11158,29 @@
       }
     },
     {
+      "video_id": "F6v_8tOEYrc",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Aarambh Batch 9th Maths - 1st FREE Class | Number System Lecture 1 | Check Desc.",
+      "published_at": "2025-04-22",
+      "duration_sec": 4106,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 676292,
+      "views_per_day": 1102.5,
+      "like_count": 23151,
+      "comment_count": 2100,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/F6v_8tOEYrc/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "egZv_LWdVwQ",
       "channel_id": "UCvc7GHr7u6l7Af4t78z790A",
       "channel_title": "Ritik Mishra - 9th & 10th",
@@ -10366,6 +11188,7 @@
       "published_at": "2026-09-25",
       "duration_sec": 963,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 669082,
       "views_per_day": 7291.6,
       "like_count": 7937,
@@ -10409,6 +11232,29 @@
       }
     },
     {
+      "video_id": "9ZaxD5_Sosg",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Number System | Project 45 1st Free Class | Class 9th Maths ⚡️Ritik Sir - Physics Wallah",
+      "published_at": "",
+      "duration_sec": 5212,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 665079,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/9ZaxD5_Sosg/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "9Pn_hgi43VQ",
       "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
       "channel_title": "Next Toppers",
@@ -10416,9 +11262,10 @@
       "published_at": "2025-11-24",
       "duration_sec": 807,
       "duration_bucket": "5-15m",
-      "view_count": 637394,
-      "views_per_day": 1606.4,
-      "like_count": 24812,
+      "format_bucket": "long",
+      "view_count": 637458,
+      "views_per_day": 1604.1,
+      "like_count": 24811,
       "comment_count": 2900,
       "title_patterns": [
         "full_chapter"
@@ -10449,6 +11296,7 @@
       "published_at": "2024-09-19",
       "duration_sec": 6019,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 606328,
       "views_per_day": 732.5,
       "like_count": 8989,
@@ -10495,6 +11343,7 @@
       "published_at": "2024-08-23",
       "duration_sec": 2445,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 598825,
       "views_per_day": 700.6,
       "like_count": 9288,
@@ -10585,6 +11434,7 @@
       "published_at": "2024-07-02",
       "duration_sec": 2957,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 557284,
       "views_per_day": 614.6,
       "like_count": 9583,
@@ -10674,6 +11524,7 @@
       "published_at": "2022-01-14",
       "duration_sec": 19599,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 536799,
       "views_per_day": 297.1,
       "like_count": 9855,
@@ -11008,6 +11859,7 @@
       "published_at": "2024-09-08",
       "duration_sec": 3498,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 530000,
       "views_per_day": 631.9,
       "like_count": 7489,
@@ -11047,6 +11899,29 @@
       }
     },
     {
+      "video_id": "ai3lVTOROHY",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Abhay'27 Batch 9th Maths - 1st FREE Class | The World of Numbers - Lecture 1",
+      "published_at": "2026-12-15",
+      "duration_sec": 4502,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 523060,
+      "views_per_day": 45913.2,
+      "like_count": 9577,
+      "comment_count": 880,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ai3lVTOROHY/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "oVKWh6H7gjs",
       "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
       "channel_title": "Class 9 Learn With Mansi",
@@ -11054,6 +11929,7 @@
       "published_at": "2024-02-15",
       "duration_sec": 400,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 509693,
       "views_per_day": 487.9,
       "like_count": 6924,
@@ -11090,6 +11966,7 @@
       "published_at": "2023-12-07",
       "duration_sec": 3190,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 498983,
       "views_per_day": 447.6,
       "like_count": 7982,
@@ -11181,6 +12058,7 @@
       "published_at": "2026-05-04",
       "duration_sec": 7740,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 495955,
       "views_per_day": 2103.5,
       "like_count": 8616,
@@ -11216,6 +12094,7 @@
       "published_at": "2023-10-21",
       "duration_sec": 5886,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 474269,
       "views_per_day": 408.2,
       "like_count": 5717,
@@ -11288,6 +12167,7 @@
       "published_at": "2024-06-12",
       "duration_sec": 1978,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 470485,
       "views_per_day": 507.7,
       "like_count": 8317,
@@ -11329,9 +12209,10 @@
       "published_at": "2024-11-24",
       "duration_sec": 788,
       "duration_bucket": "5-15m",
-      "view_count": 469305,
-      "views_per_day": 616.1,
-      "like_count": 25145,
+      "format_bucket": "long",
+      "view_count": 469313,
+      "views_per_day": 615.6,
+      "like_count": 25144,
       "comment_count": 2400,
       "title_patterns": [
         "full_chapter"
@@ -11355,6 +12236,33 @@
       }
     },
     {
+      "video_id": "5ZKPUljCgnA",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Circles Class 9 in One Shot Revision | Class 9 Maths Chapter 10 Complete Lecture",
+      "published_at": "",
+      "duration_sec": 1612,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 446946,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5ZKPUljCgnA/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "rK9LXBiBlFs",
       "channel_id": "UCvc7GHr7u6l7Af4t78z790A",
       "channel_title": "Ritik Mishra - 9th & 10th",
@@ -11362,6 +12270,7 @@
       "published_at": "2026-09-04",
       "duration_sec": 530,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 432332,
       "views_per_day": 3834.1,
       "like_count": 6342,
@@ -11403,6 +12312,7 @@
       "published_at": "2024-07-11",
       "duration_sec": 3746,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 429591,
       "views_per_day": 478.5,
       "like_count": 6462,
@@ -11503,6 +12413,30 @@
       }
     },
     {
+      "video_id": "--1NpthZLzc",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 11.1 class 9th one shot||NCERT Math class 9th exercise 11.1 full solutions by Pankaj sir",
+      "published_at": "",
+      "duration_sec": 3066,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 429000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/--1NpthZLzc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "UulsC6llbIE",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -11510,6 +12444,7 @@
       "published_at": "2023-11-14",
       "duration_sec": 2714,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 428837,
       "views_per_day": 376.9,
       "like_count": 7382,
@@ -11592,6 +12527,7 @@
       "published_at": "2022-11-01",
       "duration_sec": 3759,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 420966,
       "views_per_day": 277.7,
       "like_count": 7211,
@@ -11655,6 +12591,7 @@
       "published_at": "2024-09-06",
       "duration_sec": 2654,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 418255,
       "views_per_day": 497.5,
       "like_count": 6911,
@@ -11693,6 +12630,30 @@
       }
     },
     {
+      "video_id": "8pdjnIGZ4Oo",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ncert class 9th exercise 1.1 full solutions || Prashnawali 1.1 class 9th one shot by pankaj sir",
+      "published_at": "",
+      "duration_sec": 1839,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 417000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8pdjnIGZ4Oo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "5pT_dWQg00s",
       "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
       "channel_title": "MD Sir Class 9",
@@ -11700,6 +12661,7 @@
       "published_at": "2025-11-04",
       "duration_sec": 1870,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 411347,
       "views_per_day": 987.0,
       "like_count": 4314,
@@ -11744,6 +12706,7 @@
       "published_at": "2024-08-27",
       "duration_sec": 2056,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 408726,
       "views_per_day": 480.4,
       "like_count": 5337,
@@ -11819,6 +12782,29 @@
       }
     },
     {
+      "video_id": "ZM46Cfxa5Ns",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "prashnawali 10.1 class 9th || Ncert class 9th math exercise 10.1 full solution || by pankaj sir",
+      "published_at": "",
+      "duration_sec": 2470,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 402000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZM46Cfxa5Ns/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "K8l8Zceukco",
       "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
       "channel_title": "Magnet Brains",
@@ -11826,6 +12812,7 @@
       "published_at": "2022-06-09",
       "duration_sec": 1218,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 398490,
       "views_per_day": 239.9,
       "like_count": 8468,
@@ -11880,6 +12867,7 @@
       "published_at": "2023-10-07",
       "duration_sec": 2085,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 386965,
       "views_per_day": 329.1,
       "like_count": 5617,
@@ -11947,6 +12935,29 @@
       }
     },
     {
+      "video_id": "GMEWUnnbAY0",
+      "channel_id": "UCQ6plIcys-J_YsTKYzjVXEg",
+      "channel_title": "Shobhit Nirwan - 9th",
+      "title": "Complete Class-9th Maths in 8 Days!! 🔥 | Shobhit Nirwan",
+      "published_at": "",
+      "duration_sec": 249,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 372000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/GMEWUnnbAY0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "RYyzW7pcNXI",
       "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
       "channel_title": "Next Toppers",
@@ -11954,6 +12965,7 @@
       "published_at": "2026-01-29",
       "duration_sec": 556,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 351960,
       "views_per_day": 1064.1,
       "like_count": 17571,
@@ -11985,6 +12997,7 @@
       "published_at": "2026-08-25",
       "duration_sec": 5564,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 347111,
       "views_per_day": 2827.3,
       "like_count": 5046,
@@ -12018,6 +13031,7 @@
       "published_at": "2024-02-08",
       "duration_sec": 881,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 343496,
       "views_per_day": 326.6,
       "like_count": 5762,
@@ -12054,6 +13068,7 @@
       "published_at": "2024-08-04",
       "duration_sec": 2195,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 342997,
       "views_per_day": 392.5,
       "like_count": 7836,
@@ -12099,6 +13114,7 @@
       "published_at": "2024-07-29",
       "duration_sec": 4427,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 335864,
       "views_per_day": 381.8,
       "like_count": 8722,
@@ -12216,6 +13232,7 @@
       "published_at": "2024-05-24",
       "duration_sec": 367,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 334074,
       "views_per_day": 353.2,
       "like_count": 8879,
@@ -12242,6 +13259,32 @@
       }
     },
     {
+      "video_id": "W4EIA1cv6bg",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Euclid's geometry Class 9 One Shot Revision in 15 Min | Class 9 Maths Chapter 5",
+      "published_at": "",
+      "duration_sec": 1064,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 324265,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/W4EIA1cv6bg/hqdefault.jpg",
+      "chapter_slugs": [
+        "euclids_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "DHV6gieybC8",
       "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
       "channel_title": "MD Sir Class 9",
@@ -12249,6 +13292,7 @@
       "published_at": "2026-10-07",
       "duration_sec": 2766,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 319807,
       "views_per_day": 4009.0,
       "like_count": 3882,
@@ -12328,6 +13372,7 @@
       "published_at": "2024-02-13",
       "duration_sec": 615,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 312154,
       "views_per_day": 298.2,
       "like_count": 4942,
@@ -12363,6 +13408,7 @@
       "published_at": "2024-06-05",
       "duration_sec": 1826,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 264775,
       "views_per_day": 283.6,
       "like_count": 5775,
@@ -12451,6 +13497,7 @@
       "published_at": "2026-04-27",
       "duration_sec": 1459,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 235202,
       "views_per_day": 968.8,
       "like_count": 4014,
@@ -12512,6 +13559,7 @@
       "published_at": "2024-07-10",
       "duration_sec": 1489,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 230031,
       "views_per_day": 255.9,
       "like_count": 5339,
@@ -12567,6 +13615,54 @@
       }
     },
     {
+      "video_id": "glCYl5PXnbA",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ncert class 9th exercise 1.3 full solutions || Prashnawali 1.3 class 9th one shot by pankaj sir",
+      "published_at": "",
+      "duration_sec": 3320,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 224000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/glCYl5PXnbA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "4__rODRQqw4",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ncert class 9th exercise 2.1 full solutions || Prashnawali 2.1 class 9th one shot by pankaj sir",
+      "published_at": "",
+      "duration_sec": 2418,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 216000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/4__rODRQqw4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "k7J5c3lgzoU",
       "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
       "channel_title": "Class 9 Learn With Mansi",
@@ -12574,6 +13670,7 @@
       "published_at": "2024-02-06",
       "duration_sec": 728,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 200007,
       "views_per_day": 189.8,
       "like_count": 3327,
@@ -12610,6 +13707,7 @@
       "published_at": "2024-02-10",
       "duration_sec": 612,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 179792,
       "views_per_day": 171.3,
       "like_count": 2931,
@@ -12657,6 +13755,176 @@
       }
     },
     {
+      "video_id": "zjmFNm7Y-rM",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ncert class 9th exercise 1.2 full solutions || Prashnawali 1.2 class 9th one shot || by pankaj sir",
+      "published_at": "",
+      "duration_sec": 1377,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 179000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zjmFNm7Y-rM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "WmZsYuUdlGw",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Quadrilateral Class 9 in One Shot Revision | Class 9 Maths Chapter 8",
+      "published_at": "",
+      "duration_sec": 2027,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 178855,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/WmZsYuUdlGw/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadrilaterals"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "EVi7yTmJZm4",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ncert class 9th exercise 2.2 full solutions || Prashnawali 2.2 class 9th one shot by pankaj sir",
+      "published_at": "",
+      "duration_sec": 2840,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 175000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/EVi7yTmJZm4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "uZeLBm7Wxxw",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "परमाणु एवं अणु (Parmanu Evan Anu) - Quick Revision | Class 9 Science Chapter 3 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 906,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 171000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/uZeLBm7Wxxw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "sYdKGjnXbbk",
+      "channel_id": "UCkJAuyinKxxZ4wjJ2LrjCpQ",
+      "channel_title": "PW UP BOARD 9&10th",
+      "title": "Lines And Angles (रेखाएँ और कोण) ONE SHOT | Maths (गणित ) Class 9th | UP BOARD 2026 | HINDI MEDIUM",
+      "published_at": "",
+      "duration_sec": 3606,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 166000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/sYdKGjnXbbk/hqdefault.jpg",
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "icKj4j4tAds",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 2.3 class 9th one shot || Ncert class 9th exercise 2.3 Full solutions by pankaj sir",
+      "published_at": "",
+      "duration_sec": 4109,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 164000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/icKj4j4tAds/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qWX3V8sILqg",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ncert class 9th exercise 1.4 full solutions || Prashnawali 1.4 class 9th one shot by pankaj sir",
+      "published_at": "",
+      "duration_sec": 2002,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 163000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/qWX3V8sILqg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "s388dBamk8w",
       "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
       "channel_title": "Vedantu CBSE 9th",
@@ -12664,6 +13932,7 @@
       "published_at": "2026-09-30",
       "duration_sec": 4688,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 157953,
       "views_per_day": 1820.3,
       "like_count": 1877,
@@ -12770,6 +14039,7 @@
       "published_at": "2026-09-20",
       "duration_sec": 440,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 156474,
       "views_per_day": 1616.9,
       "like_count": 1542,
@@ -12812,6 +14082,7 @@
       "published_at": "2026-05-05",
       "duration_sec": 2093,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 151800,
       "views_per_day": 646.6,
       "like_count": 1115,
@@ -12846,6 +14117,7 @@
       "published_at": "2024-02-03",
       "duration_sec": 563,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 151738,
       "views_per_day": 143.6,
       "like_count": 2573,
@@ -12892,6 +14164,7 @@
       "published_at": "2025-04-16",
       "duration_sec": 6109,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 151181,
       "views_per_day": 244.3,
       "like_count": 2535,
@@ -12938,6 +14211,7 @@
       "published_at": "2026-09-28",
       "duration_sec": 6410,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 148647,
       "views_per_day": 1674.5,
       "like_count": 2083,
@@ -12966,6 +14240,32 @@
       }
     },
     {
+      "video_id": "WtCGThSoe9g",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Number System Class 9 in One Shot Revision | Class 9 Maths Chapter 1",
+      "published_at": "",
+      "duration_sec": 1496,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 145145,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/WtCGThSoe9g/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "WcOQceLsfp0",
       "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
       "channel_title": "Class 9 Learn With Mansi",
@@ -12973,6 +14273,7 @@
       "published_at": "2026-04-28",
       "duration_sec": 3056,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 142186,
       "views_per_day": 588.1,
       "like_count": 2076,
@@ -13006,6 +14307,7 @@
       "published_at": "2026-05-01",
       "duration_sec": 2434,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 137848,
       "views_per_day": 577.3,
       "like_count": 1526,
@@ -13078,6 +14380,76 @@
       }
     },
     {
+      "video_id": "9inAYW3Jz9s",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "संख्या पद्धति (Sankhya Paddhati) - Full Chapter | Class 9 Maths Chapter 1 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 31258,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 133000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9inAYW3Jz9s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "3EOPTO71C6s",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ncert class 9th exercise 1.5 full solutions || Prashnawali 1.5 class 9th one shot by pankaj sir",
+      "published_at": "",
+      "duration_sec": 1620,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 130000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3EOPTO71C6s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "kvWvbqCcTxc",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 8.1 Class 9th || Class 9 Math Exercise 8.1 NCERT Solution || Class 9th Prashnavali 8.1",
+      "published_at": "",
+      "duration_sec": 5060,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 130000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kvWvbqCcTxc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "pB8D6QudDIw",
       "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
       "channel_title": "Class 9 Learn With Mansi",
@@ -13085,6 +14457,7 @@
       "published_at": "2026-05-11",
       "duration_sec": 1707,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 129833,
       "views_per_day": 567.5,
       "like_count": 1748,
@@ -13111,6 +14484,50 @@
       }
     },
     {
+      "video_id": "cWUKRwcmiPs",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "NCERT Class 9th New Social Science Book is Finally Here | Official Update - PDF Link in Description",
+      "published_at": "",
+      "duration_sec": 259,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 125000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/cWUKRwcmiPs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "QEdMCM-5VJA",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 6.1 Class 9th || Class 9 Math Exercise 6.1 NCERT Solution || Class 9th Prashnavali 6.1",
+      "published_at": "",
+      "duration_sec": 3978,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 117000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/QEdMCM-5VJA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "itohLulJMRo",
       "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
       "channel_title": "Class 9 Learn With Mansi",
@@ -13118,6 +14535,7 @@
       "published_at": "2025-04-30",
       "duration_sec": 5871,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 116789,
       "views_per_day": 193.1,
       "like_count": 1916,
@@ -13165,6 +14583,7 @@
       "published_at": "2026-09-23",
       "duration_sec": 2185,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 114321,
       "views_per_day": 1219.1,
       "like_count": 1360,
@@ -13226,6 +14645,29 @@
       }
     },
     {
+      "video_id": "YXi1M0d5J68",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 7.1 Class 9th || Class 9 Math Exercise 7.1 NCERT Solution || Class 9th Prashnavali 7.1",
+      "published_at": "",
+      "duration_sec": 4012,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 109000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YXi1M0d5J68/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "0wou4jPpeIQ",
       "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
       "channel_title": "Class 9 Learn With Mansi",
@@ -13233,6 +14675,7 @@
       "published_at": "2026-05-04",
       "duration_sec": 2743,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 107972,
       "views_per_day": 458.0,
       "like_count": 1100,
@@ -13266,6 +14709,7 @@
       "published_at": "2026-10-22",
       "duration_sec": 9064,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 105042,
       "views_per_day": 1621.7,
       "like_count": 1207,
@@ -13299,6 +14743,7 @@
       "published_at": "2026-09-12",
       "duration_sec": 1940,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 98171,
       "views_per_day": 937.0,
       "like_count": 1986,
@@ -13332,6 +14777,7 @@
       "published_at": "2026-10-06",
       "duration_sec": 3789,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 95716,
       "views_per_day": 1185.0,
       "like_count": 982,
@@ -13365,6 +14811,7 @@
       "published_at": "2026-05-12",
       "duration_sec": 1907,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 94308,
       "views_per_day": 414.0,
       "like_count": 1117,
@@ -13429,6 +14876,263 @@
       }
     },
     {
+      "video_id": "TCDzpRlf8RE",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Coordinate Geometry Class 9 One Shot Revision in 15 Min | Class 9 Maths Chapter 3",
+      "published_at": "",
+      "duration_sec": 556,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 94006,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/TCDzpRlf8RE/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "uAPzm7ZccTA",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "गुरुत्वाकर्षण (Gurutvakarshan) - Quick Revision | Class 9 Science Chapter 9 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 965,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 94000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/uAPzm7ZccTA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Vo1DdQLqmS8",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "Motion (गति) - Quick Revision | Class 9 Science Chapter 7 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 853,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 89000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Vo1DdQLqmS8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "AjYIRZPCgS4",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "Polynomials (बहुपद) - Full Chapter | Class 9 Maths Chapter 2 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 31649,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 88000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/AjYIRZPCgS4/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "quCUwfcYJk8",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "बल तथा गति के नियम - Quick Revision | Class 9 Science Chapter 8 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 877,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 86000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/quCUwfcYJk8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "J-va3BUmuss",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "हमारे आस-पास के पदार्थ - Quick Revision | Class 9 Science Chapter 1 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 779,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 85000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/J-va3BUmuss/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "p2LyK_xgnKI",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Class 9th Maths- Most Important MEQs 🔥| Class 9 Maths Final Exam Question Paper 2026 | eSaral",
+      "published_at": "",
+      "duration_sec": 20360,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 84271,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/p2LyK_xgnKI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "6lEbrwyqcYI",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 2.4 class 9th one shot || Ncert class 9th exercise 2.4 solution part - 2 by pankaj sir",
+      "published_at": "",
+      "duration_sec": 3723,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 84000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/6lEbrwyqcYI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "4zY4qGIat4I",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "जीवन की मौलिक इकाई - Quick Revision | Class 9 Science Chapter 5 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 895,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 79000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/4zY4qGIat4I/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9dNr0DzTlJI",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "खाद्य संसाधनों में सुधार - Quick Revision | Class 9 Science Chapter 12 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 999,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 78000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9dNr0DzTlJI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "fcuGHtUlkO4",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Class 9 FULL Maths in One Shot 🔥| Class 9th Maths | eSaral Class 9",
+      "published_at": "",
+      "duration_sec": 24275,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 77432,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/fcuGHtUlkO4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "VjIf80iy0Dc",
       "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
       "channel_title": "Vedantu CBSE 9th",
@@ -13436,6 +15140,7 @@
       "published_at": "2026-10-09",
       "duration_sec": 5806,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 76182,
       "views_per_day": 979.5,
       "like_count": 655,
@@ -13556,6 +15261,102 @@
       }
     },
     {
+      "video_id": "mXlgeove7uU",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 6.2 Class 9th || Class 9 Math Exercise 6.2 NCERT Solution || Class 9th Prashnavali 6.2",
+      "published_at": "",
+      "duration_sec": 3147,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 74000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mXlgeove7uU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "zVmM12Au4uQ",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Heron's formula Circles Class 9 in One Shot Revision | Class 9 Maths Chapter 12",
+      "published_at": "",
+      "duration_sec": 1627,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 73067,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zVmM12Au4uQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "herons_formula"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gxG6l2Qb2uk",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "परमाणु की संरचना (Structure of an Atom) - Quick Revision | Class 9 Science Chapter 4 | NCERT",
+      "published_at": "",
+      "duration_sec": 953,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 69000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gxG6l2Qb2uk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "YTQn1rr4558",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "क्या हमारे आस-पास के पदार्थ शुद्ध हैं - Quick Revision | Class 9 Science Chapter 2 | NCERT",
+      "published_at": "",
+      "duration_sec": 783,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 67000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YTQn1rr4558/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "5anD7mx0fss",
       "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
       "channel_title": "Vedantu CBSE 9th",
@@ -13563,6 +15364,7 @@
       "published_at": "2026-10-02",
       "duration_sec": 2250,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 64872,
       "views_per_day": 765.2,
       "like_count": 757,
@@ -13597,6 +15399,7 @@
       "published_at": "2026-11-27",
       "duration_sec": 2132,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 64844,
       "views_per_day": 2253.6,
       "like_count": 713,
@@ -13624,6 +15427,99 @@
       }
     },
     {
+      "video_id": "PvSK3F9292Q",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Polynomials Class 9 in One Shot Revision 🔥 | Class 9 Maths Chapter 2",
+      "published_at": "",
+      "duration_sec": 2003,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 64677,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/PvSK3F9292Q/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "AQeYm9rHj3c",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "कार्य तथा ऊर्जा (Work and Energy) - Quick Revision | Class 9 Science Chapter 10 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 1145,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 60000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/AQeYm9rHj3c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xPW0IQeoTEk",
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "title": "Class 9th, All Subjects Question papers, Hindi, English, Maths, SST, #science  | PYQs, #class9exam",
+      "published_at": "",
+      "duration_sec": 299,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 52000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/xPW0IQeoTEk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "BR1O2vf5oEw",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 9.1 Class 9th || Class 9 Math Exercise 9.1 NCERT Solution || Class 9th Prashnavali 9.1",
+      "published_at": "",
+      "duration_sec": 1656,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 51000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BR1O2vf5oEw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "lDwICc9FswY",
       "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
       "channel_title": "Vedantu CBSE 9th",
@@ -13631,6 +15527,7 @@
       "published_at": "2026-09-17",
       "duration_sec": 1654,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 50134,
       "views_per_day": 502.5,
       "like_count": 761,
@@ -13656,6 +15553,55 @@
       }
     },
     {
+      "video_id": "Nd8ynM_W71Y",
+      "channel_id": "UCkJAuyinKxxZ4wjJ2LrjCpQ",
+      "channel_title": "PW UP BOARD 9&10th",
+      "title": "Number System (संख्या पद्धति ) ONE SHOT | Maths (गणित)| Class 9th | UP Board 2026 Hindi Medium",
+      "published_at": "",
+      "duration_sec": 8113,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 49265,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Nd8ynM_W71Y/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "JU43hBhpHlI",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "परमाणु एवं अणु (Parmanu Evan Anu) - One Shot Revision | Class 9 Science Chapter 3 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 9197,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 48000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JU43hBhpHlI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "JxLIPUEjz94",
       "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
       "channel_title": "Vedantu CBSE 9th",
@@ -13663,6 +15609,7 @@
       "published_at": "2026-10-10",
       "duration_sec": 4978,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 47515,
       "views_per_day": 618.9,
       "like_count": 545,
@@ -13697,6 +15644,7 @@
       "published_at": "2026-09-13",
       "duration_sec": 485,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 47059,
       "views_per_day": 453.5,
       "like_count": 563,
@@ -13734,6 +15682,97 @@
       }
     },
     {
+      "video_id": "N0Qohte90gw",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Math chapter 10 class 9th introduction || Hero's formula introduction || by Pankaj sir",
+      "published_at": "",
+      "duration_sec": 692,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 47000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/N0Qohte90gw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "K5bNl1uOKmE",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 7.3 Class 9th || Class 9 Math Exercise 7.3 NCERT Solution || Class 9th Prashnavali 7.3",
+      "published_at": "",
+      "duration_sec": 2783,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 47000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/K5bNl1uOKmE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "sF24qlKwZXU",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 7.2 Class 9th || Class 9 Math Exercise 7.2 NCERT Solution || Class 9th Prashnavali 7.2",
+      "published_at": "",
+      "duration_sec": 2761,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 46000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/sF24qlKwZXU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "07zKA5xKVPw",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "बल तथा गति के नियम - One Shot Revision | Class 9 Science Chapter 8 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 4089,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 43000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/07zKA5xKVPw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "vrd9mMgQgjA",
       "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
       "channel_title": "Vedantu CBSE 9th",
@@ -13741,6 +15780,7 @@
       "published_at": "2026-11-08",
       "duration_sec": 6668,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 41174,
       "views_per_day": 861.9,
       "like_count": 392,
@@ -13777,6 +15817,7 @@
       "published_at": "2026-09-15",
       "duration_sec": 1963,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 38039,
       "views_per_day": 373.8,
       "like_count": 749,
@@ -13838,6 +15879,1009 @@
             "est_tokens": 878
           }
         ]
+      }
+    },
+    {
+      "video_id": "Jtq2-kwOlH8",
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "title": "Coordinate Geometry (निर्देशांक ज्यामिति) - One Shot Revision | Class 9 Maths Ch 3 | NCERT 2024-25",
+      "published_at": "",
+      "duration_sec": 7297,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 37000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Jtq2-kwOlH8/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-O994IRt70k",
+      "channel_id": "UCkJAuyinKxxZ4wjJ2LrjCpQ",
+      "channel_title": "PW UP BOARD 9&10th",
+      "title": "संख्या पद्धति (Number System) One Shot 🔥 | Class 9 Maths | UP Board 2027 | Kamal Kaushik Sir",
+      "published_at": "",
+      "duration_sec": 7254,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 34397,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-O994IRt70k/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "z1mDLCZ-p5E",
+      "channel_id": "UCkJAuyinKxxZ4wjJ2LrjCpQ",
+      "channel_title": "PW UP BOARD 9&10th",
+      "title": "Polynomial (बहुपद) ONE SHOT | Maths (गणित) | Class 9th | UP Board 2026 Hindi Medium",
+      "published_at": "",
+      "duration_sec": 7334,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 32000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/z1mDLCZ-p5E/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MbK_hVj5k18",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 11.1 Class 9th | Class 9 Math Exercise 11.1 NCERT Solution | Class 9th Prashnavali 11.1",
+      "published_at": "",
+      "duration_sec": 3493,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 27000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MbK_hVj5k18/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "d7SJtJO0QTc",
+      "channel_id": "UCkJAuyinKxxZ4wjJ2LrjCpQ",
+      "channel_title": "PW UP BOARD 9&10th",
+      "title": "Introduction to Euclid's Geometry (यूक्लिड की ज्यामिति का परिचय ) ONE SHOT | Maths (गणित) | Class 9",
+      "published_at": "",
+      "duration_sec": 2485,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 27000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/d7SJtJO0QTc/hqdefault.jpg",
+      "chapter_slugs": [
+        "euclids_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1JWQa9JXApY",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 10.1 Class 9th | Class 9 Math Exercise 10.1 NCERT Solution | Class 9th Prashnavali 10.1",
+      "published_at": "",
+      "duration_sec": 2584,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 23000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1JWQa9JXApY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "QMVO_xlM4-4",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 5.1 Class 9th || Class 9 Math Exercise 5.1 NCERT Solution || Class 9th Prashnavali 5.1",
+      "published_at": "",
+      "duration_sec": 2317,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 21000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/QMVO_xlM4-4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RYkn6aDpCkg",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 4.2 Class 9th || Class 9 Math Exercise 4.2 NCERT Solution || Class 9th Prashnavali 4.2",
+      "published_at": "",
+      "duration_sec": 1802,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 20000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/RYkn6aDpCkg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "W5qidxJiXqI",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 11.2 Class 9th | Class 9 Math Exercise 11.2 NCERT Solution | Class 9th Prashnavali 11.2",
+      "published_at": "",
+      "duration_sec": 2895,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 17000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/W5qidxJiXqI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Vt6WcYPqG1s",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "कक्षा 9 गणित अर्धवार्षिक परीक्षा || Class 9th Math Most Important Question || NCERT 🔥",
+      "published_at": "",
+      "duration_sec": 734,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 17000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Vt6WcYPqG1s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "BL5ybT9Ht-w",
+      "channel_id": "UCkJAuyinKxxZ4wjJ2LrjCpQ",
+      "channel_title": "PW UP BOARD 9&10th",
+      "title": "Linear Equations in Two Variables (दो चर वाले रैखिक समीकरण) ONE SHOT | Maths (गणित) Class 9th",
+      "published_at": "",
+      "duration_sec": 3472,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 17000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BL5ybT9Ht-w/hqdefault.jpg",
+      "chapter_slugs": [
+        "linear_equations_two_variables"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oaJuQuC2Pwg",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Prashnawali 3.2 Class 9th || Class 9 Math Exercise 3.2 NCERT Solution || Class 9th Prashnavali 3.2",
+      "published_at": "",
+      "duration_sec": 1053,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 16000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oaJuQuC2Pwg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "laBmIaQXlts",
+      "channel_id": "UCkJAuyinKxxZ4wjJ2LrjCpQ",
+      "channel_title": "PW UP BOARD 9&10th",
+      "title": "Coordinate Geometry (निर्देशांक ज्यमिति) ONE SHOT | Maths (गणित) | Class 9th | UP Board 2026 Hindi",
+      "published_at": "",
+      "duration_sec": 3056,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 15000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/laBmIaQXlts/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "dPZ8JbFOmn0",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ganit manjari class 9th Prashnawali 1.1 one shot || Ncert class 9th exercise 1.1  by pankaj sir",
+      "published_at": "",
+      "duration_sec": 1736,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 13000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/dPZ8JbFOmn0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "X3NfCQy09kE",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Class 9th Maths Prashnavali 1.1 | New NCERT | गणित मंजरी | Class 9 Math Exercise 1.1 in Hindi",
+      "published_at": "",
+      "duration_sec": 2162,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 11000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/X3NfCQy09kE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0fZHpA_hUsc",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ganit manjari chapter 1 class 9th parichay || Ncert class 9th chapter 1 introduction ||by pankaj sir",
+      "published_at": "",
+      "duration_sec": 2674,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 10000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/0fZHpA_hUsc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "mb6aImsUkE8",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Number System Class 9 in One Shot 🔥 | Class 9 Maths Chapter 1 Complete Lecture | esaral",
+      "published_at": "",
+      "duration_sec": 4760,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 9191,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mb6aImsUkE8/hqdefault.jpg",
+      "chapter_slugs": [
+        "number_systems"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "n-Tn3q5Cl0I",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "prashnawali 10.1 class 9th one shot || Ncert class 9th math exercise 10.1 || by pankaj sir",
+      "published_at": "",
+      "duration_sec": 3190,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 4400,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/n-Tn3q5Cl0I/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "nJ-Txmd4fLs",
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "title": "Class 9th गणित के 5 High Scoring Chapters 🎯 | UP Board | 9th Maths Important Chapters",
+      "published_at": "",
+      "duration_sec": 273,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1800,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/nJ-Txmd4fLs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0l_iNEryFMU",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class-9th Maths Ke Backlogs Khatm Nhi Ho Rhe?? 😰#nexttoppers #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/0l_iNEryFMU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bFyDNu0RmXo",
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "title": "Class 9th Aarambh is Here with NCERT Update 🔥 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/bFyDNu0RmXo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "GXqF-ScTmkQ",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Kyuu NCERT 😭😡 , Ganita Manjari Class 9 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/GXqF-ScTmkQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "mXeyt5grqQU",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths Half Yearly Question Paper Leaked 🔥 #shorts #study #class9 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/mXeyt5grqQU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "yXH0JELrRf0",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Stop Making SILLY Mistakes in Math! 🛑 1 Trick to Save 10+ Marks #study #examskill #studyhacks #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/yXH0JELrRf0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9w1zDXOTTlU",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "99% Students make this mistake with Formulas! ❌ #MathsTips #MathsTricks #StudyTips #MathsFormulas #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/9w1zDXOTTlU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "x_-HqOlRmyg",
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "title": "Class 9 Maths NEW NCERT Launched 🔥 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/x_-HqOlRmyg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1QlFMv5qsEE",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Try this 147 technique ✨ #class9maths #147technique #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/1QlFMv5qsEE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ixXDguOuJQA",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Class 9 hai boss… डरना नहीं, पढ़ना है! 💪 #NewNCERTBooks #ganitamanjaripart2 #Class9Maths #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ixXDguOuJQA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "W7EF3ka2-A4",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Circle Theorems in Just 2 Minutes 🔥 #ganitamanjari #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/W7EF3ka2-A4/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-rWlz9V9s38",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Best Book For Class 9 📚 #class9maths #books #educart #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/-rWlz9V9s38/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Kh_niH79OOw",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "CBSE Class 9 Useful Tip for 2024 Exam #mathsbook #class9maths #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Kh_niH79OOw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "mJOq5HpLHEc",
+      "channel_id": "UCQ6plIcys-J_YsTKYzjVXEg",
+      "channel_title": "Shobhit Nirwan - 9th",
+      "title": "Class 9th- Milte Hai Maths Antim Prahar Mei Raat 8 Bje!! 🔥 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/mJOq5HpLHEc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-MFH7opdJek",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9th|Cell:The Building Block of Life|Chapter -02|New Ncert Exploration|Pranav Pandey #shorts #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/-MFH7opdJek/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "7zn0k0zZOV8",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9th | Resistance & Resilience | Chapter-03 | One Shot | New NCERT | Pranav Pandey #shorts #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7zn0k0zZOV8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gM8RcNBPPok",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9 इरावती | अहं नमामि | Chapter-01|One Shot | New NCERT | Pranav Sir #shorts #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gM8RcNBPPok/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "USEL3xdSNvE",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🔥Class 9 Maths|Chapter-8|Predicting What Comes Next : Exploring Sequences & Progressions|Pranav Sir #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/USEL3xdSNvE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "hNT1Cq9gKlY",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "ENERGY IS YOUR CURRENCY ⚡#class9 #pranavpandey #newncert #ncert#shorts #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/hNT1Cq9gKlY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8NOHmz7eIig",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "Class 9 Maths Ki First Class 🔥 #project45 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/8NOHmz7eIig/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "tHMyAibIEBQ",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "Class 9th Maths Book Ganita Manjari Part 2 is OUT - NCERT #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/tHMyAibIEBQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "zfwbBb6jw7E",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "Class 9 NCERT BIG UPDATE 😱 #class9 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/zfwbBb6jw7E/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RU_CzAQp97M",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "NCERT ne Finally Sunli 🙏🏻Class 9th Part 2 Books 🙌🏻 #class9 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/RU_CzAQp97M/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "GLALqtt9vQU",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "My Request to NCERT 🙏🏻 #class9 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/GLALqtt9vQU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "x4QRSIged4A",
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "title": "9th Ganit manjari #education #9thmaths #newbook #newncert #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/x4QRSIged4A/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qmfuSqC83Rs",
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "title": "Mats tips #1 #maths #mathstricks #mkrclass9 #study #exams #tips #education #school #notebook #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/qmfuSqC83Rs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "pgitkcC4gvs",
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "title": "Class 9 Maths Measuring Space: Perimeter & Area Guaranteed Qs in Exam 2027 #class9 #esaral #ncert #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/pgitkcC4gvs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
       }
     }
   ]

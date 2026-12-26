@@ -144,6 +144,9 @@ def run_export(
                 "published_at": v["published_at"],
                 "duration_sec": dur,
                 "duration_bucket": query_db.duration_bucket(dur),
+                "format_bucket": (
+                    "short" if 0 < dur <= 60 else ("micro" if 60 < dur <= 300 else "long")
+                ),
                 "view_count": int(v["view_count"] or 0),
                 "views_per_day": query_db.compute_views_per_day(
                     int(v["view_count"] or 0), v["published_at"], v["fetched_at"]

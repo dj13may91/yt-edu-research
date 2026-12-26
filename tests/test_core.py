@@ -733,6 +733,111 @@ class TestPipelineCore(unittest.TestCase):
             self.assertIn("general", fb["chapters"])
             self.assertTrue((exports_root / "class_7_maths" / "autocomplete.json").exists())
 
+    def test_question_miner_and_promote_top_channels(self) -> None:
+        import json
+        from src.question_miner import classify_format_bucket, run_question_mining
+
+        self.assertEqual(classify_format_bucket(45, "Quick Trick"), "short")
+        self.assertEqual(classify_format_bucket(95, "Maths #shorts trick"), "short")
+        self.assertEqual(classify_format_bucket(180, "Ex 2.5 Q4 Solution"), "micro")
+        self.assertEqual(classify_format_bucket(1200, "Polynomials One Shot"), "long")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            db_path = Path(tmp) / "qminer.db"
+            exports_root = Path(tmp) / "exports"
+            with ResearchDB(db_path) as db:
+                db.upsert_track("class_9_maths", {"queries": ["Class 9 Maths"]})
+                for idx in range(1, 5):
+                    db.upsert_channel({"channel_id": f"UC{idx}", "title": f"Channel {idx}"})
+                db.replace_track_channels(
+                    "class_9_maths",
+                    [
+                        {"channel_id": "UC1", "role": "top", "rank": 1, "relevance_score": 100.0},
+                        {"channel_id": "UC2", "role": "similar", "rank": 2, "relevance_score": 90.0},
+                        {"channel_id": "UC3", "role": "similar", "rank": 3, "relevance_score": 80.0},
+                        {"channel_id": "UC4", "role": "similar", "rank": 4, "relevance_score": 70.0},
+                    ],
+                )
+                promoted = db.promote_top_channels("class_9_maths", 3)
+                self.assertEqual(promoted, 2)
+                self.assertEqual(len(db.get_track_channels("class_9_maths", role="top")), 3)
+
+                db.upsert_video(
+                    {
+                        "video_id": "vid_long",
+                        "channel_id": "UC1",
+                        "track_id": "class_9_maths",
+                        "title": "Class 9 Maths Polynomials | RD Sharma & NCERT Exemplar Important Questions",
+                        "description": "Covers Case Study and HOTS questions.",
+                        "duration_sec": 3600,
+                        "view_count": 50000,
+                        "like_count": 2000,
+                        "comment_count": 100,
+                        "tags": ["class 9", "rd sharma"],
+                    }
+                )
+                db.upsert_video(
+                    {
+                        "video_id": "vid_short",
+                        "channel_id": "UC2",
+                        "track_id": "class_9_maths",
+                        "title": "Factorisation Trick in 30 seconds #shorts",
+                        "description": "",
+                        "duration_sec": 45,
+                        "view_count": 120000,
+                        "like_count": 5000,
+                        "comment_count": 50,
+                        "tags": ["shorts"],
+                    }
+                )
+                db.replace_video_comments(
+                    "vid_long",
+                    [
+                        {
+                            "comment_id": "c1",
+                            "author": "Student1",
+                            "text": "Sir please solve RS Aggarwal and Oswaal sample paper questions too!",
+                            "like_count": 42,
+                            "category": "missing_or_request",
+                            "matched_signals": "req:please_action",
+                            "signal_score": 5.5,
+                        },
+                        {
+                            "comment_id": "c2",
+                            "author": "Student2",
+                            "text": "Please make Assertion Reason and Case Based video for Triangles",
+                            "like_count": 18,
+                            "category": "missing_or_request",
+                            "matched_signals": "req:please_action",
+                            "signal_score": 4.9,
+                        },
+                    ],
+                )
+
+                res = run_question_mining(
+                    db,
+                    "class_9_maths",
+                    {"base_query": "class 9 maths"},
+                    taxonomy_path=Path(__file__).resolve().parent.parent / "config" / "question_taxonomy.yaml",
+                    exports_root=exports_root,
+                    fetch_autocomplete=False,
+                )
+                self.assertEqual(res["overview"]["videos_scanned"], 2)
+                self.assertEqual(res["overview"]["formats"]["long"], 1)
+                self.assertEqual(res["overview"]["formats"]["short"], 1)
+                self.assertTrue((exports_root / "class_9_maths" / "question_research.json").exists())
+                self.assertTrue((exports_root / "class_9_maths" / "question_research.md").exists())
+                rollup = json.loads((exports_root / "class_9_maths" / "question_research.json").read_text(encoding="utf-8"))
+                book_slugs = {b["slug"] for b in rollup["books_summary"]}
+                self.assertIn("rd_sharma", book_slugs)
+                self.assertIn("ncert_exemplar", book_slugs)
+                self.assertIn("rs_aggarwal", book_slugs)
+                self.assertIn("oswaal", book_slugs)
+                qtype_slugs = {q["slug"] for q in rollup["question_types_summary"]}
+                self.assertIn("case_study", qtype_slugs)
+                self.assertIn("assertion_reason", qtype_slugs)
+                self.assertIn("trick_shortcut", qtype_slugs)
+
 
 if __name__ == "__main__":
     unittest.main()

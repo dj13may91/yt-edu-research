@@ -1,0 +1,208 @@
+# Generic, config-driven taxonomy for mining reference books and question types
+# across any grade/subject track (Maths, Science, Physics, Chemistry, Biology, SST, etc.).
+
+books:
+  - slug: ncert
+    label: NCERT Textbook
+    patterns:
+      - "\\bncert\\b(?!\\s*exemplar)"
+      - "\\bganita\\s*prakash\\b"
+      - "\\b(ex|exercise)\\s*\\.?\\s*\\d+\\.\\d+\\b"
+
+  - slug: ncert_exemplar
+    label: NCERT Exemplar
+    patterns:
+      - "\\bexemplar\\b"
+      - "\\bncert\\s*exemplar\\b"
+
+  - slug: rd_sharma
+    label: RD Sharma
+    patterns:
+      - "\\br\\s*\\.?\\s*d\\s*\\.?\\s*sharma\\b"
+      - "\\brd\\s*sharma\\b"
+      - "\\brds\\b"
+
+  - slug: rs_aggarwal
+    label: RS Aggarwal
+    patterns:
+      - "\\br\\s*\\.?\\s*s\\s*\\.?\\s*ag(g)?arwal\\b"
+      - "\\brs\\s*ag(g)?arwal\\b"
+
+  - slug: oswaal
+    label: Oswaal
+    patterns:
+      - "\\boswaal\\b"
+      - "\\boswal\\b"
+
+  - slug: educart
+    label: Educart
+    patterns:
+      - "\\beducart\\b"
+
+  - slug: arihant
+    label: Arihant / All-in-One
+    patterns:
+      - "\\barihant\\b"
+      - "\\ball\\s*[- ]?in\\s*[- ]?one\\b"
+
+  - slug: xam_idea
+    label: Xam Idea
+    patterns:
+      - "\\bxam\\s*idea\\b"
+      - "\\bexam\\s*idea\\b"
+
+  - slug: mtg
+    label: MTG / Foundation
+    patterns:
+      - "\\bmtg\\b"
+      - "\\bpearson\\s*(iit|foundation)\\b"
+
+  - slug: s_chand_lakhmir
+    label: S. Chand / Lakhmir Singh
+    patterns:
+      - "\\bs\\s*\\.?\\s*chand\\b"
+      - "\\blakhmir\\s*singh\\b"
+
+  - slug: pradeep_sl_arora_hcv
+    label: Pradeep / SL Arora / HC Verma
+    patterns:
+      - "\\bpradeep'?s?\\b"
+      - "\\bs\\s*\\.?\\s*l\\s*\\.?\\s*arora\\b"
+      - "\\bh\\s*\\.?\\s*c\\s*\\.?\\s*verma\\b"
+      - "\\bhcv\\b"
+
+  - slug: selina_ml_aggarwal
+    label: Selina / ML Aggarwal (ICSE)
+    patterns:
+      - "\\bselina\\b"
+      - "\\bm\\s*\\.?\\s*l\\s*\\.?\\s*ag(g)?arwal\\b"
+
+  - slug: together_with_full_marks
+    label: Together With / Full Marks / Evergreen
+    patterns:
+      - "\\btogether\\s*with\\b"
+      - "\\bfull\\s*marks\\s*(guide|book)?\\b"
+      - "\\bevergreen\\s*(self\\s*study|100%)\\b"
+      - "\\bgolden\\s*(guide|book)\\b"
+
+  - slug: question_bank_sample_paper
+    label: Sample Papers / Question Banks
+    patterns:
+      - "\\bsample\\s*papers?\\b"
+      - "\\bquestion\\s*banks?\\b"
+      - "\\bmodel\\s*papers?\\b"
+      - "\\bguess\\s*papers?\\b"
+
+question_types:
+  - slug: ncert_exercise
+    label: NCERT Exercises & Solutions
+    patterns:
+      - "\\b(ex|exercise)\\s*\\.?\\s*\\d+(?:\\.\\d+)?\\b"
+      - "\\bncert\\s*(solutions?|exercises?|examples?|back\\s*exercise)\\b"
+      - "\\bintext\\s*questions?\\b"
+      - "\\bexample\\s*\\d+\\b"
+
+  - slug: important_repeated
+    label: Most Important / Repeated Questions
+    patterns:
+      - "\\b(most\\s*)?(important|imp|expected|repeated|sure\\s*shot|guaranteed|viral|top\\s*\\d+)\\s*(questions?|que|qs|problems?|numericals?|sums?)\\b"
+      - "\\bvvi\\b"
+      - "\\bmiq(s)?\\b"
+      - "\\bimportant\\s*q\\b"
+
+  - slug: mcq_objective
+    label: MCQs / Objective / 1-Markers
+    patterns:
+      - "\\bmcq(s)?\\b"
+      - "\\bmultiple\\s*choice\\b"
+      - "\\bobjective\\s*(questions?|type)\\b"
+      - "\\b(1|one)\\s*mark(er|s)?\\b"
+
+  - slug: case_study
+    label: Case-Study / Competency-Based
+    patterns:
+      - "\\bcase\\s*[- ]?(study|based)\\b"
+      - "\\bsource\\s*[- ]?based\\b"
+      - "\\bcompetency\\s*[- ]?based\\b"
+
+  - slug: assertion_reason
+    label: Assertion-Reason
+    patterns:
+      - "\\bassertion\\s*(&|and|[-/])?\\s*reason(ing)?\\b"
+      - "\\ba\\s*&\\s*r\\s*questions?\\b"
+
+  - slug: hots_tricky
+    label: HOTS / Hard / Tricky Questions
+    patterns:
+      - "\\bhots\\b"
+      - "\\bhigh(er)?\\s*order\\s*thinking\\b"
+      - "\\b(hard|hardest|tough|toughest|difficult|tricky|challenging|confusing)\\s*(questions?|problems?|sums?|numericals?)\\b"
+
+  - slug: proof_theorem
+    label: Proofs / Theorems / Derivations
+    patterns:
+      - "\\bprove\\s*that\\b"
+      - "\\btheorems?\\b"
+      - "\\bproofs?\\b"
+      - "\\bderivations?\\b"
+      - "\\bverify\\s*that\\b"
+
+  - slug: word_problems
+    label: Word Problems / Applications
+    patterns:
+      - "\\bword\\s*problems?\\b"
+      - "\\bstatement\\s*(questions?|sums?)\\b"
+      - "\\bapplication\\s*based\\b"
+
+  - slug: sample_paper_exam
+    label: Sample Papers / Exam Papers / Mock Tests
+    patterns:
+      - "\\bsample\\s*papers?\\b"
+      - "\\bmock\\s*tests?\\b"
+      - "\\bmodel\\s*papers?\\b"
+      - "\\b(half\\s*yearly|mid\\s*term|annual|final|pre[\\s-]?board|unit\\s*test)\\s*(exam|paper|questions?)\\b"
+      - "\\bquestion\\s*papers?\\b"
+      - "\\b(2|3|4|5)\\s*mark(er|s)?\\b"
+
+  - slug: pyq
+    label: PYQs (Previous Year Questions)
+    patterns:
+      - "\\bpyq(s)?\\b"
+      - "\\bprevious\\s*year(s)?\\s*(questions?|papers?)?\\b"
+      - "\\blast\\s*\\d+\\s*years?\\s*(questions?|papers?)\\b"
+
+  - slug: olympiad_foundation
+    label: Olympiad / JEE / NEET Foundation
+    patterns:
+      - "\\bolympiad(s)?\\b"
+      - "\\b(imo|nso|ntse|kvpy|ioqm)\\b"
+      - "\\b(jee|neet|iit)\\s*foundation\\b"
+
+  - slug: trick_shortcut
+    label: Shortcuts / Tricks / Quick Solve
+    patterns:
+      - "\\b(short\\s*)?tricks?\\b"
+      - "\\bshortcut(s)?\\b"
+      - "\\bin\\s*\\d+\\s*sec(ond)?s?\\b"
+      - "\\bquick\\s*(solve|method|trick)\\b"
+
+  - slug: practice_extra_numericals
+    label: Extra Questions / Practice Sheets / Numericals / DPP
+    patterns:
+      - "\\bextra\\s*questions?\\b"
+      - "\\bpractice\\s*(questions?|problems?|sums?|session|sheet)\\b"
+      - "\\bnumericals?\\b"
+      - "\\b(dpp|worksheet|assignment)\\b"
+
+# Default question-demand autocomplete modifiers usable for any subject track.
+autocomplete_question_modifiers:
+  - "important questions"
+  - "ncert exemplar"
+  - "rd sharma"
+  - "rs aggarwal"
+  - "mcq"
+  - "case study questions"
+  - "sample paper"
+  - "extra questions"
+  - "hots questions"
+  - "previous year questions"

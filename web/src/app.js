@@ -517,6 +517,136 @@ function renderKeywordsExplorer(detail) {
   `;
 }
 
+function renderQuestionsExplorer(detail) {
+  const qr = detail.questionResearch;
+  if (!qr) {
+    return (
+      '<div class="card"><p class="muted">No question &amp; book research exported yet. Run <code>python run_pipeline.py --track ' +
+      esc(detail.trackId) +
+      ' --stages questions,export</code>.</p></div>'
+    );
+  }
+  const ov = qr.overview || {};
+  const fmts = ov.formats || {};
+  const books = qr.books_summary || [];
+  const qtypes = qr.question_types_summary || [];
+  const channels = qr.channel_matrix || [];
+  const reqs = qr.evidence?.top_book_and_question_requests || [];
+
+  const renderTable = (rows, heading) => `
+    <div class="card" style="margin-bottom:16px">
+      <h3 style="margin-top:0">${esc(heading)}</h3>
+      <div style="overflow-x:auto">
+        <table class="data-table" style="width:100%;border-collapse:collapse;font-size:13px">
+          <thead>
+            <tr>
+              <th style="text-align:left;padding:6px 8px;border-bottom:1px solid #334155">Name</th>
+              <th style="text-align:right;padding:6px 8px;border-bottom:1px solid #334155">Videos (L/M/S)</th>
+              <th style="text-align:right;padding:6px 8px;border-bottom:1px solid #334155">Channels</th>
+              <th style="text-align:right;padding:6px 8px;border-bottom:1px solid #334155">Views</th>
+              <th style="text-align:right;padding:6px 8px;border-bottom:1px solid #334155">Student Reqs</th>
+              <th style="text-align:right;padding:6px 8px;border-bottom:1px solid #334155">Search Hits</th>
+              <th style="text-align:right;padding:6px 8px;border-bottom:1px solid #334155">Gap Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows
+              .map((r) => {
+                const f = r.supply_by_format || {};
+                return `
+                  <tr>
+                    <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><strong>${esc(r.label)}</strong></td>
+                    <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${r.supply_videos} <span class="muted">(${f.long || 0}/${f.micro || 0}/${f.short || 0})</span></td>
+                    <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${r.supply_channels}</td>
+                    <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${fmtNum(r.supply_views)}</td>
+                    <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${r.demand_requests} <span class="muted">(${fmtNum(r.demand_request_likes)} likes)</span></td>
+                    <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${r.autocomplete_hits}</td>
+                    <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b"><strong>${Number(r.gap_score || 0).toFixed(1)}</strong></td>
+                  </tr>
+                `;
+              })
+              .join('')}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  `;
+
+  const reportHtml = detail.questionReportMd
+    ? `<article class="prose" style="margin-bottom:16px">${marked.parse(detail.questionReportMd)}</article>`
+    : '';
+
+  const reqsHtml = reqs.length
+    ? `
+      <div class="card" style="margin-bottom:16px">
+        <h3 style="margin-top:0">Top Student Book &amp; Question Requests (Comments)</h3>
+        <ul style="padding-left:18px;margin:0;display:flex;flex-direction:column;gap:8px;font-size:13px">
+          ${reqs
+            .slice(0, 20)
+            .map(
+              (c) =>
+                `<li><strong>[${fmtNum(c.like_count)} likes · ${esc(c.channel_title)}]</strong> <span class="muted">[${esc([...(c.books || []), ...(c.question_types || [])].join(', '))}]</span> ${esc(c.text)}</li>`
+            )
+            .join('')}
+        </ul>
+      </div>
+    `
+    : '';
+
+  const channelHtml = channels.length
+    ? `
+      <div class="card">
+        <h3 style="margin-top:0">Channel Coverage (${channels.length} channels)</h3>
+        <div style="overflow-x:auto">
+          <table class="data-table" style="width:100%;border-collapse:collapse;font-size:13px">
+            <thead>
+              <tr>
+                <th style="text-align:left;padding:6px 8px;border-bottom:1px solid #334155">Channel</th>
+                <th style="text-align:right;padding:6px 8px;border-bottom:1px solid #334155">Videos (L/M/S)</th>
+                <th style="text-align:left;padding:6px 8px;border-bottom:1px solid #334155">Top Books</th>
+                <th style="text-align:left;padding:6px 8px;border-bottom:1px solid #334155">Top Question Types</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${channels
+                .map((ch) => {
+                  const f = ch.formats || {};
+                  const tb = (ch.top_books || []).slice(0, 3).map((x) => `${x.label} (${x.videos})`).join(', ') || '—';
+                  const tq = (ch.top_question_types || []).slice(0, 3).map((x) => `${x.label} (${x.videos})`).join(', ') || '—';
+                  return `
+                    <tr>
+                      <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><strong>${esc(ch.channel_title)}</strong></td>
+                      <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${ch.videos_total} <span class="muted">(${f.long || 0}/${f.micro || 0}/${f.short || 0})</span></td>
+                      <td style="padding:6px 8px;border-bottom:1px solid #1e293b">${esc(tb)}</td>
+                      <td style="padding:6px 8px;border-bottom:1px solid #1e293b">${esc(tq)}</td>
+                    </tr>
+                  `;
+                })
+                .join('')}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `
+    : '';
+
+  return `
+    <div class="card" style="margin-bottom:16px">
+      <div class="stats-grid">
+        <div class="stat-card"><div class="stat-val">${ov.channels_with_videos || 0}</div><div class="stat-lbl">Channels Scanned</div></div>
+        <div class="stat-card"><div class="stat-val">${fmts.long || 0} / ${fmts.micro || 0} / ${fmts.short || 0}</div><div class="stat-lbl">Long / Micro / Shorts</div></div>
+        <div class="stat-card"><div class="stat-val">${fmtNum(ov.comments_scanned || 0)}</div><div class="stat-lbl">Comments Mined</div></div>
+        <div class="stat-card"><div class="stat-val">${books.length} / ${qtypes.length}</div><div class="stat-lbl">Books / Q-Types</div></div>
+      </div>
+    </div>
+    ${reportHtml}
+    ${renderTable(books, 'Reference Books: Platform Supply vs. Student Demand')}
+    ${renderTable(qtypes, 'Question Types: Platform Supply vs. Student Demand')}
+    ${reqsHtml}
+    ${channelHtml}
+  `;
+}
+
 function renderAnalysisTab(detail) {
   const stats = detail.stats;
   const statsHtml = stats
@@ -532,8 +662,10 @@ function renderAnalysisTab(detail) {
 
   const md = detail.reportMd || detail.summaryMd;
   const sections = splitReportSections(md);
+  const qCount = detail.questionResearch?.books_summary?.length || 0;
   const subTabs = [
     { id: 'overview', label: 'Overview & Channels' },
+    { id: 'questions', label: `Questions & Books${qCount ? ` (${qCount})` : ''}` },
     { id: 'chapters', label: `Chapters (${detail.chapterCoverage?.chapters?.length || 0})` },
     { id: 'gaps', label: 'Content Gaps' },
     { id: 'keywords', label: 'Keywords' },
@@ -556,6 +688,8 @@ function renderAnalysisTab(detail) {
   let bodyHtml = '';
   if (state.analysisSubTab === 'videos') {
     bodyHtml = renderVideosExplorer(detail);
+  } else if (state.analysisSubTab === 'questions') {
+    bodyHtml = renderQuestionsExplorer(detail);
   } else if (state.analysisSubTab === 'chapters') {
     bodyHtml = renderChaptersCoverage(detail);
   } else if (state.analysisSubTab === 'keywords') {
