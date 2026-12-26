@@ -23,6 +23,8 @@
 | **WS-6** | Zero-quota YouTube autocomplete capture -> `data/exports/<track>/autocomplete.json` | `feat/ws-6-autocomplete` | Exports JSON only | `flash` | `done` | Diffable output, no binary DB churn |
 | **WS-7** | Gap-only chapter discovery (`--chapter`, `--max-quota-units`, `--dry-run`) + `seed_channels` curation | `feat/ws-7-gap-discovery` | Post-merge `<track>.db` | `inherit` / `flash` | `pending` | Gated behind WS-5 `--coverage` |
 | **WS-8** | `class_10_physics` track execution *(deferred until Physics is next)* | `data/ws-8-class-10-physics` | Post-merge `class_10_physics.db` | `flash_lite` | `deferred` | Hold until Physics ships |
+| **WS-9** | Past/sample papers Phase 1 (`config/paper_sources.yaml`, `src/papers_fetcher.py`, `src/papers_parser.py`, `data/papers/manifest.json`) | `feat/ws-9-papers-phase-1` | JSON manifest only (`data/papers/raw/` gitignored) | `inherit` | `done` | 200 Tier-A PDFs discovered; strict `redraw_spec_only` policy |
+| **WS-10** | Past/sample papers Phase 2 (`pdfplumber` table parser, MS pairing, `src/papers_verify_ai.py`, `data/papers/blueprints.json`) | `feat/ws-10-papers-phase-2` | JSON blueprints only | `inherit` | `done` | Maths Std & Basic SQPs verified 38/38 Qs = 80/80 marks (0 AI tokens); Drive folder created |
 
 ## Execution Log
 - `2026-12-25`: Independent plan review completed (`pro`). Created `TRACKER.md`.
@@ -32,3 +34,4 @@
 - `2026-12-25`: Completed `WS-4` (`feat/ws-4-caption-retry`) — added `hi-IN` to `transcript_langs` across all 5 tracks, `ResearchDB.get_video_ids_by_transcript_status()`, `retry_no_captions` filter in `run_transcripts()`, and `--retry-no-captions` CLI flag. All 15 unit tests passing.
 - `2026-12-25`: Completed `WS-5` (`feat/ws-5-chapter-taxonomy`) — added canonical chapter taxonomy (`config/chapters.yaml` for `class_9_maths` and `class_10_maths`), zero-quota `src/chapter_tagger.py` populating `video_chapters` (preserving `manual` rows), and `query_db.py --coverage`. All 16 unit tests passing.
 - `2026-12-25`: Completed `WS-6` (`feat/ws-6-autocomplete`) — added zero-quota `src/autocomplete.py` (`parse_suggest_payload`, `fetch_suggestions`, `capture_track_autocomplete`, Hinglish/exam modifiers, `--dry-run`, `--limit-chapters`, `--sleep-sec`) exporting diffable `data/exports/<track>/autocomplete.json`. All 18 unit tests passing.
+- `2026-12-26`: Completed `WS-9` & `WS-10` (`feat/ws-10-papers-phase-2`) — Tier-A paper discovery (200 verified links), `pdfplumber` table/layout parser (38/38 Qs, 80/80 marks verified on `MathsStandard-SQP.pdf` at 0 AI tokens), strict `redraw_spec_only` policy, official MS pairing, and cached single-key Gemini Flash-Lite fallback (`src/papers_verify_ai.py`).

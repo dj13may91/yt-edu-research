@@ -1,0 +1,104 @@
+policy:
+  allow_cropped_images: false
+  diagram_mode: redraw_spec_only
+  extract_metadata_only_for_aggregators: true
+  ai_policy: deterministic_first_free_fallback
+  high_priority_years:
+    - "2021-22"
+    - "2022-23"
+    - "2023-24"
+    - "2024-25"
+    - "2025-26"
+    - "2026-27"
+  low_priority_years:
+    - "2016-17"
+    - "2017-18"
+    - "2018-19"
+    - "2019-20"
+    - "2020-21"
+  target_classes: [7, 8, 9, 10]
+  request_delay_sec: 1.0
+  raw_download_dir: "data/papers/raw"
+  manifest_path: "data/papers/manifest.json"
+  blueprints_path: "data/papers/blueprints.json"
+
+sources:
+  - id: cbse_academic_sqp_2022_23
+    name: "CBSE Academic Class X SQP & MS (2022-23)"
+    tier: official
+    classes: [10]
+    academic_year: "2022-23"
+    exam_type: sqp
+    priority: high
+    index_url: "https://cbseacademic.nic.in/SQP_CLASSX_2022-23.html"
+    notes: "Direct SQP + MS PDFs; verified HTTP 200 (110 PDF links in first 25 KB)."
+
+  - id: cbse_academic_sqp_2021_22
+    name: "CBSE Academic Class X SQP & MS (2021-22)"
+    tier: official
+    classes: [10]
+    academic_year: "2021-22"
+    exam_type: sqp
+    priority: high
+    index_url: "https://cbseacademic.nic.in/sqp_classx_2021-22.html"
+    notes: "Term-based SQP + MS archive."
+
+  - id: cbse_academic_apq
+    name: "CBSE Academic Additional Practice Questions"
+    tier: official
+    classes: [10]
+    academic_year: "2023-24"
+    exam_type: apq
+    priority: high
+    index_url: "https://cbseacademic.nic.in/additionalPQ.html"
+    notes: "Direct APQ PDFs; verified HTTP 200 (115 PDF links in first 25 KB)."
+
+  - id: cbse_board_pyq
+    name: "CBSE Previous Years' Board Question Papers"
+    tier: official
+    classes: [10]
+    academic_year: "multi"
+    exam_type: board
+    priority: high
+    index_url: "https://www.cbse.gov.in/cbsenew/question-paper.html"
+    notes: "Verified HTTP 200 (178 direct PDF links on index page); filter /X/ for Class 10."
+
+  - id: edustud_2024_25
+    name: "Delhi DoE Practice Papers (2024-25)"
+    tier: official
+    classes: [7, 8, 9, 10]
+    academic_year: "2024-25"
+    exam_type: practice_paper
+    priority: high
+    index_url: "https://edustud.nic.in/edu/PracticePaper24_25.html"
+    notes: "Verified HTTP 200 (84 direct PDF links across Classes 3-12)."
+
+  - id: edustud_2025_26
+    name: "Delhi DoE Practice Papers (2025-26)"
+    tier: official
+    classes: [7, 8, 9, 10]
+    academic_year: "2025-26"
+    exam_type: practice_paper
+    priority: high
+    index_url: "https://edustud.nic.in/edu/PracticePaper25_26.html"
+    notes: "Verified HTTP 200 (131 direct PDF links across Classes 3-12)."
+
+  - id: edustud_2026_27
+    name: "Delhi DoE Practice Papers (2026-27)"
+    tier: official
+    classes: [7, 8, 9, 10]
+    academic_year: "2026-27"
+    exam_type: practice_paper
+    priority: high
+    index_url: "https://edustud.nic.in/edu/PracticePaper26_27.html"
+    notes: "Verified HTTP 200 (130 direct PDF links across Classes 3-12)."
+
+  - id: bjem_sahodaya
+    name: "BJEM School-II Sahodaya & SQP Question Bank"
+    tier: school
+    classes: [10]
+    academic_year: "multi"
+    exam_type: pre_board
+    priority: high
+    index_url: "https://bjemschool-ii.org/page/question-bank"
+    notes: "Verified HTTP 200 (117 direct PDF links including Sahodaya Pre-Board papers)."

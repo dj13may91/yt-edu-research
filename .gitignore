@@ -11,3 +11,5 @@ tmp/
 *.db-shm
 .pytest_cache/
 public/app.js
+data/papers/raw/
+
