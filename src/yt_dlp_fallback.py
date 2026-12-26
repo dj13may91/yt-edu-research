@@ -125,6 +125,7 @@ def fetch_channel_video_candidates(
         candidates[vid] = {
             "video_id": vid,
             "title": title,
+            "description": str(entry.get("description") or ""),
             "duration_sec": dur,
             "view_count": int(entry.get("view_count") or 0),
         }
@@ -187,6 +188,95 @@ def fetch_channel_video_candidates(
         key=lambda x: (-x["view_count"], -x["duration_sec"]),
     )
     return ordered[:target_count]
+
+
+def fetch_channel_shorts_and_micro_candidates(
+    channel_id: str,
+    channel_title: str,
+    grade_res: List[re.Pattern[str]],
+    subject_res: List[re.Pattern[str]],
+    other_grade_res: List[re.Pattern[str]],
+    max_uploads_scan: int = 120,
+    max_shorts_scan: int = 60,
+    shorts_target: int = 5,
+    micro_target: int = 5,
+) -> Dict[str, List[Dict[str, Any]]]:
+    """Discover track-matching Shorts (<=180s on /shorts) and micro videos (61-300s) via yt-dlp."""
+    channel_is_single_grade = (
+        any(p.search(channel_title or "") for p in grade_res)
+        and not any(p.search(channel_title or "") for p in other_grade_res)
+    )
+
+    def _matches_item(title: str) -> bool:
+        if matches_track(title, grade_res, subject_res, other_grade_res):
+            return True
+        if channel_is_single_grade:
+            if any(p.search(title) for p in other_grade_res):
+                return False
+            if any(p.search(title) for p in subject_res):
+                return True
+        return False
+
+    shorts: Dict[str, Dict[str, Any]] = {}
+    micro: Dict[str, Dict[str, Any]] = {}
+
+    if shorts_target > 0:
+        try:
+            entries = _flat_extract(
+                f"https://www.youtube.com/channel/{channel_id}/shorts",
+                playlist_end=max_shorts_scan,
+            )
+            for e in entries:
+                if not e:
+                    continue
+                vid = str(e.get("id") or "")
+                if not _is_video_id(vid) or vid in shorts:
+                    continue
+                title = str(e.get("title") or "")
+                if not _matches_item(title):
+                    continue
+                dur = int(e.get("duration") or 0)
+                if dur and dur > 180:
+                    continue
+                shorts[vid] = {
+                    "video_id": vid,
+                    "title": title,
+                    "duration_sec": dur,
+                    "view_count": int(e.get("view_count") or 0),
+                }
+        except Exception as exc:
+            logger.warning("yt-dlp channel shorts failed for %s: %s", channel_id, exc)
+
+    if micro_target > 0:
+        try:
+            entries = _flat_extract(
+                f"https://www.youtube.com/channel/{channel_id}/videos",
+                playlist_end=max_uploads_scan,
+            )
+            for e in entries:
+                if not e:
+                    continue
+                vid = str(e.get("id") or "")
+                if not _is_video_id(vid) or vid in micro or vid in shorts:
+                    continue
+                dur = int(e.get("duration") or 0)
+                if dur <= 60 or dur > 300:
+                    continue
+                title = str(e.get("title") or "")
+                if not _matches_item(title):
+                    continue
+                micro[vid] = {
+                    "video_id": vid,
+                    "title": title,
+                    "duration_sec": dur,
+                    "view_count": int(e.get("view_count") or 0),
+                }
+        except Exception as exc:
+            logger.warning("yt-dlp channel micro scan failed for %s: %s", channel_id, exc)
+
+    ordered_shorts = sorted(shorts.values(), key=lambda x: (-x["view_count"], -x["duration_sec"]))[:shorts_target]
+    ordered_micro = sorted(micro.values(), key=lambda x: (-x["view_count"], -x["duration_sec"]))[:micro_target]
+    return {"shorts": ordered_shorts, "micro": ordered_micro}
 
 
 def fetch_video_metadata(video_id: str, channel_id: str, track_id: str) -> Dict[str, Any]:

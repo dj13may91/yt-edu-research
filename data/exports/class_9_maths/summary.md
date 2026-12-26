@@ -1,11 +1,11 @@
 # Track Summary: `class_9_maths`
 
-Exported at: 2026-12-25T20:25:53+00:00
+Exported at: 2026-12-26T09:35:16+00:00
 
 ## Overview
-- **Top channels:** 9
-- **Similar channels:** 16
-- **Videos:** 128 (`<30m`: 24, `30m-1h`: 39, `1h-2h`: 36, `>2h`: 29)
+- **Top channels:** 15
+- **Similar channels:** 10
+- **Videos:** 254 (`<30m`: 85, `30m-1h`: 67, `1h-2h`: 55, `>2h`: 47)
 - **Comments stored:** 6386 (`missing_or_request`: 2112, `liked`: 3434, `both`: 435, `other`: 405)
 - **Transcripts:** 96 ok, 32 no captions, 0 errors (~2,137,981 est. tokens total across full transcripts)
 
@@ -20,17 +20,17 @@ Exported at: 2026-12-25T20:25:53+00:00
 | 6 | Class 9 Learn With Mansi | @class9mathsscience | 1,340,000 | 347,522,123 | 234.6 |
 | 7 | MD Sir Class 9 | @mdsirclass9 | 365,000 | 84,182,221 | 223.3 |
 | 8 | Next Toppers | @nexttoppers23 | 5,160,000 | 570,195,990 | 215.0 |
+| 9 | Magnet Brains Hindi Medium | @magnetbrainshindimedium | 1,370,000 | 289,333,331 | 199.5 |
+| 10 | Pankaj study centre | @pankajstudycentre | 3,200,000 | 426,090,743 | 192.9 |
+| 11 | Mathematics Analysis | @mathematicsanalysis | 2,670,000 | 441,036,911 | 192.3 |
 | 12 | Vedantu CBSE 9th | @vedantucbseclass | 244,000 | 87,611,838 | 191.9 |
+| 13 | eSaral Class 8, 9 & 10 | @esaralfoundation | 694,000 | 267,892,430 | 177.0 |
+| 14 | Physics Wallah Foundation | @pw-foundation | 6,800,000 | 2,470,932,442 | 172.8 |
+| 15 | PW UP BOARD 9&10th | @pwhindifoundation | 820,000 | 139,038,297 | 146.7 |
 
 ## Similar / Competitor Channels
 | Rank | Channel | Handle | Subscribers | Score |
 | ---: | --- | --- | ---: | ---: |
-| 9 | Magnet Brains Hindi Medium | @magnetbrainshindimedium | 1,370,000 | 199.5 |
-| 10 | Pankaj study centre | @pankajstudycentre | 3,200,000 | 192.9 |
-| 11 | Mathematics Analysis | @mathematicsanalysis | 2,670,000 | 192.3 |
-| 13 | eSaral Class 8, 9 & 10 | @esaralfoundation | 694,000 | 177.0 |
-| 14 | Physics Wallah Foundation | @pw-foundation | 6,800,000 | 172.8 |
-| 15 | PW UP BOARD 9&10th | @pwhindifoundation | 820,000 | 146.7 |
 | 16 | Science and Fun Education  | @scienceandfuneducation | 2,000,000 | 136.3 |
 | 17 | Padhle | @padhleakshay | 1,250,000 | 134.0 |
 | 18 | Ranveer Maths 9 | @ranveermaths09 | 666,000 | 131.3 |

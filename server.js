@@ -81,6 +81,8 @@ app.get('/api/tracks/:trackId', (req, res) => {
   const trackDir = path.join(EXPORTS_DIR, trackId);
   const idx = readJsonSafe(path.join(trackDir, 'dataset_index.json'));
   const autocomplete = readJsonSafe(path.join(trackDir, 'autocomplete.json'));
+  const questionResearch = readJsonSafe(path.join(trackDir, 'question_research.json'));
+  const questionReportMd = readTextSafe(path.join(trackDir, 'question_analysis_report.md'));
   const reportMd = readTextSafe(path.join(trackDir, 'analysis_report.md'));
   const summaryMd = readTextSafe(path.join(trackDir, 'summary.md'));
 
@@ -102,15 +104,18 @@ app.get('/api/tracks/:trackId', (req, res) => {
     subtagBreakdown: idx?.subtag_breakdown || null,
     chapterCoverage: idx?.chapter_coverage || null,
     autocomplete: autocomplete || null,
+    questionResearch: questionResearch || null,
+    questionReportMd,
     reportMd,
     summaryMd,
     channels: [...topChannels, ...similarChannels],
-    topVideos: (idx?.videos || []).slice(0, 150).map((v) => ({
+    topVideos: (idx?.videos || []).slice(0, 250).map((v) => ({
       videoId: v.video_id,
       title: v.title,
       channelTitle: v.channel_title,
       durationSec: v.duration_sec,
       durationBucket: v.duration_bucket || null,
+      formatBucket: v.format_bucket || null,
       viewCount: v.view_count,
       viewsPerDay: v.views_per_day ?? null,
       likeCount: v.like_count,

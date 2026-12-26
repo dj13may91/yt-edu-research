@@ -17,12 +17,13 @@ from src.comments import run_comments
 from src.db import ResearchDB, utc_now
 from src.discover import run_discover
 from src.export import run_export
+from src.question_miner import run_question_mining
 from src.reclassify import reclassify_comments
 from src.transcripts import run_transcripts
 from src.videos import run_videos
 from src.yt_client import YouTubeClient
 
-ALL_STAGES = ["discover", "videos", "comments", "transcripts", "export"]
+ALL_STAGES = ["discover", "videos", "comments", "transcripts", "questions", "export"]
 
 
 def load_track_config(config_path: Path, track_id: str) -> Dict[str, Any]:
@@ -200,6 +201,13 @@ def main(argv: List[str] | None = None) -> int:
                 promoted = db.promote_seed_channels(args.track, config.get("seed_channels") or [])
                 if promoted:
                     logging.info("Promoted %d configured seed channels to role='top'", promoted)
+                promoted_top = db.promote_top_channels(args.track, int(config.get("top_channels", 0)))
+                if promoted_top:
+                    logging.info(
+                        "Promoted %d ranked similar channels to role='top' (target=%s)",
+                        promoted_top,
+                        config.get("top_channels"),
+                    )
             if "videos" in stages:
                 summary["videos"] = run_videos(
                     client,
@@ -224,6 +232,14 @@ def main(argv: List[str] | None = None) -> int:
                     config,
                     refresh=args.refresh,
                     retry_no_captions=args.retry_no_captions,
+                )
+            if "questions" in stages:
+                summary["questions"] = run_question_mining(
+                    db,
+                    args.track,
+                    config,
+                    taxonomy_path=repo_root / "config" / "question_taxonomy.yaml",
+                    exports_root=repo_root / "data" / "exports",
                 )
             if "export" in stages:
                 summary["export"] = run_export(

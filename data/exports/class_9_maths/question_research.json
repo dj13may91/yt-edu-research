@@ -1,0 +1,2891 @@
+{
+  "track_id": "class_9_maths",
+  "generated_at": "2026-12-26T09:35:16+00:00",
+  "overview": {
+    "channels_with_videos": 15,
+    "videos_scanned": 254,
+    "formats": {
+      "long": 221,
+      "micro": 7,
+      "short": 26
+    },
+    "transcripts_scanned": 96,
+    "comments_scanned": 6386,
+    "video_signal_rows": 648,
+    "comment_signal_rows": 589
+  },
+  "books_summary": [
+    {
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "supply_videos": 198,
+      "supply_explicit_meta": 198,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 185,
+        "micro": 1,
+        "short": 12
+      },
+      "supply_channels": 14,
+      "supply_views": 238149374,
+      "demand_comments": 124,
+      "demand_requests": 113,
+      "demand_request_likes": 3763,
+      "autocomplete_hits": 11,
+      "gap_score": 39.97
+    },
+    {
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "supply_videos": 13,
+      "supply_explicit_meta": 13,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 13,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 4,
+      "supply_views": 16237504,
+      "demand_comments": 22,
+      "demand_requests": 20,
+      "demand_request_likes": 2295,
+      "autocomplete_hits": 10,
+      "gap_score": 17.48
+    },
+    {
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "supply_videos": 9,
+      "supply_explicit_meta": 7,
+      "supply_transcript_only": 2,
+      "supply_by_format": {
+        "long": 9,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 4,
+      "supply_views": 6365339,
+      "demand_comments": 32,
+      "demand_requests": 2,
+      "demand_request_likes": 13,
+      "autocomplete_hits": 0,
+      "gap_score": 2.58
+    },
+    {
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 536799,
+      "demand_comments": 8,
+      "demand_requests": 8,
+      "demand_request_likes": 28,
+      "autocomplete_hits": 10,
+      "gap_score": 19.52
+    },
+    {
+      "slug": "educart",
+      "label": "Educart",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 1
+      },
+      "supply_channels": 1,
+      "supply_views": 0,
+      "demand_comments": 4,
+      "demand_requests": 4,
+      "demand_request_likes": 5,
+      "autocomplete_hits": 0,
+      "gap_score": 6.31
+    },
+    {
+      "slug": "arihant",
+      "label": "Arihant / All-in-One",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 6618395,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 35,
+      "autocomplete_hits": 1,
+      "gap_score": 5.06
+    },
+    {
+      "slug": "rs_aggarwal",
+      "label": "RS Aggarwal",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 8,
+      "demand_requests": 7,
+      "demand_request_likes": 63,
+      "autocomplete_hits": 12,
+      "gap_score": 34.64
+    },
+    {
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 7,
+      "demand_requests": 6,
+      "demand_request_likes": 67,
+      "autocomplete_hits": 12,
+      "gap_score": 32.73
+    }
+  ],
+  "question_types_summary": [
+    {
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "supply_videos": 97,
+      "supply_explicit_meta": 96,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 97,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 12,
+      "supply_views": 144858191,
+      "demand_comments": 81,
+      "demand_requests": 79,
+      "demand_request_likes": 3221,
+      "autocomplete_hits": 10,
+      "gap_score": 32.67
+    },
+    {
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "supply_videos": 27,
+      "supply_explicit_meta": 25,
+      "supply_transcript_only": 2,
+      "supply_by_format": {
+        "long": 26,
+        "micro": 0,
+        "short": 1
+      },
+      "supply_channels": 9,
+      "supply_views": 28551587,
+      "demand_comments": 42,
+      "demand_requests": 40,
+      "demand_request_likes": 1546,
+      "autocomplete_hits": 17,
+      "gap_score": 26.17
+    },
+    {
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "supply_videos": 23,
+      "supply_explicit_meta": 19,
+      "supply_transcript_only": 4,
+      "supply_by_format": {
+        "long": 22,
+        "micro": 0,
+        "short": 1
+      },
+      "supply_channels": 7,
+      "supply_views": 67422181,
+      "demand_comments": 96,
+      "demand_requests": 63,
+      "demand_request_likes": 7085,
+      "autocomplete_hits": 0,
+      "gap_score": 34.86
+    },
+    {
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "supply_videos": 17,
+      "supply_explicit_meta": 16,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 15,
+        "micro": 1,
+        "short": 1
+      },
+      "supply_channels": 6,
+      "supply_views": 14977926,
+      "demand_comments": 77,
+      "demand_requests": 42,
+      "demand_request_likes": 15617,
+      "autocomplete_hits": 21,
+      "gap_score": 32.27
+    },
+    {
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "supply_videos": 13,
+      "supply_explicit_meta": 12,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 12,
+        "micro": 1,
+        "short": 0
+      },
+      "supply_channels": 4,
+      "supply_views": 27026154,
+      "demand_comments": 4,
+      "demand_requests": 2,
+      "demand_request_likes": 5,
+      "autocomplete_hits": 1,
+      "gap_score": 2.21
+    },
+    {
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "supply_videos": 12,
+      "supply_explicit_meta": 12,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 12,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 5,
+      "supply_views": 7387039,
+      "demand_comments": 24,
+      "demand_requests": 20,
+      "demand_request_likes": 180,
+      "autocomplete_hits": 3,
+      "gap_score": 14.42
+    },
+    {
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "supply_videos": 10,
+      "supply_explicit_meta": 8,
+      "supply_transcript_only": 2,
+      "supply_by_format": {
+        "long": 9,
+        "micro": 0,
+        "short": 1
+      },
+      "supply_channels": 5,
+      "supply_views": 6473097,
+      "demand_comments": 22,
+      "demand_requests": 4,
+      "demand_request_likes": 22,
+      "autocomplete_hits": 0,
+      "gap_score": 3.97
+    },
+    {
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "supply_videos": 9,
+      "supply_explicit_meta": 8,
+      "supply_transcript_only": 1,
+      "supply_by_format": {
+        "long": 9,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 5,
+      "supply_views": 14090809,
+      "demand_comments": 9,
+      "demand_requests": 6,
+      "demand_request_likes": 263,
+      "autocomplete_hits": 10,
+      "gap_score": 10.12
+    },
+    {
+      "slug": "hots_tricky",
+      "label": "HOTS / Hard / Tricky Questions",
+      "supply_videos": 2,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 2,
+      "supply_by_format": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 2,
+      "supply_views": 3092569,
+      "demand_comments": 14,
+      "demand_requests": 10,
+      "demand_request_likes": 303,
+      "autocomplete_hits": 1,
+      "gap_score": 29.78
+    },
+    {
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 114321,
+      "demand_comments": 3,
+      "demand_requests": 3,
+      "demand_request_likes": 16,
+      "autocomplete_hits": 10,
+      "gap_score": 13.14
+    },
+    {
+      "slug": "word_problems",
+      "label": "Word Problems / Applications",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 64844,
+      "demand_comments": 5,
+      "demand_requests": 3,
+      "demand_request_likes": 212,
+      "autocomplete_hits": 0,
+      "gap_score": 8.29
+    },
+    {
+      "slug": "assertion_reason",
+      "label": "Assertion-Reason",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 2,
+      "demand_requests": 2,
+      "demand_request_likes": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 5.04
+    },
+    {
+      "slug": "olympiad_foundation",
+      "label": "Olympiad / JEE / NEET Foundation",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 4,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    }
+  ],
+  "channel_matrix": [
+    {
+      "channel_id": "UC6k0UlWg59GNng1T-3X71DA",
+      "channel_title": "Next Toppers",
+      "videos_total": 21,
+      "formats": {
+        "long": 19,
+        "micro": 0,
+        "short": 2
+      },
+      "views_total": 19789518,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 19
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 4
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        }
+      ]
+    },
+    {
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 5
+      },
+      "views_total": 39338343,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 17
+        },
+        {
+          "slug": "arihant",
+          "label": "Arihant / All-in-One",
+          "videos": 1
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 1
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 6
+        },
+        {
+          "slug": "pyq",
+          "label": "PYQs (Previous Year Questions)",
+          "videos": 4
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 4
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 3
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCG_0RebSFM5J2COgZWcGU1w",
+      "channel_title": "MD Sir Class 9",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 5
+      },
+      "views_total": 7189967,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 17
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 14
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 5
+      },
+      "views_total": 2963999,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 6
+        },
+        {
+          "slug": "educart",
+          "label": "Educart",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 6
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 1
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "videos_total": 20,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 5
+      },
+      "views_total": 1306143,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 18
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 6
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 7
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 7
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 5
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 3
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 3
+        },
+        {
+          "slug": "case_study",
+          "label": "Case-Study / Competency-Based",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCQ6plIcys-J_YsTKYzjVXEg",
+      "channel_title": "Shobhit Nirwan - 9th",
+      "videos_total": 18,
+      "formats": {
+        "long": 15,
+        "micro": 2,
+        "short": 1
+      },
+      "views_total": 101134396,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 13
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 10
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 3
+        }
+      ]
+    },
+    {
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "videos_total": 18,
+      "formats": {
+        "long": 15,
+        "micro": 1,
+        "short": 2
+      },
+      "views_total": 22933900,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 5
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 13
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 7
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 3
+        },
+        {
+          "slug": "pyq",
+          "label": "PYQs (Previous Year Questions)",
+          "videos": 2
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 2
+        },
+        {
+          "slug": "hots_tricky",
+          "label": "HOTS / Hard / Tricky Questions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "videos_total": 18,
+      "formats": {
+        "long": 15,
+        "micro": 3,
+        "short": 0
+      },
+      "views_total": 21735967,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 11
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 2
+        },
+        {
+          "slug": "pyq",
+          "label": "PYQs (Previous Year Questions)",
+          "videos": 1
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCqVvXo5g0ELvLyiWq-HNk8Q",
+      "channel_title": "eSaral Class 8, 9 & 10",
+      "videos_total": 16,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 1
+      },
+      "views_total": 6010038,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 2
+        },
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCHrvS2SPouyKG2OKUqh6N_w",
+      "channel_title": "Mathematics Analysis",
+      "videos_total": 16,
+      "formats": {
+        "long": 15,
+        "micro": 1,
+        "short": 0
+      },
+      "views_total": 727800,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 14
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCvc7GHr7u6l7Af4t78z790A",
+      "channel_title": "Ritik Mishra - 9th & 10th",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 29275748,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 13
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 6
+        },
+        {
+          "slug": "pyq",
+          "label": "PYQs (Previous Year Questions)",
+          "videos": 6
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 5
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 5
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 2
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 2
+        }
+      ]
+    },
+    {
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 11688064,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 1
+        },
+        {
+          "slug": "ncert_exemplar",
+          "label": "NCERT Exemplar",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 14
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 5
+        },
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 2
+        },
+        {
+          "slug": "hots_tricky",
+          "label": "HOTS / Hard / Tricky Questions",
+          "videos": 1
+        },
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 1
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 2657400,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 14
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 13
+        }
+      ]
+    },
+    {
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "channel_title": "Magnet Brains Hindi Medium",
+      "videos_total": 15,
+      "formats": {
+        "long": 15,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 1227000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 15
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCkJAuyinKxxZ4wjJ2LrjCpQ",
+      "channel_title": "PW UP BOARD 9&10th",
+      "videos_total": 7,
+      "formats": {
+        "long": 7,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 340662,
+      "top_books": [],
+      "top_question_types": []
+    }
+  ],
+  "chapter_matrix": [
+    {
+      "chapter_slug": "circles",
+      "books": {
+        "ncert": 17,
+        "question_bank_sample_paper": 2
+      },
+      "question_types": {
+        "ncert_exercise": 14,
+        "proof_theorem": 5,
+        "sample_paper_exam": 2,
+        "important_repeated": 2,
+        "hots_tricky": 1,
+        "pyq": 1
+      }
+    },
+    {
+      "chapter_slug": "coordinate_geometry",
+      "books": {
+        "ncert": 26
+      },
+      "question_types": {
+        "ncert_exercise": 15,
+        "important_repeated": 2,
+        "proof_theorem": 1,
+        "mcq_objective": 1,
+        "practice_extra_numericals": 1
+      }
+    },
+    {
+      "chapter_slug": "euclids_geometry",
+      "books": {
+        "ncert": 17
+      },
+      "question_types": {
+        "ncert_exercise": 15,
+        "proof_theorem": 2,
+        "practice_extra_numericals": 1
+      }
+    },
+    {
+      "chapter_slug": "herons_formula",
+      "books": {
+        "ncert": 15,
+        "question_bank_sample_paper": 1
+      },
+      "question_types": {
+        "ncert_exercise": 12,
+        "practice_extra_numericals": 3,
+        "pyq": 2,
+        "proof_theorem": 1,
+        "mcq_objective": 1,
+        "sample_paper_exam": 1
+      }
+    },
+    {
+      "chapter_slug": "linear_equations_two_variables",
+      "books": {
+        "ncert": 20,
+        "together_with_full_marks": 1
+      },
+      "question_types": {
+        "ncert_exercise": 17,
+        "trick_shortcut": 2,
+        "pyq": 1,
+        "practice_extra_numericals": 1
+      }
+    },
+    {
+      "chapter_slug": "lines_and_angles",
+      "books": {
+        "ncert": 22,
+        "question_bank_sample_paper": 2
+      },
+      "question_types": {
+        "ncert_exercise": 20,
+        "proof_theorem": 5,
+        "mcq_objective": 2,
+        "sample_paper_exam": 2,
+        "practice_extra_numericals": 2,
+        "pyq": 1
+      }
+    },
+    {
+      "chapter_slug": "number_systems",
+      "books": {
+        "ncert": 28,
+        "arihant": 1,
+        "ncert_exemplar": 1
+      },
+      "question_types": {
+        "ncert_exercise": 22,
+        "important_repeated": 1,
+        "trick_shortcut": 1,
+        "mcq_objective": 1,
+        "proof_theorem": 1,
+        "practice_extra_numericals": 1
+      }
+    },
+    {
+      "chapter_slug": "polynomials",
+      "books": {
+        "ncert": 28,
+        "question_bank_sample_paper": 1
+      },
+      "question_types": {
+        "ncert_exercise": 20,
+        "important_repeated": 3,
+        "pyq": 2,
+        "proof_theorem": 2,
+        "practice_extra_numericals": 2,
+        "trick_shortcut": 1
+      }
+    },
+    {
+      "chapter_slug": "quadrilaterals",
+      "books": {
+        "ncert": 23,
+        "question_bank_sample_paper": 2,
+        "together_with_full_marks": 2
+      },
+      "question_types": {
+        "ncert_exercise": 19,
+        "proof_theorem": 6,
+        "sample_paper_exam": 2,
+        "trick_shortcut": 2,
+        "pyq": 1,
+        "mcq_objective": 1
+      }
+    },
+    {
+      "chapter_slug": "statistics",
+      "books": {
+        "ncert": 10,
+        "together_with_full_marks": 2,
+        "question_bank_sample_paper": 1
+      },
+      "question_types": {
+        "ncert_exercise": 7,
+        "sample_paper_exam": 2,
+        "pyq": 1,
+        "mcq_objective": 1,
+        "important_repeated": 1,
+        "trick_shortcut": 1
+      }
+    },
+    {
+      "chapter_slug": "surface_areas_volumes",
+      "books": {
+        "ncert": 19,
+        "question_bank_sample_paper": 2,
+        "together_with_full_marks": 1
+      },
+      "question_types": {
+        "ncert_exercise": 15,
+        "practice_extra_numericals": 3,
+        "sample_paper_exam": 2,
+        "trick_shortcut": 2,
+        "pyq": 1,
+        "important_repeated": 1
+      }
+    },
+    {
+      "chapter_slug": "triangles",
+      "books": {
+        "ncert": 30,
+        "question_bank_sample_paper": 4,
+        "together_with_full_marks": 1
+      },
+      "question_types": {
+        "ncert_exercise": 22,
+        "proof_theorem": 4,
+        "sample_paper_exam": 4,
+        "mcq_objective": 3,
+        "practice_extra_numericals": 3,
+        "pyq": 2
+      }
+    }
+  ],
+  "autocomplete_demand": {
+    "captured_at": "2026-12-26T09:35:16+00:00",
+    "base_query": "class 9 maths",
+    "queries": [
+      {
+        "query": "class 9 maths important questions",
+        "suggestions": [
+          "class 9 maths important questions",
+          "class 9 maths important questions 2026 half yearly",
+          "class 9 maths important questions 2026 annual exam",
+          "class 9 maths important questions onam exam",
+          "class 9 maths important questions for half yearly exam 2026",
+          "class 9 maths important questions half yearly",
+          "class 9 maths important questions 2026",
+          "class 9 maths important questions 2025 half yearly",
+          "class 9 maths important questions chapter 1",
+          "class 9 maths important questions for half yearly exam"
+        ]
+      },
+      {
+        "query": "class 9 maths ncert exemplar",
+        "suggestions": [
+          "class 9 maths ncert exemplar ex 5.3",
+          "class 9 ncert exemplar maths ch 1",
+          "class 10 maths ch 9 ncert exemplar",
+          "ncert exemplar class 9 maths ex 8.3",
+          "ncert exemplar class 9 maths coordinate geometry",
+          "ncert exemplar class 9 maths book review",
+          "ncert exemplar class 9 maths in hindi",
+          "ncert exemplar class 9 maths solutions chapter 1 ex 1.3",
+          "ncert exemplar class 9 maths polynomials",
+          "arihant ncert exemplar class 9 maths"
+        ]
+      },
+      {
+        "query": "class 9 maths rd sharma",
+        "suggestions": [
+          "class 9 maths rd sharma chapter 11 exercise 11.2",
+          "class 9 maths rd sharma lines and angles",
+          "class 9 maths rd sharma chapter 10 exercise 10.1",
+          "class 9 maths rd sharma chapter 12 exercise 12.1",
+          "class 9 maths rd sharma chapter 10 exercise 10.2",
+          "class 9 maths rd sharma chapter 10 exercise 10.3",
+          "class 9 maths rd sharma linear equations in two variables",
+          "class 9 maths rd sharma chapter 6 exercise 6.3",
+          "class 9 maths rd sharma ex 4.3",
+          "class 9 maths rd sharma heron's formula"
+        ]
+      },
+      {
+        "query": "class 9 maths rs aggarwal",
+        "suggestions": [
+          "class 9 maths rs aggarwal chapter 1",
+          "class 9 maths rs aggarwal",
+          "class 9 maths rs aggarwal chapter 10 quadrilaterals exercise 10a",
+          "class 9 maths rs aggarwal linear equations in two variables",
+          "class 9 maths rs aggarwal lines and angles",
+          "class 9 maths rs aggarwal chapter 10 quadrilaterals exercise 10c",
+          "class 9 maths rs aggarwal chapter volume and surface area",
+          "class 9 maths rs aggarwal chapter 10 quadrilaterals exercise 10b",
+          "class 9 maths rs aggarwal chapter circle",
+          "class 9 maths rs aggarwal chapter triangle"
+        ]
+      },
+      {
+        "query": "class 9 maths mcq",
+        "suggestions": [
+          "class 9 maths mcq",
+          "class 9 maths mcq half yearly exam",
+          "class 9 maths mcq half yearly exam 2026",
+          "class 9 maths mcq annual exam 2026",
+          "class 9 maths mcq 1st unit test",
+          "class 9 maths mcq 2nd unit test",
+          "class 9 maths mcq chapter 1",
+          "class 9 maths mcq assamese medium",
+          "class 9 maths mcq questions",
+          "class 9 maths mcq chapter 2"
+        ]
+      },
+      {
+        "query": "class 9 maths case study questions",
+        "suggestions": [
+          "class 9 maths case study questions",
+          "ncert class 9 maths case study questions",
+          "class 9 maths chapter 2 case study questions",
+          "class 9th case study questions maths",
+          "ch 9 maths class 10 case study questions",
+          "class 10 maths chapter 9 case study questions",
+          "cbse class 9 case study based questions maths",
+          "case study based questions class 9 maths",
+          "case study based questions class 9 maths coordinate geometry",
+          "class 9 maths case based questions"
+        ]
+      },
+      {
+        "query": "class 9 maths sample paper",
+        "suggestions": [
+          "class 9 maths sample paper 2026-27",
+          "class 9 maths sample paper",
+          "class 9 maths sample paper 2025-26",
+          "class 9 maths sample paper 2026",
+          "class 9 maths sample paper 2026-27 english medium",
+          "class 9 maths sample paper kv teachers guild",
+          "class 9 maths sample paper solved english medium",
+          "class 9 maths sample paper half yearly",
+          "class 9 maths sample paper 2026-27 in english",
+          "class 9 maths sample paper pt 1"
+        ]
+      },
+      {
+        "query": "class 9 maths extra questions",
+        "suggestions": [
+          "class 9 maths extra questions",
+          "class 9 maths extra questions chapter 1",
+          "class 9th maths extra questions",
+          "class 9 maths important questions",
+          "class 9 maths important questions 2026 annual exam",
+          "class 9 maths important questions 2026 half yearly",
+          "class 9 maths important questions for half yearly exam 2026",
+          "class 9 maths important questions onam exam",
+          "class 9 maths important questions 2025 half yearly",
+          "class 9 maths important questions 2025 annual exam"
+        ]
+      },
+      {
+        "query": "class 9 maths hots questions",
+        "suggestions": [
+          "class 9 maths hots questions"
+        ]
+      },
+      {
+        "query": "class 9 maths previous year questions",
+        "suggestions": [
+          "class 9 maths previous year question paper",
+          "class 9 maths previous question paper"
+        ]
+      },
+      {
+        "query": "best book for class 9 maths",
+        "suggestions": [
+          "best book for class 9 maths",
+          "best book for class 9 maths cbse",
+          "best book for class 9th maths",
+          "best books for class 9 maths and science",
+          "best reference book for class 9 maths",
+          "best reference books for class 9 cbse maths",
+          "best book for maths olympiad class 9",
+          "best icse maths book for class 9",
+          "which book is best for class 9 maths rd sharma or rs aggarwal",
+          "best side book for maths class 9"
+        ]
+      },
+      {
+        "query": "class 9 maths best reference book",
+        "suggestions": [
+          "class 9th maths best reference book",
+          "class 9 math reference book",
+          "best reference book for class 9 maths",
+          "class 9 best reference book"
+        ]
+      },
+      {
+        "query": "class 9 maths which book is best",
+        "suggestions": [
+          "class 9 maths best book",
+          "which book is best for class 9 maths rd sharma or rs aggarwal"
+        ]
+      }
+    ],
+    "book_suggestion_hits": {
+      "rd_sharma": 12,
+      "rs_aggarwal": 12,
+      "ncert": 11,
+      "ncert_exemplar": 10,
+      "question_bank_sample_paper": 10,
+      "arihant": 1
+    },
+    "question_type_suggestion_hits": {
+      "sample_paper_exam": 21,
+      "important_repeated": 17,
+      "ncert_exercise": 10,
+      "mcq_objective": 10,
+      "case_study": 10,
+      "practice_extra_numericals": 3,
+      "hots_tricky": 1,
+      "pyq": 1,
+      "olympiad_foundation": 1
+    }
+  },
+  "evidence": {
+    "top_book_and_question_requests": [
+      {
+        "comment_id": "UgwryAZvbOEqEA4eySh4AaABAg",
+        "video_id": "3EJr11lHVG8",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class - 9th Ex - 8.1 Q1, Q2, Q3, Q4, Q5, Q6, Q7 (Quadrilaterals) Maths New NCERT CBSE @GREENBoard",
+        "like_count": 916,
+        "signal_score": 6.444,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "App - https://bit.ly/greenapp97\nWebsite - https://bit.ly/GreenBoard97\n\nEx 8.1 - https://youtu.be/3EJr11lHVG8\nEx 8.2 - https://youtu.be/06MUGszx3fI"
+      },
+      {
+        "comment_id": "Ugw9K7UKfbbRIkrFHJh4AaABAg",
+        "video_id": "Nc2qUj2C144",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class - 9th Ex - 7.1 Q1 to Q8 (Triangles) Maths New NCERT CBSE",
+        "like_count": 434,
+        "signal_score": 7.458,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "sample_paper_exam"
+        ],
+        "text": "Link for Class 9th Question Banks - https://www.amazon.in/stores/page/3C9061B6-0F9E-411E-BF4C-25CC4FB78E11?channel=Irs24-9-qb-MKR-yt\nLink for Class 9th Sample Question Papers - https://www.amazon.in/stores/page/2C20F60E-C33D-4723-A4EF-0026B5E410AC?channel=Irs24-9SP-Green-yt\nIntro to Triangles - https://youtu.be/nDt-5Kn"
+      },
+      {
+        "comment_id": "UgzgKKVqPt2gyf2EglN4AaABAg",
+        "video_id": "59uu-xF6UTg",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class - 9th Ex - 9.2 Q1, Q2, Q3, Q4, Q5, Q6 (Circles)  | Class 9 Maths Circles | New NCERT CBSE",
+        "like_count": 397,
+        "signal_score": 5.4,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Link for Class 9th Question Banks - https://www.amazon.in/stores/page/3C9061B6-0F9E-411E-BF4C-25CC4FB78E11?channel=Irs24-9-qb-MKR-yt\nLink for Class 9th Sample Question Papers - https://www.amazon.in/stores/page/2C20F60E-C33D-4723-A4EF-0026B5E410AC?channel=Irs24-9SP-Green-yt"
+      },
+      {
+        "comment_id": "UgwTQOW1IOm9Wp0MvY14AaABAg",
+        "video_id": "azHNS8IstiY",
+        "channel_title": "Next Toppers",
+        "video_title": "Class 9th - Final Strategy to Score 95% in Maths 🤫🔥 | Shobhit Nirwan | Check Description",
+        "like_count": 387,
+        "signal_score": 11.183,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Tips for juniors!\nI myself scored 95.2% in my top 5 subjects and 89.2% in all my subjects ( I had 7 subjects )\nMaths ke chs like Circles, Triangles, Coordinate geometry, Polynomials ekdam acche se padhna!\nChemistry mein valencies aur chemical formulae acche se karo and language subjects mein grammar pe focus karna kyun"
+      },
+      {
+        "comment_id": "UgxBtyF3wSvAuHygU4h4AaABAg",
+        "video_id": "iEGxWjpNHG4",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class 9 Maths, Ex 1.4, Q1 to Q5 || Chapter 1 (Number system) || NEW NCERT || MKR",
+        "like_count": 383,
+        "signal_score": 7.376,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "sample_paper_exam"
+        ],
+        "text": "Link for Class 9th Question Banks - https://www.amazon.in/stores/page/3C9061B6-0F9E-411E-BF4C-25CC4FB78E11?channel=Irs24-9-qb-MKR-yt\nLink for Class 9th Sample Question Papers - https://www.amazon.in/stores/page/2C20F60E-C33D-4723-A4EF-0026B5E410AC?channel=Irs24-9SP-Green-yt\nIntro to Number System- https://youtu.be/zotL"
+      },
+      {
+        "comment_id": "UgyjTgoDPOKyzKhln9J4AaABAg",
+        "video_id": "d2uE9Dq5cqQ",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class 9 Maths, Ex 2.3, Q1 to Q5 || Chapter 2 (Polynomials) || NCERT || MKR",
+        "like_count": 327,
+        "signal_score": 7.274,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "sample_paper_exam"
+        ],
+        "text": "Link for Class 9th Question Banks - https://www.amazon.in/stores/page/3C9061B6-0F9E-411E-BF4C-25CC4FB78E11?channel=Irs24-9-qb-MKR-yt\nLink for Class 9th Sample Question Papers - https://www.amazon.in/stores/page/2C20F60E-C33D-4723-A4EF-0026B5E410AC?channel=Irs24-9SP-Green-yt\nIntro to Number System- https://youtu.be/zotL"
+      },
+      {
+        "comment_id": "UgycrMr4z9NJ7DQDuaB4AaABAg",
+        "video_id": "Ai18ntMZ2AY",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class 9 Maths, Ex 2.4 Q1 to Q8 || Chapter 2 (Polynomials) || NCERT || MKR",
+        "like_count": 289,
+        "signal_score": 7.194,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "sample_paper_exam"
+        ],
+        "text": "Link for Class 9th Question Banks - https://www.amazon.in/stores/page/3C9061B6-0F9E-411E-BF4C-25CC4FB78E11?channel=Irs24-9-qb-MKR-yt\nLink for Class 9th Sample Question Papers - https://www.amazon.in/stores/page/2C20F60E-C33D-4723-A4EF-0026B5E410AC?channel=Irs24-9SP-Green-yt\nIntro to Number System- https://youtu.be/zotL"
+      },
+      {
+        "comment_id": "UgyS9pYkiM2JGftDgvB4AaABAg",
+        "video_id": "06MUGszx3fI",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class - 9th Ex - 8.2 Q1, Q2, Q3, Q4, Q5, Q6 (Quadrilaterals) Maths New NCERT CBSE @GREENBoard",
+        "like_count": 271,
+        "signal_score": 5.652,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "App - https://bit.ly/greenapp97\nWebsite - https://bit.ly/GreenBoard97\n\nIntro to Quadrilaterals - https://youtu.be/iL4FdB9xzNw\nEx 8.1 - https://youtu.be/3EJr11lHVG8\nEx 8.2 - https://youtu.be/06MUGszx3fI\n❤"
+      },
+      {
+        "comment_id": "Ugym2e7-zcYpMZTLTOp4AaABAg",
+        "video_id": "nEYldznpZmk",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Lines and Angles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 6 Complete Lecture | Shobhit Nirwan",
+        "like_count": 243,
+        "signal_score": 8.381,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "For those students who watching this in 2024-25 so,the ex 6.3 is reduced so you have to watch only for 00:00 to 2:11:15"
+      },
+      {
+        "comment_id": "UgzbM97zAis18grknPx4AaABAg",
+        "video_id": "eIXmsm5smkk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 4",
+        "like_count": 104,
+        "signal_score": 4.832,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Hello everyone this is ir senior here <33. Currently an eleventh grader who's preparing for neet. Soo...I just saw this notification popping on my screen and I wanna personally share my experience of learning from mansi ma'am. She's the best teacher of u want to master ncert for both class 9 and 10. I gave my 10th exam"
+      },
+      {
+        "comment_id": "UgxoUx_x_jynBdP_2Ip4AaABAg",
+        "video_id": "mSnrmDgJdGE",
+        "channel_title": "Vedantu CBSE 9th",
+        "video_title": "Class 9th Science Chapter 7🔥| Work, Energy and Simple Machines|New NCERT Exploration | Pranav Pandey",
+        "like_count": 91,
+        "signal_score": 10.646,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir cbsc do all these things to us\n\n1. Late book release about july where we complete 7 months book in just 2 and half month\n\n2. Do increase hardness\n\n3. Math ki book me circle chap me triangles aur lines ki concepts de di bina padhaye aur to aur chap padhne ke bad bhi exercise nai aa rahi pura alag hi duniya se questi"
+      },
+      {
+        "comment_id": "UgyuLNyc3385mcQ5Ji94AaABAg",
+        "video_id": "IMnSIaPcqiE",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Number System Class 9 in One Shot 🔥 | Class 9 Maths Chapter 1 Complete Lecture | Shobhit Nirwan",
+        "like_count": 84,
+        "signal_score": 7.094,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "0:03  number system \n4:21 definitions\n12:23 how to convert p/q into decimal  \n18:51 #LP\n22:48  value of pi\n25:40 #LP true or false\n29:50 #LP\n33:40  Inserting rational no b/w 2 rational no\n35:50 #LP\n46:50  ncert ex 1.1\n49:20 converting decimal to rational \n51:45 #LP’s\n1:08:09  about irrational number \n1:12:40  about Q a"
+      },
+      {
+        "comment_id": "UgxFFM8LZ-Fba0Tyhkx4AaABAg",
+        "video_id": "g3MbdXuTdR0",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Predicting What Comes Next: Exploring Sequences & Progressions One Shot 🔥| 9th Maths Ch-8 New NCERT",
+        "like_count": 61,
+        "signal_score": 5.289,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem",
+          "word_problems",
+          "practice_extra_numericals"
+        ],
+        "text": "TIMESTAMPS (Class 9 Maths Ch 8 – Sequences & Progressions):\n\n0:00 Intro (Day 8 Marathon)\n2:16 Patterns & Sequences\n11:47 Triangular Numbers\n15:45 Explicit Rule (nth Term) & Practice Questions\n30:37 \"Which Term\" & Checking if a Number is a Term\n44:08 Chapter Roadmap\n46:11 Recursive Rule & Explicit vs Recursive Compariso"
+      },
+      {
+        "comment_id": "UgyWUxdF3LPcqwelRfh4AaABAg",
+        "video_id": "itohLulJMRo",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Polynomials | Complete Chapter In One Shot | Class 9 Maths | 2025-2026",
+        "like_count": 48,
+        "signal_score": 5.335,
+        "books": [
+          "rd_sharma"
+        ],
+        "question_types": [],
+        "text": "Mam rd Sharma bhi karwa do"
+      },
+      {
+        "comment_id": "UgzGpx4uFwZjoHd1buJ4AaABAg",
+        "video_id": "mCWjZ5q58u8",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Circles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 9 Complete Lecture | Shobhit Nirwan",
+        "like_count": 44,
+        "signal_score": 4.48,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "proof_theorem"
+        ],
+        "text": "Time Stamps:\r\n00:00:00- Dhansu Intro \r\n00:02:21- Some Basic Terms Related to Circle\r\n00:22:29- Theorem 9.1\r\n00:29:30- Theorem 9.2\r\n00:33:28- Lallu Problem\r\n00:38:36- Theorem 9.3\r\n00:45:23- Theorem 9.4\r\n00:53:59- Lallu Problem\r\n01:01:00- Lallu Problem\r\n01:14:42- Lallu Problem\r\n01:29:11- Lallu Problem\r\n01:40:30- Lallu Pr"
+      },
+      {
+        "comment_id": "UgxjMQ5UCxevD5pasw14AaABAg",
+        "video_id": "QRvA9BJ5w-g",
+        "channel_title": "Magnet Brains",
+        "video_title": "Lines and Angles - Exercise 6.1 (Q1 - Q6) Solutions | Class 9 Maths Chapter 6",
+        "like_count": 40,
+        "signal_score": 10.219,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir your explanation is superb but sir i need ex 6.2\nAs soon as possible please upload ex 6.2 video"
+      },
+      {
+        "comment_id": "UgyhehMYsaHVOFHB3J54AaABAg",
+        "video_id": "9Z1xEW3-T14",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "video_title": "Number System Class 9 in ONE SHOT || Chapter 1 Maths || Ritik Mishra",
+        "like_count": 39,
+        "signal_score": 3.403,
+        "books": [
+          "rs_aggarwal"
+        ],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Sir class 9th ke half yearly ke liye bhi important questions le ker aao with RS Agarwal please please please 🙏🙏🙏🙏...jise ki baad mai kuch bhi nahi karne ki need ho please please 🙏🥺"
+      },
+      {
+        "comment_id": "UgwckZ3cKLDzk1O6o594AaABAg",
+        "video_id": "mvJNnu5cLVQ",
+        "channel_title": "PW Class 9 - NEEV",
+        "video_title": "Number System ONE SHOT | Full Chapter | Class 9th Maths | Chapter 1",
+        "like_count": 35,
+        "signal_score": 4.134,
+        "books": [
+          "ncert",
+          "arihant",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [],
+        "text": "if you are a student of 26-27 batch, then just follow this complete one shot playlist. These one shots is enough for you to score 70 above easily. last year when i was studing i used this and score 70 above in finals and my class 9th maths score is 97 out off 100. Just watch these one shots and solve ncert and a questi"
+      },
+      {
+        "comment_id": "UgzNTBfX5o-Oa9wfp5d4AaABAg",
+        "video_id": "4VHrvMutJQw",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Polynomials Class 9 in One Shot 🔥 | Class 9 Maths Chapter 2 Complete Lecture | Shobhit Nirwan",
+        "like_count": 34,
+        "signal_score": 4.316,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "0:10 ​​\"Legend says those who watch Shobhit Bhaiya's 'One Shot' don't need to touch their pens for NCERT."
+      },
+      {
+        "comment_id": "UgxAequ1rIARSh-wVzp4AaABAg",
+        "video_id": "3MIZUl6bWxY",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Coordinate Geometry Class 9 in 12 Minutes 🔥 | Class 9 Maths Chapter 3 Complete Lecture",
+        "like_count": 31,
+        "signal_score": 6.658,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "In old ncert cordinate geometry is so easy \nBut In new ncert cordinate geometry is very hard 😢"
+      },
+      {
+        "comment_id": "Ugy7eb0SKO2lxFxqZnZ4AaABAg",
+        "video_id": "g3MbdXuTdR0",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Predicting What Comes Next: Exploring Sequences & Progressions One Shot 🔥| 9th Maths Ch-8 New NCERT",
+        "like_count": 30,
+        "signal_score": 6.237,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "THANK YOU BHAIYA MERE ANDAR KE DAR KO BHAGANE KE LIYE ! MAI  NEW NCERT DEKHKAR DAR GYA THA OR MUJHE LAGA MUJHSE HO NHAI PAYEGA BUT AAPNE 🥹🥹💕💞 SAB POSSIBLE KAR DIYA !! 🫶🙌🥰😘"
+      },
+      {
+        "comment_id": "Ugw7szPSE7nNzLYuDY54AaABAg",
+        "video_id": "mCWjZ5q58u8",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Circles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 9 Complete Lecture | Shobhit Nirwan",
+        "like_count": 29,
+        "signal_score": 3.216,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Guys as a senior, mujhe pelle ye chapter kafi hard lgta tha mne bhyiya ka ye 1 shot 2 baar dekha tha as well as ritik sir ka 1 shot bhi ek baar dekha tha tb bhi mushkil lgta tha mne ek glti kri thi tum mt Krna mne khud se question ni lgae ncert ke tum lgana plz aur one shot dekh ne ke 1 din me shuru krdena lgna fir flo"
+      },
+      {
+        "comment_id": "Ugxk8HEf3UflcWHEir54AaABAg",
+        "video_id": "rK9LXBiBlFs",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "video_title": "URGENT 🚨 Class 9th Maths Half Yearly Exams | Ganita Manjari Full Book Marathon 😱 | Ritik Mishra",
+        "like_count": 28,
+        "signal_score": 7.994,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Sir I can literally see through the video that how much you care about us. I have my maths exam on this monday and I would like to say that please conduct 2 marathons covering half of the book at a time. This way our whole syllabus would be covered perfectly in 2 days and  because we trust u so much so I hope we need n"
+      },
+      {
+        "comment_id": "Ugyi2wzzKT2D7Hk1r2d4AaABAg",
+        "video_id": "nEYldznpZmk",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Lines and Angles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 6 Complete Lecture | Shobhit Nirwan",
+        "like_count": 24,
+        "signal_score": 9.297,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "2:11:30 exercise 6.2 completed only till here we have in new edition 2024-2025  i hope it's helpful to you 💙"
+      },
+      {
+        "comment_id": "UgzsrNuuEhmF8zJoECt4AaABAg",
+        "video_id": "taLOeVCsACE",
+        "channel_title": "Next Toppers",
+        "video_title": "How to Complete Maths In 45 days? 🤫🔥 | CLASS 9th & 10th | Shobhit Nirwan",
+        "like_count": 22,
+        "signal_score": 4.643,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "00:02 Complete your Maths syllabus in 45 days with proven strategies.\n00:37 Focus on proven strategies for studying math effectively.\n01:52 Effective strategies to boost exam scores in 45 days.\n02:30 Learn math effectively with notes during video lectures.\n03:38 Focus on practicing key math books for better exam prepar"
+      },
+      {
+        "comment_id": "UgxSpiXBpjSkxlIDhUx4AaABAg",
+        "video_id": "6hOimXdeA2s",
+        "channel_title": "Magnet Brains",
+        "video_title": "Surface Area & Volume - NCERT Exercise 13.1 | Class 9 Maths Chapter 13",
+        "like_count": 20,
+        "signal_score": 4.983,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir , 13.2 exercise nehi aya he \nPlease exercise 13.2 upload kariye"
+      },
+      {
+        "comment_id": "UgwPhW0WjtQDNlMLQi94AaABAg",
+        "video_id": "g3MbdXuTdR0",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Predicting What Comes Next: Exploring Sequences & Progressions One Shot 🔥| 9th Maths Ch-8 New NCERT",
+        "like_count": 15,
+        "signal_score": 4.806,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "hots_tricky",
+          "proof_theorem",
+          "practice_extra_numericals"
+        ],
+        "text": "This video serves as a comprehensive \"one-shot\" lecture on *Arithmetic Progressions (AP)* and *Geometric Progressions (GP)* for Class 9, covering the core NCERT concepts and beyond. \r\n\r\nKey AP concepts covered in the video include:\r\n* *Definition of AP:* The explanation of a sequence where each term is obtained by addi"
+      },
+      {
+        "comment_id": "UgxGditdv98HOE_Dfch4AaABAg",
+        "video_id": "piVBy9DRPOw",
+        "channel_title": "PW Class 9 - NEEV",
+        "video_title": "Complete Polynomials in ONE SHOT🚀 | Full Chapter Class 9th | Chapter 2",
+        "like_count": 15,
+        "signal_score": 4.006,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Hello sir \n I am a student of class 9 and want you to complete syllabus as soon as possible because there is no any yt channel who is covering syllabus deeply with question practice Eg SHOBIT BHAIYA who only explains NCERT QUESTIONS. \n\nTip : PLEASE START CHAPTER 'QUADRILATERALS' AS THIS CHAPTER IS GOING ON IN MAX. SCHO"
+      },
+      {
+        "comment_id": "UgyDjCmcFzZYIm_mj_J4AaABAg",
+        "video_id": "rK9LXBiBlFs",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "video_title": "URGENT 🚨 Class 9th Maths Half Yearly Exams | Ganita Manjari Full Book Marathon 😱 | Ritik Mishra",
+        "like_count": 15,
+        "signal_score": 2.806,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Bhaiya plz live marathon karva dijiye aur usme imp. Question bata dijiye \nPure ncert ka live marathon sare chapters ke sath karva dijiye \nVote for live marathon with all 8 chapters"
+      },
+      {
+        "comment_id": "Ugwm8LUUVvPPMtH8rzV4AaABAg",
+        "video_id": "kMS7rHamtlc",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Class 9th- Complete Maths Marathon🔥 | Number System | Polynomials | Linear Eq in 2 Variable | Stats",
+        "like_count": 14,
+        "signal_score": 7.364,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "In the realm of education, it is rare to find a teacher whose impact is so profound and whose methods are so inspiring that students are forever changed. Shobhit Bhaiya is one such extraordinary educator. His unique ability to teach NCERT Mathematics with clarity, passion, and dedication sets him apart from any other t"
+      },
+      {
+        "comment_id": "UgzbrZQ4QYIHJwJJFXV4AaABAg",
+        "video_id": "2d1FJcIdGU8",
+        "channel_title": "MD Sir Class 9",
+        "video_title": "Class 9 Maths Chapter 11 | Surface Areas and Volumes | Exercise 11.2 Solutions",
+        "like_count": 13,
+        "signal_score": 4.719,
+        "books": [
+          "rs_aggarwal"
+        ],
+        "question_types": [],
+        "text": "Sir plz class 9 rs agarwal ka quadrilateral ka examples ka vi vidoe lao plz sir explain video"
+      },
+      {
+        "comment_id": "Ugx1gQfWRARfinf7rnh4AaABAg",
+        "video_id": "AWdkS7r6Th8",
+        "channel_title": "Magnet Brains",
+        "video_title": "Lines and Angles - Exercise 6.1 | Class 9 Maths Chapter 6 | CBSE",
+        "like_count": 13,
+        "signal_score": 3.719,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "The video was very good and I understood ex.6.1 but video Mai poore time sir ne gorr se dekho bolte reh gye hai😂😂"
+      },
+      {
+        "comment_id": "Ugwy-aUJVyZthrD4fYd4AaABAg",
+        "video_id": "Beo0ERXW3hM",
+        "channel_title": "Magnet Brains",
+        "video_title": "Class 9 Maths Chapter 1 | Number System Full Chapter NCERT Exemplar",
+        "like_count": 12,
+        "signal_score": 6.271,
+        "books": [
+          "ncert",
+          "ncert_exemplar"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "1:10:55 ending part for exercise 1.1 of the exemplar"
+      },
+      {
+        "comment_id": "Ugya5e74VXi4WJT2MW14AaABAg",
+        "video_id": "Ka84T-0m3cc",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class - 9th Ex - 11.1 Q1 to Q8 (Surface Areas and Volumes)| Class 9 Math  New NCERT CBSE @GREENBoard",
+        "like_count": 12,
+        "signal_score": 5.271,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem",
+          "practice_extra_numericals"
+        ],
+        "text": "The most difficult chapters in Class 9 Maths NCERT often include Geometry (Triangles, Quadrilaterals, Circles) due to theorems and proofs, Surface Areas & Volumes for calculations, and sometimes Polynomials or Heron's Formula for application, with individual difficulty varying by student but Geometry generally seen as "
+      },
+      {
+        "comment_id": "Ugzp0ZS1_2gWnAkJeol4AaABAg",
+        "video_id": "rK9LXBiBlFs",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "video_title": "URGENT 🚨 Class 9th Maths Half Yearly Exams | Ganita Manjari Full Book Marathon 😱 | Ritik Mishra",
+        "like_count": 12,
+        "signal_score": 2.671,
+        "books": [
+          "rd_sharma"
+        ],
+        "question_types": [],
+        "text": "Please ek lecture thode high level questions ka kara dijiye jisme sirf difficult high level questions ho class 9th ke har ek chapters ka hamare school wale 10th ki RD sharma se bhi questions dete hai ham objections nahi utha sakte me PW rewa offline jata hu or maths me waha top karta hu but jab school me paper hue to m"
+      },
+      {
+        "comment_id": "UgzzXC_PA94E9O7RMyh4AaABAg",
+        "video_id": "oVKWh6H7gjs",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Statistics | One Shot | Class 9 Maths",
+        "like_count": 9,
+        "signal_score": 5.5,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Mam  pls upload question papers or sample papers so it helps in our board exam"
+      },
+      {
+        "comment_id": "UgwS062phxucXwkLKtR4AaABAg",
+        "video_id": "06MUGszx3fI",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class - 9th Ex - 8.2 Q1, Q2, Q3, Q4, Q5, Q6 (Quadrilaterals) Maths New NCERT CBSE @GREENBoard",
+        "like_count": 9,
+        "signal_score": 5.3,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir pls  maths ki new ncert  ka ch 11 ka introduction  part ki video  bana dijey 😢😢\n..."
+      },
+      {
+        "comment_id": "Ugz2GL4NCZL4O_VgzSV4AaABAg",
+        "video_id": "eIXmsm5smkk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Orienting Yourself: The Use Of Coordinates | Chapter 1 | Ganita Manjari | Class 9 | ABHYAAS | Part 4",
+        "like_count": 9,
+        "signal_score": 5.1,
+        "books": [
+          "ncert_exemplar"
+        ],
+        "question_types": [],
+        "text": "Hllww mam..mai abhi abhi class 9th mei aayi hun and ap bhut acha smjhate ho maine bhut chize apsi smjhi hh but mam mai apse ek humble request krti hun phele pls ch 2 jldi jldi upload krdo har roz 2 videos dala kro I know yeh thoda mushkil hh lekin hmare school mei abhi ch 3 tk sara krva diya hh hmari mam bhut fast krwa"
+      },
+      {
+        "comment_id": "Ugzb-eybg5RzFaqllQ54AaABAg",
+        "video_id": "Lh_uYeO65Ic",
+        "channel_title": "Vedantu CBSE 9th",
+        "video_title": "💊Class 9th|Chapter-14|Maths of Space: Surface Area and Volumes|Pranav Pandey",
+        "like_count": 9,
+        "signal_score": 3.0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Sir ye maths ka important questions ka bhi koi video aa sakta hai kya? Except NCERT jo most important questions ho"
+      },
+      {
+        "comment_id": "UgwpevJ61E_CiveVbUF4AaABAg",
+        "video_id": "rnudiJxVXxM",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "video_title": "Linear Equations In 2 Variables Class 9 in One Shot 🔥 | Class 9 Maths Chapter 4 Complete Lecture",
+        "like_count": 9,
+        "signal_score": 2.7,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Thanks bhaiya my exam is tomorrow and I didn't even touched this chapter but your explanation was so good that I can now easily solve all exampler and ncert"
+      },
+      {
+        "comment_id": "UgwB0DMCKHE8kmusLJl4AaABAg",
+        "video_id": "K8l8Zceukco",
+        "channel_title": "Magnet Brains",
+        "video_title": "Linear Equations in Two Variables - Exercise 4.1 Solutions | Class 9 Maths Chapter 4",
+        "like_count": 8,
+        "signal_score": 7.931,
+        "books": [
+          "together_with_full_marks"
+        ],
+        "question_types": [],
+        "text": "Sir your teaching way us brilliant and i can truly say thai it is awesome hats off tu uh sir.. and please bless is as we are having our exams on the door ... But know really after understanding this concept by watching this video i am shour thai i'll get full marks ... Thank you so much sir ❤"
+      },
+      {
+        "comment_id": "UgwvRWF9u9sO4iLtP_p4AaABAg",
+        "video_id": "6hOimXdeA2s",
+        "channel_title": "Magnet Brains",
+        "video_title": "Surface Area & Volume - NCERT Exercise 13.1 | Class 9 Maths Chapter 13",
+        "like_count": 8,
+        "signal_score": 7.431,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir you please make the video of exercise 13.2"
+      },
+      {
+        "comment_id": "Ugx8dLhJsAuzR-kG8fB4AaABAg",
+        "video_id": "_2kf1Xh15CU",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "video_title": "Quadrilaterals Class 9 in ONE SHOT🔥 || Maths Chapter 8 || Ritik Mishra",
+        "like_count": 8,
+        "signal_score": 7.031,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Who is waiting for chapter 12 quadrilateral of new ncert ganita manjari part 2"
+      },
+      {
+        "comment_id": "UgxKCUgTMLv6w0EJpH54AaABAg",
+        "video_id": "3EJr11lHVG8",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class - 9th Ex - 8.1 Q1, Q2, Q3, Q4, Q5, Q6, Q7 (Quadrilaterals) Maths New NCERT CBSE @GREENBoard",
+        "like_count": 8,
+        "signal_score": 6.231,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "lass - 9th Ex - 8.1 Q1, Q2, Q3, Q4, Q5, Q6, Q7 (Quadrilaterals) Maths New NCERT CBSE @GREENBoard"
+      },
+      {
+        "comment_id": "UgzA5lMKpGN4n0-ljaB4AaABAg",
+        "video_id": "6hOimXdeA2s",
+        "channel_title": "Magnet Brains",
+        "video_title": "Surface Area & Volume - NCERT Exercise 13.1 | Class 9 Maths Chapter 13",
+        "like_count": 5,
+        "signal_score": 11.767,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir please upload the exercise 13.2 🙏🙏🙏🙏 \nBut kuch bhi kahoo aap world ke best teacher ha sir 👌 ❤️❤️❤️❤️❤️❤️❤️❤️❤️☺️🙏🚩👌👌👌👌🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥"
+      },
+      {
+        "comment_id": "UgznfQ6rBwxZXBhBvGN4AaABAg",
+        "video_id": "6hOimXdeA2s",
+        "channel_title": "Magnet Brains",
+        "video_title": "Surface Area & Volume - NCERT Exercise 13.1 | Class 9 Maths Chapter 13",
+        "like_count": 5,
+        "signal_score": 9.767,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Good evening sir please🙏🙏 upload the next  video, after exercise 13.2"
+      },
+      {
+        "comment_id": "Ugw7jdbpWFrtuBWtDyB4AaABAg",
+        "video_id": "V3lDuxEZmIA",
+        "channel_title": "MKR Class 9th",
+        "video_title": "Class 9 Maths, Ex - 4.2 Q1 to Q4 (Linear Equations in two Variables) || NEW NCERT || MKR",
+        "like_count": 5,
+        "signal_score": 9.167,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Hiii sir thank you so much for teaching and clearing our doubts ❤️ and sir please make  video of class 9 science chapter 10 gravitation (NCERT BOOK) PLEASE SIR 💓"
+      },
+      {
+        "comment_id": "UgxJ3KDLj-B4WgEoJzx4AaABAg",
+        "video_id": "xnneIRtQCOU",
+        "channel_title": "Magnet Brains",
+        "video_title": "Number Systems - Exercise 1.3 Solutions | Class 9 Maths Chapter 1",
+        "like_count": 5,
+        "signal_score": 6.967,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir please ek dusra video banakar batana ki exercise 1.3 question number second mein kya 1/11 mein question divide kar kar hi solve karna hai ya FIR directly please give the answer"
+      },
+      {
+        "comment_id": "UgwHQySZ4LF-yzk291l4AaABAg",
+        "video_id": "tXCd1xqQ8Xg",
+        "channel_title": "Magnet Brains",
+        "video_title": "Number Systems - Exercise 1.2 Solutions | Class 9 Maths Chapter 1",
+        "like_count": 5,
+        "signal_score": 6.567,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Sir but in exercise 1.2 question 3 and in your explanation video  √6 , both are same why u solve from other methods which method can we use in exam pls tell me"
+      },
+      {
+        "comment_id": "Ugxwq9_Lc9Wl1Pnyppp4AaABAg",
+        "video_id": "lVW7H2FWNg8",
+        "channel_title": "MD Sir Class 9",
+        "video_title": "Class 9 Maths Chapter 10 | Herons Formula | Exercise 10.1 Solutions",
+        "like_count": 5,
+        "signal_score": 6.567,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Sir mujhe sst ke notes chahiye aur math ,science,sst ka sample paper..🙏🏻"
+      }
+    ],
+    "top_question_videos": [
+      {
+        "video_id": "IMnSIaPcqiE",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Number System Class 9 in One Shot 🔥 | Class 9 Maths Chapter 1 Complete Lecture | Shobhit Nirwan",
+        "format_bucket": "long",
+        "duration_sec": 7364,
+        "view_count": 14555404,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "4VHrvMutJQw",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Polynomials Class 9 in One Shot 🔥 | Class 9 Maths Chapter 2 Complete Lecture | Shobhit Nirwan",
+        "format_bucket": "long",
+        "duration_sec": 9980,
+        "view_count": 12521320,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "mCWjZ5q58u8",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Circles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 9 Complete Lecture | Shobhit Nirwan",
+        "format_bucket": "long",
+        "duration_sec": 11402,
+        "view_count": 11449502,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "STrfPXdTzUA",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Quadrilaterals Class 9 in One Shot 🔥 | Class 9 Maths Chapter 8 Complete Lecture | Shobhit Nirwan",
+        "format_bucket": "long",
+        "duration_sec": 10349,
+        "view_count": 10455706,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "wIeiqvdVCJI",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Triangles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 7 Complete Lecture | Shobhit Nirwan",
+        "format_bucket": "long",
+        "duration_sec": 7925,
+        "view_count": 9890867,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "nEYldznpZmk",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Lines and Angles Class 9 in One Shot 🔥 | Class 9 Maths Chapter 6 Complete Lecture | Shobhit Nirwan",
+        "format_bucket": "long",
+        "duration_sec": 9441,
+        "view_count": 9293985,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "mvJNnu5cLVQ",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Number System ONE SHOT | Full Chapter | Class 9th Maths | Chapter 1",
+        "format_bucket": "long",
+        "duration_sec": 14362,
+        "view_count": 6618395,
+        "books": [
+          "arihant",
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "rnudiJxVXxM",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Linear Equations In 2 Variables Class 9 in One Shot 🔥 | Class 9 Maths Chapter 4 Complete Lecture",
+        "format_bucket": "long",
+        "duration_sec": 3716,
+        "view_count": 4878021,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "3MIZUl6bWxY",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Coordinate Geometry Class 9 in 12 Minutes 🔥 | Class 9 Maths Chapter 3 Complete Lecture",
+        "format_bucket": "long",
+        "duration_sec": 776,
+        "view_count": 4759347,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "OnqWT7P74ek",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "title": "Orienting Yourself: The Use of Coordinates Class 9 ONE SHOT 🔥 | New Syllabus 2026-27 | Ritik Mishra",
+        "format_bucket": "long",
+        "duration_sec": 12259,
+        "view_count": 4356050,
+        "books": [],
+        "question_types": [
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "mxeXcTjQiuM",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Introduction to Euclid's Geometry Class 9 in One Shot 🔥 | Class 9 Maths Chapter 5 Complete Lecture",
+        "format_bucket": "long",
+        "duration_sec": 4030,
+        "view_count": 4033642,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "xovtUr4TN6Y",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Heron's Formula Class 9 in One Shot 🔥 | Class 9 Maths Chapter 10 Complete Lecture",
+        "format_bucket": "long",
+        "duration_sec": 3102,
+        "view_count": 3950829,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "piVBy9DRPOw",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Complete Polynomials in ONE SHOT🚀 | Full Chapter Class 9th | Chapter 2",
+        "format_bucket": "long",
+        "duration_sec": 12470,
+        "view_count": 3423697,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem",
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "wey1enBKFt0",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Circles ONE SHOT | Full Chapter | Class 9 Maths | Chapter 10",
+        "format_bucket": "long",
+        "duration_sec": 14007,
+        "view_count": 3378177,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "WiteEH5a0Eg",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "title": "Polynomials Class 9 in ONE SHOT || Chapter 2 Maths || Ritik Mishra",
+        "format_bucket": "long",
+        "duration_sec": 10136,
+        "view_count": 3220611,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated",
+          "ncert_exercise",
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "Ol-y2HO18Kg",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "STATISTICS ONE SHOT | Full Chapter | Class 9 Maths | Chapter 14",
+        "format_bucket": "long",
+        "duration_sec": 4414,
+        "view_count": 3198793,
+        "books": [
+          "ncert",
+          "together_with_full_marks"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "Kk4zbDI8MG4",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "I’m Up and Down and Round and Round Class 9 in One Shot🔥| Class 9 Maths Chapter 5 New NCERT",
+        "format_bucket": "long",
+        "duration_sec": 23927,
+        "view_count": 3167544,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "PMHIMby88KQ",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "title": "Introduction to Linear Polynomials Class 9 Chapter 2 ONE SHOT🔥 | New Syllabus 2026-27 | Ritik Mishra",
+        "format_bucket": "long",
+        "duration_sec": 17147,
+        "view_count": 3013273,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "CqkDFwAZlC4",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "SURFACE AREAS AND VOLUMES ONE SHOT | Full Chapter | Class 9 Maths | Chapter 11",
+        "format_bucket": "long",
+        "duration_sec": 5397,
+        "view_count": 2926213,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "pyq",
+          "sample_paper_exam"
+        ]
+      },
+      {
+        "video_id": "3KnwD1dolBo",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Number System 01 | Real Numbers | Rational & Irrational Numbers | Class 9 | NCERT | Sprint",
+        "format_bucket": "long",
+        "duration_sec": 3264,
+        "view_count": 2750216,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "JchrIviEP-k",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Triangles ONE SHOT | Full Chapter | Class 9 Maths | Chapter 7",
+        "format_bucket": "long",
+        "duration_sec": 10086,
+        "view_count": 2711473,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "mcq_objective"
+        ]
+      },
+      {
+        "video_id": "9Z1xEW3-T14",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "title": "Number System Class 9 in ONE SHOT || Chapter 1 Maths || Ritik Mishra",
+        "format_bucket": "long",
+        "duration_sec": 11298,
+        "view_count": 2706344,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated",
+          "ncert_exercise",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "WgwGkAxG1OM",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Linear Equations in 2 Variables ONE SHOT | Full Chapter | Class 9 Maths | Chapter 3",
+        "format_bucket": "long",
+        "duration_sec": 3802,
+        "view_count": 2633499,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "g3MbdXuTdR0",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Predicting What Comes Next: Exploring Sequences & Progressions One Shot 🔥| 9th Maths Ch-8 New NCERT",
+        "format_bucket": "long",
+        "duration_sec": 18275,
+        "view_count": 2578549,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "JEMzhM9kLQA",
+        "channel_title": "Next Toppers",
+        "title": "Maths Class 9th - 25 Most Expected Questions 🔥 | Next Toppers",
+        "format_bucket": "long",
+        "duration_sec": 2204,
+        "view_count": 2502288,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "QqXVzmnx9ak",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "title": "Class 9th TOPPER's TIME TABLE 🔥 | Follow This To Score 95% in Class 9th @ShobhitNirwan17",
+        "format_bucket": "long",
+        "duration_sec": 1034,
+        "view_count": 2457623,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "2atWZWjUJ6I",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Heron's Formula Class 9 in ONE SHOT | Full Chapter | Class 9 Maths Chapter 10",
+        "format_bucket": "long",
+        "duration_sec": 4463,
+        "view_count": 2435766,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem",
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "Ab85MNomGrk",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Lines and Angles ONE SHOT | Full Chapter | Class 9 Maths | Chapter 6",
+        "format_bucket": "long",
+        "duration_sec": 12408,
+        "view_count": 2405814,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "mcq_objective",
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "so8Jhy1m1D0",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "title": "Introduction to Euclid’s Geometry in ONE SHOT 🔥 | Class 9 Maths Chapter 5 | Ritik Mishra",
+        "format_bucket": "long",
+        "duration_sec": 5303,
+        "view_count": 2403676,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "CEF-IN3HMgk",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Complete Coordinate Geometry in ONE SHOT🚀 | Full Chapter Class 9th | Chapter 3",
+        "format_bucket": "long",
+        "duration_sec": 2200,
+        "view_count": 2380840,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated",
+          "mcq_objective"
+        ]
+      },
+      {
+        "video_id": "fcRD7NDQAGg",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Motion 06 | NCERT Numerical Practice | Previous Year Questions | Important Concepts | Class 9",
+        "format_bucket": "long",
+        "duration_sec": 2894,
+        "view_count": 2351098,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "practice_extra_numericals",
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "maBsothyGsk",
+        "channel_title": "Next Toppers",
+        "title": "Maths Class 9th - 25 Most Expected Questions 🔥 | Part- 2 | Next Toppers",
+        "format_bucket": "long",
+        "duration_sec": 10544,
+        "view_count": 2343892,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "XwNKoPg_8mo",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "title": "Coordinate Geometry Class 9 in ONE SHOT || Chapter 3 Maths || Ritik Mishra",
+        "format_bucket": "long",
+        "duration_sec": 2580,
+        "view_count": 2181941,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "_2kf1Xh15CU",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "title": "Quadrilaterals Class 9 in ONE SHOT🔥 || Maths Chapter 8 || Ritik Mishra",
+        "format_bucket": "long",
+        "duration_sec": 11876,
+        "view_count": 2105961,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "proof_theorem",
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "8eI1Btc3nDA",
+        "channel_title": "Next Toppers",
+        "title": "Class 9th : Maths Antim Prahar 🔥 | Lines & Angles | Triangles | Number Systems",
+        "format_bucket": "long",
+        "duration_sec": 15820,
+        "view_count": 2083897,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "3EJr11lHVG8",
+        "channel_title": "MKR Class 9th",
+        "title": "Class - 9th Ex - 8.1 Q1, Q2, Q3, Q4, Q5, Q6, Q7 (Quadrilaterals) Maths New NCERT CBSE @GREENBoard",
+        "format_bucket": "long",
+        "duration_sec": 3438,
+        "view_count": 2013849,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "sample_paper_exam"
+        ]
+      },
+      {
+        "video_id": "Hlg8szqyRbo",
+        "channel_title": "MKR Class 9th",
+        "title": "Class 9 Ex 6.1 Q1 to Q6 || Lines and Angles ||  NEW NCERT || MKR @GREENBoard",
+        "format_bucket": "long",
+        "duration_sec": 2351,
+        "view_count": 2011206,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "ncert_exercise",
+          "sample_paper_exam"
+        ]
+      },
+      {
+        "video_id": "d2uE9Dq5cqQ",
+        "channel_title": "MKR Class 9th",
+        "title": "Class 9 Maths, Ex 2.3, Q1 to Q5 || Chapter 2 (Polynomials) || NCERT || MKR",
+        "format_bucket": "long",
+        "duration_sec": 5236,
+        "view_count": 1973636,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "m3Qj5FT74LM",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "title": "Triangles Class 9 in ONE SHOT🔥 || Chapter 7 Maths || Ritik Mishra",
+        "format_bucket": "long",
+        "duration_sec": 8757,
+        "view_count": 1894842,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated",
+          "ncert_exercise",
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "CHiwsOrCaOA",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Quadrilaterals ONE SHOT | Full Chapter | Class 9 Maths | Chapter 8",
+        "format_bucket": "long",
+        "duration_sec": 13899,
+        "view_count": 1861442,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "mcq_objective",
+          "proof_theorem"
+        ]
+      }
+    ],
+    "untagged_high_demand_requests": [
+      {
+        "comment_id": "UgwJLjg8Y79Kuwr2v5J4AaABAg",
+        "video_id": "STrfPXdTzUA",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 22000,
+        "signal_score": 8.014,
+        "text": "Next Batao Konsa Chapter ?? 😉"
+      },
+      {
+        "comment_id": "Ugx5egDV3aauFWheRNd4AaABAg",
+        "video_id": "RYyzW7pcNXI",
+        "channel_title": "Next Toppers",
+        "like_count": 14000,
+        "signal_score": 10.519,
+        "text": "Maths Marathon Chahiye Meri Jaans?!🤔"
+      },
+      {
+        "comment_id": "Ugw8tOO55maqSzGoSkJ4AaABAg",
+        "video_id": "nEYldznpZmk",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 12000,
+        "signal_score": 8.919,
+        "text": "80/80 chahiye to like karo🥴🥴"
+      },
+      {
+        "comment_id": "UgzhtxbUXAQGGM-hhep4AaABAg",
+        "video_id": "QqXVzmnx9ak",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 11000,
+        "signal_score": 7.562,
+        "text": "Is Time Table ko ab kon kon follow karne ke liye tayyar hai?? 😤"
+      },
+      {
+        "comment_id": "Ugyw8q3emlra5Ulxstx4AaABAg",
+        "video_id": "IMnSIaPcqiE",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 8100,
+        "signal_score": 6.863,
+        "text": "➡Mathematics formulas🧩🎯\r\n✅\r\n1. (α+в)²= α²+2αв+в²\r\n2. (α+в)²= (α-в)²+4αв\r\n3. (α-в)²= α²-2αв+в²\r\n4. (α-в)²= (α+в)²-4αв\r\n5. α² + в²= (α+в)² - 2αв.\r\n6. α² + в²= (α-в)² + 2αв.\r\n7. α²-в² =(α + в)(α - в)\r\n8. 2(α² + в²) = (α+ в)² + (α - в)²\r\n9. 4αв = (α + в)² -(α-в)²\r\n10. αв =1. (α + в +"
+      },
+      {
+        "comment_id": "UgyP5wQITizr5CvCPzJ4AaABAg",
+        "video_id": "wIeiqvdVCJI",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 7300,
+        "signal_score": 8.595,
+        "text": "Agar board me 99.99% chahiye to like karo nahi karoge to boards me fail ho jaoge😅😅😅😂😂😂😂😂"
+      },
+      {
+        "comment_id": "UgwJ9hIT9vmNFV5uuzl4AaABAg",
+        "video_id": "4VHrvMutJQw",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 5400,
+        "signal_score": 8.399,
+        "text": "Vote for next chapter                              Coordinate Geometry 🔥"
+      },
+      {
+        "comment_id": "UgyPDglpgNrFloXXQoh4AaABAg",
+        "video_id": "xovtUr4TN6Y",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 5400,
+        "signal_score": 8.199,
+        "text": "Notes- https://t.me/ShobhitNirwanOfficial/501"
+      },
+      {
+        "comment_id": "UgwuP8KxiD1g4XmSW-94AaABAg",
+        "video_id": "nEYldznpZmk",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 5100,
+        "signal_score": 8.261,
+        "text": "To everyone who's studying with this lecture:\r\nChecklist: \r\n• A bottle of water, at least 1liter. Your brain works better if it has enough water and drinking helps you to concentrate\r\n\r\n• Your charger. You sometimes don't even notice that your device's battery is going down, so b"
+      },
+      {
+        "comment_id": "UgzCh8MWorSFzGEZn_B4AaABAg",
+        "video_id": "xovtUr4TN6Y",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 4700,
+        "signal_score": 8.308,
+        "text": "Mera toh ho chuka 😢😢😢😢😢\nLike karo agar mats mein 100/100 chahiye"
+      },
+      {
+        "comment_id": "UgxLA6JAjORor-CkssJ4AaABAg",
+        "video_id": "mvJNnu5cLVQ",
+        "channel_title": "PW Class 9 - NEEV",
+        "like_count": 4600,
+        "signal_score": 8.994,
+        "text": "Bro face 😎  \r\n2. Bro voice 🎤  \r\n3. Bro content 📝  \r\n4. Bro subscribers 📈  \r\n5. Bro energy ⚡  \r\n6. Bro hustle 💪  \r\n7. Bro squad 👥  \r\n8. Bro flex 💪  \r\n9. Bro vibes 🌊  \r\n10. Bro attitude 😤  \r\n11. Bro style 👔  \r\n12. Bro goals 🎯  \r\n13. Bro skills 🛠  \r\n14. Bro grind 🔨  \r\n15. Bro dreams"
+      },
+      {
+        "comment_id": "UgwfdvVPqy2WShFQ8e94AaABAg",
+        "video_id": "wIeiqvdVCJI",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 4500,
+        "signal_score": 8.28,
+        "text": "Polynomials kis kis ko chahiye"
+      },
+      {
+        "comment_id": "UgxmfQQKR47yreEATG14AaABAg",
+        "video_id": "Kk4zbDI8MG4",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 3200,
+        "signal_score": 6.258,
+        "text": "i know that this ch is hard but please watch this video till last you will understand everything"
+      },
+      {
+        "comment_id": "Ugzx_tSPA5vR8zvI7dN4AaABAg",
+        "video_id": "PMHIMby88KQ",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "like_count": 2600,
+        "signal_score": 6.123,
+        "text": "class 9th ki kasam jo like nhi kiya wo fail (please don't take risk)"
+      },
+      {
+        "comment_id": "UgzNdFrkOo7DQ1rVSKB4AaABAg",
+        "video_id": "4VHrvMutJQw",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 2500,
+        "signal_score": 8.797,
+        "text": "1. Bro face 😎  \r\n2. Bro voice 🎤  \r\n3. Bro content 📝  \r\n4. Bro subscribers 📈  \r\n5. Bro energy ⚡  \r\n6. Bro hustle 💪  \r\n7. Bro squad 👥  \r\n8. Bro flex 💪  \r\n9. Bro vibes 🌊  \r\n10. Bro attitude 😤  \r\n11. Bro style 👔  \r\n12. Bro goals 🎯  \r\n13. Bro skills 🛠  \r\n14. Bro grind 🔨  \r\n15. Bro dre"
+      },
+      {
+        "comment_id": "Ugw-DM5qNTPkdlNIhtV4AaABAg",
+        "video_id": "nEYldznpZmk",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 2400,
+        "signal_score": 7.871,
+        "text": "Triangles kis kis ko chahiye\n👇"
+      },
+      {
+        "comment_id": "UgyffcfuONprjIdoKxx4AaABAg",
+        "video_id": "mCWjZ5q58u8",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 2200,
+        "signal_score": 6.514,
+        "text": "Who is watching this in March?"
+      },
+      {
+        "comment_id": "UgxvEGuiop240rHqPqN4AaABAg",
+        "video_id": "rnudiJxVXxM",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 2000,
+        "signal_score": 5.952,
+        "text": "➡Mathematics formulas🧩🎯\r\n✅\r\n1. (α+в)²= α²+2αв+в²\r\n2. (α+в)²= (α-в)²+4αв\r\n3. (α-в)²= α²-2αв+в²\r\n4. (α-в)²= (α+в)²-4αв\r\n5. α² + в²= (α+в)² - 2αв.\r\n6. α² + в²= (α-в)² + 2αв.\r\n7. α²-в² =(α + в)(α - в)\r\n8. 2(α² + в²) = (α+ в)² + (α - в)²\r\n9. 4αв = (α + в)² -(α-в)²\r\n10. αв =1. (α + в +"
+      },
+      {
+        "comment_id": "Ugx40Z1VQ55N_Qrvlid4AaABAg",
+        "video_id": "wIeiqvdVCJI",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 1900,
+        "signal_score": 10.818,
+        "text": "We students NEED more notes. Who all agrees that Shobhit bhaiyya's notes are THE BEST?"
+      },
+      {
+        "comment_id": "UgxaU7BrRKJLCyaHjjl4AaABAg",
+        "video_id": "mCWjZ5q58u8",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 1700,
+        "signal_score": 8.846,
+        "text": "New chapter:-\n          Surface area and volume ✅\nPlease do it in January \nThis is demanded chapter"
+      },
+      {
+        "comment_id": "UgxMBlt5V00N-uXbcc14AaABAg",
+        "video_id": "nEYldznpZmk",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 1600,
+        "signal_score": 6.307,
+        "text": "2025 Half Yearly wale bache ??"
+      },
+      {
+        "comment_id": "UgwTLnsPp3eOm5_QNEd4AaABAg",
+        "video_id": "4VHrvMutJQw",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 1600,
+        "signal_score": 5.807,
+        "text": "Mathematics formulas🧩🎯\r\n✅\r\n1. (α+в)²= α²+2αв+в²\r\n2. (α+в)²= (α-в)²+4αв\r\n3. (α-в)²= α²-2αв+в²\r\n4. (α-в)²= (α+в)²-4αв\r\n5. α² + в²= (α+в)² - 2αв.\r\n6. α² + в²= (α-в)² + 2αв.\r\n7. α²-в² =(α + в)(α - в)\r\n8. 2(α² + в²) = (α+ в)² + (α - в)²\r\n9. 4αв = (α + в)² -(α-в)²\r\n10. αв =1. (α + в + "
+      },
+      {
+        "comment_id": "UgyztK1o9TS6h5Ns5Wp4AaABAg",
+        "video_id": "rK9LXBiBlFs",
+        "channel_title": "Ritik Mishra - 9th & 10th",
+        "like_count": 1600,
+        "signal_score": 5.807,
+        "text": "Vote for live marathon please please Ritik sir"
+      },
+      {
+        "comment_id": "UgwlYQqJdo1yrpQO-qZ4AaABAg",
+        "video_id": "wIeiqvdVCJI",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 1500,
+        "signal_score": 6.265,
+        "text": "Anyone in aug. 2025 ?💀"
+      },
+      {
+        "comment_id": "UgxeW35f5ziXJZvWOgx4AaABAg",
+        "video_id": "mxeXcTjQiuM",
+        "channel_title": "Shobhit Nirwan - 9th",
+        "like_count": 1400,
+        "signal_score": 5.72,
+        "text": "1. (α+в)²= α²+2αв+в²\r\n2. (α+в)²= (α-в)²+4αв\r\n3. (α-в)²= α²-2αв+в²\r\n4. (α-в)²= (α+в)²-4αв\r\n5. α² + в²= (α+в)² - 2αв.\r\n6. α² + в²= (α-в)² + 2αв.\r\n7. α²-в² =(α + в)(α - в)\r\n8. 2(α² + в²) = (α+ в)² + (α - в)²\r\n9. 4αв = (α + в)² -(α-в)²\r\n10. αв =1. (α + в + ¢)² = α² + в² + ¢² + 2(αв +"
+      }
+    ]
+  }
+}

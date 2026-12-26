@@ -124,7 +124,7 @@ CREATE INDEX IF NOT EXISTS idx_chapters_video ON transcript_chapters(video_id, c
 """
 
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 
 
 def _table_exists(conn: sqlite3.Connection, table_name: str) -> bool:
@@ -156,8 +156,50 @@ def _migration_v1_video_chapters(conn: sqlite3.Connection) -> None:
     )
 
 
+def _migration_v2_question_signals(conn: sqlite3.Connection) -> None:
+    """Create generic book & question-type signal tables for videos and comments."""
+    if not _table_exists(conn, "video_question_signals"):
+        conn.execute(
+            """
+            CREATE TABLE video_question_signals (
+                video_id TEXT NOT NULL,
+                signal_kind TEXT NOT NULL,
+                signal_slug TEXT NOT NULL,
+                match_source TEXT NOT NULL,
+                hit_count INTEGER NOT NULL DEFAULT 1,
+                format_bucket TEXT NOT NULL DEFAULT 'long',
+                PRIMARY KEY (video_id, signal_kind, signal_slug, match_source),
+                FOREIGN KEY (video_id) REFERENCES videos(video_id)
+            )
+            """
+        )
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_vqs_kind_slug ON video_question_signals(signal_kind, signal_slug)"
+    )
+
+    if not _table_exists(conn, "comment_question_signals"):
+        conn.execute(
+            """
+            CREATE TABLE comment_question_signals (
+                comment_id TEXT NOT NULL,
+                video_id TEXT NOT NULL,
+                signal_kind TEXT NOT NULL,
+                signal_slug TEXT NOT NULL,
+                is_request INTEGER NOT NULL DEFAULT 0,
+                PRIMARY KEY (comment_id, signal_kind, signal_slug),
+                FOREIGN KEY (comment_id) REFERENCES comments(comment_id),
+                FOREIGN KEY (video_id) REFERENCES videos(video_id)
+            )
+            """
+        )
+    conn.execute(
+        "CREATE INDEX IF NOT EXISTS idx_cqs_kind_slug ON comment_question_signals(signal_kind, signal_slug, is_request)"
+    )
+
+
 MIGRATIONS = [
     (1, _migration_v1_video_chapters),
+    (2, _migration_v2_question_signals),
 ]
 
 
@@ -537,6 +579,97 @@ class ResearchDB:
         if promoted:
             self.conn.commit()
         return promoted
+
+    def promote_top_channels(self, track_id: str, target_count: int) -> int:
+        """Promote highest-ranked similar channels to role='top' until target_count is reached."""
+        target_count = int(target_count or 0)
+        if target_count <= 0:
+            return 0
+        current_top = int(
+            self.conn.execute(
+                "SELECT COUNT(*) FROM track_channels WHERE track_id = ? AND role = 'top'",
+                (track_id,),
+            ).fetchone()[0]
+        )
+        needed = target_count - current_top
+        if needed <= 0:
+            return 0
+        rows = self.conn.execute(
+            """
+            SELECT channel_id
+            FROM track_channels
+            WHERE track_id = ? AND role = 'similar'
+            ORDER BY rank ASC
+            LIMIT ?
+            """,
+            (track_id, needed),
+        ).fetchall()
+        for r in rows:
+            self.conn.execute(
+                "UPDATE track_channels SET role = 'top' WHERE track_id = ? AND channel_id = ?",
+                (track_id, r["channel_id"]),
+            )
+        if rows:
+            self.conn.commit()
+        return len(rows)
+
+    def replace_track_question_signals(
+        self,
+        track_id: str,
+        video_signals: Iterable[Dict[str, Any]],
+        comment_signals: Iterable[Dict[str, Any]],
+    ) -> None:
+        """Atomically replace stored book & question-type signals for all videos/comments in a track."""
+        self.conn.execute(
+            """
+            DELETE FROM video_question_signals
+            WHERE video_id IN (SELECT video_id FROM videos WHERE track_id = ?)
+            """,
+            (track_id,),
+        )
+        self.conn.execute(
+            """
+            DELETE FROM comment_question_signals
+            WHERE video_id IN (SELECT video_id FROM videos WHERE track_id = ?)
+            """,
+            (track_id,),
+        )
+        self.conn.executemany(
+            """
+            INSERT OR REPLACE INTO video_question_signals (
+                video_id, signal_kind, signal_slug, match_source, hit_count, format_bucket
+            ) VALUES (?, ?, ?, ?, ?, ?)
+            """,
+            [
+                (
+                    s["video_id"],
+                    s["signal_kind"],
+                    s["signal_slug"],
+                    s["match_source"],
+                    int(s.get("hit_count", 1)),
+                    s.get("format_bucket", "long"),
+                )
+                for s in video_signals
+            ],
+        )
+        self.conn.executemany(
+            """
+            INSERT OR REPLACE INTO comment_question_signals (
+                comment_id, video_id, signal_kind, signal_slug, is_request
+            ) VALUES (?, ?, ?, ?, ?)
+            """,
+            [
+                (
+                    s["comment_id"],
+                    s["video_id"],
+                    s["signal_kind"],
+                    s["signal_slug"],
+                    1 if s.get("is_request") else 0,
+                )
+                for s in comment_signals
+            ],
+        )
+        self.conn.commit()
 
     def compact(self) -> None:
         """Clear duplicate full_text where chapters exist and VACUUM."""

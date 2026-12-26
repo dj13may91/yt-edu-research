@@ -123,9 +123,11 @@ tracks:
       - "@mdsirclass9"
       - "@nexttoppers23"
       - "@vedantucbseclass"
-    top_channels: 9
+    top_channels: 15
     similar_channels_limit: 20
     videos_per_channel: 15
+    shorts_per_channel: 5
+    micro_per_channel: 5
     max_uploads_scan: 200
     min_duration_sec: 300
     top_comments: 50
