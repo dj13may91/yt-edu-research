@@ -1,11 +1,11 @@
 # Track Summary: `class_8_maths`
 
-Exported at: 2026-12-25T20:25:52+00:00
+Exported at: 2026-12-26T10:49:16+00:00
 
 ## Overview
-- **Top channels:** 5
-- **Similar channels:** 20
-- **Videos:** 74 (`<30m`: 31, `30m-1h`: 9, `1h-2h`: 24, `>2h`: 10)
+- **Top channels:** 15
+- **Similar channels:** 10
+- **Videos:** 235 (`<30m`: 110, `30m-1h`: 56, `1h-2h`: 55, `>2h`: 14)
 - **Comments stored:** 2595 (`missing_or_request`: 586, `liked`: 1454, `both`: 204, `other`: 351)
 - **Transcripts:** 73 ok, 1 no captions, 0 errors (~1,108,717 est. tokens total across full transcripts)
 
@@ -17,20 +17,20 @@ Exported at: 2026-12-25T20:25:52+00:00
 | 3 | Xylem class 8 CBSE | @xylemclass8cbse | 0 | 667,281 | 242.2 |
 | 4 | Physics Wallah Foundation | @PW-Foundation | 0 | 28,411,855 | 241.5 |
 | 5 | Mathematics Class 8 | @MathematicsClass8 | 0 | 34,219,464 | 229.3 |
+| 6 | Next Toppers Juniors | @NextToppers.Juniors | 0 | 1,667,126 | 167.2 |
+| 7 | BYJU'S - Class 6, 7 & 8 | @byjus-class-678 | 0 | 769,285 | 144.9 |
+| 8 | Ranveer Maths Juniors | @RanveerMathsJuniors | 0 | 380,819 | 129.8 |
+| 9 | PW ICSE Class 6, 7 & 8 | @pwicse_class6-7-8 | 0 | 96,713 | 123.9 |
+| 10 | Learning Notebook | @LearningNotebook | 0 | 113,749 | 118.6 |
+| 11 | Learn With Mansi Juniors  | @Class8LearnWithMansi | 0 | 866,955 | 102.4 |
+| 12 | Math Mantra | @mathmantra1 | 0 | 465,589 | 87.7 |
+| 13 | Crack the Concept  | @CrackTheConcepts | 0 | 403,144 | 87.1 |
+| 14 | JR Tutorials | @JRTutorials | 0 | 342,530 | 86.3 |
+| 15 | PW Little Champs 6th, 7th & 8th | @PWLittleChamps | 0 | 259,451 | 85.1 |
 
 ## Similar / Competitor Channels
 | Rank | Channel | Handle | Subscribers | Score |
 | ---: | --- | --- | ---: | ---: |
-| 6 | Next Toppers Juniors | @NextToppers.Juniors | 0 | 167.2 |
-| 7 | BYJU'S - Class 6, 7 & 8 | @byjus-class-678 | 0 | 144.9 |
-| 8 | Ranveer Maths Juniors | @RanveerMathsJuniors | 0 | 129.8 |
-| 9 | PW ICSE Class 6, 7 & 8 | @pwicse_class6-7-8 | 0 | 123.9 |
-| 10 | Learning Notebook | @LearningNotebook | 0 | 118.6 |
-| 11 | Learn With Mansi Juniors  | @Class8LearnWithMansi | 0 | 102.4 |
-| 12 | Math Mantra | @mathmantra1 | 0 | 87.7 |
-| 13 | Crack the Concept  | @CrackTheConcepts | 0 | 87.1 |
-| 14 | JR Tutorials | @JRTutorials | 0 | 86.3 |
-| 15 | PW Little Champs 6th, 7th & 8th | @PWLittleChamps | 0 | 85.1 |
 | 16 | Nexa Classes-Deepak Antil | @nexaclasses | 0 | 83.2 |
 | 17 | Maths With Ashish Sir | @mathswithashishsir-b7u | 0 | 81.7 |
 | 18 | Param TV | @ParamTV | 0 | 80.3 |
@@ -55,8 +55,8 @@ Exported at: 2026-12-25T20:25:52+00:00
 | `7I7Z_ddhUhE` | Physics Wallah Foundation | Comparing Quantities in One Shot (Part 1) / Maths - Class 8t | 1h53m | 3,476,560 | ok (20,361 tok) | 12 |
 | `nfC8ihzSG58` | Physics Wallah Foundation | Exponents and Powers in One Shot / Maths - Class 8th / Umang | 1h29m | 3,372,284 | ok (13,837 tok) | 9 |
 | `oCx6f3wNP1w` | Physics Wallah Foundation | Direct and Inverse Proportions in One Shot / Maths - Class 8 | 1h22m | 2,324,110 | ok (15,907 tok) | 9 |
+| `nU0gr9T3PN4` | JR Tutorials | 8th Maths / Chapter 1 Rational & Irrational Numbers / Lectur | 14m00s | 1,765,687 | missing | 0 |
 | `ypYpi2QSpao` | Physics Wallah Foundation | Mensuration in One Shot (Part 2) / Maths - Class 8th / Umang | 1h51m | 1,700,749 | ok (13,277 tok) | 12 |
 | `F2Gd_idGHOs` | Physics Wallah Foundation | Comparing Quantities in One Shot (Part 2) / Maths - Class 8t | 1h42m | 1,668,385 | ok (18,858 tok) | 11 |
 | `3nZvOWZhPjQ` | Physics Wallah Foundation | Cube and Cube Roots in One Shot  / Maths - Class 8th / Umang | 1h09m | 1,540,323 | ok (10,611 tok) | 7 |
 | `01nxKH9PNIs` | Physics Wallah Foundation | Data Handling in One Shot  / Maths - Class 8th / Umang / Phy | 1h41m | 1,502,639 | ok (14,053 tok) | 11 |
-| `877YmPOZxhU` | Magnet Brains | Class 8 Maths Chapter 1 / Rational Numbers Full Chapter Expl | 3h36m | 1,037,021 | ok (45,187 tok) | 14 |

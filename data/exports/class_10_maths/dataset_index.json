@@ -1,15 +1,15 @@
 {
   "track_id": "class_10_maths",
-  "exported_at": "2026-12-25T20:25:53+00:00",
+  "exported_at": "2026-12-26T10:42:47+00:00",
   "stats": {
-    "top_channels": 5,
-    "similar_channels": 20,
-    "videos": 75,
+    "top_channels": 15,
+    "similar_channels": 10,
+    "videos": 256,
     "duration_buckets": {
-      "under_30m": 10,
-      "30m_to_1h": 7,
-      "1h_to_2h": 15,
-      "over_2h": 43
+      "under_30m": 86,
+      "30m_to_1h": 40,
+      "1h_to_2h": 56,
+      "over_2h": 74
     },
     "comments_total": 3750,
     "comment_categories": {
@@ -41,18 +41,18 @@
   },
   "chapter_coverage": {
     "track_id": "class_10_maths",
-    "total_videos": 75,
-    "mapped_videos": 58,
-    "unmapped_videos": 17,
-    "multi_chapter_videos": 21,
+    "total_videos": 256,
+    "mapped_videos": 176,
+    "unmapped_videos": 80,
+    "multi_chapter_videos": 53,
     "chapters": [
       {
         "chapter_slug": "introduction_to_trigonometry",
-        "videos": 19,
+        "videos": 52,
         "captions_ok": 19,
         "no_captions": 0,
-        "total_views": 136340385,
-        "avg_views_per_day": 11255.6,
+        "total_views": 170491709,
+        "avg_views_per_day": 5962.4,
         "request_comments": 306,
         "top_subtags": {
           "missing_example_or_pyq": 26,
@@ -66,30 +66,12 @@
         ]
       },
       {
-        "chapter_slug": "polynomials",
-        "videos": 18,
-        "captions_ok": 18,
-        "no_captions": 0,
-        "total_views": 127737547,
-        "avg_views_per_day": 10777.8,
-        "request_comments": 294,
-        "top_subtags": {
-          "mistake_or_error": 21,
-          "concept_confusion": 19,
-          "missing_example_or_pyq": 18,
-          "notes_pdf_request": 10
-        },
-        "editions": [
-          "unknown"
-        ]
-      },
-      {
         "chapter_slug": "arithmetic_progressions",
-        "videos": 17,
+        "videos": 44,
         "captions_ok": 17,
         "no_captions": 0,
-        "total_views": 124649007,
-        "avg_views_per_day": 10705.9,
+        "total_views": 151789294,
+        "avg_views_per_day": 5318.7,
         "request_comments": 282,
         "top_subtags": {
           "missing_example_or_pyq": 32,
@@ -103,18 +85,18 @@
         ]
       },
       {
-        "chapter_slug": "real_numbers",
-        "videos": 15,
-        "captions_ok": 15,
+        "chapter_slug": "polynomials",
+        "videos": 46,
+        "captions_ok": 18,
         "no_captions": 0,
-        "total_views": 121621256,
-        "avg_views_per_day": 12515.1,
-        "request_comments": 242,
+        "total_views": 150452963,
+        "avg_views_per_day": 5527.9,
+        "request_comments": 294,
         "top_subtags": {
+          "mistake_or_error": 21,
+          "concept_confusion": 19,
           "missing_example_or_pyq": 18,
-          "mistake_or_error": 17,
-          "concept_confusion": 13,
-          "notes_pdf_request": 8
+          "notes_pdf_request": 10
         },
         "editions": [
           "ncert_rationalised",
@@ -123,11 +105,11 @@
       },
       {
         "chapter_slug": "triangles",
-        "videos": 17,
+        "videos": 47,
         "captions_ok": 17,
         "no_captions": 0,
-        "total_views": 116241521,
-        "avg_views_per_day": 10067.4,
+        "total_views": 145253747,
+        "avg_views_per_day": 5293.1,
         "request_comments": 279,
         "top_subtags": {
           "missing_example_or_pyq": 31,
@@ -141,30 +123,32 @@
         ]
       },
       {
-        "chapter_slug": "quadratic_equations",
-        "videos": 15,
+        "chapter_slug": "real_numbers",
+        "videos": 42,
         "captions_ok": 15,
         "no_captions": 0,
-        "total_views": 114003796,
-        "avg_views_per_day": 11892.4,
-        "request_comments": 255,
+        "total_views": 137569699,
+        "avg_views_per_day": 5220.3,
+        "request_comments": 242,
         "top_subtags": {
-          "concept_confusion": 19,
-          "mistake_or_error": 19,
-          "missing_example_or_pyq": 17,
-          "notes_pdf_request": 11
+          "missing_example_or_pyq": 18,
+          "mistake_or_error": 17,
+          "concept_confusion": 13,
+          "notes_pdf_request": 8
         },
         "editions": [
+          "ncert_old",
+          "ncert_rationalised",
           "unknown"
         ]
       },
       {
         "chapter_slug": "circles",
-        "videos": 14,
+        "videos": 39,
         "captions_ok": 14,
         "no_captions": 0,
-        "total_views": 109634416,
-        "avg_views_per_day": 12255.8,
+        "total_views": 134187314,
+        "avg_views_per_day": 6179.4,
         "request_comments": 219,
         "top_subtags": {
           "mistake_or_error": 25,
@@ -178,12 +162,31 @@
         ]
       },
       {
+        "chapter_slug": "quadratic_equations",
+        "videos": 36,
+        "captions_ok": 15,
+        "no_captions": 0,
+        "total_views": 127886382,
+        "avg_views_per_day": 5731.3,
+        "request_comments": 255,
+        "top_subtags": {
+          "concept_confusion": 19,
+          "mistake_or_error": 19,
+          "missing_example_or_pyq": 17,
+          "notes_pdf_request": 11
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
         "chapter_slug": "pair_linear_equations",
-        "videos": 14,
+        "videos": 35,
         "captions_ok": 14,
         "no_captions": 0,
-        "total_views": 107598938,
-        "avg_views_per_day": 11426.5,
+        "total_views": 116950639,
+        "avg_views_per_day": 4903.6,
         "request_comments": 210,
         "top_subtags": {
           "missing_example_or_pyq": 14,
@@ -192,54 +195,17 @@
           "notes_pdf_request": 9
         },
         "editions": [
-          "unknown"
-        ]
-      },
-      {
-        "chapter_slug": "statistics",
-        "videos": 13,
-        "captions_ok": 13,
-        "no_captions": 0,
-        "total_views": 105228118,
-        "avg_views_per_day": 12130.2,
-        "request_comments": 201,
-        "top_subtags": {
-          "mistake_or_error": 20,
-          "missing_example_or_pyq": 17,
-          "concept_confusion": 14,
-          "notes_pdf_request": 5
-        },
-        "editions": [
-          "ncert_rationalised",
-          "unknown"
-        ]
-      },
-      {
-        "chapter_slug": "surface_areas_volumes",
-        "videos": 13,
-        "captions_ok": 13,
-        "no_captions": 0,
-        "total_views": 103627739,
-        "avg_views_per_day": 12002.0,
-        "request_comments": 222,
-        "top_subtags": {
-          "mistake_or_error": 23,
-          "missing_example_or_pyq": 22,
-          "concept_confusion": 19,
-          "notes_pdf_request": 6
-        },
-        "editions": [
           "ncert_rationalised",
           "unknown"
         ]
       },
       {
         "chapter_slug": "coordinate_geometry",
-        "videos": 14,
+        "videos": 36,
         "captions_ok": 14,
         "no_captions": 0,
-        "total_views": 102650803,
-        "avg_views_per_day": 10614.9,
+        "total_views": 115113174,
+        "avg_views_per_day": 4764.4,
         "request_comments": 226,
         "top_subtags": {
           "missing_example_or_pyq": 28,
@@ -253,12 +219,31 @@
         ]
       },
       {
+        "chapter_slug": "statistics",
+        "videos": 29,
+        "captions_ok": 13,
+        "no_captions": 0,
+        "total_views": 114552571,
+        "avg_views_per_day": 6130.9,
+        "request_comments": 201,
+        "top_subtags": {
+          "mistake_or_error": 20,
+          "missing_example_or_pyq": 17,
+          "concept_confusion": 14,
+          "notes_pdf_request": 5
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
         "chapter_slug": "areas_related_to_circles",
-        "videos": 12,
+        "videos": 19,
         "captions_ok": 12,
         "no_captions": 0,
-        "total_views": 100223754,
-        "avg_views_per_day": 12555.5,
+        "total_views": 113785073,
+        "avg_views_per_day": 10031.9,
         "request_comments": 199,
         "top_subtags": {
           "mistake_or_error": 24,
@@ -272,18 +257,18 @@
         ]
       },
       {
-        "chapter_slug": "probability",
-        "videos": 12,
-        "captions_ok": 12,
+        "chapter_slug": "surface_areas_volumes",
+        "videos": 28,
+        "captions_ok": 13,
         "no_captions": 0,
-        "total_views": 98770485,
-        "avg_views_per_day": 12533.8,
-        "request_comments": 184,
+        "total_views": 113298308,
+        "avg_views_per_day": 6277.3,
+        "request_comments": 222,
         "top_subtags": {
-          "missing_example_or_pyq": 17,
-          "mistake_or_error": 12,
-          "concept_confusion": 10,
-          "notes_pdf_request": 8
+          "mistake_or_error": 23,
+          "missing_example_or_pyq": 22,
+          "concept_confusion": 19,
+          "notes_pdf_request": 6
         },
         "editions": [
           "ncert_rationalised",
@@ -292,17 +277,36 @@
       },
       {
         "chapter_slug": "applications_of_trigonometry",
-        "videos": 11,
+        "videos": 17,
         "captions_ok": 11,
         "no_captions": 0,
-        "total_views": 98006382,
-        "avg_views_per_day": 13517.6,
+        "total_views": 104199048,
+        "avg_views_per_day": 9858.6,
         "request_comments": 181,
         "top_subtags": {
           "missing_example_or_pyq": 14,
           "mistake_or_error": 12,
           "concept_confusion": 11,
           "notes_pdf_request": 7
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "probability",
+        "videos": 23,
+        "captions_ok": 12,
+        "no_captions": 0,
+        "total_views": 103666153,
+        "avg_views_per_day": 6861.1,
+        "request_comments": 184,
+        "top_subtags": {
+          "missing_example_or_pyq": 17,
+          "mistake_or_error": 12,
+          "concept_confusion": 10,
+          "notes_pdf_request": 8
         },
         "editions": [
           "ncert_rationalised",
@@ -361,9 +365,7 @@
       "view_count": 42057751,
       "video_count": 0,
       "relevance_score": 175.238
-    }
-  ],
-  "similar_channels": [
+    },
     {
       "rank": 6,
       "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
@@ -371,6 +373,7 @@
       "title": "Mission JEET",
       "subscriber_count": 0,
       "view_count": 21923799,
+      "video_count": 0,
       "relevance_score": 166.409
     },
     {
@@ -380,6 +383,7 @@
       "title": "MD Sir",
       "subscriber_count": 0,
       "view_count": 894283,
+      "video_count": 0,
       "relevance_score": 152.515
     },
     {
@@ -389,6 +393,7 @@
       "title": "Science and Fun Education ",
       "subscriber_count": 0,
       "view_count": 826383,
+      "video_count": 0,
       "relevance_score": 152.172
     },
     {
@@ -398,6 +403,7 @@
       "title": "Xylem Class 10 CBSE",
       "subscriber_count": 0,
       "view_count": 444960,
+      "video_count": 0,
       "relevance_score": 142.483
     },
     {
@@ -407,6 +413,7 @@
       "title": "Shobhit Bhaiya (Oneshot)",
       "subscriber_count": 0,
       "view_count": 2704807,
+      "video_count": 0,
       "relevance_score": 138.321
     },
     {
@@ -416,6 +423,7 @@
       "title": "Vedantu Master Tamil",
       "subscriber_count": 0,
       "view_count": 212916,
+      "video_count": 0,
       "relevance_score": 127.282
     },
     {
@@ -425,6 +433,7 @@
       "title": "PW Foundation English",
       "subscriber_count": 0,
       "view_count": 59270,
+      "video_count": 0,
       "relevance_score": 115.728
     },
     {
@@ -434,6 +443,7 @@
       "title": "Dear Sir",
       "subscriber_count": 0,
       "view_count": 203282,
+      "video_count": 0,
       "relevance_score": 115.081
     },
     {
@@ -443,6 +453,7 @@
       "title": "Pankaj study centre",
       "subscriber_count": 0,
       "view_count": 6882750,
+      "video_count": 0,
       "relevance_score": 105.378
     },
     {
@@ -452,8 +463,11 @@
       "title": "Shobhit Nirwan",
       "subscriber_count": 0,
       "view_count": 7368818,
+      "video_count": 0,
       "relevance_score": 99.674
-    },
+    }
+  ],
+  "similar_channels": [
     {
       "rank": 16,
       "channel_id": "UCvy4HYb8U3eP-smQnJs9T2A",
@@ -554,6 +568,7 @@
       "published_at": "2025-01-25",
       "duration_sec": 16754,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 18710748,
       "views_per_day": 26737.1,
       "like_count": 376200,
@@ -856,6 +871,7 @@
       "published_at": "2025-10-26",
       "duration_sec": 16010,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 12736917,
       "views_per_day": 29912.6,
       "like_count": 197201,
@@ -1118,6 +1134,7 @@
       "published_at": "2025-02-01",
       "duration_sec": 8893,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 12619724,
       "views_per_day": 18215.4,
       "like_count": 251832,
@@ -1303,6 +1320,7 @@
       "published_at": "2025-08-11",
       "duration_sec": 10242,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 11172165,
       "views_per_day": 22264.0,
       "like_count": 249385,
@@ -1440,6 +1458,7 @@
       "published_at": "2025-01-27",
       "duration_sec": 14037,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 10331487,
       "views_per_day": 14805.7,
       "like_count": 221911,
@@ -1690,6 +1709,32 @@
       }
     },
     {
+      "video_id": "c4s8NxJ7Swk",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Triangles One Shot 🔥 | Class 10 Maths Chapter 6 | #14Days14Chapters",
+      "published_at": "2026-02-01",
+      "duration_sec": 19924,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 9824720,
+      "views_per_day": 29913.1,
+      "like_count": 251598,
+      "comment_count": 45000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/c4s8NxJ7Swk/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "p_yr53bhesU",
       "channel_id": "UCwDWzhNMMq8WqsvX6_TO2eQ",
       "channel_title": "Maths By Shobhit Nirwan",
@@ -1697,6 +1742,7 @@
       "published_at": "2025-02-04",
       "duration_sec": 9854,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 9270660,
       "views_per_day": 13439.5,
       "like_count": 245700,
@@ -1899,6 +1945,7 @@
       "published_at": "2025-03-01",
       "duration_sec": 27320,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 9211688,
       "views_per_day": 13856.2,
       "like_count": 290324,
@@ -1982,6 +2029,31 @@
       }
     },
     {
+      "video_id": "2wYLgSGVNqY",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Trigonometry One Shot 🔥 | Class 10 Maths Chapter 8 | #14Days14Chapters",
+      "published_at": "2026-02-02",
+      "duration_sec": 20090,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 8080507,
+      "views_per_day": 24677.6,
+      "like_count": 226374,
+      "comment_count": 30000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2wYLgSGVNqY/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "fFncQze5dBc",
       "channel_id": "UCwDWzhNMMq8WqsvX6_TO2eQ",
       "channel_title": "Maths By Shobhit Nirwan",
@@ -1989,6 +2061,7 @@
       "published_at": "2025-02-06",
       "duration_sec": 8832,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 7930508,
       "views_per_day": 11530.2,
       "like_count": 206013,
@@ -2174,6 +2247,7 @@
       "published_at": "2025-02-05",
       "duration_sec": 12391,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 7832856,
       "views_per_day": 11371.7,
       "like_count": 185029,
@@ -2406,6 +2480,32 @@
       }
     },
     {
+      "video_id": "-TAiisX9mUU",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Maths Maha Marathons | Day 1 | Shobhit Nirwan",
+      "published_at": "2026-02-15",
+      "duration_sec": 27524,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 7715238,
+      "views_per_day": 24536.3,
+      "like_count": 220105,
+      "comment_count": 19000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/-TAiisX9mUU/hqdefault.jpg",
+      "chapter_slugs": [
+        "areas_related_to_circles",
+        "circles",
+        "polynomials",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "nxo1ItY3oTo",
       "channel_id": "UCvc7GHr7u6l7Af4t78z790A",
       "channel_title": "Ritik Mishra - 9th & 10th",
@@ -2413,6 +2513,7 @@
       "published_at": "2025-11-10",
       "duration_sec": 15121,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 7586090,
       "views_per_day": 18466.4,
       "like_count": 127081,
@@ -2846,6 +2947,7 @@
       "published_at": "2025-12-02",
       "duration_sec": 16597,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 7518355,
       "views_per_day": 19337.1,
       "like_count": 85586,
@@ -3378,6 +3480,7 @@
       "published_at": "2025-02-03",
       "duration_sec": 4891,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 7499507,
       "views_per_day": 10856.2,
       "like_count": 229765,
@@ -3489,6 +3592,31 @@
       }
     },
     {
+      "video_id": "zPKdZKBG4oQ",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Arithmetic Progression Class 10 in One Shot 🔥 | Class 10 Maths Chapter 5 AP | Shobhit Nirwan",
+      "published_at": "2023-11-06",
+      "duration_sec": 5960,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 7372553,
+      "views_per_day": 6430.8,
+      "like_count": 142018,
+      "comment_count": 17000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zPKdZKBG4oQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "wYshjXUHgLA",
       "channel_id": "UCwDWzhNMMq8WqsvX6_TO2eQ",
       "channel_title": "Maths By Shobhit Nirwan",
@@ -3496,6 +3624,7 @@
       "published_at": "2025-01-29",
       "duration_sec": 11628,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 7299488,
       "views_per_day": 10490.7,
       "like_count": 162128,
@@ -3726,6 +3855,7 @@
       "published_at": "2025-08-26",
       "duration_sec": 10798,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 7194071,
       "views_per_day": 14778.2,
       "like_count": 161086,
@@ -3891,6 +4021,7 @@
       "published_at": "2025-01-28",
       "duration_sec": 13417,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 7079364,
       "views_per_day": 10159.7,
       "like_count": 165175,
@@ -4148,6 +4279,7 @@
       "published_at": "2025-03-07",
       "duration_sec": 19679,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 6728749,
       "views_per_day": 10213.6,
       "like_count": 222281,
@@ -4250,6 +4382,7 @@
       "published_at": "2025-12-13",
       "duration_sec": 13286,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 6696589,
       "views_per_day": 17725.0,
       "like_count": 68314,
@@ -4557,6 +4690,7 @@
       "published_at": "2026-01-20",
       "duration_sec": 7851,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 6335043,
       "views_per_day": 18643.2,
       "like_count": 58510,
@@ -4748,6 +4882,7 @@
       "published_at": "2025-09-21",
       "duration_sec": 11489,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 6224200,
       "views_per_day": 13507.2,
       "like_count": 128736,
@@ -5192,6 +5327,29 @@
       }
     },
     {
+      "video_id": "3OjsZSomIhg",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Maths Maha Marathon - FINAL REVISION 🔥 | Shobhit Nirwan",
+      "published_at": "2026-02-16",
+      "duration_sec": 6188,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 6206452,
+      "views_per_day": 19800.9,
+      "like_count": 329349,
+      "comment_count": 46000,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3OjsZSomIhg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "NUsxSiOpW54",
       "channel_id": "UCwDWzhNMMq8WqsvX6_TO2eQ",
       "channel_title": "Maths By Shobhit Nirwan",
@@ -5199,6 +5357,7 @@
       "published_at": "2025-02-02",
       "duration_sec": 13644,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 6045340,
       "views_per_day": 8738.5,
       "like_count": 146795,
@@ -5456,6 +5615,7 @@
       "published_at": "2025-10-07",
       "duration_sec": 11843,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 5856276,
       "views_per_day": 13166.0,
       "like_count": 127793,
@@ -5637,6 +5797,7 @@
       "published_at": "2026-01-16",
       "duration_sec": 9483,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 5621612,
       "views_per_day": 16351.2,
       "like_count": 42948,
@@ -5817,6 +5978,7 @@
       "published_at": "2026-01-14",
       "duration_sec": 8977,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 5536621,
       "views_per_day": 16010.8,
       "like_count": 45186,
@@ -5937,6 +6099,31 @@
       }
     },
     {
+      "video_id": "tnpV2VhiQnE",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Circles One Shot 🔥 | Class 10 Maths Chapter 10 | #14Days14Chapters",
+      "published_at": "2026-02-04",
+      "duration_sec": 16004,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 5523106,
+      "views_per_day": 16971.1,
+      "like_count": 175449,
+      "comment_count": 24000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tnpV2VhiQnE/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "rEg_uRmnNNg",
       "channel_id": "UCwDWzhNMMq8WqsvX6_TO2eQ",
       "channel_title": "Maths By Shobhit Nirwan",
@@ -5944,6 +6131,7 @@
       "published_at": "2025-01-26",
       "duration_sec": 14655,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 5514028,
       "views_per_day": 7890.7,
       "like_count": 149282,
@@ -6219,6 +6407,7 @@
       "published_at": "2026-01-09",
       "duration_sec": 11139,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 5372179,
       "views_per_day": 15313.9,
       "like_count": 34265,
@@ -6536,6 +6725,7 @@
       "published_at": "2025-12-23",
       "duration_sec": 8577,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 5360904,
       "views_per_day": 14575.4,
       "like_count": 36381,
@@ -6691,6 +6881,7 @@
       "published_at": "2025-03-02",
       "duration_sec": 20618,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 5200691,
       "views_per_day": 7834.7,
       "like_count": 212419,
@@ -6762,6 +6953,7 @@
       "published_at": "2025-03-03",
       "duration_sec": 20178,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 5182735,
       "views_per_day": 7819.4,
       "like_count": 196123,
@@ -6827,6 +7019,54 @@
       }
     },
     {
+      "video_id": "JTUwU3VJMqI",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Maths Maha Marathons | Day 2 | Shobhit Nirwan",
+      "published_at": "2026-02-16",
+      "duration_sec": 16854,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4989361,
+      "views_per_day": 15918.0,
+      "like_count": 169173,
+      "comment_count": 11000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/JTUwU3VJMqI/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Uill15OhzjE",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Polynomials One Shot 🔥 | Class 10 Maths Chapter 2 | #14Days14Chapters",
+      "published_at": "2026-02-10",
+      "duration_sec": 13204,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4923516,
+      "views_per_day": 15412.8,
+      "like_count": 130655,
+      "comment_count": 16000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Uill15OhzjE/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "mzGNPPylIog",
       "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
       "channel_title": "GREEN Board",
@@ -6834,6 +7074,7 @@
       "published_at": "2023-08-28",
       "duration_sec": 5488,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4609063,
       "views_per_day": 3791.0,
       "like_count": 48999,
@@ -6953,6 +7194,80 @@
       }
     },
     {
+      "video_id": "fnipHHsib94",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Some Applications of Trigonometry One Shot 🔥 | Class 10 Maths Ch 9 | #14Days14Chapters",
+      "published_at": "2026-02-03",
+      "duration_sec": 13052,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4583631,
+      "views_per_day": 14041.2,
+      "like_count": 143893,
+      "comment_count": 20000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/fnipHHsib94/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "7wYSGOJcK10",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Real Numbers One Shot 🔥 | Class 10 Maths Ch 1 | #14Days14Chapters",
+      "published_at": "2026-02-09",
+      "duration_sec": 13664,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4426514,
+      "views_per_day": 13813.8,
+      "like_count": 125497,
+      "comment_count": 17000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7wYSGOJcK10/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "mDV43Sdoq2Y",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Pair of Linear Eq in 2 Variables One Shot 🔥 | Class 10 Maths Ch 3 | #14Days14Chapters",
+      "published_at": "2026-02-11",
+      "duration_sec": 17046,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4352016,
+      "views_per_day": 13666.6,
+      "like_count": 115971,
+      "comment_count": 15000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mDV43Sdoq2Y/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "BFXeD4KmJ4g",
       "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
       "channel_title": "GREEN Board",
@@ -6960,6 +7275,7 @@
       "published_at": "2023-08-17",
       "duration_sec": 4289,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4253191,
       "views_per_day": 3466.9,
       "like_count": 50931,
@@ -7061,6 +7377,31 @@
       }
     },
     {
+      "video_id": "buTk-CqJlIA",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Arithmetic Progressions One Shot 🔥 | Class 10 Maths Chapter 5 | #14Days14Chapters",
+      "published_at": "2026-02-14",
+      "duration_sec": 18370,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4252797,
+      "views_per_day": 13482.0,
+      "like_count": 139741,
+      "comment_count": 13000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/buTk-CqJlIA/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "HeegfKjkNbY",
       "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
       "channel_title": "GREEN Board",
@@ -7068,6 +7409,7 @@
       "published_at": "2023-11-20",
       "duration_sec": 6547,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4187282,
       "views_per_day": 3699.7,
       "like_count": 43774,
@@ -7248,6 +7590,58 @@
       }
     },
     {
+      "video_id": "a9P3hJ7VcrM",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Statistics One Shot 🔥 | Class 10 Maths Ch 13 | #14Days14Chapters",
+      "published_at": "2026-02-07",
+      "duration_sec": 9696,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4133639,
+      "views_per_day": 12819.8,
+      "like_count": 117072,
+      "comment_count": 18000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/a9P3hJ7VcrM/hqdefault.jpg",
+      "chapter_slugs": [
+        "areas_related_to_circles",
+        "circles",
+        "statistics"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "UkstzZACyQ8",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Quadratic Equations One Shot 🔥 | Class 10 Maths Chapter 4 | #14Days14Chapters",
+      "published_at": "2026-02-12",
+      "duration_sec": 14754,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4033156,
+      "views_per_day": 12705.2,
+      "like_count": 124829,
+      "comment_count": 16000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UkstzZACyQ8/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadratic_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "_uv3nTo_Shk",
       "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
       "channel_title": "GREEN Board",
@@ -7255,6 +7649,7 @@
       "published_at": "2024-05-21",
       "duration_sec": 4358,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 4030519,
       "views_per_day": 4248.0,
       "like_count": 50966,
@@ -7402,6 +7797,31 @@
       }
     },
     {
+      "video_id": "nL48cLNpdOE",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Surface Areas and Volumes One Shot 🔥 | Class 10 Maths Chapter 12 | #14Days14Chapters",
+      "published_at": "2026-02-06",
+      "duration_sec": 7586,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4023060,
+      "views_per_day": 12438.3,
+      "like_count": 120773,
+      "comment_count": 20000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nL48cLNpdOE/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "imfKNy2LAGk",
       "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
       "channel_title": "GREEN Board",
@@ -7409,6 +7829,7 @@
       "published_at": "2023-12-25",
       "duration_sec": 4569,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3828853,
       "views_per_day": 3490.9,
       "like_count": 39514,
@@ -7536,6 +7957,31 @@
       }
     },
     {
+      "video_id": "pVgBUVf-oTM",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Coordinate Geometry One Shot 🔥 | Class 10 Maths Ch 7 | #14Days14Chapters",
+      "published_at": "2026-02-13",
+      "duration_sec": 16056,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 3813842,
+      "views_per_day": 12052.2,
+      "like_count": 115555,
+      "comment_count": 14000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pVgBUVf-oTM/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "qUqFGrk5T0A",
       "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
       "channel_title": "GREEN Board",
@@ -7543,6 +7989,7 @@
       "published_at": "2023-11-18",
       "duration_sec": 3715,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3792685,
       "views_per_day": 3345.1,
       "like_count": 39543,
@@ -7704,6 +8151,7 @@
       "published_at": "2024-09-24",
       "duration_sec": 3348,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 3228268,
       "views_per_day": 3923.5,
       "like_count": 32497,
@@ -7793,6 +8241,7 @@
       "published_at": "2025-11-24",
       "duration_sec": 10787,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 3145815,
       "views_per_day": 7927.9,
       "like_count": 80833,
@@ -8189,6 +8638,7 @@
       "published_at": "2024-09-03",
       "duration_sec": 2413,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 3103062,
       "views_per_day": 3677.5,
       "like_count": 31714,
@@ -8268,6 +8718,7 @@
       "published_at": "2023-11-26",
       "duration_sec": 5738,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2839447,
       "views_per_day": 2522.1,
       "like_count": 31934,
@@ -8401,6 +8852,7 @@
       "published_at": "2024-08-27",
       "duration_sec": 2151,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 2714073,
       "views_per_day": 3190.0,
       "like_count": 26954,
@@ -8472,6 +8924,7 @@
       "published_at": "2024-11-04",
       "duration_sec": 6418,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2535913,
       "views_per_day": 3243.7,
       "like_count": 30515,
@@ -8608,6 +9061,7 @@
       "published_at": "2023-12-07",
       "duration_sec": 2165,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 2430019,
       "views_per_day": 2179.8,
       "like_count": 33701,
@@ -8678,6 +9132,7 @@
       "published_at": "2023-09-08",
       "duration_sec": 3295,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 2410314,
       "views_per_day": 2000.6,
       "like_count": 28397,
@@ -8768,6 +9223,7 @@
       "published_at": "2026-02-21",
       "duration_sec": 333,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 2283481,
       "views_per_day": 7418.6,
       "like_count": 122821,
@@ -8810,6 +9266,7 @@
       "published_at": "2024-09-25",
       "duration_sec": 3079,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 2228647,
       "views_per_day": 2711.9,
       "like_count": 25680,
@@ -8901,6 +9358,7 @@
       "published_at": "2023-11-27",
       "duration_sec": 4081,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 2144815,
       "views_per_day": 1906.8,
       "like_count": 22579,
@@ -9034,6 +9492,7 @@
       "published_at": "2025-03-09",
       "duration_sec": 6504,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1886523,
       "views_per_day": 2872.3,
       "like_count": 31661,
@@ -9169,6 +9628,7 @@
       "published_at": "2024-12-11",
       "duration_sec": 1055,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 1720012,
       "views_per_day": 2309.3,
       "like_count": 33582,
@@ -9216,6 +9676,29 @@
       }
     },
     {
+      "video_id": "Xea-qgzR030",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Class 10th Maths - 25 Most Expected Questions 🔥 | Half Yearly Exams",
+      "published_at": "2025-09-06",
+      "duration_sec": 5754,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1550356,
+      "views_per_day": 3254.0,
+      "like_count": 51442,
+      "comment_count": 3000,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Xea-qgzR030/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "G4ei87_yUMU",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -9223,6 +9706,7 @@
       "published_at": "2025-03-09",
       "duration_sec": 12990,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1343313,
       "views_per_day": 2045.2,
       "like_count": 23106,
@@ -9457,6 +9941,7 @@
       "published_at": "2025-03-07",
       "duration_sec": 12741,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1312397,
       "views_per_day": 1992.1,
       "like_count": 23302,
@@ -9684,6 +10169,27 @@
       }
     },
     {
+      "video_id": "TmrkmcY9flc",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Class 10th 2027 Maths Exam Toughest होगा?? 🤯 | Shobhit Nirwan",
+      "published_at": "2026-09-25",
+      "duration_sec": 438,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1258844,
+      "views_per_day": 13617.2,
+      "like_count": 27147,
+      "comment_count": 3100,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/TmrkmcY9flc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "21H8oo3nxP0",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -9691,6 +10197,7 @@
       "published_at": "2025-03-07",
       "duration_sec": 9315,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 1234257,
       "views_per_day": 1873.5,
       "like_count": 20184,
@@ -9864,6 +10371,104 @@
       }
     },
     {
+      "video_id": "bu8jHS83KV0",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Triangles class 10 maths one shot revision By Shobhit nirwan sir Board preparation",
+      "published_at": "2025-02-05",
+      "duration_sec": 925,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1233448,
+      "views_per_day": 1789.0,
+      "like_count": 0,
+      "comment_count": 2300,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bu8jHS83KV0/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "pYxpQz8KMKY",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 13.1 class 10th || Ncert Sankhyiki  Exercises 13.1 one shot || by Pankaj sir",
+      "published_at": "2024-12-02",
+      "duration_sec": 4305,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1214754,
+      "views_per_day": 1610.1,
+      "like_count": 20732,
+      "comment_count": 2500,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pYxpQz8KMKY/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "yGx2beLEhNA",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Maths PRESENTATION LAST MINUTE TIPS🔥| Avoid These Mistakes!!| Class 10 & 12 Term 2",
+      "published_at": "2022-05-03",
+      "duration_sec": 936,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1212198,
+      "views_per_day": 713.7,
+      "like_count": 87558,
+      "comment_count": 5800,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/yGx2beLEhNA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "olY7lA63XwI",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Arithmetic progression class 10 Math one shot revision by Shobhit nirwan sir With ques/ans",
+      "published_at": "2025-02-02",
+      "duration_sec": 872,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1176673,
+      "views_per_day": 1699.3,
+      "like_count": 0,
+      "comment_count": 2100,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/olY7lA63XwI/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "S6hCiHmky_U",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -9871,6 +10476,7 @@
       "published_at": "2024-12-21",
       "duration_sec": 567,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 1166150,
       "views_per_day": 1587.0,
       "like_count": 17879,
@@ -9918,6 +10524,7 @@
       "published_at": "2024-12-03",
       "duration_sec": 1698,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 1150983,
       "views_per_day": 1528.9,
       "like_count": 18926,
@@ -9976,6 +10583,118 @@
       }
     },
     {
+      "video_id": "xa2jbXj8z4g",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Class 10th Maths FINAL STRATEGY 🔥 | Last Minute Tips | Presentation | Time Management",
+      "published_at": "2026-02-13",
+      "duration_sec": 1321,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1150142,
+      "views_per_day": 3634.6,
+      "like_count": 82091,
+      "comment_count": 12000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/xa2jbXj8z4g/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ENYRs6c3EcQ",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Class 10th- Maths Periodic Test Marathon 🔥 | Shobhit Nirwan",
+      "published_at": "2024-07-01",
+      "duration_sec": 21150,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1149318,
+      "views_per_day": 1265.1,
+      "like_count": 36211,
+      "comment_count": 1700,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ENYRs6c3EcQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "KMBezPFHajQ",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "How I Scored 95 in Maths in Class 10th & 12th | Maths Strategy to Score 95%",
+      "published_at": "2022-11-12",
+      "duration_sec": 913,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1096012,
+      "views_per_day": 728.0,
+      "like_count": 59899,
+      "comment_count": 5400,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/KMBezPFHajQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "q1SnGIMgj5s",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Class 10 Maths Previous Year (2009-2020) *Topic wise* Analysis | Must Watch 🔥",
+      "published_at": "2021-01-11",
+      "duration_sec": 589,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1060034,
+      "views_per_day": 487.3,
+      "like_count": 53255,
+      "comment_count": 7200,
+      "title_patterns": [
+        "pyq"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/q1SnGIMgj5s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "JlfSh_NITi8",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Quadratic equations One shot revision class 10 maths by Shobhit nirwan sir Board preparation",
+      "published_at": "2025-02-04",
+      "duration_sec": 1076,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1028029,
+      "views_per_day": 1488.9,
+      "like_count": 0,
+      "comment_count": 1600,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JlfSh_NITi8/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadratic_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "iAzxh5vDSRs",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -9983,6 +10702,7 @@
       "published_at": "2025-03-07",
       "duration_sec": 9960,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 998413,
       "views_per_day": 1515.5,
       "like_count": 19042,
@@ -10146,6 +10866,7 @@
       "published_at": "2026-02-15",
       "duration_sec": 837,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 946279,
       "views_per_day": 3015.5,
       "like_count": 43176,
@@ -10189,6 +10910,30 @@
       }
     },
     {
+      "video_id": "KkYtBoJuKwg",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 1.1 class 10th one shot || Ncert class 10th exercise 1.1 full solutions by Pankaj sir",
+      "published_at": "2026-03-04",
+      "duration_sec": 3455,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 921157,
+      "views_per_day": 3096.9,
+      "like_count": 18996,
+      "comment_count": 2200,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/KkYtBoJuKwg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "vHfuTThhW0M",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -10196,6 +10941,7 @@
       "published_at": "2025-03-07",
       "duration_sec": 8964,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 921073,
       "views_per_day": 1398.1,
       "like_count": 14360,
@@ -10360,6 +11106,117 @@
       }
     },
     {
+      "video_id": "IcgY8Z_wfK4",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Maths Final GAP Strategy To Score 95% 🔥 | Class 10th | Shobhit Nirwan",
+      "published_at": "2024-03-07",
+      "duration_sec": 333,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 911668,
+      "views_per_day": 889.9,
+      "like_count": 83125,
+      "comment_count": 16000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/IcgY8Z_wfK4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xxYWbhKHVlw",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Complete Maths in 14 Days - 14 DAYS 14 CHAPTERS 🔥 | Class 10th | Check Description",
+      "published_at": "2025-01-23",
+      "duration_sec": 273,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 907732,
+      "views_per_day": 1292.2,
+      "like_count": 68111,
+      "comment_count": 8700,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xxYWbhKHVlw/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bUsy1iwaWVk",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Real Number class 10 maths by shobhit nirwan One shot revision + Most probably Important questions",
+      "published_at": "2025-01-31",
+      "duration_sec": 1528,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 906946,
+      "views_per_day": 1306.0,
+      "like_count": 0,
+      "comment_count": 1400,
+      "title_patterns": [
+        "one_shot",
+        "important_questions",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bUsy1iwaWVk/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Mkb5AwroEJM",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Trigonometry Class 10 Maths One Shot 🔥 | Class 10 Maths Chapter 8 | Shobhit Nirwan| Board preparatio",
+      "published_at": "2025-02-03",
+      "duration_sec": 872,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 898715,
+      "views_per_day": 1299.8,
+      "like_count": 0,
+      "comment_count": 1300,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Mkb5AwroEJM/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "ZCcVfJ8f32E",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -10367,6 +11224,7 @@
       "published_at": "2026-08-13",
       "duration_sec": 1229,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 876038,
       "views_per_day": 6498.6,
       "like_count": 5327,
@@ -10505,6 +11363,74 @@
       }
     },
     {
+      "video_id": "GR76k690CG0",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 8 | Introduction to Trigonometry | Exercise 8.3 Solutions",
+      "published_at": "2024-08-09",
+      "duration_sec": 4426,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 873539,
+      "views_per_day": 1004.7,
+      "like_count": 11965,
+      "comment_count": 1100,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/GR76k690CG0/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "OeHuAGLwpTI",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 8 | Introduction to Trigonometry | Exercise 8.1 Solutions",
+      "published_at": "2024-08-05",
+      "duration_sec": 3394,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 850376,
+      "views_per_day": 973.6,
+      "like_count": 10378,
+      "comment_count": 1000,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/OeHuAGLwpTI/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "EXAkGQGpP7E",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -10512,6 +11438,7 @@
       "published_at": "2025-03-07",
       "duration_sec": 12098,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 845636,
       "views_per_day": 1283.6,
       "like_count": 12858,
@@ -10731,6 +11658,27 @@
       }
     },
     {
+      "video_id": "7wHmh9FKoS0",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Class 10th Maths 100/100 Bahubali Strategy 🔥 + BIG SURPRISE !!",
+      "published_at": "2023-10-18",
+      "duration_sec": 1178,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 838577,
+      "views_per_day": 719.5,
+      "like_count": 33373,
+      "comment_count": 10000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/7wHmh9FKoS0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "hV39cDu8E7c",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -10738,6 +11686,7 @@
       "published_at": "2025-02-12",
       "duration_sec": 11257,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 818994,
       "views_per_day": 1201.2,
       "like_count": 18045,
@@ -10944,6 +11893,7 @@
       "published_at": "2026-02-02",
       "duration_sec": 12578,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 803928,
       "views_per_day": 2460.0,
       "like_count": 11540,
@@ -11163,6 +12113,77 @@
       }
     },
     {
+      "video_id": "UVhI2bPC5CU",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Cordinate geometry class 10 maths by Shobhit nirwan sir oneshot revision with concept Board",
+      "published_at": "2025-02-07",
+      "duration_sec": 737,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 794844,
+      "views_per_day": 1156.2,
+      "like_count": 0,
+      "comment_count": 1600,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UVhI2bPC5CU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "HL1tfxf8Ogk",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "pair of leniar equation class 10 math one shot revision Concept By Shobhit nirwan sir",
+      "published_at": "2025-02-04",
+      "duration_sec": 1016,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 748353,
+      "views_per_day": 1083.9,
+      "like_count": 0,
+      "comment_count": 826,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/HL1tfxf8Ogk/hqdefault.jpg",
+      "chapter_slugs": [
+        "pair_linear_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "GyxwAJ6GY9g",
+      "channel_id": "UCwDWzhNMMq8WqsvX6_TO2eQ",
+      "channel_title": "Maths By Shobhit Nirwan",
+      "title": "Class 10th CBSE Topper Who Scored 100/100 in Maths and 99.8 % in Total 🔥",
+      "published_at": "2025-05-14",
+      "duration_sec": 57,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 719341,
+      "views_per_day": 1216.2,
+      "like_count": 24090,
+      "comment_count": 399,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/GyxwAJ6GY9g/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "LwQhGkeQ5_k",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -11170,6 +12191,7 @@
       "published_at": "2025-08-16",
       "duration_sec": 7075,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 715827,
       "views_per_day": 1440.9,
       "like_count": 10469,
@@ -11540,6 +12562,30 @@
       }
     },
     {
+      "video_id": "JcHxTH253hk",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 1.2 class 10th one shot || Ncert class 10th exercise 1.2 full solutions by Pankaj sir",
+      "published_at": "2026-03-09",
+      "duration_sec": 1872,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 671790,
+      "views_per_day": 2297.2,
+      "like_count": 15878,
+      "comment_count": 1100,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JcHxTH253hk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "yQl8wwlrGL8",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -11547,6 +12593,7 @@
       "published_at": "2026-08-25",
       "duration_sec": 1216,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 669424,
       "views_per_day": 5451.1,
       "like_count": 3281,
@@ -11667,6 +12714,58 @@
       }
     },
     {
+      "video_id": "nte5xnNPoMs",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 2.2 class 10th || Ncert class 10th math exercise 2.2 full solution || by pankaj sir",
+      "published_at": "2026-03-22",
+      "duration_sec": 3698,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 668229,
+      "views_per_day": 2391.3,
+      "like_count": 14759,
+      "comment_count": 1900,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nte5xnNPoMs/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "i2HcQOoY82s",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Class 10 Maths - Polynomials | Complete Revision |Shobhit nirwan One Shot Revision | Board Exam 2026",
+      "published_at": "2026-07-13",
+      "duration_sec": 1614,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 644871,
+      "views_per_day": 3874.4,
+      "like_count": 0,
+      "comment_count": 393,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/i2HcQOoY82s/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "1QNfrqfIREg",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -11674,6 +12773,7 @@
       "published_at": "2025-12-11",
       "duration_sec": 8669,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 642576,
       "views_per_day": 1691.9,
       "like_count": 5410,
@@ -11989,6 +13089,189 @@
       }
     },
     {
+      "video_id": "B7dQoNCezlg",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Science Ka GUSSA Maths Par Nikalna Hai!! | LAST MINUTE TIPS | Maths Class 10 Term 1 | Shobhit Nirwan",
+      "published_at": "2021-12-03",
+      "duration_sec": 674,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 634932,
+      "views_per_day": 343.3,
+      "like_count": 65853,
+      "comment_count": 7700,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/B7dQoNCezlg/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "2C69bUljvwQ",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Class 10th Complete Maths Revision | All Concepts, Formula's & Tricks | by Ushank Sir",
+      "published_at": "2025-02-28",
+      "duration_sec": 4569,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 605458,
+      "views_per_day": 908.5,
+      "like_count": 13219,
+      "comment_count": 1400,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2C69bUljvwQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "U4nxQPp87TY",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Probability👍👉 Full Chapter With Concept Oneshot Class 10 | Mathematics",
+      "published_at": "2025-02-27",
+      "duration_sec": 362,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 601700,
+      "views_per_day": 901.5,
+      "like_count": 0,
+      "comment_count": 873,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/U4nxQPp87TY/hqdefault.jpg",
+      "chapter_slugs": [
+        "probability"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Jqp9b8XcvIg",
+      "channel_id": "UCvc7GHr7u6l7Af4t78z790A",
+      "channel_title": "Ritik Mishra - 9th & 10th",
+      "title": "Second Board Exams Marathon - Class 10 Maths 🔥 #class10",
+      "published_at": "2026-05-11",
+      "duration_sec": 64,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 595049,
+      "views_per_day": 2593.5,
+      "like_count": 24756,
+      "comment_count": 2100,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Jqp9b8XcvIg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "VA-fkTfFtBE",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 1: FULL CHAPTER  | Real Numbers | MD Sir",
+      "published_at": "2025-01-03",
+      "duration_sec": 3135,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 581831,
+      "views_per_day": 805.4,
+      "like_count": 8755,
+      "comment_count": 555,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VA-fkTfFtBE/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "KaVbGNnodUA",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 6 | Triangles | Exercise 6.3 Solutions",
+      "published_at": "2024-07-22",
+      "duration_sec": 5408,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 572976,
+      "views_per_day": 645.6,
+      "like_count": 9958,
+      "comment_count": 851,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/KaVbGNnodUA/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "coordinate_geometry",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "IVHs5_Sv5rg",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Class 10th Maths Last Minute Tips + BIG SURPRISE 🔥 | Shobhit Nirwan",
+      "published_at": "2023-03-19",
+      "duration_sec": 910,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 568328,
+      "views_per_day": 412.3,
+      "like_count": 43196,
+      "comment_count": 4400,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/IVHs5_Sv5rg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "ed_kc86ONpY",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -11996,6 +13279,7 @@
       "published_at": "2025-08-27",
       "duration_sec": 5918,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 543821,
       "views_per_day": 1119.4,
       "like_count": 9466,
@@ -12238,6 +13522,7 @@
       "published_at": "2026-02-03",
       "duration_sec": 13963,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 518940,
       "views_per_day": 1592.8,
       "like_count": 9016,
@@ -12473,6 +13758,7 @@
       "published_at": "2024-11-23",
       "duration_sec": 1850,
       "duration_bucket": "30-60m",
+      "format_bucket": "long",
       "view_count": 514670,
       "views_per_day": 674.7,
       "like_count": 10761,
@@ -12584,6 +13870,97 @@
       }
     },
     {
+      "video_id": "jDG52_V6YSo",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 7 | Coordinate Geometry | Exercise 7.1 Solutions",
+      "published_at": "2024-07-26",
+      "duration_sec": 4368,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 506078,
+      "views_per_day": 572.8,
+      "like_count": 7476,
+      "comment_count": 956,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/jDG52_V6YSo/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "coordinate_geometry",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-G9vIOx5lbg",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 6 | Triangles | Exercise 6.2 Solutions",
+      "published_at": "2024-07-11",
+      "duration_sec": 3091,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 503645,
+      "views_per_day": 560.6,
+      "like_count": 7412,
+      "comment_count": 427,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-G9vIOx5lbg/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "YarwI-cbQj8",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 3.1 class 10th one shot || Ncert class 10th exercise 3.1 full solution by Pankaj sir",
+      "published_at": "2026-03-31",
+      "duration_sec": 7194,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 502233,
+      "views_per_day": 1857.1,
+      "like_count": 11017,
+      "comment_count": 1000,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YarwI-cbQj8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "Fz_P-QkWC4A",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -12591,6 +13968,7 @@
       "published_at": "2025-04-06",
       "duration_sec": 897,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 501680,
       "views_per_day": 797.8,
       "like_count": 17136,
@@ -12637,6 +14015,193 @@
       }
     },
     {
+      "video_id": "qDKgr4iDy2A",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Quadratic Equations 🔥 Complete Revision in Under 40 Minutes | Class 10 Maths | Board Exam 2026 - 27",
+      "published_at": "2026-08-02",
+      "duration_sec": 2594,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 500828,
+      "views_per_day": 3419.9,
+      "like_count": 0,
+      "comment_count": 809,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/qDKgr4iDy2A/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadratic_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bp71OyfzWL8",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 8 | Introduction to Trigonometry | Exercise 8.2 Solutions",
+      "published_at": "2024-08-06",
+      "duration_sec": 2079,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 498977,
+      "views_per_day": 571.9,
+      "like_count": 8401,
+      "comment_count": 446,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bp71OyfzWL8/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "egBu8z4SlkQ",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Triangle 📐Class 10  Maths  | Revision Complete chapter | By Shobhit nirwan | With Pyqs",
+      "published_at": "2026-09-06",
+      "duration_sec": 3281,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 495968,
+      "views_per_day": 4450.4,
+      "like_count": 0,
+      "comment_count": 254,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/egBu8z4SlkQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "FqsHLW-IMSE",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Class 10th Maths Strategy | How To Start Maths 🔥 | Shobhit Nirwan",
+      "published_at": "2024-04-04",
+      "duration_sec": 809,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 495449,
+      "views_per_day": 497.2,
+      "like_count": 22345,
+      "comment_count": 1800,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/FqsHLW-IMSE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "lYZygGVQK8o",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Complete Maths Marathon Class 10th Maths Board Exam 2023-24 By Ushank Sir | Maths Score 80/80",
+      "published_at": "2024-03-08",
+      "duration_sec": 17390,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 493883,
+      "views_per_day": 482.6,
+      "like_count": 26889,
+      "comment_count": 1100,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/lYZygGVQK8o/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "K-YKKdwJ2ws",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "5 Tips to Score 95% in Maths Class 10th🔥| Maths Strategy Class 10 2023",
+      "published_at": "2023-12-01",
+      "duration_sec": 1078,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 482080,
+      "views_per_day": 429.9,
+      "like_count": 21701,
+      "comment_count": 2000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/K-YKKdwJ2ws/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "B7HrBMRLOjg",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 9 | Some Applications of Trigonometry | Exercise 9.1 Solutions",
+      "published_at": "2024-08-14",
+      "duration_sec": 5886,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 467391,
+      "views_per_day": 540.7,
+      "like_count": 6441,
+      "comment_count": 504,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/B7HrBMRLOjg/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "mDv3N9MH7hk",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -12644,6 +14209,7 @@
       "published_at": "2026-01-29",
       "duration_sec": 8924,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 462928,
       "views_per_day": 1399.4,
       "like_count": 8667,
@@ -13204,6 +14770,281 @@
       }
     },
     {
+      "video_id": "V1HXsZt8Cmc",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ncert class 10th exercise 1.1 Full solutions ||Prashnawali 1.1 class 10th One shot || by Pankaj sir",
+      "published_at": "2025-03-08",
+      "duration_sec": 3820,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 457552,
+      "views_per_day": 694.9,
+      "like_count": 9197,
+      "comment_count": 915,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/V1HXsZt8Cmc/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "JV-inxaQq1c",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "🔥Most Expected Questions of Complete Maths | Class 10th Maths NCERT Board Exam 2023-24 By Ushank Sir",
+      "published_at": "2024-03-10",
+      "duration_sec": 10545,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 434933,
+      "views_per_day": 425.8,
+      "like_count": 33358,
+      "comment_count": 540,
+      "title_patterns": [
+        "full_chapter",
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JV-inxaQq1c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "NapPt27C604",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 7 | Coordinate Geometry | Exercise 7.2 Solutions",
+      "published_at": "2024-08-01",
+      "duration_sec": 4113,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 433490,
+      "views_per_day": 494.0,
+      "like_count": 6742,
+      "comment_count": 918,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NapPt27C604/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1QomffH_B_w",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Triangles One Shot Maths | Class 10 Maths NCERT CBSE 2023-24 | Ushank Sir Science and Fun",
+      "published_at": "2023-09-14",
+      "duration_sec": 6080,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 429237,
+      "views_per_day": 357.9,
+      "like_count": 10174,
+      "comment_count": 960,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1QomffH_B_w/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qV-UkkusGWc",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Area Related To Circle One Shot Under 15 Minutes | Class 10th Board Maths With Ushank Sir",
+      "published_at": "2024-02-08",
+      "duration_sec": 857,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 428501,
+      "views_per_day": 407.1,
+      "like_count": 10466,
+      "comment_count": 696,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/qV-UkkusGWc/hqdefault.jpg",
+      "chapter_slugs": [
+        "areas_related_to_circles",
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "nDlc7YrmK2c",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "WARRIOR 2026 Maths Reveal 🔥 - 100/100 in Maths || Class 10th Boards 2026",
+      "published_at": "2026-01-08",
+      "duration_sec": 86,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 426391,
+      "views_per_day": 1209.8,
+      "like_count": 20177,
+      "comment_count": 1400,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/nDlc7YrmK2c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xKr_GcdrmwM",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Statistics One Shot Maths | Class 10th Maths NCERT Full Exercises with  Questions By Ushank Sir",
+      "published_at": "2023-10-03",
+      "duration_sec": 4822,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 417162,
+      "views_per_day": 353.4,
+      "like_count": 9805,
+      "comment_count": 1400,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xKr_GcdrmwM/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics",
+        "surface_areas_volumes"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "q-WBbnW7ZTc",
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "channel_title": "GREEN Board",
+      "title": "Class 10 Maths complete formula sheet |  All Chapters #boardexams #class10",
+      "published_at": "2025-03-01",
+      "duration_sec": 300,
+      "duration_bucket": "5-15m",
+      "format_bucket": "micro",
+      "view_count": 415581,
+      "views_per_day": 624.5,
+      "like_count": 7956,
+      "comment_count": 510,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/q-WBbnW7ZTc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "YxWFWmkY7us",
+      "channel_id": "UCdeH0IQxtPy1XKvbb8Kwgqg",
+      "channel_title": "Shobhit Nirwan",
+      "title": "Trigonometry Notes for Class 10 Board Exam with PYQs",
+      "published_at": "2020-10-25",
+      "duration_sec": 395,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 409185,
+      "views_per_day": 181.6,
+      "like_count": 25482,
+      "comment_count": 3600,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/YxWFWmkY7us/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "2hzg3vrXEc0",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 3.2 class 10th one shot || Ncert class 10th exercise 3.2 full solution by Pankaj sir",
+      "published_at": "2026-04-11",
+      "duration_sec": 6277,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 408561,
+      "views_per_day": 1574.7,
+      "like_count": 6031,
+      "comment_count": 600,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2hzg3vrXEc0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "aWSxxpX79YE",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Polynomials class 10 one shot maths by Sobhit nirwan sir With Concept Imp. Ques/ Ans",
+      "published_at": "2025-02-01",
+      "duration_sec": 713,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 406080,
+      "views_per_day": 585.6,
+      "like_count": 0,
+      "comment_count": 709,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/aWSxxpX79YE/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "b8Z1knzmPRA",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -13211,6 +15052,7 @@
       "published_at": "2026-11-28",
       "duration_sec": 878,
       "duration_bucket": "5-15m",
+      "format_bucket": "long",
       "view_count": 384715,
       "views_per_day": 13836.3,
       "like_count": 4492,
@@ -13292,6 +15134,31 @@
       }
     },
     {
+      "video_id": "BlTZ_i90piQ",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Ncert class 10th Prashnawali 1.1 Full solutions Prashnawali 1.2 class 10th One shot || by Pankaj sir",
+      "published_at": "2025-03-16",
+      "duration_sec": 2964,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 373700,
+      "views_per_day": 574.5,
+      "like_count": 8193,
+      "comment_count": 1200,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BlTZ_i90piQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "hVbqx75ZFL4",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -13299,6 +15166,7 @@
       "published_at": "2025-08-24",
       "duration_sec": 8336,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 370795,
       "views_per_day": 758.6,
       "like_count": 4920,
@@ -13534,6 +15402,32 @@
       }
     },
     {
+      "video_id": "nHykhPo9uys",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Arithmetic Progression 🔥 Complete Revision in Under 40 Minutes | Class 10 Maths | Board Exam 2027",
+      "published_at": "2026-08-23",
+      "duration_sec": 2333,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 369771,
+      "views_per_day": 2947.7,
+      "like_count": 0,
+      "comment_count": 317,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nHykhPo9uys/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "mgkuPOv-4WA",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -13541,6 +15435,7 @@
       "published_at": "2025-10-29",
       "duration_sec": 8474,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 364230,
       "views_per_day": 861.5,
       "like_count": 5412,
@@ -13949,6 +15844,63 @@
       }
     },
     {
+      "video_id": "ia-ovshdjGw",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 5: FULL CHAPTER  | Arithmetic Progressions | MD Sir",
+      "published_at": "2025-01-22",
+      "duration_sec": 15885,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 363688,
+      "views_per_day": 517.0,
+      "like_count": 3994,
+      "comment_count": 288,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ia-ovshdjGw/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "nj8WUoVYnCw",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Sankhyki Class 10th || Math Chapter 13 || Introducation Video || By Pankaj Sir",
+      "published_at": "2024-11-23",
+      "duration_sec": 3053,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 363053,
+      "views_per_day": 475.5,
+      "like_count": 7066,
+      "comment_count": 739,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/nj8WUoVYnCw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "kztqRvkryMU",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -13956,6 +15908,7 @@
       "published_at": "2025-08-22",
       "duration_sec": 8526,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 357478,
       "views_per_day": 728.4,
       "like_count": 4807,
@@ -14189,6 +16142,7 @@
       "published_at": "2025-09-11",
       "duration_sec": 5269,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 355461,
       "views_per_day": 755.0,
       "like_count": 3578,
@@ -14370,6 +16324,41 @@
       }
     },
     {
+      "video_id": "r5Ce0xVtgzY",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 11 | Areas Related to Circles | Exercise 11.1 Solutions",
+      "published_at": "2024-08-28",
+      "duration_sec": 5142,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 355290,
+      "views_per_day": 417.8,
+      "like_count": 4174,
+      "comment_count": 301,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/r5Ce0xVtgzY/hqdefault.jpg",
+      "chapter_slugs": [
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "fcpEaZu-x9A",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
@@ -14377,6 +16366,7 @@
       "published_at": "2024-12-23",
       "duration_sec": 1015,
       "duration_bucket": "15-30m",
+      "format_bucket": "long",
       "view_count": 355220,
       "views_per_day": 484.7,
       "like_count": 17782,
@@ -14420,6 +16410,32 @@
       }
     },
     {
+      "video_id": "IcQFbcBccpY",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Circle one shot revision maths By Shobhit nirwan sir class 10 board presentation",
+      "published_at": "2025-02-09",
+      "duration_sec": 468,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 352131,
+      "views_per_day": 513.7,
+      "like_count": 0,
+      "comment_count": 441,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IcQFbcBccpY/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "ky7zziHmhqw",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -14427,6 +16443,7 @@
       "published_at": "2025-10-01",
       "duration_sec": 7629,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 349375,
       "views_per_day": 775.0,
       "like_count": 4483,
@@ -14743,6 +16760,29 @@
       }
     },
     {
+      "video_id": "UsJe1jKi0To",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Trigonometry table trick in hindi || trigonometry class 10 table trick in hindi || by pankaj sir",
+      "published_at": "2026-09-06",
+      "duration_sec": 907,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 347927,
+      "views_per_day": 3122.0,
+      "like_count": 8445,
+      "comment_count": 641,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/UsJe1jKi0To/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "onTI7bhdlkA",
       "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
       "channel_title": "PW Class 10 - UDAAN",
@@ -14750,6 +16790,7 @@
       "published_at": "2026-01-30",
       "duration_sec": 5297,
       "duration_bucket": "1h+",
+      "format_bucket": "long",
       "view_count": 344923,
       "views_per_day": 1045.8,
       "like_count": 6292,
@@ -15100,6 +17141,2535 @@
             "est_tokens": 65
           }
         ]
+      }
+    },
+    {
+      "video_id": "71GvbEDSzdU",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 10 | Circles | Exercise 10.2 Solutions",
+      "published_at": "2024-08-27",
+      "duration_sec": 4687,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 341924,
+      "views_per_day": 401.6,
+      "like_count": 5225,
+      "comment_count": 319,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/71GvbEDSzdU/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "T-DLXSE9MK8",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 12 | Surface Areas and Volumes | Exercise 12.1 Solutions",
+      "published_at": "2024-09-06",
+      "duration_sec": 3441,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 328294,
+      "views_per_day": 390.2,
+      "like_count": 4412,
+      "comment_count": 348,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/T-DLXSE9MK8/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "emS-oSQiiTU",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Trigonometry One Shot | Class 10 Maths Trigonometry NCERT Solution By Ushank Sir Science and Fun",
+      "published_at": "2023-08-28",
+      "duration_sec": 8657,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 327407,
+      "views_per_day": 269.2,
+      "like_count": 7469,
+      "comment_count": 771,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/emS-oSQiiTU/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "XICgteZxIqg",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 6: FULL CHAPTER  | Triangles | MD Sir",
+      "published_at": "2025-01-27",
+      "duration_sec": 9031,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 311768,
+      "views_per_day": 446.4,
+      "like_count": 4225,
+      "comment_count": 235,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/XICgteZxIqg/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "probability",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "i-KPyKSQDaM",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Chapter 13 | Statistics | Exercise 13.1 Solutions",
+      "published_at": "2024-09-21",
+      "duration_sec": 3478,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 306265,
+      "views_per_day": 370.6,
+      "like_count": 4800,
+      "comment_count": 410,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/i-KPyKSQDaM/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions",
+        "circles",
+        "coordinate_geometry",
+        "introduction_to_trigonometry",
+        "pair_linear_equations",
+        "polynomials",
+        "quadratic_equations",
+        "real_numbers",
+        "statistics",
+        "surface_areas_volumes",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8vyg1-Bc0VE",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Maths Half Yearly Marathon - Class 10th 🔥",
+      "published_at": "2026-09-01",
+      "duration_sec": 30,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 295770,
+      "views_per_day": 2540.1,
+      "like_count": 9002,
+      "comment_count": 524,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/8vyg1-Bc0VE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "pzvQQNs2qEk",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Circles One Shot Maths 2024-25 | Class 10th Maths Full NCERT Concept With Ushank Sir",
+      "published_at": "2024-10-18",
+      "duration_sec": 6408,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 295129,
+      "views_per_day": 369.2,
+      "like_count": 5981,
+      "comment_count": 625,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pzvQQNs2qEk/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "N-JUIspo-UU",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "Circles | revision Full Chapter | Explanation |class 10 maths | By Shobhit nirwan Complete oneshot 🔥",
+      "published_at": "2025-11-29",
+      "duration_sec": 2442,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 286138,
+      "views_per_day": 729.1,
+      "like_count": 0,
+      "comment_count": 375,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/N-JUIspo-UU/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xXOXdLa7DO8",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "prashnawali 7.1 class 10th || Ncert class 10th math exercise 7.1 full solution || by pankaj sir",
+      "published_at": "2025-08-01",
+      "duration_sec": 5250,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 265585,
+      "views_per_day": 518.3,
+      "like_count": 6193,
+      "comment_count": 658,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xXOXdLa7DO8/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "QcGisbb6P5Y",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Complete Circle in One Shot for 10th Boards | Ushank Sir | Science and Fun 9th 10th",
+      "published_at": "2022-11-24",
+      "duration_sec": 4323,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 244269,
+      "views_per_day": 163.6,
+      "like_count": 5804,
+      "comment_count": 712,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/QcGisbb6P5Y/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "KMHJqd6QQCY",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "prashnawali 4.2 class 10th || Ncert class 10th math exercise 4.2 one shot || math by pankaj sir",
+      "published_at": "2026-05-16",
+      "duration_sec": 4760,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 234925,
+      "views_per_day": 1046.7,
+      "like_count": 3594,
+      "comment_count": 557,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/KMHJqd6QQCY/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "tGyhgFQehyU",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 3.3 class 10th one shot || Ncert class 10th exercise 3.3 full solution by Pankaj sir",
+      "published_at": "2026-04-21",
+      "duration_sec": 5148,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 233177,
+      "views_per_day": 934.8,
+      "like_count": 3548,
+      "comment_count": 458,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tGyhgFQehyU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "YmFvW91XFk8",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 13.1 class 10th One Shot || Ncert class 10 exercise 13.1 full solutions || by pankaj sir",
+      "published_at": "2026-10-21",
+      "duration_sec": 4137,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 231730,
+      "views_per_day": 3487.5,
+      "like_count": 3063,
+      "comment_count": 289,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YmFvW91XFk8/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "pOoIr4aqvdM",
+      "channel_id": "UC354gvCRGiptv8wkIaWJj5Q",
+      "channel_title": "Pankaj study centre",
+      "title": "Prashnawali 4.1 class 10th || NCERT class 10th math exercise 4.1 full solution || Math by pankaj sir",
+      "published_at": "2026-05-08",
+      "duration_sec": 3493,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 227407,
+      "views_per_day": 978.3,
+      "like_count": 3639,
+      "comment_count": 476,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pOoIr4aqvdM/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bO8kDKo4qH0",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Statistics | Full Strategy + Concepts | Class 10 Maths 🔥 Shimon Sir",
+      "published_at": "2025-03-10",
+      "duration_sec": 2121,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 224948,
+      "views_per_day": 342.7,
+      "like_count": 4397,
+      "comment_count": 438,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/bO8kDKo4qH0/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bAgkFDvofTc",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Probability One Shot Maths | Class 10 Maths NCERT Detailed Solution Exam 2023-24 Ushank Sir",
+      "published_at": "2023-10-13",
+      "duration_sec": 4188,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 222238,
+      "views_per_day": 189.9,
+      "like_count": 5325,
+      "comment_count": 457,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bAgkFDvofTc/hqdefault.jpg",
+      "chapter_slugs": [
+        "probability"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MGj4LumxENc",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Coordinate geometry in One Shot for Class 10 maths With Ushank Sir Science and Fun",
+      "published_at": "2023-01-24",
+      "duration_sec": 5025,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 219056,
+      "views_per_day": 152.9,
+      "like_count": 6212,
+      "comment_count": 264,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MGj4LumxENc/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5zE8fNzeDnk",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Class 10th Maths Boards ke Liye Most Important Questions List Chapterwise | Boards Final Exam",
+      "published_at": "2025-01-18",
+      "duration_sec": 575,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 203753,
+      "views_per_day": 288.0,
+      "like_count": 10181,
+      "comment_count": 3400,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5zE8fNzeDnk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "giOFaJj0sFI",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Triangles | Full Marathon | Class 10 | CBSE 2024 |🔥 Shimon Sir",
+      "published_at": "2023-11-25",
+      "duration_sec": 5479,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 199603,
+      "views_per_day": 177.0,
+      "like_count": 5876,
+      "comment_count": 740,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/giOFaJj0sFI/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9HSIyE0kFxU",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Top 100 Class 10 Maths Most Important MCQs 🔥| Pre Board + Board Exam | Ushank Sir",
+      "published_at": "2025-12-11",
+      "duration_sec": 8959,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 196760,
+      "views_per_day": 517.2,
+      "like_count": 4957,
+      "comment_count": 902,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/9HSIyE0kFxU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "2BdV5KkT1ao",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "ARITHMETIC PROGRESSIONS ONE SHOT | Class 10th Board Exam | NCERT Explanation by Ushnak Sir",
+      "published_at": "2023-08-17",
+      "duration_sec": 6313,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 195162,
+      "views_per_day": 159.0,
+      "like_count": 4980,
+      "comment_count": 684,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2BdV5KkT1ao/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "OwuymRwsoUo",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "ARITHMETIC PROGRESSIONS CLASS 10TH | MATHS CHAPTER 5 | 5.1/5.2/5.3 | REVISION | ONE SHOT | FORMULA",
+      "published_at": "2026-01-03",
+      "duration_sec": 2216,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 181286,
+      "views_per_day": 507.2,
+      "like_count": 3394,
+      "comment_count": 364,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/OwuymRwsoUo/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "FpC6znEUN74",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Pair of Linear Equations in Two Variables | Class 10 | Maths Chapter 3 | Vedantu Masters Tamil",
+      "published_at": "2022-12-14",
+      "duration_sec": 2902,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 174789,
+      "views_per_day": 118.6,
+      "like_count": 5736,
+      "comment_count": 574,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/FpC6znEUN74/hqdefault.jpg",
+      "chapter_slugs": [
+        "pair_linear_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-uznmUX0p20",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Real Numbers | Complete Concepts | Class 10 Maths | 🔥 Shimon sir",
+      "published_at": "2024-10-31",
+      "duration_sec": 6743,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 172714,
+      "views_per_day": 219.6,
+      "like_count": 4303,
+      "comment_count": 712,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-uznmUX0p20/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MdshretKGDQ",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Application of Trigonometry One Shot Maths | Class 10 Maths NCERT Solution with Basics by Ushank Sir",
+      "published_at": "2023-10-31",
+      "duration_sec": 4514,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 171494,
+      "views_per_day": 148.8,
+      "like_count": 4017,
+      "comment_count": 336,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MdshretKGDQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "y3dSZme35yA",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Circles | Part 1 | Full Concepts | Class 10 Maths🔥Shimon Sir",
+      "published_at": "2024-11-29",
+      "duration_sec": 4129,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 153741,
+      "views_per_day": 203.0,
+      "like_count": 3449,
+      "comment_count": 532,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/y3dSZme35yA/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "CK-cP9IJqqY",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Statistics Lecture 1 | Full Concepts | Class 10 Maths 🔥 Shimon Sir",
+      "published_at": "2023-01-02",
+      "duration_sec": 3804,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 133909,
+      "views_per_day": 92.1,
+      "like_count": 3445,
+      "comment_count": 304,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/CK-cP9IJqqY/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "zTMCDS5YmOE",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "🔥 REAL NUMBER | CLASS 10TH MATHS CHAPTER 1 | ONE SHOT REVISION | BOOSTER SERIES |RATIONAL/IRRATIONAL",
+      "published_at": "2025-12-06",
+      "duration_sec": 3569,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 130720,
+      "views_per_day": 339.1,
+      "like_count": 3497,
+      "comment_count": 498,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zTMCDS5YmOE/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "CA94o_2FKZ8",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "TRIANGLE | CLASS 10TH MATHS CHAPTER 6 | ONE SHOT | PYTHAGORAS THEOREM | SOLUTIONS/PYQ's/QUESTIONS",
+      "published_at": "2026-01-12",
+      "duration_sec": 2950,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 127008,
+      "views_per_day": 364.5,
+      "like_count": 2109,
+      "comment_count": 221,
+      "title_patterns": [
+        "one_shot",
+        "pyq"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CA94o_2FKZ8/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "IakQ3khHxDE",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Real Numbers | Class 10 | Maths | Chapter 1 | 🔥Shimon Sir | V Master Tamil",
+      "published_at": "2023-06-16",
+      "duration_sec": 3576,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 124753,
+      "views_per_day": 96.7,
+      "like_count": 3392,
+      "comment_count": 584,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/IakQ3khHxDE/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wHmrp6NMXr8",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Maths | Full Syllabus Quick Revision | The Final Lap | Class 10 CBSE 2026 | Shimon Sir",
+      "published_at": "2026-02-16",
+      "duration_sec": 6149,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 122093,
+      "views_per_day": 389.5,
+      "like_count": 4942,
+      "comment_count": 890,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wHmrp6NMXr8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "BfV_5K67hHE",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Introduction To Trigonometry | Score 100% in Boards | Maths Class 10 | CBSE 2025 | Shimon Sir",
+      "published_at": "2025-03-09",
+      "duration_sec": 2199,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 120039,
+      "views_per_day": 182.6,
+      "like_count": 3007,
+      "comment_count": 205,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/BfV_5K67hHE/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "WN59Vy59IJk",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "POLYNOMIALS IN ONE SHOT |CLASS 10TH MATHS CHAPTER 2/NCERT/REVISION/BOOSTER SERIES | EXERCISE 2.1/2.2",
+      "published_at": "2025-12-16",
+      "duration_sec": 3718,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 114640,
+      "views_per_day": 305.3,
+      "like_count": 2716,
+      "comment_count": 267,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/WN59Vy59IJk/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "JqVzayN6Jno",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Arithmetic Progressions | Score 100% in Boards | Maths Class 10 | CBSE 2025 | Shimon Sir",
+      "published_at": "2025-03-09",
+      "duration_sec": 2617,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 113431,
+      "views_per_day": 172.5,
+      "like_count": 2809,
+      "comment_count": 226,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/JqVzayN6Jno/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ZX07UKgm1ZU",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Pair of Linear Equations in Two Variables | Challenge 100 | Class 10 | CBSE 2025 🔥 Shimon Sir",
+      "published_at": "2024-11-03",
+      "duration_sec": 8100,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 111798,
+      "views_per_day": 142.7,
+      "like_count": 2945,
+      "comment_count": 451,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZX07UKgm1ZU/hqdefault.jpg",
+      "chapter_slugs": [
+        "pair_linear_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-sSMOoPfrjE",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Surface Areas & Volumes Marathon | Part 1 | Class 10 Maths | CBSE 2025 |🔥 Shimon Sir",
+      "published_at": "2024-09-24",
+      "duration_sec": 5518,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 111538,
+      "views_per_day": 135.5,
+      "like_count": 2305,
+      "comment_count": 194,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/-sSMOoPfrjE/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "AWRHHhMXaLw",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Surface Areas And Volumes | Score 100% in Boards | Maths | Class 10 | CBSE 2025 | Shimon Sir",
+      "published_at": "2025-03-09",
+      "duration_sec": 3269,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 106831,
+      "views_per_day": 162.5,
+      "like_count": 2807,
+      "comment_count": 157,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/AWRHHhMXaLw/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "73l1NADMVbs",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "QUADRATIC EQUATIONS | CLASS 10TH CHAPTER 4 | ONE SHOT/QUESTIONS/FORMULA/SOLUTIONS/TRICKS",
+      "published_at": "2025-12-26",
+      "duration_sec": 4423,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 103402,
+      "views_per_day": 282.9,
+      "like_count": 2031,
+      "comment_count": 227,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/73l1NADMVbs/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadratic_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "2aon4smurd0",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "🔥COORDINATE GEOMETRY | CLASS 10TH CHAPTER 7 | FULL CHAPTER / SOLUTIONS / EX 2.1, 2.2 | ONE SHOT",
+      "published_at": "2026-01-23",
+      "duration_sec": 3202,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 102593,
+      "views_per_day": 304.0,
+      "like_count": 2482,
+      "comment_count": 319,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2aon4smurd0/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "FgdqDlmHi1I",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "PAIR OF LINEAR EQUATIONS IN TWO VARIABLES | CLASS 10TH CHAPTER 3 | ONE SHOT/QUESTIONS/FORMULA/FULL",
+      "published_at": "2025-12-21",
+      "duration_sec": 3411,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 101936,
+      "views_per_day": 275.2,
+      "like_count": 1979,
+      "comment_count": 256,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/FgdqDlmHi1I/hqdefault.jpg",
+      "chapter_slugs": [
+        "pair_linear_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "NGIGsgacxmg",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Coordinate Geometry | Score 100% in Boards | Maths | Class 10 | CBSE 2025 | Shimon Sir",
+      "published_at": "2025-03-09",
+      "duration_sec": 2441,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 101588,
+      "views_per_day": 154.5,
+      "like_count": 2655,
+      "comment_count": 138,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/NGIGsgacxmg/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "sqF00lvY6Uw",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "Polynomials | Class 10 Maths Challenge 100 | CBSE 2026🔥 Shimon Sir",
+      "published_at": "2025-12-05",
+      "duration_sec": 4434,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 92203,
+      "views_per_day": 238.6,
+      "like_count": 2602,
+      "comment_count": 374,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/sqF00lvY6Uw/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MHlX56omsXI",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "This Case Study Question Was Asked in the 2026 Board Exam! 😱🔥 | Class 10 Maths #shorts",
+      "published_at": "2026-12-15",
+      "duration_sec": 157,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 70591,
+      "views_per_day": 6168.1,
+      "like_count": 2293,
+      "comment_count": 69,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/MHlX56omsXI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "IbZlwEAnf_A",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "CLASS 10TH MATHS SAMPLE PAPER ANALYSIS | 2026-27 | STEP BY STEP BREAKDOWN | HIDDEN FACTS",
+      "published_at": "2026-09-30",
+      "duration_sec": 2904,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 66417,
+      "views_per_day": 759.5,
+      "like_count": 527,
+      "comment_count": 147,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/IbZlwEAnf_A/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "jGpGwzFkoBg",
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "channel_title": "GREEN Board",
+      "title": "10th Basic Maths | PYQ's",
+      "published_at": "2026-02-03",
+      "duration_sec": 249,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 64443,
+      "views_per_day": 197.4,
+      "like_count": 2710,
+      "comment_count": 400,
+      "title_patterns": [
+        "pyq"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/jGpGwzFkoBg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MtjWj1uacQ0",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Complete Maths ke Important Questions Class 10th #halfyearlyexams #midtermexams #maths",
+      "published_at": "2026-09-12",
+      "duration_sec": 28,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 62929,
+      "views_per_day": 596.8,
+      "like_count": 2106,
+      "comment_count": 22,
+      "title_patterns": [
+        "full_chapter",
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MtjWj1uacQ0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "q1oTePZJ1MU",
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "channel_title": "Vedantu Master Tamil",
+      "title": "How to Score 100/100 in Class 10 Maths? | CBSE 2027 🔥 #Shorts",
+      "published_at": "2026-12-07",
+      "duration_sec": 150,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 50686,
+      "views_per_day": 2606.7,
+      "like_count": 2192,
+      "comment_count": 87,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/q1oTePZJ1MU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "n46Qvm0Pvls",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "🔥 2026 ULTIMATE TIME MANAGEMENT FOR CLASS 10TH MATHS EXAM | 3 HRS MANAGE LIKE A TOPPER | WATCH NOW",
+      "published_at": "2026-02-16",
+      "duration_sec": 1375,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 49639,
+      "views_per_day": 158.4,
+      "like_count": 1596,
+      "comment_count": 215,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/n46Qvm0Pvls/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "p31njoRexe0",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "🔥 MATHS HALF YEARLY EXAM | CLASS 10TH | FINAL STRATEGY REVEALED TO GET 80/80 MARKS 🔥",
+      "published_at": "2026-08-31",
+      "duration_sec": 1892,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 48740,
+      "views_per_day": 415.0,
+      "like_count": 582,
+      "comment_count": 124,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/p31njoRexe0/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry",
+        "probability",
+        "statistics"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5Jk3tdESBms",
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "channel_title": "GREEN Board",
+      "title": "Polynomials 10th 5 sec trick #maths #trick #10thmaths #boardexam",
+      "published_at": "2026-07-08",
+      "duration_sec": 36,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 48119,
+      "views_per_day": 280.7,
+      "like_count": 1717,
+      "comment_count": 69,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/5Jk3tdESBms/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "hPiZ3tfbz1w",
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "channel_title": "GREEN Board",
+      "title": "10th Triangles Important Questions #pyqs #cbse #cbseboard #boardexam",
+      "published_at": "2025-12-17",
+      "duration_sec": 49,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 45319,
+      "views_per_day": 121.0,
+      "like_count": 1298,
+      "comment_count": 25,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hPiZ3tfbz1w/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9Hn5ve5i5_s",
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "channel_title": "GREEN Board",
+      "title": "Class 10 Maths Formula Sheet #boardexam #cbseclass10 #10thmaths",
+      "published_at": "2026-01-17",
+      "duration_sec": 32,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 43787,
+      "views_per_day": 127.5,
+      "like_count": 1426,
+      "comment_count": 37,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/9Hn5ve5i5_s/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1XW9FekVCY4",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "TRIGONOMETRY CLASS 10TH MATHS | CHAPTER 8 | FORMULA/PROVE THAT/RATIOS/IDENTITY/QUESTIONS",
+      "published_at": "2026-12-08",
+      "duration_sec": 6992,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 41903,
+      "views_per_day": 2271.8,
+      "like_count": 788,
+      "comment_count": 142,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/1XW9FekVCY4/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "x4B0ydaZog4",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "MATHS CLASS 10TH REVISION SCHEDULE RELEASED",
+      "published_at": "2026-12-04",
+      "duration_sec": 724,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 40618,
+      "views_per_day": 1809.7,
+      "like_count": 877,
+      "comment_count": 263,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/x4B0ydaZog4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Ag7jiF_kVVE",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "CLASS 10 MATHS CHAPTER 10 CIRCLES ONE SHOT | REVISION/IMPORTANT QUESTIONS/FORMULAS/IN HINDI",
+      "published_at": "2026-12-19",
+      "duration_sec": 7575,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 40374,
+      "views_per_day": 5423.1,
+      "like_count": 354,
+      "comment_count": 64,
+      "title_patterns": [
+        "one_shot",
+        "important_questions",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ag7jiF_kVVE/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xJL8Y6CtPy0",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "🔥 THE 90-DAY MATHS WINTER ARC | Follow These Rules & Score 90+ in Class 10 Maths",
+      "published_at": "2026-10-06",
+      "duration_sec": 867,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 39412,
+      "views_per_day": 483.9,
+      "like_count": 698,
+      "comment_count": 170,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/xJL8Y6CtPy0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "CBLoa6iG2Yo",
+      "channel_id": "UC9dyrsYEmD4iGJ8Oz1G5dpw",
+      "channel_title": "Dear Sir",
+      "title": "🔥 CLASS 10TH HEIGHT AND DISTANCE ONE SHOT | TRIGONOMETRY CLASS 10/CLASS 10 MATHS CHAPTER 9",
+      "published_at": "2026-12-13",
+      "duration_sec": 7637,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 38334,
+      "views_per_day": 2851.2,
+      "like_count": 412,
+      "comment_count": 68,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CBLoa6iG2Yo/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "HpJcenBEp1c",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Reasons of not buying these books #class9 #class10 #ncert #education",
+      "published_at": "2026-08-30",
+      "duration_sec": 47,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 38176,
+      "views_per_day": 322.3,
+      "like_count": 649,
+      "comment_count": 12,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/HpJcenBEp1c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "il94Ru2hH5U",
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "title": "Project 45 Maths First Class 🔥 #ritiksir",
+      "published_at": "2026-12-01",
+      "duration_sec": 23,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 34477,
+      "views_per_day": 1355.1,
+      "like_count": 1558,
+      "comment_count": 63,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/il94Ru2hH5U/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "o0Q92FW203A",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Most Important Polynomials Question for Half Yearly || Class 10 Maths",
+      "published_at": "2026-09-13",
+      "duration_sec": 48,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 33285,
+      "views_per_day": 318.7,
+      "like_count": 949,
+      "comment_count": 70,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/o0Q92FW203A/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ZFLt1OE-a0U",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "CBSE 2026 Maths Exam: Top 15 Repeated Proof Questions Revealed #Class10 #Maths",
+      "published_at": "2026-05-09",
+      "duration_sec": 334,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 31167,
+      "views_per_day": 134.7,
+      "like_count": 833,
+      "comment_count": 72,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZFLt1OE-a0U/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ivcQINYni0I",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "CBSE Class 10 Maths Paper Prediction 🔥 For 15 May Exam #CBSE #Class10th",
+      "published_at": "2026-05-06",
+      "duration_sec": 229,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 29815,
+      "views_per_day": 127.2,
+      "like_count": 487,
+      "comment_count": 42,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ivcQINYni0I/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "vqpbMpE_tto",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "TRIANGLES Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2026-01-04",
+      "duration_sec": 9056,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 29617,
+      "views_per_day": 83.1,
+      "like_count": 327,
+      "comment_count": 36,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vqpbMpE_tto/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_LuPRhPTRIU",
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "channel_title": "GREEN Board",
+      "title": "10th maths Best trick #topper #challenge #cbse #10th",
+      "published_at": "2026-12-06",
+      "duration_sec": 86,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 25643,
+      "views_per_day": 1254.4,
+      "like_count": 1156,
+      "comment_count": 21,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/_LuPRhPTRIU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "vRgJ1QbOXz4",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "CBSE Class 10th Maths | TRIGONOMETRY One Shot In Pure English",
+      "published_at": "2024-09-26",
+      "duration_sec": 2630,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 24084,
+      "views_per_day": 29.3,
+      "like_count": 290,
+      "comment_count": 17,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vRgJ1QbOXz4/hqdefault.jpg",
+      "chapter_slugs": [
+        "applications_of_trigonometry",
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eeei5LwQ9_U",
+      "channel_id": "UCGJF_hnHG9eZX4q8vaPKe0Q",
+      "channel_title": "Shobhit Bhaiya (Oneshot)",
+      "title": "statistic | Class 10th Maths | Revision by shobhit nirwan Under 5 minut Cbse 💥🔥",
+      "published_at": "2026-02-15",
+      "duration_sec": 267,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 23739,
+      "views_per_day": 75.5,
+      "like_count": 0,
+      "comment_count": 17,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eeei5LwQ9_U/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eE1PyANrbIw",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "REAL NUMBERS Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2025-12-16",
+      "duration_sec": 5756,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 21719,
+      "views_per_day": 57.8,
+      "like_count": 304,
+      "comment_count": 38,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eE1PyANrbIw/hqdefault.jpg",
+      "chapter_slugs": [
+        "real_numbers"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Nqkg1sbxl_o",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "INTRODUCTION TO TRIGONOMETRY Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2026-01-10",
+      "duration_sec": 9018,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 21369,
+      "views_per_day": 61.0,
+      "like_count": 201,
+      "comment_count": 27,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Nqkg1sbxl_o/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "K6GHByiwrdU",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "CBSE Class 10th Maths | TRIANGLES One Shot In Pure English",
+      "published_at": "2024-08-29",
+      "duration_sec": 2739,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 20767,
+      "views_per_day": 24.4,
+      "like_count": 266,
+      "comment_count": 24,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/K6GHByiwrdU/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Tgqb9hQ1EPc",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "CBSE Class 10 Maths 100/100 Strategy 🚀 | 2nd Board Exam #CBSE #Class10th",
+      "published_at": "2026-05-07",
+      "duration_sec": 819,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 19613,
+      "views_per_day": 84.0,
+      "like_count": 385,
+      "comment_count": 53,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Tgqb9hQ1EPc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "w1CbsFRZ144",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "CIRCLES Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2026-01-18",
+      "duration_sec": 9495,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 16979,
+      "views_per_day": 49.6,
+      "like_count": 183,
+      "comment_count": 10,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/w1CbsFRZ144/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "X2H0iPHT-1k",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Class 10 Maths Half yearly Most IMP QUESTION #shorts",
+      "published_at": "2026-09-17",
+      "duration_sec": 63,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 15682,
+      "views_per_day": 156.1,
+      "like_count": 902,
+      "comment_count": 17,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/X2H0iPHT-1k/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MQMiRXpMmPo",
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "channel_title": "GREEN Board",
+      "title": "10th Maths Competency Questions #cbseclass10 #cbseboardexam #maths #class10maths #class10 #exam",
+      "published_at": "2026-11-28",
+      "duration_sec": 67,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 15173,
+      "views_per_day": 533.5,
+      "like_count": 689,
+      "comment_count": 10,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/MQMiRXpMmPo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "iyzamPkNDMk",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths | Areas Related to Circles in 10 Minutes | Concept Revision | Xylem Class10 CBSE",
+      "published_at": "2026-11-11",
+      "duration_sec": 772,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 14709,
+      "views_per_day": 323.7,
+      "like_count": 208,
+      "comment_count": 5,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iyzamPkNDMk/hqdefault.jpg",
+      "chapter_slugs": [
+        "areas_related_to_circles",
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Ug2S2jyRJho",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths | Sample Paper Is EASY… But Board Exam? | Xylem Class 10 CBSE",
+      "published_at": "2026-09-27",
+      "duration_sec": 574,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 14635,
+      "views_per_day": 161.8,
+      "like_count": 195,
+      "comment_count": 65,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ug2S2jyRJho/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8RT5jzrp65E",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "ARITHMETIC PROGRESSION Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2025-12-30",
+      "duration_sec": 9107,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 14194,
+      "views_per_day": 39.3,
+      "like_count": 152,
+      "comment_count": 16,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8RT5jzrp65E/hqdefault.jpg",
+      "chapter_slugs": [
+        "arithmetic_progressions"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "EqJnQzD0mpQ",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "QUADRATIC EQUATION Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2025-12-27",
+      "duration_sec": 9135,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 13907,
+      "views_per_day": 38.2,
+      "like_count": 150,
+      "comment_count": 15,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/EqJnQzD0mpQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "quadratic_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ivi5HNomJuY",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "CBSE Class 10th Maths | POLYNOMIALS One Shot In Pure English",
+      "published_at": "2024-07-09",
+      "duration_sec": 3308,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 13645,
+      "views_per_day": 15.2,
+      "like_count": 190,
+      "comment_count": 12,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ivi5HNomJuY/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "jb0KxOfYU9A",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Tips to score 80/80 in MATHS preboard in class 10 #shorts #tips",
+      "published_at": "2026-12-03",
+      "duration_sec": 91,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 13422,
+      "views_per_day": 572.5,
+      "like_count": 815,
+      "comment_count": 54,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/jb0KxOfYU9A/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "YWuSuSFQT5s",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths | Statistics | Concept Revision | Xylem Class 10 CBSE",
+      "published_at": "2026-11-25",
+      "duration_sec": 1256,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 13414,
+      "views_per_day": 426.6,
+      "like_count": 138,
+      "comment_count": 8,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YWuSuSFQT5s/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "DZuvkb_Cwd8",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Probability ka Real Life Question for Class 10 ✅",
+      "published_at": "2026-12-08",
+      "duration_sec": 101,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 13396,
+      "views_per_day": 726.3,
+      "like_count": 521,
+      "comment_count": 32,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/DZuvkb_Cwd8/hqdefault.jpg",
+      "chapter_slugs": [
+        "probability"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-0nRJA9hpw0",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "STATISTICS Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2026-01-31",
+      "duration_sec": 5733,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 13043,
+      "views_per_day": 39.6,
+      "like_count": 150,
+      "comment_count": 19,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-0nRJA9hpw0/hqdefault.jpg",
+      "chapter_slugs": [
+        "statistics"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_-GnUUPvePo",
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "channel_title": "GREEN Board",
+      "title": "Class 10 Maths Marathon Trailer",
+      "published_at": "2025-01-25",
+      "duration_sec": 91,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 12931,
+      "views_per_day": 18.5,
+      "like_count": 560,
+      "comment_count": 93,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/_-GnUUPvePo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "XCuu5UGpxXI",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "Class 10 Maths Toughest Question Solved 🔥 | One Formula Trick for CBSE 2027 #Shorts",
+      "published_at": "2026-11-29",
+      "duration_sec": 101,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 12576,
+      "views_per_day": 458.2,
+      "like_count": 382,
+      "comment_count": 10,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/XCuu5UGpxXI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "DidGUGroeUg",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths: Surface Areas & Volumes in 15 Minutes | Concept Revision | Xylem Class 10 CBSE",
+      "published_at": "2026-11-15",
+      "duration_sec": 904,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 12535,
+      "views_per_day": 302.5,
+      "like_count": 159,
+      "comment_count": 12,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/DidGUGroeUg/hqdefault.jpg",
+      "chapter_slugs": [
+        "surface_areas_volumes"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bmxUCC6sYhE",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths: Polynomials  in 30 Minutes | Concept Revision | Xylem Class 10 CBSE",
+      "published_at": "2026-11-02",
+      "duration_sec": 1959,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 12420,
+      "views_per_day": 228.1,
+      "like_count": 170,
+      "comment_count": 18,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bmxUCC6sYhE/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_z9dXYgHkA4",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "POLYNOMIALS Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2025-12-20",
+      "duration_sec": 7237,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 12167,
+      "views_per_day": 32.8,
+      "like_count": 153,
+      "comment_count": 25,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_z9dXYgHkA4/hqdefault.jpg",
+      "chapter_slugs": [
+        "polynomials"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "98d9jOpn9KQ",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths Weightage | 2025 vs 2026: Which Chapters Carried More Marks? | Xylem Class10CBSE",
+      "published_at": "2026-11-26",
+      "duration_sec": 860,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 11645,
+      "views_per_day": 382.5,
+      "like_count": 205,
+      "comment_count": 13,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/98d9jOpn9KQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "drWgL7tWAd8",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "PAIR OF LINEAR EQUATIONS IN TWO VARIABLES Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2025-12-23",
+      "duration_sec": 8328,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 11561,
+      "views_per_day": 31.4,
+      "like_count": 163,
+      "comment_count": 20,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/drWgL7tWAd8/hqdefault.jpg",
+      "chapter_slugs": [
+        "pair_linear_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "PD6-UoAd8R4",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "COORDINATE GEOMETRY Class 10 Maths | Complete One Shot in Pure English",
+      "published_at": "2026-01-06",
+      "duration_sec": 7089,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 11432,
+      "views_per_day": 32.3,
+      "like_count": 140,
+      "comment_count": 18,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/PD6-UoAd8R4/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry",
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "478qQ62M4hI",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "60 Days Left! How to Prepare for Maths? | Xylem Class 10 CBSE",
+      "published_at": "2026-12-17",
+      "duration_sec": 339,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 11033,
+      "views_per_day": 1168.3,
+      "like_count": 154,
+      "comment_count": 21,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/478qQ62M4hI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "rOMwjCMw-Jw",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Mathematics | Coordinate Geometry | In 17 Minutes | Xylem Class 10 CBSE",
+      "published_at": "2026-11-06",
+      "duration_sec": 1080,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 10596,
+      "views_per_day": 210.1,
+      "like_count": 131,
+      "comment_count": 16,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/rOMwjCMw-Jw/hqdefault.jpg",
+      "chapter_slugs": [
+        "coordinate_geometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qNixnFOxf0Q",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "How to Make Your Maths Exam EASY! | Xylem Class 10 CBSE",
+      "published_at": "2026-09-11",
+      "duration_sec": 524,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 9297,
+      "views_per_day": 87.3,
+      "like_count": 174,
+      "comment_count": 10,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/qNixnFOxf0Q/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RiOGyGPQRME",
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "channel_title": "GREEN Board",
+      "title": "Must do before Board Exams || Class 10 Sample question paper || Class 10 #mathsclass10 #class10",
+      "published_at": "2024-11-18",
+      "duration_sec": 225,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 8236,
+      "views_per_day": 10.7,
+      "like_count": 298,
+      "comment_count": 59,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/RiOGyGPQRME/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qsM7ttGK2Ec",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE MATHS EXAM | TIME MANAGEMENT TIPS💡 | Xylem Class 10 CBSE",
+      "published_at": "2026-10-26",
+      "duration_sec": 564,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 6743,
+      "views_per_day": 109.7,
+      "like_count": 154,
+      "comment_count": 4,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/qsM7ttGK2Ec/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Fwrp3KAchdA",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths | ARITHMETIC PROGRESSION: Concept Revision | Xylem Class 10 CBSE",
+      "published_at": "2026-11-13",
+      "duration_sec": 699,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 6210,
+      "views_per_day": 142.9,
+      "like_count": 91,
+      "comment_count": 6,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Fwrp3KAchdA/hqdefault.jpg",
+      "chapter_slugs": [
+        "areas_related_to_circles",
+        "arithmetic_progressions",
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "DlvSE713Ma4",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "30 Sec Challenge for YOU 🔥 || Class 10 Maths",
+      "published_at": "2026-09-14",
+      "duration_sec": 63,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 5142,
+      "views_per_day": 49.7,
+      "like_count": 259,
+      "comment_count": 26,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/DlvSE713Ma4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "czCqRm14s7k",
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "channel_title": "PW Foundation English",
+      "title": "Unknown Facts About Trigonometry That Every Class 10 Student Should Know! 😱📐 #shorts",
+      "published_at": "2026-12-01",
+      "duration_sec": 41,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 4284,
+      "views_per_day": 168.4,
+      "like_count": 95,
+      "comment_count": 4,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/czCqRm14s7k/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "GtVgLId-NUE",
+      "channel_id": "UCedDKv3zMx6alWm0o-95CwA",
+      "channel_title": "MD Sir",
+      "title": "Trigonometry Class 10 Most Important Questions | Tough PYQs & HOTS Easy Trick | 2027",
+      "published_at": "2026-12-25",
+      "duration_sec": 152,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 3359,
+      "views_per_day": 2327.9,
+      "like_count": 73,
+      "comment_count": 24,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/GtVgLId-NUE/hqdefault.jpg",
+      "chapter_slugs": [
+        "introduction_to_trigonometry"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xfXo2m1vBXE",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE How to Read NCERT? | Xylem Class 10 CBSE",
+      "published_at": "2026-06-07",
+      "duration_sec": 1363,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 2047,
+      "views_per_day": 10.1,
+      "like_count": 51,
+      "comment_count": 4,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/xfXo2m1vBXE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "dhRy6m5Rz_c",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths | CHAPTER-WISE MARK DISTRIBUTION | Xylem Class 10 CBSE",
+      "published_at": "2026-06-19",
+      "duration_sec": 580,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1760,
+      "views_per_day": 9.2,
+      "like_count": 45,
+      "comment_count": 2,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/dhRy6m5Rz_c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_38u4scdRLs",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths | ഈ Guide ഉണ്ടെങ്കിൽ Full Mark ഉറപ്പ് 💯 | Xylem Class 10 CBSE",
+      "published_at": "2026-07-08",
+      "duration_sec": 416,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1566,
+      "views_per_day": 9.1,
+      "like_count": 38,
+      "comment_count": 11,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/_38u4scdRLs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Ma30EaCFSTA",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths | Why Diameter is the Largest Chord of the Circle? | Xylem Class 10 CBSE",
+      "published_at": "2026-09-25",
+      "duration_sec": 139,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1367,
+      "views_per_day": 14.8,
+      "like_count": 9,
+      "comment_count": 1,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ma30EaCFSTA/hqdefault.jpg",
+      "chapter_slugs": [
+        "circles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qTg9SMSnmJM",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Maths | How to Name Similar Triangles | Xylem Class 10 CBSE",
+      "published_at": "2026-08-08",
+      "duration_sec": 478,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1299,
+      "views_per_day": 9.2,
+      "like_count": 22,
+      "comment_count": 7,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/qTg9SMSnmJM/hqdefault.jpg",
+      "chapter_slugs": [
+        "triangles"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_H4SNsQQXYM",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 Falcon Scholarship Exam: Complete Maths Syllabus | Xylem Class 10 CBSE",
+      "published_at": "2026-09-26",
+      "duration_sec": 131,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 862,
+      "views_per_day": 9.4,
+      "like_count": 3,
+      "comment_count": 1,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_H4SNsQQXYM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
       }
     }
   ]
