@@ -159,6 +159,78 @@ class TestPapersPairingAndVerify(unittest.TestCase):
             self.assertTrue(res["cached"])
             self.assertEqual(res["status"], "verified_ai_free")
 
+    def test_pair_marking_schemes_skips_none_class_and_merge_refreshes_metadata(self):
+        from src.papers_fetcher import merge_manifest, pair_marking_schemes
+
+        entries = [
+            {
+                "id": "ms_none",
+                "source_id": "s1",
+                "class": None,
+                "subject": "mathematics",
+                "academic_year": "2024-25",
+                "exam_type": "marking_scheme",
+                "download_url": "https://example.com/ms-none.pdf",
+                "priority": "high",
+            },
+            {
+                "id": "sqp_ok",
+                "source_id": "s1",
+                "class": 10,
+                "subject": "mathematics",
+                "academic_year": "2024-25",
+                "exam_type": "sqp",
+                "download_url": "https://example.com/sqp.pdf",
+                "priority": "high",
+                "label": "Old Label",
+                "status": "downloaded",
+                "local_path": "data/papers/raw/x.pdf",
+                "sha256": "abc123",
+                "drive_file_id": "drv1",
+            },
+        ]
+        pair_marking_schemes(entries)  # must not raise TypeError
+
+        existing = {"entries": [entries[1]]}
+        updated = dict(entries[1], label="Updated Label", status="discovered", local_path=None, sha256=None)
+        merged = merge_manifest(existing, [updated])
+        item = merged["entries"][0]
+        self.assertEqual(item["label"], "Updated Label")
+        self.assertEqual(item["status"], "downloaded")
+        self.assertEqual(item["local_path"], "data/papers/raw/x.pdf")
+        self.assertEqual(item["drive_file_id"], "drv1")
+
+    def test_verify_ai_retries_on_http_429(self):
+        import io
+        import json
+        import tempfile
+        import urllib.error
+        from pathlib import Path
+        from unittest.mock import patch
+        from src.papers_verify_ai import verify_snippet_with_gemini
+
+        class FakeResp(io.BytesIO):
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+
+        ok_body = json.dumps({
+            "candidates": [{"content": {"parts": [{"text": '{"valid_question": true}'}]}}],
+            "usageMetadata": {"totalTokenCount": 12},
+        }).encode("utf-8")
+        err_429 = urllib.error.HTTPError("https://example.com", 429, "Rate limit", {}, io.BytesIO(b""))
+
+        with tempfile.TemporaryDirectory() as td:
+            cpath = Path(td) / "ai_cache.json"
+            with patch.dict("os.environ", {"GEMINI_API_KEY": "test-key"}), \
+                 patch("src.papers_verify_ai.time.sleep") as mock_sleep, \
+                 patch("src.papers_verify_ai.urllib.request.urlopen", side_effect=[err_429, FakeResp(ok_body)]) as mock_open:
+                res = verify_snippet_with_gemini("Find x if 2x = 8.", cache_path=cpath, max_retries=2)
+                self.assertEqual(res["status"], "verified_ai_free")
+                self.assertEqual(mock_open.call_count, 2)
+                mock_sleep.assert_called_once_with(2)
+
 
 if __name__ == "__main__":
     unittest.main()

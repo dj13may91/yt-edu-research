@@ -10,6 +10,7 @@ coverage/
 *.d.ts
 *.tsbuildinfo
 /data/dbs/
+/data/papers/raw/
 /src/
 /tests/
 /run_pipeline.py

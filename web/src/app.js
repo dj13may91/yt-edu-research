@@ -1173,6 +1173,16 @@ function attachMainHandlers(detail) {
   }
 }
 
+function safeUrl(raw) {
+  try {
+    const parsed = new URL(String(raw || ''));
+    if (parsed.protocol === 'https:' || parsed.protocol === 'http:') return parsed.href;
+  } catch {
+    // invalid URL
+  }
+  return '#';
+}
+
 function fmtLabel(val) {
   return String(val || 'unknown')
     .replace(/_/g, ' ')
@@ -1216,7 +1226,7 @@ function renderPapersTab() {
   });
 
   const driveFolderLink = driveFolderId
-    ? `<a class="btn-link small" href="https://drive.google.com/drive/folders/${esc(driveFolderId)}" target="_blank" rel="noopener noreferrer">Open Drive Folder ↗</a>`
+    ? `<a class="btn-link small" href="${esc(safeUrl(`https://drive.google.com/drive/folders/${driveFolderId}`))}" target="_blank" rel="noopener noreferrer">Open Drive Folder ↗</a>`
     : '';
 
   const bpCards = blueprints.length
@@ -1243,9 +1253,9 @@ function renderPapersTab() {
               </div>
               <div>${arch}</div>
               <div class="bp-links">
-                ${b.download_url ? `<a class="btn-link" href="${esc(b.download_url)}" target="_blank" rel="noopener noreferrer">Paper PDF ↗</a>` : ''}
-                ${b.paired_ms_url ? `<a class="btn-link" href="${esc(b.paired_ms_url)}" target="_blank" rel="noopener noreferrer">Marking Scheme ↗</a>` : ''}
-                ${driveId ? `<a class="btn-link" href="https://drive.google.com/file/d/${esc(driveId)}/view" target="_blank" rel="noopener noreferrer">Drive ↗</a>` : ''}
+                ${b.download_url ? `<a class="btn-link" href="${esc(safeUrl(b.download_url))}" target="_blank" rel="noopener noreferrer">Paper PDF ↗</a>` : ''}
+                ${b.paired_ms_url ? `<a class="btn-link" href="${esc(safeUrl(b.paired_ms_url))}" target="_blank" rel="noopener noreferrer">Marking Scheme ↗</a>` : ''}
+                ${driveId ? `<a class="btn-link" href="${esc(safeUrl(`https://drive.google.com/file/d/${driveId}/view`))}" target="_blank" rel="noopener noreferrer">Drive ↗</a>` : ''}
               </div>
             </div>
           `;
@@ -1265,9 +1275,9 @@ function renderPapersTab() {
           <td><span class="tag ${e.priority === 'high' ? 'tag-status' : 'tag-muted'}">${esc(e.priority)}</span></td>
           <td>${paperStatusBadge(e.status)}</td>
           <td>
-            <a class="btn-link small" href="${esc(e.download_url)}" target="_blank" rel="noopener noreferrer">PDF</a>
-            ${e.paired_ms_url ? ` · <a class="btn-link small" href="${esc(e.paired_ms_url)}" target="_blank" rel="noopener noreferrer">MS</a>` : ''}
-            ${e.drive_file_id ? ` · <a class="btn-link small" href="https://drive.google.com/file/d/${esc(e.drive_file_id)}/view" target="_blank" rel="noopener noreferrer">Drive</a>` : ''}
+            <a class="btn-link small" href="${esc(safeUrl(e.download_url))}" target="_blank" rel="noopener noreferrer">PDF</a>
+            ${e.paired_ms_url ? ` · <a class="btn-link small" href="${esc(safeUrl(e.paired_ms_url))}" target="_blank" rel="noopener noreferrer">MS</a>` : ''}
+            ${e.drive_file_id ? ` · <a class="btn-link small" href="${esc(safeUrl(`https://drive.google.com/file/d/${e.drive_file_id}/view`))}" target="_blank" rel="noopener noreferrer">Drive</a>` : ''}
           </td>
         </tr>
       `
@@ -1329,6 +1339,8 @@ function renderPapersTab() {
   `;
 }
 
+let paperSearchTimer = null;
+
 function attachPapersHandlers() {
   document.querySelectorAll('[data-paper-view]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -1341,12 +1353,15 @@ function attachPapersHandlers() {
     search.addEventListener('input', (e) => {
       state.paperSearch = e.target.value;
       const pos = e.target.selectionStart;
-      renderMain();
-      const next = document.getElementById('paper-search');
-      if (next) {
-        next.focus();
-        if (typeof pos === 'number') next.setSelectionRange(pos, pos);
-      }
+      if (paperSearchTimer) clearTimeout(paperSearchTimer);
+      paperSearchTimer = setTimeout(() => {
+        renderMain();
+        const next = document.getElementById('paper-search');
+        if (next) {
+          next.focus();
+          if (typeof pos === 'number') next.setSelectionRange(pos, pos);
+        }
+      }, 150);
     });
   }
   const cls = document.getElementById('paper-class-filter');
