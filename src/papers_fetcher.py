@@ -32,6 +32,7 @@ DEFAULT_USER_AGENT = "Mozilla/5.0 (compatible; yt-edu-research/1.0)"
 SUBJECT_PATTERNS: list[tuple[str, str]] = [
     ("mathematics", r"(?:math|maths|mathematics|ganita)"),
     ("social_science", r"(?:social\s*science|\bsst\b|history|geography|civics|economics|\bss[-_])"),
+    ("home_science", r"home[\s_-]*science"),
     ("science", r"(?:science|physics|chemistry|biology|\bsci\b)"),
     ("english", r"(?:english|\beng\b|engcomm)"),
     ("hindi", r"(?:hindi|\bhin\b)"),

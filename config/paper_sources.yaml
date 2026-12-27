@@ -23,6 +23,36 @@ policy:
   blueprints_path: "data/papers/blueprints.json"
 
 sources:
+  - id: cbse_academic_sqp_2025_26
+    name: "CBSE Academic Class X SQP & MS (2025-26)"
+    tier: official
+    classes: [10]
+    academic_year: "2025-26"
+    exam_type: sqp
+    priority: high
+    index_url: "https://cbseacademic.nic.in/SQP_CLASSX_2025-26.html"
+    notes: "Verified HTTP 200 (140 direct PDF links)."
+
+  - id: cbse_academic_sqp_2024_25
+    name: "CBSE Academic Class X SQP & MS (2024-25)"
+    tier: official
+    classes: [10]
+    academic_year: "2024-25"
+    exam_type: sqp
+    priority: high
+    index_url: "https://cbseacademic.nic.in/SQP_CLASSX_2024-25.html"
+    notes: "Verified HTTP 200 (130 direct PDF links)."
+
+  - id: cbse_academic_sqp_2023_24
+    name: "CBSE Academic Class X SQP & MS (2023-24)"
+    tier: official
+    classes: [10]
+    academic_year: "2023-24"
+    exam_type: sqp
+    priority: high
+    index_url: "https://cbseacademic.nic.in/SQP_CLASSX_2023-24.html"
+    notes: "Verified HTTP 200 (126 direct PDF links)."
+
   - id: cbse_academic_sqp_2022_23
     name: "CBSE Academic Class X SQP & MS (2022-23)"
     tier: official

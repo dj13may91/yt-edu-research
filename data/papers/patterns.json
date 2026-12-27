@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T11:59:24.801153+00:00",
+  "generated_at": "2026-12-27T16:06:47.176581+00:00",
   "ai_tokens_used": 0,
   "priority_weights": {
     "high": 1.0,
@@ -13,16 +13,19 @@
       "exam_type": "sqp",
       "track_id": "class_10_maths",
       "taxonomy_available": true,
-      "paper_count": 2,
-      "verified_paper_count": 2,
+      "paper_count": 12,
+      "verified_paper_count": 3,
       "years": [
-        "2022-23"
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26"
       ],
-      "avg_question_count": 38.0,
-      "avg_total_marks": 80.0,
-      "total_questions_analyzed": 76,
-      "unmapped_questions": 21,
-      "redraw_spec_total": 8,
+      "avg_question_count": 36.2,
+      "avg_total_marks": 67.5,
+      "total_questions_analyzed": 434,
+      "unmapped_questions": 165,
+      "redraw_spec_total": 22,
       "latest_section_rules": {
         "A": {
           "count": 20,
@@ -48,128 +51,144 @@
       "archetype_mix": [
         {
           "archetype": "subjective",
-          "count": 36,
-          "share_pct": 47.4
+          "count": 230,
+          "share_pct": 53.0
         },
         {
           "archetype": "mcq",
-          "count": 33,
-          "share_pct": 43.4
+          "count": 172,
+          "share_pct": 39.6
         },
         {
           "archetype": "assertion_reason",
-          "count": 4,
-          "share_pct": 5.3
+          "count": 24,
+          "share_pct": 5.5
         },
         {
           "archetype": "case_study",
-          "count": 3,
-          "share_pct": 3.9
+          "count": 8,
+          "share_pct": 1.8
         }
       ],
       "chapter_heatmap": [
         {
           "slug": "unmapped",
           "title": "Unmapped / General",
-          "question_count": 21,
-          "marks": 53,
-          "marks_share_pct": 33.1,
-          "redraw_count": 2
+          "question_count": 165,
+          "marks": 148,
+          "marks_share_pct": 33.3,
+          "redraw_count": 7
         },
         {
           "slug": "circles",
           "title": "Circles",
-          "question_count": 13,
-          "marks": 27,
-          "marks_share_pct": 16.9,
-          "redraw_count": 3
+          "question_count": 58,
+          "marks": 63,
+          "marks_share_pct": 14.2,
+          "redraw_count": 8
         },
         {
           "slug": "statistics",
           "title": "Statistics",
-          "question_count": 6,
-          "marks": 14,
-          "marks_share_pct": 8.8,
+          "question_count": 29,
+          "marks": 44,
+          "marks_share_pct": 9.9,
+          "redraw_count": 1
+        },
+        {
+          "slug": "real_numbers",
+          "title": "Real Numbers",
+          "question_count": 28,
+          "marks": 29,
+          "marks_share_pct": 6.5,
+          "redraw_count": 1
+        },
+        {
+          "slug": "polynomials",
+          "title": "Polynomials",
+          "question_count": 20,
+          "marks": 24,
+          "marks_share_pct": 5.4,
           "redraw_count": 0
         },
         {
           "slug": "triangles",
           "title": "Triangles",
-          "question_count": 5,
-          "marks": 14,
-          "marks_share_pct": 8.8,
+          "question_count": 19,
+          "marks": 23,
+          "marks_share_pct": 5.2,
+          "redraw_count": 3
+        },
+        {
+          "slug": "coordinate_geometry",
+          "title": "Coordinate Geometry",
+          "question_count": 18,
+          "marks": 21,
+          "marks_share_pct": 4.7,
           "redraw_count": 2
         },
         {
-          "slug": "real_numbers",
-          "title": "Real Numbers",
-          "question_count": 6,
-          "marks": 10,
-          "marks_share_pct": 6.2,
+          "slug": "probability",
+          "title": "Probability",
+          "question_count": 20,
+          "marks": 18,
+          "marks_share_pct": 4.0,
           "redraw_count": 0
         },
         {
           "slug": "introduction_to_trigonometry",
           "title": "Introduction to Trigonometry",
-          "question_count": 5,
-          "marks": 8,
-          "marks_share_pct": 5.0,
+          "question_count": 12,
+          "marks": 18,
+          "marks_share_pct": 4.0,
           "redraw_count": 0
         },
         {
-          "slug": "polynomials",
-          "title": "Polynomials",
-          "question_count": 4,
-          "marks": 8,
-          "marks_share_pct": 5.0,
+          "slug": "applications_of_trigonometry",
+          "title": "Some Applications of Trigonometry",
+          "question_count": 8,
+          "marks": 15,
+          "marks_share_pct": 3.4,
           "redraw_count": 0
-        },
-        {
-          "slug": "probability",
-          "title": "Probability",
-          "question_count": 4,
-          "marks": 8,
-          "marks_share_pct": 5.0,
-          "redraw_count": 0
-        },
-        {
-          "slug": "coordinate_geometry",
-          "title": "Coordinate Geometry",
-          "question_count": 4,
-          "marks": 7,
-          "marks_share_pct": 4.4,
-          "redraw_count": 1
         },
         {
           "slug": "pair_linear_equations",
           "title": "Pair of Linear Equations in Two Variables",
-          "question_count": 3,
-          "marks": 5,
-          "marks_share_pct": 3.1,
-          "redraw_count": 0
-        },
-        {
-          "slug": "quadratic_equations",
-          "title": "Quadratic Equations",
-          "question_count": 2,
-          "marks": 2,
-          "marks_share_pct": 1.2,
+          "question_count": 10,
+          "marks": 13,
+          "marks_share_pct": 2.9,
           "redraw_count": 0
         },
         {
           "slug": "surface_areas_volumes",
           "title": "Surface Areas and Volumes",
-          "question_count": 2,
-          "marks": 2,
-          "marks_share_pct": 1.2,
+          "question_count": 16,
+          "marks": 9,
+          "marks_share_pct": 2.0,
+          "redraw_count": 0
+        },
+        {
+          "slug": "arithmetic_progressions",
+          "title": "Arithmetic Progressions",
+          "question_count": 15,
+          "marks": 9,
+          "marks_share_pct": 2.0,
+          "redraw_count": 0
+        },
+        {
+          "slug": "quadratic_equations",
+          "title": "Quadratic Equations",
+          "question_count": 13,
+          "marks": 8,
+          "marks_share_pct": 1.8,
           "redraw_count": 0
         },
         {
           "slug": "areas_related_to_circles",
           "title": "Areas Related to Circles",
-          "question_count": 1,
-          "marks": 2,
-          "marks_share_pct": 1.2,
+          "question_count": 3,
+          "marks": 3,
+          "marks_share_pct": 0.7,
           "redraw_count": 0
         }
       ]
@@ -180,32 +199,66 @@
       "exam_type": "sqp",
       "track_id": "class_10_science",
       "taxonomy_available": false,
-      "paper_count": 1,
-      "verified_paper_count": 0,
+      "paper_count": 6,
+      "verified_paper_count": 3,
       "years": [
-        "2022-23"
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26"
       ],
-      "avg_question_count": 35.0,
-      "avg_total_marks": 70.0,
-      "total_questions_analyzed": 35,
-      "unmapped_questions": 35,
-      "redraw_spec_total": 0,
-      "latest_section_rules": {},
+      "avg_question_count": 39.0,
+      "avg_total_marks": 74.3,
+      "total_questions_analyzed": 234,
+      "unmapped_questions": 234,
+      "redraw_spec_total": 30,
+      "latest_section_rules": {
+        "A": {
+          "count": 20,
+          "marks_each": 1
+        },
+        "B": {
+          "count": 6,
+          "marks_each": 2
+        },
+        "C": {
+          "count": 7,
+          "marks_each": 3
+        },
+        "D": {
+          "count": 3,
+          "marks_each": 5
+        },
+        "E": {
+          "count": 3,
+          "marks_each": 4
+        }
+      },
       "archetype_mix": [
         {
           "archetype": "subjective",
-          "count": 35,
-          "share_pct": 100.0
+          "count": 181,
+          "share_pct": 77.4
+        },
+        {
+          "archetype": "mcq",
+          "count": 45,
+          "share_pct": 19.2
+        },
+        {
+          "archetype": "assertion_reason",
+          "count": 8,
+          "share_pct": 3.4
         }
       ],
       "chapter_heatmap": [
         {
           "slug": "unmapped",
           "title": "Unmapped / General",
-          "question_count": 35,
-          "marks": 48,
+          "question_count": 234,
+          "marks": 411,
           "marks_share_pct": 100.0,
-          "redraw_count": 0
+          "redraw_count": 30
         }
       ]
     }

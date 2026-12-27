@@ -18,6 +18,8 @@ class TestPapersFetcher(unittest.TestCase):
         self.assertEqual(infer_class("https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/Physics.pdf", "", [10]), 12)
         self.assertEqual(infer_subject("https://example.com/Maths-Standard-SQP.pdf", ""), "mathematics")
         self.assertEqual(infer_subject("https://example.com/SocialScience-SQP.pdf", ""), "social_science")
+        self.assertEqual(infer_subject("https://example.com/HomeScience-SQP.pdf", ""), "home_science")
+        self.assertEqual(infer_subject("https://example.com/Science-SQP.pdf", ""), "science")
 
     def test_infer_year_exam_type_and_priority(self):
         self.assertEqual(infer_academic_year("https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Math-SQP.pdf", "", "unknown"), "2025-26")
@@ -112,6 +114,37 @@ class TestPapersParser(unittest.TestCase):
         self.assertTrue(bp["numbering_contiguous"])
         self.assertEqual(bp["verification_status"], "verified_checksum")
         self.assertEqual(bp["diagram_redraw_count"], 1)
+
+    def test_range_marks_backfill_and_no_and_gap_fill(self):
+        sample = """
+        Sample Question Paper Class X Science
+        Time Allowed: 3 Hours    Maximum Marks: 20
+        General Instructions:
+        1. Question no. 1 to 2 are of 5 marks each.
+        2. Question no. 3 to 4 are carrying 5 marks each.
+        3. Questions 1 and 4 are of 2 marks each.
+        1. First question text.
+        2. Second question text.
+        3. Third question text.
+        4. Fourth question text.
+        """
+        bp = parse_paper_blueprint(sample, {"id": "range_test"})
+        self.assertEqual([q["marks"] for q in bp["questions"]], [5, 5, 5, 5])
+        self.assertEqual(bp["parsed_marks_sum"], 20)
+        self.assertEqual(bp["verification_status"], "verified_checksum")
+
+        non_seq = """
+        Sample Question Paper Class X Science
+        General Instructions:
+        1. Question no. 1 and 4 are of 2 marks each.
+        1. First question text.
+        2. Second question text.
+        3. Third question text.
+        4. Fourth question text.
+        """
+        bp2 = parse_paper_blueprint(non_seq, {"id": "non_seq_test"})
+        self.assertEqual([q["marks"] for q in bp2["questions"]], [None, None, None, None])
+
 
 
 class TestPapersPairingAndVerify(unittest.TestCase):
