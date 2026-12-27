@@ -46,6 +46,20 @@ EXTRA_QUESTION_PATTERNS: dict[str, list[str]] = {
     "surface_areas_volumes": [r"\bcylinder\b", r"\bcone\b", r"\bsphere\b", r"\bhemisphere\b", r"\bcuboid\b", r"\bcube\b", r"\bcurved\s+surface\b"],
     "statistics": [r"\bmean\b", r"\bmedian\b", r"\bmode\b", r"\bclass\s+interval\b", r"\bfrequency\b", r"\bmodal\s+class\b"],
     "probability": [r"\bdice\b", r"\bdie\b", r"\bcoin\b", r"\bcard\b", r"\bdeck\b", r"\bprobabilit\b", r"\bat\s+random\b"],
+    # Class 10 Science question-level synonyms
+    "chemical_reactions_equations": [r"\bbalanced?\s+equation\b", r"\bprecipitation\b", r"\bdisplacement\s+reaction\b", r"\bexothermic\b", r"\bendothermic\b", r"\bdecomposition\b"],
+    "acids_bases_salts": [r"\blitmus\b", r"\bindicator\b", r"\bneutrali[sz]ation\b", r"\bchlor[- ]?alkali\b", r"\bwater\s+of\s+crystallisation\b", r"\bantacid\b"],
+    "metals_and_non_metals": [r"\bcalcination\b", r"\broasting\b", r"\bthermite\b", r"\bgalvanis", r"\baqua\s+regia\b", r"\bductil", r"\bmalleab"],
+    "carbon_and_compounds": [r"\bfunctional\s+group\b", r"\bisomer", r"\bcatenation\b", r"\btetravalen", r"\bsaturated\b", r"\bunsaturated\b", r"\bmice(?:lle|lles)\b", r"\bcarboxylic\b", r"\baldehyde\b", r"\bketone\b", r"\balcohol\b"],
+    "life_processes": [r"\bstomata\b", r"\bguard\s+cells?\b", r"\batp\b", r"\bhaemoglobin\b", r"\bplasma\b", r"\bplatelets?\b", r"\bvilli\b", r"\bperistalsis\b", r"\bbile\b", r"\bdialysis\b"],
+    "control_and_coordination": [r"\bcerebellum\b", r"\bcerebrum\b", r"\bmedulla\b", r"\bpituita", r"\bphototropism\b", r"\bgeotropism\b", r"\bnastic\b", r"\bplant\s+hormone\b", r"\bcytokinin\b", r"\babscisic\b"],
+    "how_do_organisms_reproduce": [r"\bplacent", r"\bspore\b", r"\bfragmentation\b", r"\bovary\b", r"\bovule\b", r"\banther\b", r"\bstigma\b", r"\bzygote\b", r"\bembryo\b", r"\bstds\b", r"sexually\s+transmitted"],
+    "heredity": [r"\bf1\s+generation\b", r"\bf2\s+generation\b", r"\bdna\b", r"\bgenes?\b", r"\btraits?\b", r"\binherit"],
+    "light_reflection_refraction": [r"\bmagnification\b", r"\bdioptre\b", r"\bpower\s+of\s+(?:a\s+)?lens\b", r"\bprincipal\s+focus\b", r"\bvirtual\s+image\b", r"\breal\s+image\b", r"\boptical\s+centre\b"],
+    "human_eye_colourful_world": [r"\bretina\b", r"\bcornea\b", r"\bciliary\b", r"\bcrystalline\s+lens\b", r"\bfar\s+point\b", r"\bnear\s+point\b", r"\bspectrum\b", r"\btwinkling\b"],
+    "electricity": [r"\bseries\s+and\s+parallel\b", r"\bresistors?\b", r"\bcurrent\b", r"\bvoltage\b", r"\bampere\b", r"\bpower\b.*\bwatt\b", r"\bheating\s+effect\b"],
+    "magnetic_effects_electric_current": [r"\bmagnetic\s+lines?\b", r"\bcompass\b", r"\blive\s+wire\b", r"\bneutral\s+wire\b", r"\bearth\s+wire\b", r"\bdomestic\s+circuit\b"],
+    "our_environment": [r"\bdecomposers?\b", r"\bproducers?\b", r"\b10%\s*law\b", r"\bcfc", r"\buv\s+radiation\b", r"\babio?tic\b", r"\bbiotic\b"],
 }
 
 SUBJECT_TRACK_ALIAS = {

@@ -306,6 +306,31 @@ class TestPapersPatterns(unittest.TestCase):
         self.assertEqual(g["chapter_heatmap"][0]["slug"], "real_numbers")
         self.assertEqual(g["chapter_heatmap"][0]["marks_share_pct"], 80.0)
 
+    def test_class_10_science_taxonomy_tags_questions(self):
+        from src.papers_patterns import load_chapter_taxonomy, tag_question_chapter
+
+        taxonomy = load_chapter_taxonomy()
+        self.assertIn("class_10_science", taxonomy)
+        sci_chapters = taxonomy["class_10_science"]["chapters"]
+        self.assertEqual(len(sci_chapters), 13)
+        self.assertEqual(
+            tag_question_chapter("A concave mirror forms a real image of magnification -2.", sci_chapters),
+            "light_reflection_refraction",
+        )
+        self.assertEqual(
+            tag_question_chapter("Calculate the equivalent resistance of two resistors in parallel using Ohm's law.", sci_chapters),
+            "electricity",
+        )
+        self.assertEqual(
+            tag_question_chapter("The change in colour of moist litmus paper is due to an acid.", sci_chapters),
+            "acids_bases_salts",
+        )
+        self.assertEqual(
+            tag_question_chapter("Name the hormone secreted by thyroid and explain reflex arc.", sci_chapters),
+            "control_and_coordination",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
+
