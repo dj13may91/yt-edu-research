@@ -114,10 +114,11 @@ def extract_redraw_specs(
 
 def _allocate_counts(weights: list[tuple[str, str, float]], total_slots: int) -> list[tuple[str, str, int]]:
     """Allocate integer slot counts proportionally using largest-remainder method."""
-    if total_slots <= 0 or not weights:
+    positive = [(slug, title, float(w)) for slug, title, w in weights if float(w) > 0]
+    if total_slots <= 0 or not positive:
         return []
-    weight_sum = sum(w for _, _, w in weights) or 1.0
-    exact = [(slug, title, (w / weight_sum) * total_slots) for slug, title, w in weights]
+    weight_sum = sum(w for _, _, w in positive)
+    exact = [(slug, title, (w / weight_sum) * total_slots) for slug, title, w in positive]
     floored = [(slug, title, int(val), val - int(val)) for slug, title, val in exact]
     remainder = total_slots - sum(c for _, _, c, _ in floored)
     order = sorted(range(len(floored)), key=lambda i: (-floored[i][3], floored[i][0]))
@@ -231,9 +232,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out-generated", type=Path, default=DEFAULT_GENERATED_BLUEPRINTS_PATH)
     args = ap.parse_args(argv)
 
-    bp_doc = json.loads(args.blueprints.read_text(encoding="utf-8"))
-    patterns_doc = json.loads(args.patterns.read_text(encoding="utf-8"))
-    taxonomy = load_chapter_taxonomy(args.chapters)
+    try:
+        bp_doc = json.loads(args.blueprints.read_text(encoding="utf-8"))
+        patterns_doc = json.loads(args.patterns.read_text(encoding="utf-8"))
+        taxonomy = load_chapter_taxonomy(args.chapters)
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"[error] failed to read input files: {exc}")
+        return 1
 
     redraw_doc = extract_redraw_specs(bp_doc.get("papers", []), taxonomy)
     gen_doc = generate_practice_blueprints(patterns_doc)
