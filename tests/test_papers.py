@@ -1,0 +1,164 @@
+import unittest
+
+from src.papers_fetcher import (
+    discover_source_entries,
+    infer_academic_year,
+    infer_class,
+    infer_exam_type,
+    infer_priority,
+    infer_subject,
+)
+from src.papers_parser import detect_diagram_redraw_spec, parse_paper_blueprint
+
+
+class TestPapersFetcher(unittest.TestCase):
+    def test_infer_class_and_subject(self):
+        self.assertEqual(infer_class("https://edustud.nic.in/edu/PracticePaper26_27/9/Math_EM.pdf", "", [7, 8, 9, 10]), 9)
+        self.assertEqual(infer_class("https://www.cbse.gov.in/cbsenew/question-paper/2025/X/Science.pdf", "", [10]), 10)
+        self.assertEqual(infer_class("https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/Physics.pdf", "", [10]), 12)
+        self.assertEqual(infer_subject("https://example.com/Maths-Standard-SQP.pdf", ""), "mathematics")
+        self.assertEqual(infer_subject("https://example.com/SocialScience-SQP.pdf", ""), "social_science")
+
+    def test_infer_year_exam_type_and_priority(self):
+        self.assertEqual(infer_academic_year("https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Math-SQP.pdf", "", "unknown"), "2025-26")
+        self.assertEqual(infer_academic_year("https://www.cbse.gov.in/cbsenew/question-paper/2025/X/1_eng.pdf", "", "unknown"), "2024-25")
+        self.assertEqual(infer_exam_type("https://example.com/Science-MS.pdf", "MS", "sqp"), "marking_scheme")
+        self.assertEqual(infer_exam_type("https://example.com/Mathematics-PQ.pdf", "APQ", "sqp"), "apq")
+        self.assertEqual(infer_exam_type("https://example.com/Sahodaya_Set1.pdf", "", "sqp"), "pre_board")
+        self.assertEqual(infer_priority("2025-26", "low"), "high")
+        self.assertEqual(infer_priority("2018-19", "high"), "low")
+
+    def test_discover_source_entries_filters_classes_and_sets_redraw_mode(self):
+        html = """
+        <a href="PracticePaper26_27/6/Math.pdf">Class 6 Math</a>
+        <a href="PracticePaper26_27/8/Science_EM.pdf">Class 8 Science</a>
+        <a href="PracticePaper26_27/10/Maths_EM.pdf">Class 10 Maths</a>
+        <a href="PracticePaper26_27/10/Maths_EM.pdf">Duplicate</a>
+        """
+        src = {
+            "id": "edustud_2026_27",
+            "name": "Delhi DoE 2026-27",
+            "tier": "official",
+            "classes": [7, 8, 9, 10],
+            "academic_year": "2026-27",
+            "exam_type": "practice_paper",
+            "priority": "high",
+            "index_url": "https://edustud.nic.in/edu/PracticePaper26_27.html",
+        }
+        entries = discover_source_entries(src, html, target_classes={7, 8, 9, 10})
+        self.assertEqual(len(entries), 2)
+        self.assertEqual({e["class"] for e in entries}, {8, 10})
+        self.assertTrue(all(e["diagram_mode"] == "redraw_spec_only" for e in entries))
+
+
+class TestPapersParser(unittest.TestCase):
+    def test_detect_diagram_redraw_spec_never_crops(self):
+        spec = detect_diagram_redraw_spec("In the given fig. 2, find the resistance in the circuit shown below.")
+        self.assertTrue(spec["needs_diagram_redraw"])
+        self.assertIn("circuit", spec["diagram_types"])
+        self.assertIn("geometry_figure", spec["diagram_types"])
+        self.assertEqual(spec["diagram_spec_status"], "pending")
+
+        clean = detect_diagram_redraw_spec("Find the roots of the quadratic equation x^2 - 5x + 6 = 0.")
+        self.assertFalse(clean["needs_diagram_redraw"])
+        self.assertEqual(clean["diagram_spec_status"], "not_required")
+
+    def test_parse_paper_blueprint_checksum_and_archetypes(self):
+        sample = """
+        Sample Question Paper Class X Mathematics
+        Time Allowed: 3 Hours    Maximum Marks: 10
+        SECTION A
+        1. If x = 2, find 3x + 1. (a) 5 (b) 7 (c) 8 (d) 9 [1]
+        2. Assertion (A): 2 is prime. Reason (R): It has two factors. [1]
+        SECTION B
+        3. In the given figure, find angle ABC. OR Find angle XYZ. (3 marks)
+        SECTION C
+        4. Case Study: Read the following passage and answer the questions below. (5 marks)
+        """
+        bp = parse_paper_blueprint(sample, {"id": "test_paper"})
+        self.assertFalse(bp["allow_cropped_images"])
+        self.assertEqual(bp["diagram_mode"], "redraw_spec_only")
+        self.assertEqual(bp["total_marks"], 10)
+        self.assertEqual(bp["duration_minutes"], 180)
+        self.assertEqual(bp["sections"], ["A", "B", "C"])
+        self.assertEqual(bp["question_count"], 4)
+        self.assertEqual(bp["parsed_marks_sum"], 10)
+        self.assertTrue(bp["numbering_contiguous"])
+        self.assertEqual(bp["verification_status"], "verified_checksum")
+        self.assertEqual(bp["diagram_redraw_count"], 1)
+        self.assertEqual(bp["archetype_counts"]["mcq"], 1)
+        self.assertEqual(bp["archetype_counts"]["assertion_reason"], 1)
+        self.assertEqual(bp["archetype_counts"]["case_study"], 1)
+
+    def test_parse_section_rules_and_table_rows_backfill_marks(self):
+        header = """
+        Sample Question Paper Class X Mathematics
+        Time Allowed: 3 Hrs. Maximum Marks : 20
+        General Instructions:
+        1. Section A has 2 questions carrying 5 marks each.
+        2. Section B has 2 questions carrying 5 marks each.
+        SECTION A
+        SECTION B
+        """
+        rows = [
+            {"q_num": 1, "body": "Find HCF of 6 and 9. (a) 1 (b) 3 (c) 6 (d) 9", "marks": None},
+            {"q_num": 2, "body": "Assertion (A): 5 is prime. Reason (R): Only two factors.", "marks": None},
+            {"q_num": 3, "body": "In the adjoining figure, find angle AOB.", "marks": 5},
+            {"q_num": 4, "body": "Solve 2x + 3 = 11 for x.", "marks": 5},
+        ]
+        bp = parse_paper_blueprint(header, {"id": "tbl_test"}, table_rows=rows)
+        self.assertEqual(bp["question_count"], 4)
+        self.assertEqual(bp["parsed_marks_sum"], 20)
+        self.assertTrue(bp["numbering_contiguous"])
+        self.assertEqual(bp["verification_status"], "verified_checksum")
+        self.assertEqual(bp["diagram_redraw_count"], 1)
+
+
+class TestPapersPairingAndVerify(unittest.TestCase):
+    def test_pair_marking_schemes(self):
+        from src.papers_fetcher import pair_marking_schemes
+
+        entries = [
+            {
+                "id": "sqp_1",
+                "source_id": "cbse_22_23",
+                "class": 10,
+                "subject": "mathematics",
+                "academic_year": "2022-23",
+                "exam_type": "sqp",
+                "download_url": "https://example.com/Math-SQP.pdf",
+            },
+            {
+                "id": "ms_1",
+                "source_id": "cbse_22_23",
+                "class": 10,
+                "subject": "mathematics",
+                "academic_year": "2022-23",
+                "exam_type": "marking_scheme",
+                "download_url": "https://example.com/Math-MS.pdf",
+            },
+        ]
+        pair_marking_schemes(entries)
+        self.assertEqual(entries[0]["paired_ms_id"], "ms_1")
+        self.assertEqual(entries[0]["paired_ms_url"], "https://example.com/Math-MS.pdf")
+
+    def test_verify_ai_cache_and_sympy_graceful(self):
+        import tempfile
+        from pathlib import Path
+        from src.papers_verify_ai import _cache_key, save_ai_cache, sympy_verify_equation, verify_snippet_with_gemini
+
+        sym = sympy_verify_equation("2*x + 2*x", "4*x")
+        self.assertIn(sym["status"], {"verified_sympy", "sympy_unavailable"})
+
+        with tempfile.TemporaryDirectory() as td:
+            cpath = Path(td) / "ai_cache.json"
+            snip = "Solve 2x + 3 = 7."
+            key = _cache_key(snip, "models/gemini-flash-lite-latest")
+            save_ai_cache({key: {"status": "verified_ai_free", "response": "{}"}}, cpath)
+            res = verify_snippet_with_gemini(snip, cache_path=cpath)
+            self.assertTrue(res["cached"])
+            self.assertEqual(res["status"], "verified_ai_free")
+
+
+if __name__ == "__main__":
+    unittest.main()
