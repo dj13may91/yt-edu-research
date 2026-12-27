@@ -209,7 +209,7 @@ tracks:
       - slug: carbon_and_compounds
         title: Carbon and its Compounds
         ncert_chapter_no: 4
-        match_patterns: ["\\bcarbon\\b", "covalent", "homologous\\s*series", "hydrocarbons?", "ethanol", "ethanoic\\s*acid", "esterification", "saponification", "soaps?\\s*and\\s*detergents?"]
+        match_patterns: ["\\bcarbon\\b", "covalent", "homologous\\s*series", "hydrocarbons?", "ethanol", "ethanoic\\s*acid", "esterification", "saponification", "\\bsoaps?\\b", "\\bdetergents?\\b"]
         queries:
           - "Class 10 Science Carbon and its Compounds one shot"
       - slug: life_processes

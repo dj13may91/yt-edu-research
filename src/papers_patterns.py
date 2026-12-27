@@ -53,7 +53,7 @@ EXTRA_QUESTION_PATTERNS: dict[str, list[str]] = {
     "carbon_and_compounds": [r"\bfunctional\s+group\b", r"\bisomer", r"\bcatenation\b", r"\btetravalen", r"\bsaturated\b", r"\bunsaturated\b", r"\bmice(?:lle|lles)\b", r"\bcarboxylic\b", r"\baldehyde\b", r"\bketone\b", r"\balcohol\b"],
     "life_processes": [r"\bstomata\b", r"\bguard\s+cells?\b", r"\batp\b", r"\bhaemoglobin\b", r"\bplasma\b", r"\bplatelets?\b", r"\bvilli\b", r"\bperistalsis\b", r"\bbile\b", r"\bdialysis\b"],
     "control_and_coordination": [r"\bcerebellum\b", r"\bcerebrum\b", r"\bmedulla\b", r"\bpituita", r"\bphototropism\b", r"\bgeotropism\b", r"\bnastic\b", r"\bplant\s+hormone\b", r"\bcytokinin\b", r"\babscisic\b"],
-    "how_do_organisms_reproduce": [r"\bplacent", r"\bspore\b", r"\bfragmentation\b", r"\bovary\b", r"\bovule\b", r"\banther\b", r"\bstigma\b", r"\bzygote\b", r"\bembryo\b", r"\bstd\b"],
+    "how_do_organisms_reproduce": [r"\bplacent", r"\bspore\b", r"\bfragmentation\b", r"\bovary\b", r"\bovule\b", r"\banther\b", r"\bstigma\b", r"\bzygote\b", r"\bembryo\b", r"\bstds\b", r"sexually\s+transmitted"],
     "heredity": [r"\bf1\s+generation\b", r"\bf2\s+generation\b", r"\bdna\b", r"\bgenes?\b", r"\btraits?\b", r"\binherit"],
     "light_reflection_refraction": [r"\bmagnification\b", r"\bdioptre\b", r"\bpower\s+of\s+(?:a\s+)?lens\b", r"\bprincipal\s+focus\b", r"\bvirtual\s+image\b", r"\breal\s+image\b", r"\boptical\s+centre\b"],
     "human_eye_colourful_world": [r"\bretina\b", r"\bcornea\b", r"\bciliary\b", r"\bcrystalline\s+lens\b", r"\bfar\s+point\b", r"\bnear\s+point\b", r"\bspectrum\b", r"\btwinkling\b"],
