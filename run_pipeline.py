@@ -15,7 +15,7 @@ import yaml
 
 from src.comments import run_comments
 from src.db import ResearchDB, utc_now
-from src.discover import run_discover
+from src.discover import load_chapter_queries, plan_gap_discovery, run_discover
 from src.export import run_export
 from src.question_miner import run_question_mining
 from src.reclassify import reclassify_comments
@@ -142,9 +142,20 @@ def parse_args(argv: List[str] | None = None) -> argparse.Namespace:
         help="Commit and push only the active track DB + exports on a feature branch",
     )
     parser.add_argument(
+        "--chapter",
+        default=None,
+        help="Optional canonical chapter slug from config/chapters.yaml for gap-only discovery",
+    )
+    parser.add_argument(
+        "--max-quota-units",
+        type=int,
+        default=None,
+        help="Cap estimated YouTube Data API search quota units for discovery (100 units/query)",
+    )
+    parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Preview git-sync actions without committing or pushing",
+        help="Preview gap-discovery queries/quota or git-sync actions without mutating state",
     )
     parser.add_argument("--verbose", action="store_true", help="Enable debug logging")
     return parser.parse_args(argv)
@@ -179,6 +190,53 @@ def main(argv: List[str] | None = None) -> int:
     config = load_track_config(config_path, args.track)
     if args.videos_per_channel is not None:
         config["videos_per_channel"] = args.videos_per_channel
+
+    if "discover" in stages and (args.chapter or args.max_quota_units is not None):
+        raw_queries = list(config.get("queries") or [])
+        if args.chapter:
+            chapters_path = repo_root / "config" / "chapters.yaml"
+            raw_queries = load_chapter_queries(args.track, args.chapter, chapters_path=chapters_path)
+        plan = plan_gap_discovery(
+            raw_queries,
+            max_quota_units=args.max_quota_units,
+            use_api=not args.no_api,
+        )
+        config["queries"] = plan["selected_queries"]
+        if args.dry_run:
+            print(
+                json.dumps(
+                    {
+                        "track": args.track,
+                        "chapter": args.chapter,
+                        "dry_run": True,
+                        "use_api": not args.no_api,
+                        **plan,
+                    },
+                    indent=2,
+                    ensure_ascii=False,
+                )
+            )
+            return 0
+    elif args.dry_run and stages == ["discover"]:
+        plan = plan_gap_discovery(
+            list(config.get("queries") or []),
+            max_quota_units=args.max_quota_units,
+            use_api=not args.no_api,
+        )
+        print(
+            json.dumps(
+                {
+                    "track": args.track,
+                    "chapter": args.chapter,
+                    "dry_run": True,
+                    "use_api": not args.no_api,
+                    **plan,
+                },
+                indent=2,
+                ensure_ascii=False,
+            )
+        )
+        return 0
 
     need_yt_api = any(s in stages for s in ("discover", "videos", "comments"))
     client: YouTubeClient | None = None
