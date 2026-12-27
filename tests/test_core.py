@@ -838,6 +838,46 @@ class TestPipelineCore(unittest.TestCase):
                 self.assertIn("assertion_reason", qtype_slugs)
                 self.assertIn("trick_shortcut", qtype_slugs)
 
+    def test_ws7_gap_discovery_planning_and_dry_run(self) -> None:
+        import json
+        from io import StringIO
+        from unittest.mock import patch
+        import run_pipeline
+        from src.discover import load_chapter_queries, plan_gap_discovery
+
+        chapters_path = Path(__file__).resolve().parent.parent / "config" / "chapters.yaml"
+        queries = load_chapter_queries("class_10_maths", "introduction_to_trigonometry", chapters_path=chapters_path)
+        self.assertGreaterEqual(len(queries), 2)
+
+        with self.assertRaises(ValueError):
+            load_chapter_queries("class_10_maths", "nonexistent_chapter_slug", chapters_path=chapters_path)
+
+        capped = plan_gap_discovery(["q1", "q2", "q3"], max_quota_units=200, use_api=True)
+        self.assertEqual(capped["selected_queries"], ["q1", "q2"])
+        self.assertEqual(capped["skipped_queries"], ["q3"])
+        self.assertEqual(capped["estimated_quota_units"], 200)
+
+        zero_quota = plan_gap_discovery(["q1", "q2", "q3"], max_quota_units=100, use_api=False)
+        self.assertEqual(zero_quota["selected_queries"], ["q1", "q2", "q3"])
+        self.assertEqual(zero_quota["estimated_quota_units"], 0)
+
+        buf = StringIO()
+        with patch("sys.stdout", buf):
+            rc = run_pipeline.main([
+                "--track", "class_10_maths",
+                "--stages", "discover",
+                "--chapter", "introduction_to_trigonometry",
+                "--max-quota-units", "100",
+                "--dry-run",
+            ])
+        self.assertEqual(rc, 0)
+        payload = json.loads(buf.getvalue())
+        self.assertTrue(payload["dry_run"])
+        self.assertEqual(payload["chapter"], "introduction_to_trigonometry")
+        self.assertEqual(len(payload["selected_queries"]), 1)
+        self.assertEqual(payload["estimated_quota_units"], 100)
+
 
 if __name__ == "__main__":
     unittest.main()
+

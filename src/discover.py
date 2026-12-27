@@ -5,12 +5,64 @@ from __future__ import annotations
 import logging
 import math
 import re
+from pathlib import Path
 from typing import Any, Dict, List, Set
+
+import yaml
 
 from src.db import ResearchDB
 from src.yt_client import YouTubeAPIError, YouTubeClient
 
 logger = logging.getLogger(__name__)
+
+SEARCH_QUERY_QUOTA_UNITS = 100
+DEFAULT_CHAPTERS_CONFIG = Path("config/chapters.yaml")
+
+
+def load_chapter_queries(
+    track_id: str,
+    chapter_slug: str,
+    chapters_path: Path = DEFAULT_CHAPTERS_CONFIG,
+) -> List[str]:
+    """Return search queries for a specific canonical chapter slug from config/chapters.yaml."""
+    if not chapters_path.exists():
+        raise FileNotFoundError(f"Chapters config not found: {chapters_path}")
+    raw = yaml.safe_load(chapters_path.read_text(encoding="utf-8")) or {}
+    if not isinstance(raw, dict):
+        raise ValueError(f"Expected a YAML mapping in {chapters_path}, got {type(raw).__name__}")
+    chapters = (raw.get("tracks", {}).get(track_id) or {}).get("chapters") or []
+    for ch in chapters:
+        if str(ch.get("slug")) == chapter_slug:
+            return [str(q) for q in (ch.get("queries") or []) if q]
+    available = ", ".join(str(ch.get("slug")) for ch in chapters)
+    raise ValueError(f"Unknown chapter '{chapter_slug}' for track '{track_id}'. Available: {available}")
+
+
+def plan_gap_discovery(
+    queries: List[str],
+    *,
+    max_quota_units: int | None = None,
+    use_api: bool = True,
+) -> Dict[str, Any]:
+    """Cap discovery queries to stay within an optional YouTube API quota budget."""
+    unit_cost = SEARCH_QUERY_QUOTA_UNITS if use_api else 0
+    if max_quota_units is not None and use_api and unit_cost > 0:
+        max_queries = max(0, max_quota_units // unit_cost)
+        selected = queries[:max_queries]
+        if queries and not selected:
+            logger.warning(
+                "max_quota_units=%d is below %d units/query; 0 discovery queries selected",
+                max_quota_units,
+                unit_cost,
+            )
+    else:
+        selected = list(queries)
+    return {
+        "selected_queries": selected,
+        "skipped_queries": queries[len(selected) :],
+        "estimated_quota_units": len(selected) * unit_cost,
+        "max_quota_units": max_quota_units,
+    }
 
 
 def _compile_patterns(patterns: List[str]) -> List[re.Pattern[str]]:
