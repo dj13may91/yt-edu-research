@@ -73,30 +73,25 @@ class PDFLinkExtractor(HTMLParser):
             self._text_parts = []
 
 
-def _load_yaml_fallback(text: str) -> dict[str, Any]:
-    """Minimal fallback parser if PyYAML is not installed (covers paper_sources.yaml)."""
-    # Only used when PyYAML is missing in minimal CI; supports the known schema cleanly.
-    raise RuntimeError("PyYAML is required to load config/paper_sources.yaml; install with `pip install pyyaml`.")
-
-
 def load_config(path: Path = DEFAULT_CONFIG) -> dict[str, Any]:
     raw = path.read_text(encoding="utf-8")
-    if yaml is not None:
-        return yaml.safe_load(raw)
-    return _load_yaml_fallback(raw)
+    if yaml is None:
+        raise RuntimeError("PyYAML is required to load config/paper_sources.yaml; install with `pip install pyyaml`.")
+    return yaml.safe_load(raw)
 
 
-def _ssl_context() -> ssl.SSLContext:
-    # Some Indian .nic.in / .gov.in servers use intermediate cert chains missing locally.
+def _ssl_context(insecure: bool = False) -> ssl.SSLContext:
     ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode = ssl.CERT_NONE
+    if insecure:
+        # Opt-in only for legacy .nic.in / .gov.in hosts missing intermediate CA chains.
+        ctx.check_hostname = False
+        ctx.verify_mode = ssl.CERT_NONE
     return ctx
 
 
-def fetch_url_bytes(url: str, timeout: int = 20) -> tuple[bytes, str]:
+def fetch_url_bytes(url: str, timeout: int = 20, insecure_ssl: bool = False) -> tuple[bytes, str]:
     req = urllib.request.Request(url, headers={"User-Agent": DEFAULT_USER_AGENT})
-    with urllib.request.urlopen(req, timeout=timeout, context=_ssl_context()) as resp:
+    with urllib.request.urlopen(req, timeout=timeout, context=_ssl_context(insecure=insecure_ssl)) as resp:
         ctype = resp.headers.get("Content-Type", "").split(";")[0].strip().lower()
         return resp.read(), ctype
 
@@ -117,8 +112,9 @@ def infer_class(url: str, label: str, source_classes: list[int]) -> int | None:
         return 8
     if re.search(r"/(?:7|VII)(?:/|_|\b)|class[\s_-]*(?:7|vii)\b|std[\s_-]*vii\b", combined, re.I):
         return 7
-    if re.search(r"/(?:6|5|4|3)(?:/|_)", url):
-        return int(re.search(r"/([3-6])(?:/|_)", url).group(1))  # type: ignore[union-attr]
+    match = re.search(r"/([3-6])(?:/|_)", url)
+    if match:
+        return int(match.group(1))
     if len(source_classes) == 1:
         return source_classes[0]
     return None
@@ -262,12 +258,14 @@ def pair_marking_schemes(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Pair each SQP entry with its matching official Marking Scheme PDF by metadata key."""
     ms_index: dict[tuple[str, int, str, str], dict[str, Any]] = {}
     for e in entries:
-        if e.get("exam_type") == "marking_scheme":
-            key = (e["source_id"], int(e["class"]), e["subject"], e["academic_year"])
+        class_val = e.get("class")
+        if e.get("exam_type") == "marking_scheme" and class_val is not None:
+            key = (e["source_id"], int(class_val), e["subject"], e["academic_year"])
             ms_index[key] = e
     for e in entries:
-        if e.get("exam_type") == "sqp":
-            key = (e["source_id"], int(e["class"]), e["subject"], e["academic_year"])
+        class_val = e.get("class")
+        if e.get("exam_type") == "sqp" and class_val is not None:
+            key = (e["source_id"], int(class_val), e["subject"], e["academic_year"])
             match = ms_index.get(key)
             if match:
                 e["paired_ms_id"] = match["id"]
@@ -275,16 +273,24 @@ def pair_marking_schemes(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return entries
 
 
+_IMMUTABLE_FILE_FIELDS = ("status", "local_path", "sha256", "bytes", "fetched_at", "drive_file_id", "drive_folder_id")
+
+
 def merge_manifest(existing: dict[str, Any], new_entries: list[dict[str, Any]]) -> dict[str, Any]:
     by_url = {e["download_url"]: e for e in existing.get("entries", [])}
     for entry in new_entries:
         prev = by_url.get(entry["download_url"])
         if prev and prev.get("status") == "downloaded":
-            continue
-        by_url[entry["download_url"]] = entry
+            merged_entry = dict(entry)
+            for field in _IMMUTABLE_FILE_FIELDS:
+                if field in prev:
+                    merged_entry[field] = prev[field]
+            by_url[entry["download_url"]] = merged_entry
+        else:
+            by_url[entry["download_url"]] = entry
     merged = sorted(
         by_url.values(),
-        key=lambda e: (e["priority"] != "high", e["class"], e["academic_year"], e["subject"], e["id"]),
+        key=lambda e: (e["priority"] != "high", e.get("class") or 0, e["academic_year"], e["subject"], e["id"]),
     )
     pair_marking_schemes(merged)
     existing["updated_at"] = datetime.now(timezone.utc).isoformat()
@@ -299,6 +305,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--class", dest="target_class", type=int, action="append", help="Filter class(es) 7-10.")
     ap.add_argument("--limit", type=int, default=None, help="Max PDFs discovered per source.")
     ap.add_argument("--download", action="store_true", help="Actually download PDFs to gitignored raw dir.")
+    ap.add_argument("--insecure-ssl", action="store_true", help="Disable TLS verification for legacy .nic.in/.gov.in hosts.")
     ap.add_argument("--dry-run", action="store_true", help="Print summary without writing manifest.")
     args = ap.parse_args(argv)
 
@@ -316,7 +323,7 @@ def main(argv: list[str] | None = None) -> int:
             continue
         print(f"[discover] {src['id']} -> {src['index_url']}")
         try:
-            body, _ = fetch_url_bytes(src["index_url"])
+            body, _ = fetch_url_bytes(src["index_url"], insecure_ssl=args.insecure_ssl)
             html = body.decode("utf-8", errors="ignore")
             entries = discover_source_entries(src, html, target_classes=target_classes, limit=args.limit)
             print(f"  found {len(entries)} PDF links for classes {sorted(target_classes)}")
