@@ -25,7 +25,11 @@ def load_chapter_queries(
     chapters_path: Path = DEFAULT_CHAPTERS_CONFIG,
 ) -> List[str]:
     """Return search queries for a specific canonical chapter slug from config/chapters.yaml."""
+    if not chapters_path.exists():
+        raise FileNotFoundError(f"Chapters config not found: {chapters_path}")
     raw = yaml.safe_load(chapters_path.read_text(encoding="utf-8")) or {}
+    if not isinstance(raw, dict):
+        raise ValueError(f"Expected a YAML mapping in {chapters_path}, got {type(raw).__name__}")
     chapters = (raw.get("tracks", {}).get(track_id) or {}).get("chapters") or []
     for ch in chapters:
         if str(ch.get("slug")) == chapter_slug:
@@ -45,6 +49,12 @@ def plan_gap_discovery(
     if max_quota_units is not None and use_api and unit_cost > 0:
         max_queries = max(0, max_quota_units // unit_cost)
         selected = queries[:max_queries]
+        if queries and not selected:
+            logger.warning(
+                "max_quota_units=%d is below %d units/query; 0 discovery queries selected",
+                max_quota_units,
+                unit_cost,
+            )
     else:
         selected = list(queries)
     return {

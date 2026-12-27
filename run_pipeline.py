@@ -191,7 +191,7 @@ def main(argv: List[str] | None = None) -> int:
     if args.videos_per_channel is not None:
         config["videos_per_channel"] = args.videos_per_channel
 
-    if "discover" in stages and (args.chapter or args.max_quota_units is not None):
+    if "discover" in stages and (args.chapter or args.max_quota_units is not None or args.dry_run):
         raw_queries = list(config.get("queries") or [])
         if args.chapter:
             chapters_path = repo_root / "config" / "chapters.yaml"
@@ -217,26 +217,6 @@ def main(argv: List[str] | None = None) -> int:
                 )
             )
             return 0
-    elif args.dry_run and stages == ["discover"]:
-        plan = plan_gap_discovery(
-            list(config.get("queries") or []),
-            max_quota_units=args.max_quota_units,
-            use_api=not args.no_api,
-        )
-        print(
-            json.dumps(
-                {
-                    "track": args.track,
-                    "chapter": args.chapter,
-                    "dry_run": True,
-                    "use_api": not args.no_api,
-                    **plan,
-                },
-                indent=2,
-                ensure_ascii=False,
-            )
-        )
-        return 0
 
     need_yt_api = any(s in stages for s in ("discover", "videos", "comments"))
     client: YouTubeClient | None = None
