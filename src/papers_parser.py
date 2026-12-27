@@ -28,7 +28,7 @@ SECTION_RULE_RE = re.compile(
     re.I,
 )
 RANGE_MARK_RE = re.compile(
-    r"question\s+(?:no\.?\s*)?(\d{1,2})\s*(?:to|and|-)\s*(\d{1,2})\s*(?:are\s+)?(?:of|carrying)\s*(\d{1,2})\s*marks?",
+    r"question\s+(?:no\.?\s*)?(\d{1,2})\s*(?:to|[\-–])\s*(\d{1,2})\s*(?:are\s+)?(?:of|carrying)\s*(\d{1,2})\s*marks?",
     re.I,
 )
 TOTAL_MARKS_RE = re.compile(r"(?:max(?:imum)?\.?\s*marks?|m\.?\s*m\.?)\s*[:\-–]?\s*(\d{2,3})", re.I)
@@ -297,7 +297,7 @@ def parse_paper_blueprint(
                 if q["marks"] is None:
                     q["marks"] = m_each
             cursor += cnt
-    else:
+    if any(q["marks"] is None for q in questions):
         range_marks: dict[int, int] = {}
         for start_s, end_s, m_s in RANGE_MARK_RE.findall(text[:4500]):
             s_i, e_i, m_i = int(start_s), int(end_s), int(m_s)
