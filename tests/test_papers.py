@@ -18,6 +18,8 @@ class TestPapersFetcher(unittest.TestCase):
         self.assertEqual(infer_class("https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/Physics.pdf", "", [10]), 12)
         self.assertEqual(infer_subject("https://example.com/Maths-Standard-SQP.pdf", ""), "mathematics")
         self.assertEqual(infer_subject("https://example.com/SocialScience-SQP.pdf", ""), "social_science")
+        self.assertEqual(infer_subject("https://example.com/HomeScience-SQP.pdf", ""), "home_science")
+        self.assertEqual(infer_subject("https://example.com/Science-SQP.pdf", ""), "science")
 
     def test_infer_year_exam_type_and_priority(self):
         self.assertEqual(infer_academic_year("https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Math-SQP.pdf", "", "unknown"), "2025-26")

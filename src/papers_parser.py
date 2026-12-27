@@ -27,6 +27,10 @@ SECTION_RULE_RE = re.compile(
     r"Section\s+([A-F])\s+(?:has|consists\s+of)\s+(\d{1,2})\s+[^\n.]{0,55}?(\d{1,2})\s*marks?",
     re.I,
 )
+RANGE_MARK_RE = re.compile(
+    r"question\s+(?:no\.?\s*)?(\d{1,2})\s*(?:to|and|-)\s*(\d{1,2})\s*(?:are\s+)?(?:of|carrying)\s*(\d{1,2})\s*marks?",
+    re.I,
+)
 TOTAL_MARKS_RE = re.compile(r"(?:max(?:imum)?\.?\s*marks?|m\.?\s*m\.?)\s*[:\-–]?\s*(\d{2,3})", re.I)
 DURATION_RE = re.compile(r"(?:time(?:\s*allowed)?)\s*[:\-–]?\s*(\d(?:\.\d+)?)\s*(?:hours?|hrs?\.?)", re.I)
 QUESTION_START_RE = re.compile(r"(?m)^\s*(?:Q\.?\s*)?(\d{1,2})\s*[.)]\s+")
@@ -293,6 +297,17 @@ def parse_paper_blueprint(
                 if q["marks"] is None:
                     q["marks"] = m_each
             cursor += cnt
+    else:
+        range_marks: dict[int, int] = {}
+        for start_s, end_s, m_s in RANGE_MARK_RE.findall(text[:4500]):
+            s_i, e_i, m_i = int(start_s), int(end_s), int(m_s)
+            if 1 <= s_i <= e_i <= 60 and 1 <= m_i <= 10:
+                for qn in range(s_i, e_i + 1):
+                    range_marks.setdefault(qn, m_i)
+        if range_marks:
+            for q in questions:
+                if q["marks"] is None and q["q_num"] in range_marks:
+                    q["marks"] = range_marks[q["q_num"]]
 
     archetype_counts: dict[str, int] = {}
     diagram_redraw_count = 0
