@@ -137,6 +137,19 @@ app.get('/api/tracks/:trackId', (req, res) => {
   });
 });
 
+app.get('/api/papers', (_req, res) => {
+  const papersDir = path.join(__dirname, 'data', 'papers');
+  const manifest = readJsonSafe(path.join(papersDir, 'manifest.json')) || { entries: [] };
+  const blueprints = readJsonSafe(path.join(papersDir, 'blueprints.json')) || { papers: [] };
+  res.json({
+    updatedAt: manifest.updated_at || null,
+    driveFolderId: manifest.drive_folder_id || null,
+    policy: manifest.policy || { allow_cropped_images: false, diagram_mode: 'redraw_spec_only' },
+    entries: Array.isArray(manifest.entries) ? manifest.entries : [],
+    blueprints: Array.isArray(blueprints.papers) ? blueprints.papers : [],
+  });
+});
+
 app.use(express.static(PUBLIC_DIR));
 app.get('*', (_req, res) => {
   res.sendFile(path.join(PUBLIC_DIR, 'index.html'));

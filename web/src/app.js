@@ -41,6 +41,12 @@ const state = {
   unsubs: [],
   statusBanner: null,
   authFallbackVisible: false,
+  papersData: null,
+  paperView: 'blueprints',
+  paperSearch: '',
+  paperClassFilter: 'all',
+  paperTypeFilter: 'all',
+  paperStatusFilter: 'all',
 };
 
 function fmtTrackName(trackId) {
@@ -310,9 +316,21 @@ function renderSidebarCounts() {
   });
 }
 
+async function fetchPapers() {
+  try {
+    const res = await fetch('/api/papers');
+    if (res.ok) {
+      state.papersData = await res.json();
+    }
+  } catch {
+    // keep null
+  }
+}
+
 function renderTabs() {
   const tabs = [
     { id: 'analysis', label: 'Analysis' },
+    { id: 'papers', label: 'Papers' },
     { id: 'notes', label: 'My Notes' },
     { id: 'channels', label: 'Channels' },
     { id: 'settings', label: 'Settings' },
@@ -326,9 +344,13 @@ function renderTabs() {
     )
     .join('');
   el.querySelectorAll('.tab').forEach((btn) => {
-    btn.addEventListener('click', () => {
+    btn.addEventListener('click', async () => {
       state.activeTab = btn.dataset.tab;
       renderTabs();
+      if (state.activeTab === 'papers' && !state.papersData) {
+        renderMain();
+        await fetchPapers();
+      }
       renderMain();
     });
   });
@@ -1151,9 +1173,213 @@ function attachMainHandlers(detail) {
   }
 }
 
+function fmtLabel(val) {
+  return String(val || 'unknown')
+    .replace(/_/g, ' ')
+    .replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
+function paperStatusBadge(status) {
+  if (status === 'verified_checksum' || status === 'downloaded') {
+    return `<span class="tag tag-ok">${esc(fmtLabel(status))}</span>`;
+  }
+  if (status === 'needs_review') {
+    return `<span class="tag tag-warn">Needs Review</span>`;
+  }
+  return `<span class="tag tag-muted">${esc(fmtLabel(status))}</span>`;
+}
+
+function renderPapersTab() {
+  if (!state.papersData) {
+    return '<div class="card"><p class="muted">Loading past papers…</p></div>';
+  }
+  const { entries = [], blueprints = [], driveFolderId, policy } = state.papersData;
+  const pairedCount = entries.filter((e) => e.paired_ms_url).length;
+  const verifiedCount = blueprints.filter((b) => b.verification_status === 'verified_checksum').length;
+  const driveCount = entries.filter((e) => e.drive_file_id).length;
+
+  const q = state.paperSearch.trim().toLowerCase();
+  const examTypes = [...new Set(entries.map((e) => e.exam_type).filter(Boolean))].sort();
+  const classes = [...new Set(entries.map((e) => e.class).filter(Boolean))].sort((a, b) => a - b);
+
+  const filteredEntries = entries.filter((e) => {
+    if (state.paperClassFilter !== 'all' && String(e.class) !== state.paperClassFilter) return false;
+    if (state.paperTypeFilter !== 'all' && e.exam_type !== state.paperTypeFilter) return false;
+    if (state.paperStatusFilter === 'paired' && !e.paired_ms_url) return false;
+    if (state.paperStatusFilter === 'drive' && !e.drive_file_id) return false;
+    if (state.paperStatusFilter === 'downloaded' && e.status !== 'downloaded') return false;
+    if (q) {
+      const hay = `${e.label || ''} ${e.subject || ''} ${e.source_name || ''} ${e.academic_year || ''}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const driveFolderLink = driveFolderId
+    ? `<a class="btn-link small" href="https://drive.google.com/drive/folders/${esc(driveFolderId)}" target="_blank" rel="noopener noreferrer">Open Drive Folder ↗</a>`
+    : '';
+
+  const bpCards = blueprints.length
+    ? blueprints
+        .map((b) => {
+          const arch = Object.entries(b.archetype_counts || {})
+            .map(([k, v]) => `<span class="tag">${esc(fmtLabel(k))}: ${v}</span>`)
+            .join('');
+          const driveId = entries.find((e) => e.id === b.id)?.drive_file_id;
+          return `
+            <div class="bp-card">
+              <div class="bp-head">
+                <div>
+                  <div class="bp-title">Class ${esc(b.class)} · ${esc(fmtLabel(b.subject))}</div>
+                  <div class="small muted">${esc(b.academic_year)} · ${esc(fmtLabel(b.exam_type))}</div>
+                </div>
+                ${paperStatusBadge(b.verification_status)}
+              </div>
+              <div class="bp-meta">
+                <strong>${esc(b.question_count)}</strong> Qs ·
+                <strong>${esc(b.parsed_marks_sum)}/${esc(b.total_marks ?? '?')}</strong> marks ·
+                Sections ${esc((b.sections || []).join(', ') || '—')} ·
+                <strong>${esc(b.diagram_redraw_count)}</strong> redraw specs
+              </div>
+              <div>${arch}</div>
+              <div class="bp-links">
+                ${b.download_url ? `<a class="btn-link" href="${esc(b.download_url)}" target="_blank" rel="noopener noreferrer">Paper PDF ↗</a>` : ''}
+                ${b.paired_ms_url ? `<a class="btn-link" href="${esc(b.paired_ms_url)}" target="_blank" rel="noopener noreferrer">Marking Scheme ↗</a>` : ''}
+                ${driveId ? `<a class="btn-link" href="https://drive.google.com/file/d/${esc(driveId)}/view" target="_blank" rel="noopener noreferrer">Drive ↗</a>` : ''}
+              </div>
+            </div>
+          `;
+        })
+        .join('')
+    : '<p class="muted small">No parsed blueprints yet.</p>';
+
+  const manifestRows = filteredEntries
+    .slice(0, 120)
+    .map(
+      (e) => `
+        <tr>
+          <td>Class ${esc(e.class)}</td>
+          <td>${esc(fmtLabel(e.subject))}</td>
+          <td>${esc(e.academic_year)}</td>
+          <td>${esc(fmtLabel(e.exam_type))}</td>
+          <td><span class="tag ${e.priority === 'high' ? 'tag-status' : 'tag-muted'}">${esc(e.priority)}</span></td>
+          <td>${paperStatusBadge(e.status)}</td>
+          <td>
+            <a class="btn-link small" href="${esc(e.download_url)}" target="_blank" rel="noopener noreferrer">PDF</a>
+            ${e.paired_ms_url ? ` · <a class="btn-link small" href="${esc(e.paired_ms_url)}" target="_blank" rel="noopener noreferrer">MS</a>` : ''}
+            ${e.drive_file_id ? ` · <a class="btn-link small" href="https://drive.google.com/file/d/${esc(e.drive_file_id)}/view" target="_blank" rel="noopener noreferrer">Drive</a>` : ''}
+          </td>
+        </tr>
+      `
+    )
+    .join('');
+
+  const body =
+    state.paperView === 'blueprints'
+      ? `<div class="bp-grid">${bpCards}</div>`
+      : `
+        <div class="card">
+          <div class="filter-bar">
+            <input id="paper-search" type="search" placeholder="Search subject, source, year…" value="${esc(state.paperSearch)}" />
+            <select id="paper-class-filter">
+              <option value="all" ${state.paperClassFilter === 'all' ? 'selected' : ''}>All classes</option>
+              ${classes.map((c) => `<option value="${c}" ${state.paperClassFilter === String(c) ? 'selected' : ''}>Class ${c}</option>`).join('')}
+            </select>
+            <select id="paper-type-filter">
+              <option value="all" ${state.paperTypeFilter === 'all' ? 'selected' : ''}>All exams</option>
+              ${examTypes.map((t) => `<option value="${esc(t)}" ${state.paperTypeFilter === t ? 'selected' : ''}>${esc(fmtLabel(t))}</option>`).join('')}
+            </select>
+            <select id="paper-status-filter">
+              <option value="all" ${state.paperStatusFilter === 'all' ? 'selected' : ''}>All items</option>
+              <option value="paired" ${state.paperStatusFilter === 'paired' ? 'selected' : ''}>With MS</option>
+              <option value="drive" ${state.paperStatusFilter === 'drive' ? 'selected' : ''}>In Drive</option>
+              <option value="downloaded" ${state.paperStatusFilter === 'downloaded' ? 'selected' : ''}>Downloaded</option>
+            </select>
+          </div>
+          <p class="small muted mt-12">Showing ${Math.min(filteredEntries.length, 120)} of ${filteredEntries.length} papers</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Class</th><th>Subject</th><th>Year</th><th>Exam</th><th>Priority</th><th>Status</th><th>Links</th></tr>
+              </thead>
+              <tbody>${manifestRows || '<tr><td colspan="7" class="muted">No papers match these filters.</td></tr>'}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+
+  return `
+    <div class="policy-row">
+      <div class="subtabs" style="margin-bottom:0">
+        <button class="subtab ${state.paperView === 'blueprints' ? 'active' : ''}" data-paper-view="blueprints">Parsed Blueprints (${blueprints.length})</button>
+        <button class="subtab ${state.paperView === 'all' ? 'active' : ''}" data-paper-view="all">All Papers (${entries.length})</button>
+      </div>
+      <div>
+        <span class="tag tag-ok">No cropped images · ${esc(policy?.diagram_mode || 'redraw_spec_only')}</span>
+        ${driveFolderLink}
+      </div>
+    </div>
+    <div class="stats-grid">
+      <div class="stat-card"><div class="stat-val">${entries.length}</div><div class="stat-lbl">Discovered PDFs</div></div>
+      <div class="stat-card"><div class="stat-val">${pairedCount}</div><div class="stat-lbl">Official MS Paired</div></div>
+      <div class="stat-card"><div class="stat-val">${verifiedCount}/${blueprints.length}</div><div class="stat-lbl">Verified Checksums</div></div>
+      <div class="stat-card"><div class="stat-val">${driveCount}</div><div class="stat-lbl">Saved in Drive</div></div>
+    </div>
+    ${body}
+  `;
+}
+
+function attachPapersHandlers() {
+  document.querySelectorAll('[data-paper-view]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.paperView = btn.dataset.paperView;
+      renderMain();
+    });
+  });
+  const search = document.getElementById('paper-search');
+  if (search) {
+    search.addEventListener('input', (e) => {
+      state.paperSearch = e.target.value;
+      const pos = e.target.selectionStart;
+      renderMain();
+      const next = document.getElementById('paper-search');
+      if (next) {
+        next.focus();
+        if (typeof pos === 'number') next.setSelectionRange(pos, pos);
+      }
+    });
+  }
+  const cls = document.getElementById('paper-class-filter');
+  if (cls) {
+    cls.addEventListener('change', (e) => {
+      state.paperClassFilter = e.target.value;
+      renderMain();
+    });
+  }
+  const typ = document.getElementById('paper-type-filter');
+  if (typ) {
+    typ.addEventListener('change', (e) => {
+      state.paperTypeFilter = e.target.value;
+      renderMain();
+    });
+  }
+  const st = document.getElementById('paper-status-filter');
+  if (st) {
+    st.addEventListener('change', (e) => {
+      state.paperStatusFilter = e.target.value;
+      renderMain();
+    });
+  }
+}
+
 function renderMain() {
   const el = document.getElementById('main-content');
   if (!el) return;
+  if (state.activeTab === 'papers') {
+    el.innerHTML = renderPapersTab();
+    attachPapersHandlers();
+    return;
+  }
   if (!state.trackDetail) {
     el.innerHTML = '<div class="card"><p class="muted">Loading track data…</p></div>';
     return;
