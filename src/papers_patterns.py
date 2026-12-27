@@ -33,13 +33,13 @@ PRIORITY_WEIGHTS: dict[str, float] = {
 # Kept deterministic (0 AI tokens) to catch phrasing common inside exam questions.
 EXTRA_QUESTION_PATTERNS: dict[str, list[str]] = {
     "real_numbers": [r"\bhcf\b", r"\blcm\b", r"\birrational\b", r"\bprime\s+factor"],
-    "polynomials": [r"\bzeroes?\b", r"\bquadratic\s+polynomial\b", r"\bα\b", r"\bβ\b"],
+    "polynomials": [r"\bzeroes?\b", r"\bquadratic\s+polynomial\b", r"(?<![A-Za-z])α(?![A-Za-z])", r"(?<![A-Za-z])β(?![A-Za-z])"],
     "pair_linear_equations": [r"\bpair\s+of\s+linear\b", r"\bconsistent\b", r"\binconsistent\b", r"\b\d+x\s*[+\-]\s*\d+y\s*="],
     "quadratic_equations": [r"\broots?\b", r"\bdiscriminant\b", r"\bnature\s+of\s+roots\b", r"x\^?2\s*[+\-]"],
     "arithmetic_progressions": [r"\ba\.?p\.?\b", r"\bcommon\s+difference\b", r"\b\d+th\s+term\b", r"\bnth\s+term\b"],
     "triangles": [r"\bΔ\b", r"\b∆\b", r"\bsimilar\b", r"\bcongruent\b", r"\bbpt\b"],
     "coordinate_geometry": [r"\bmid[- ]?point\b", r"\bequidistant\b", r"\bx[- ]?axis\b", r"\by[- ]?axis\b", r"\bcoordinates?\b", r"\bdistance\s+between\b"],
-    "introduction_to_trigonometry": [r"\bsin\b", r"\bcos\b", r"\btan\b", r"\bcot\b", r"\bsec\b", r"\bcosec\b", r"\bθ\b"],
+    "introduction_to_trigonometry": [r"\bsin\b", r"\bcos\b", r"\btan\b", r"\bcot\b", r"\bsec\b", r"\bcosec\b", r"(?<![A-Za-z])θ(?![A-Za-z])"],
     "applications_of_trigonometry": [r"\bangle\s+of\s+elevation\b", r"\bangle\s+of\s+depression\b", r"\btower\b", r"\bshadow\b"],
     "circles": [r"\btangent\b", r"\bchord\b", r"\bcentre\s+o\b", r"\bconcentric\b", r"\bradius\b"],
     "areas_related_to_circles": [r"\bsector\b", r"\bsegment\b", r"\bminute\s+hand\b", r"\barc\b", r"\bquadrant\b"],
@@ -69,17 +69,30 @@ def resolve_track_id(grade: int | None, subject: str | None) -> str | None:
     return f"class_{grade}_{alias}"
 
 
-def tag_question_chapter(snippet: str, chapters: list[dict[str, Any]]) -> str:
-    """Return canonical chapter slug matching a question snippet, or 'unmapped'."""
-    text = snippet or ""
-    if not text or not chapters:
-        return "unmapped"
-    best_slug = "unmapped"
-    best_score = 0
+def compile_chapter_patterns(chapters: list[dict[str, Any]]) -> list[tuple[str, list[re.Pattern[str]]]]:
+    """Pre-compile chapter + question-level regex patterns once per track."""
+    compiled: list[tuple[str, list[re.Pattern[str]]]] = []
     for ch in chapters:
         slug = str(ch["slug"])
-        patterns = list(ch.get("match_patterns", [])) + EXTRA_QUESTION_PATTERNS.get(slug, [])
-        score = sum(1 for pat in patterns if re.search(pat, text, re.I))
+        raw_pats = list(ch.get("match_patterns", [])) + EXTRA_QUESTION_PATTERNS.get(slug, [])
+        compiled.append((slug, [re.compile(pat, re.I) for pat in raw_pats]))
+    return compiled
+
+
+def tag_question_chapter(
+    snippet: str,
+    chapters: list[dict[str, Any]],
+    compiled_patterns: list[tuple[str, list[re.Pattern[str]]]] | None = None,
+) -> str:
+    """Return canonical chapter slug matching a question snippet, or 'unmapped'."""
+    text = snippet or ""
+    if not text or (not chapters and not compiled_patterns):
+        return "unmapped"
+    patterns = compiled_patterns if compiled_patterns is not None else compile_chapter_patterns(chapters)
+    best_slug = "unmapped"
+    best_score = 0
+    for slug, regexes in patterns:
+        score = sum(1 for rx in regexes if rx.search(text))
         if score > best_score:
             best_score = score
             best_slug = slug
@@ -100,6 +113,7 @@ def build_patterns_summary(
     for (grade, subject, exam_type), papers in sorted(groups.items(), key=lambda kv: (kv[0][0] or 0, kv[0][1], kv[0][2])):
         track_id = resolve_track_id(grade, subject)
         chapters = (taxonomy.get(track_id) or {}).get("chapters", []) if track_id else []
+        compiled_patterns = compile_chapter_patterns(chapters)
         chapter_titles = {str(c["slug"]): str(c.get("title", c["slug"])) for c in chapters}
 
         total_weight = 0.0
@@ -131,7 +145,7 @@ def build_patterns_summary(
 
             for q in bp.get("questions") or []:
                 total_questions += 1
-                slug = tag_question_chapter(str(q.get("snippet", "")), chapters)
+                slug = tag_question_chapter(str(q.get("snippet", "")), chapters, compiled_patterns)
                 if slug == "unmapped":
                     unmapped_questions += 1
                 q_marks = int(q.get("marks") or 0)
