@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-27T11:59:24.801153+00:00",
+  "ai_tokens_used": 0,
+  "priority_weights": {
+    "high": 1.0,
+    "low": 0.4
+  },
+  "groups": [
+    {
+      "class": 10,
+      "subject": "mathematics",
+      "exam_type": "sqp",
+      "track_id": "class_10_maths",
+      "taxonomy_available": true,
+      "paper_count": 2,
+      "verified_paper_count": 2,
+      "years": [
+        "2022-23"
+      ],
+      "avg_question_count": 38.0,
+      "avg_total_marks": 80.0,
+      "total_questions_analyzed": 76,
+      "unmapped_questions": 21,
+      "redraw_spec_total": 8,
+      "latest_section_rules": {
+        "A": {
+          "count": 20,
+          "marks_each": 1
+        },
+        "B": {
+          "count": 5,
+          "marks_each": 2
+        },
+        "C": {
+          "count": 6,
+          "marks_each": 3
+        },
+        "D": {
+          "count": 4,
+          "marks_each": 5
+        },
+        "E": {
+          "count": 3,
+          "marks_each": 4
+        }
+      },
+      "archetype_mix": [
+        {
+          "archetype": "subjective",
+          "count": 36,
+          "share_pct": 47.4
+        },
+        {
+          "archetype": "mcq",
+          "count": 33,
+          "share_pct": 43.4
+        },
+        {
+          "archetype": "assertion_reason",
+          "count": 4,
+          "share_pct": 5.3
+        },
+        {
+          "archetype": "case_study",
+          "count": 3,
+          "share_pct": 3.9
+        }
+      ],
+      "chapter_heatmap": [
+        {
+          "slug": "unmapped",
+          "title": "Unmapped / General",
+          "question_count": 21,
+          "marks": 53,
+          "marks_share_pct": 33.1,
+          "redraw_count": 2
+        },
+        {
+          "slug": "circles",
+          "title": "Circles",
+          "question_count": 13,
+          "marks": 27,
+          "marks_share_pct": 16.9,
+          "redraw_count": 3
+        },
+        {
+          "slug": "statistics",
+          "title": "Statistics",
+          "question_count": 6,
+          "marks": 14,
+          "marks_share_pct": 8.8,
+          "redraw_count": 0
+        },
+        {
+          "slug": "triangles",
+          "title": "Triangles",
+          "question_count": 5,
+          "marks": 14,
+          "marks_share_pct": 8.8,
+          "redraw_count": 2
+        },
+        {
+          "slug": "real_numbers",
+          "title": "Real Numbers",
+          "question_count": 6,
+          "marks": 10,
+          "marks_share_pct": 6.2,
+          "redraw_count": 0
+        },
+        {
+          "slug": "introduction_to_trigonometry",
+          "title": "Introduction to Trigonometry",
+          "question_count": 5,
+          "marks": 8,
+          "marks_share_pct": 5.0,
+          "redraw_count": 0
+        },
+        {
+          "slug": "polynomials",
+          "title": "Polynomials",
+          "question_count": 4,
+          "marks": 8,
+          "marks_share_pct": 5.0,
+          "redraw_count": 0
+        },
+        {
+          "slug": "probability",
+          "title": "Probability",
+          "question_count": 4,
+          "marks": 8,
+          "marks_share_pct": 5.0,
+          "redraw_count": 0
+        },
+        {
+          "slug": "coordinate_geometry",
+          "title": "Coordinate Geometry",
+          "question_count": 4,
+          "marks": 7,
+          "marks_share_pct": 4.4,
+          "redraw_count": 1
+        },
+        {
+          "slug": "pair_linear_equations",
+          "title": "Pair of Linear Equations in Two Variables",
+          "question_count": 3,
+          "marks": 5,
+          "marks_share_pct": 3.1,
+          "redraw_count": 0
+        },
+        {
+          "slug": "quadratic_equations",
+          "title": "Quadratic Equations",
+          "question_count": 2,
+          "marks": 2,
+          "marks_share_pct": 1.2,
+          "redraw_count": 0
+        },
+        {
+          "slug": "surface_areas_volumes",
+          "title": "Surface Areas and Volumes",
+          "question_count": 2,
+          "marks": 2,
+          "marks_share_pct": 1.2,
+          "redraw_count": 0
+        },
+        {
+          "slug": "areas_related_to_circles",
+          "title": "Areas Related to Circles",
+          "question_count": 1,
+          "marks": 2,
+          "marks_share_pct": 1.2,
+          "redraw_count": 0
+        }
+      ]
+    },
+    {
+      "class": 10,
+      "subject": "science",
+      "exam_type": "sqp",
+      "track_id": "class_10_science",
+      "taxonomy_available": false,
+      "paper_count": 1,
+      "verified_paper_count": 0,
+      "years": [
+        "2022-23"
+      ],
+      "avg_question_count": 35.0,
+      "avg_total_marks": 70.0,
+      "total_questions_analyzed": 35,
+      "unmapped_questions": 35,
+      "redraw_spec_total": 0,
+      "latest_section_rules": {},
+      "archetype_mix": [
+        {
+          "archetype": "subjective",
+          "count": 35,
+          "share_pct": 100.0
+        }
+      ],
+      "chapter_heatmap": [
+        {
+          "slug": "unmapped",
+          "title": "Unmapped / General",
+          "question_count": 35,
+          "marks": 48,
+          "marks_share_pct": 100.0,
+          "redraw_count": 0
+        }
+      ]
+    }
+  ]
+}

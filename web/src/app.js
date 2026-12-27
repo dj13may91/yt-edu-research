@@ -1203,7 +1203,7 @@ function renderPapersTab() {
   if (!state.papersData) {
     return '<div class="card"><p class="muted">Loading past papers…</p></div>';
   }
-  const { entries = [], blueprints = [], driveFolderId, policy } = state.papersData;
+  const { entries = [], blueprints = [], patterns = [], driveFolderId, policy } = state.papersData;
   const pairedCount = entries.filter((e) => e.paired_ms_url).length;
   const verifiedCount = blueprints.filter((b) => b.verification_status === 'verified_checksum').length;
   const driveCount = entries.filter((e) => e.drive_file_id).length;
@@ -1263,6 +1263,48 @@ function renderPapersTab() {
         .join('')
     : '<p class="muted small">No parsed blueprints yet.</p>';
 
+  const patternCards = patterns.length
+    ? patterns
+        .map((g) => {
+          const archTags = (g.archetype_mix || [])
+            .map((a) => `<span class="tag">${esc(fmtLabel(a.archetype))}: ${a.share_pct}% (${a.count})</span>`)
+            .join('');
+          const rows = (g.chapter_heatmap || [])
+            .slice(0, 15)
+            .map(
+              (c) => `
+                <tr>
+                  <td>${esc(c.title)}</td>
+                  <td>${esc(c.question_count)}</td>
+                  <td>${esc(c.marks)}</td>
+                  <td>${esc(c.marks_share_pct)}%</td>
+                  <td>${esc(c.redraw_count)}</td>
+                </tr>
+              `
+            )
+            .join('');
+          const mapped = (g.total_questions_analyzed || 0) - (g.unmapped_questions || 0);
+          return `
+            <div class="card mt-12">
+              <div class="bp-head">
+                <div>
+                  <div class="bp-title">Class ${esc(g.class)} · ${esc(fmtLabel(g.subject))} (${esc(fmtLabel(g.exam_type))})</div>
+                  <div class="small muted">${esc(g.paper_count)} papers · Years: ${esc((g.years || []).join(', ') || '—')} · Avg ${esc(g.avg_question_count)} Qs / ${esc(g.avg_total_marks)} marks</div>
+                </div>
+                <span class="tag tag-ok">${esc(mapped)}/${esc(g.total_questions_analyzed)} tagged · 0 AI tokens</span>
+              </div>
+              <div style="margin-bottom:10px">${archTags}</div>
+              ${
+                rows
+                  ? `<div class="table-wrap"><table><thead><tr><th>Chapter</th><th>Qs</th><th>Marks</th><th>Weight</th><th>Redraw Specs</th></tr></thead><tbody>${rows}</tbody></table></div>`
+                  : '<p class="small muted">No chapter taxonomy available for this subject yet.</p>'
+              }
+            </div>
+          `;
+        })
+        .join('')
+    : '<div class="card"><p class="muted small">No pattern summaries generated yet.</p></div>';
+
   const manifestRows = filteredEntries
     .slice(0, 120)
     .map(
@@ -1287,7 +1329,9 @@ function renderPapersTab() {
   const body =
     state.paperView === 'blueprints'
       ? `<div class="bp-grid">${bpCards}</div>`
-      : `
+      : state.paperView === 'patterns'
+        ? patternCards
+        : `
         <div class="card">
           <div class="filter-bar">
             <input id="paper-search" type="search" placeholder="Search subject, source, year…" value="${esc(state.paperSearch)}" />
@@ -1322,6 +1366,7 @@ function renderPapersTab() {
     <div class="policy-row">
       <div class="subtabs" style="margin-bottom:0">
         <button class="subtab ${state.paperView === 'blueprints' ? 'active' : ''}" data-paper-view="blueprints">Parsed Blueprints (${blueprints.length})</button>
+        <button class="subtab ${state.paperView === 'patterns' ? 'active' : ''}" data-paper-view="patterns">Patterns (${patterns.length})</button>
         <button class="subtab ${state.paperView === 'all' ? 'active' : ''}" data-paper-view="all">All Papers (${entries.length})</button>
       </div>
       <div>
