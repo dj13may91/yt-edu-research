@@ -331,6 +331,91 @@ class TestPapersPatterns(unittest.TestCase):
         )
 
 
+class TestPapersGenerator(unittest.TestCase):
+    def test_extract_redraw_specs_and_generate_blueprints(self):
+        from src.papers_generator import extract_redraw_specs, generate_practice_blueprints
+
+        taxonomy = {
+            "class_10_maths": {
+                "chapters": [
+                    {"slug": "triangles", "title": "Triangles", "match_patterns": ["\\btriangles?\\b"]},
+                    {"slug": "circles", "title": "Circles", "match_patterns": ["\\bcircles?\\b"]},
+                ]
+            }
+        }
+        bps = [
+            {
+                "id": "p1",
+                "download_url": "https://example.com/p1.pdf",
+                "class": 10,
+                "subject": "mathematics",
+                "academic_year": "2025-26",
+                "exam_type": "sqp",
+                "questions": [
+                    {
+                        "q_num": 1,
+                        "section": "A",
+                        "marks": 3,
+                        "archetype": "subjective",
+                        "snippet": "In the given triangle ABC, find angle B.",
+                        "needs_diagram_redraw": True,
+                        "diagram_types": ["geometry_figure"],
+                    },
+                    {
+                        "q_num": 2,
+                        "section": "A",
+                        "marks": 1,
+                        "archetype": "mcq",
+                        "snippet": "Find HCF of 6 and 9.",
+                        "needs_diagram_redraw": False,
+                        "diagram_types": [],
+                    },
+                ],
+            }
+        ]
+        redraw = extract_redraw_specs(bps, taxonomy)
+        self.assertEqual(redraw["ai_tokens_used"], 0)
+        self.assertFalse(redraw["policy"]["allow_cropped_images"])
+        self.assertEqual(redraw["policy"]["diagram_mode"], "redraw_spec_only")
+        self.assertEqual(redraw["total_redraw_specs"], 1)
+        self.assertEqual(redraw["specs"][0]["chapter_slug"], "triangles")
+        self.assertEqual(redraw["specs"][0]["status"], "pending_original_svg")
+
+        patterns = {
+            "groups": [
+                {
+                    "class": 10,
+                    "subject": "mathematics",
+                    "exam_type": "sqp",
+                    "paper_count": 2,
+                    "years": ["2024-25", "2025-26"],
+                    "avg_question_count": 10,
+                    "avg_total_marks": 20,
+                    "total_questions_analyzed": 20,
+                    "redraw_spec_total": 4,
+                    "latest_section_rules": {"A": {"count": 5, "marks_each": 1}, "B": {"count": 5, "marks_each": 3}},
+                    "archetype_mix": [{"archetype": "mcq", "share_pct": 50.0}, {"archetype": "subjective", "share_pct": 50.0}],
+                    "chapter_heatmap": [
+                        {"slug": "triangles", "title": "Triangles", "marks_share_pct": 60.0},
+                        {"slug": "circles", "title": "Circles", "marks_share_pct": 40.0},
+                        {"slug": "unmapped", "title": "Unmapped", "marks_share_pct": 0.0},
+                    ],
+                }
+            ]
+        }
+        gen = generate_practice_blueprints(patterns)
+        self.assertEqual(gen["ai_tokens_used"], 0)
+        self.assertEqual(gen["policy"]["content_mode"], "original_question_slots_only")
+        self.assertFalse(gen["policy"]["allow_cropped_images"])
+        tpl = gen["templates"][0]
+        self.assertEqual(tpl["target_questions"], 10)
+        self.assertEqual(tpl["target_marks"], 20)
+        self.assertEqual(sum(c["target_marks"] for c in tpl["chapter_mark_targets"]), 20)
+        self.assertEqual(sum(a["target_questions"] for a in tpl["archetype_targets"]), 10)
+        self.assertEqual(tpl["recommended_original_diagrams"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()
+
 

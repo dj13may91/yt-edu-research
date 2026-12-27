@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-27T16:13:31.173601+00:00",
+  "ai_tokens_used": 0,
+  "policy": {
+    "allow_cropped_images": false,
+    "diagram_mode": "redraw_spec_only",
+    "content_mode": "original_question_slots_only"
+  },
+  "templates": [
+    {
+      "template_id": "orig_class10_mathematics_sqp",
+      "class": 10,
+      "subject": "mathematics",
+      "exam_type": "sqp",
+      "based_on_paper_count": 12,
+      "based_on_years": [
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26"
+      ],
+      "target_questions": 36,
+      "target_marks": 68,
+      "recommended_original_diagrams": 2,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "content_mode": "original_question_slots_only",
+      "sections": [
+        {
+          "section": "A",
+          "question_count": 20,
+          "marks_each": 1,
+          "section_marks": 20
+        },
+        {
+          "section": "B",
+          "question_count": 5,
+          "marks_each": 2,
+          "section_marks": 10
+        },
+        {
+          "section": "C",
+          "question_count": 6,
+          "marks_each": 3,
+          "section_marks": 18
+        },
+        {
+          "section": "D",
+          "question_count": 4,
+          "marks_each": 5,
+          "section_marks": 20
+        },
+        {
+          "section": "E",
+          "question_count": 3,
+          "marks_each": 4,
+          "section_marks": 12
+        }
+      ],
+      "archetype_targets": [
+        {
+          "archetype": "subjective",
+          "target_questions": 19
+        },
+        {
+          "archetype": "mcq",
+          "target_questions": 14
+        },
+        {
+          "archetype": "assertion_reason",
+          "target_questions": 2
+        },
+        {
+          "archetype": "case_study",
+          "target_questions": 1
+        }
+      ],
+      "chapter_mark_targets": [
+        {
+          "slug": "circles",
+          "title": "Circles",
+          "target_marks": 14
+        },
+        {
+          "slug": "statistics",
+          "title": "Statistics",
+          "target_marks": 10
+        },
+        {
+          "slug": "real_numbers",
+          "title": "Real Numbers",
+          "target_marks": 7
+        },
+        {
+          "slug": "polynomials",
+          "title": "Polynomials",
+          "target_marks": 6
+        },
+        {
+          "slug": "triangles",
+          "title": "Triangles",
+          "target_marks": 5
+        },
+        {
+          "slug": "coordinate_geometry",
+          "title": "Coordinate Geometry",
+          "target_marks": 5
+        },
+        {
+          "slug": "probability",
+          "title": "Probability",
+          "target_marks": 4
+        },
+        {
+          "slug": "introduction_to_trigonometry",
+          "title": "Introduction to Trigonometry",
+          "target_marks": 4
+        },
+        {
+          "slug": "applications_of_trigonometry",
+          "title": "Some Applications of Trigonometry",
+          "target_marks": 3
+        },
+        {
+          "slug": "pair_linear_equations",
+          "title": "Pair of Linear Equations in Two Variables",
+          "target_marks": 3
+        },
+        {
+          "slug": "surface_areas_volumes",
+          "title": "Surface Areas and Volumes",
+          "target_marks": 2
+        },
+        {
+          "slug": "arithmetic_progressions",
+          "title": "Arithmetic Progressions",
+          "target_marks": 2
+        },
+        {
+          "slug": "quadratic_equations",
+          "title": "Quadratic Equations",
+          "target_marks": 2
+        },
+        {
+          "slug": "areas_related_to_circles",
+          "title": "Areas Related to Circles",
+          "target_marks": 1
+        }
+      ]
+    },
+    {
+      "template_id": "orig_class10_science_sqp",
+      "class": 10,
+      "subject": "science",
+      "exam_type": "sqp",
+      "based_on_paper_count": 6,
+      "based_on_years": [
+        "2022-23",
+        "2023-24",
+        "2024-25",
+        "2025-26"
+      ],
+      "target_questions": 39,
+      "target_marks": 74,
+      "recommended_original_diagrams": 5,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "content_mode": "original_question_slots_only",
+      "sections": [
+        {
+          "section": "A",
+          "question_count": 20,
+          "marks_each": 1,
+          "section_marks": 20
+        },
+        {
+          "section": "B",
+          "question_count": 6,
+          "marks_each": 2,
+          "section_marks": 12
+        },
+        {
+          "section": "C",
+          "question_count": 7,
+          "marks_each": 3,
+          "section_marks": 21
+        },
+        {
+          "section": "D",
+          "question_count": 3,
+          "marks_each": 5,
+          "section_marks": 15
+        },
+        {
+          "section": "E",
+          "question_count": 3,
+          "marks_each": 4,
+          "section_marks": 12
+        }
+      ],
+      "archetype_targets": [
+        {
+          "archetype": "subjective",
+          "target_questions": 30
+        },
+        {
+          "archetype": "mcq",
+          "target_questions": 8
+        },
+        {
+          "archetype": "assertion_reason",
+          "target_questions": 1
+        }
+      ],
+      "chapter_mark_targets": [
+        {
+          "slug": "electricity",
+          "title": "Electricity",
+          "target_marks": 16
+        },
+        {
+          "slug": "light_reflection_refraction",
+          "title": "Light - Reflection and Refraction",
+          "target_marks": 10
+        },
+        {
+          "slug": "acids_bases_salts",
+          "title": "Acids, Bases and Salts",
+          "target_marks": 8
+        },
+        {
+          "slug": "our_environment",
+          "title": "Our Environment",
+          "target_marks": 6
+        },
+        {
+          "slug": "how_do_organisms_reproduce",
+          "title": "How do Organisms Reproduce?",
+          "target_marks": 6
+        },
+        {
+          "slug": "carbon_and_compounds",
+          "title": "Carbon and its Compounds",
+          "target_marks": 5
+        },
+        {
+          "slug": "heredity",
+          "title": "Heredity",
+          "target_marks": 5
+        },
+        {
+          "slug": "life_processes",
+          "title": "Life Processes",
+          "target_marks": 4
+        },
+        {
+          "slug": "chemical_reactions_equations",
+          "title": "Chemical Reactions and Equations",
+          "target_marks": 4
+        },
+        {
+          "slug": "metals_and_non_metals",
+          "title": "Metals and Non-metals",
+          "target_marks": 4
+        },
+        {
+          "slug": "magnetic_effects_electric_current",
+          "title": "Magnetic Effects of Electric Current",
+          "target_marks": 3
+        },
+        {
+          "slug": "human_eye_colourful_world",
+          "title": "The Human Eye and the Colourful World",
+          "target_marks": 2
+        },
+        {
+          "slug": "control_and_coordination",
+          "title": "Control and Coordination",
+          "target_marks": 1
+        }
+      ]
+    }
+  ]
+}

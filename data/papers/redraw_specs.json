@@ -1,0 +1,1233 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-27T16:13:31.173369+00:00",
+  "ai_tokens_used": 0,
+  "policy": {
+    "allow_cropped_images": false,
+    "diagram_mode": "redraw_spec_only"
+  },
+  "total_redraw_specs": 52,
+  "counts_by_subject": {
+    "mathematics": 22,
+    "science": 30
+  },
+  "counts_by_diagram_type": {
+    "geometry_figure": 28,
+    "ray_diagram": 17,
+    "circuit": 10,
+    "table": 3,
+    "graph": 1
+  },
+  "specs": [
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_3ff65f0dc257_q9",
+      "source_paper_id": "cbse_academic_sqp_2022_23_3ff65f0dc257",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/MathsStandard-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 9,
+      "section": "A",
+      "marks": 1,
+      "archetype": "mcq",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_3ff65f0dc257_q22",
+      "source_paper_id": "cbse_academic_sqp_2022_23_3ff65f0dc257",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/MathsStandard-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 22,
+      "section": "B",
+      "marks": 2,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_3ff65f0dc257_q23",
+      "source_paper_id": "cbse_academic_sqp_2022_23_3ff65f0dc257",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/MathsStandard-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 23,
+      "section": "B",
+      "marks": 2,
+      "archetype": "subjective",
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q9",
+      "source_paper_id": "cbse_academic_sqp_2022_23_ead5f6194257",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 9,
+      "section": "A",
+      "marks": 1,
+      "archetype": "mcq",
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q22",
+      "source_paper_id": "cbse_academic_sqp_2022_23_ead5f6194257",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 22,
+      "section": "B",
+      "marks": 2,
+      "archetype": "subjective",
+      "chapter_slug": "triangles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q29",
+      "source_paper_id": "cbse_academic_sqp_2022_23_ead5f6194257",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 29,
+      "section": "C",
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q33",
+      "source_paper_id": "cbse_academic_sqp_2022_23_ead5f6194257",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 33,
+      "section": "D",
+      "marks": 5,
+      "archetype": "subjective",
+      "chapter_slug": "triangles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q37",
+      "source_paper_id": "cbse_academic_sqp_2022_23_ead5f6194257",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 37,
+      "section": "E",
+      "marks": 4,
+      "archetype": "case_study",
+      "chapter_slug": "coordinate_geometry",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q13",
+      "source_paper_id": "cbse_academic_sqp_2022_23_b4c1537e3958",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 13,
+      "section": "A",
+      "marks": 1,
+      "archetype": "mcq",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q25",
+      "source_paper_id": "cbse_academic_sqp_2022_23_b4c1537e3958",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 25,
+      "section": "B",
+      "marks": 2,
+      "archetype": "subjective",
+      "chapter_slug": "human_eye_colourful_world",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q30",
+      "source_paper_id": "cbse_academic_sqp_2022_23_b4c1537e3958",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 30,
+      "section": "C",
+      "marks": 3,
+      "archetype": "mcq",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q31",
+      "source_paper_id": "cbse_academic_sqp_2022_23_b4c1537e3958",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 31,
+      "section": "C",
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q36",
+      "source_paper_id": "cbse_academic_sqp_2022_23_b4c1537e3958",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2022_23/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "exam_type": "sqp",
+      "q_num": 36,
+      "section": "D",
+      "marks": 5,
+      "archetype": "mcq",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_42deb58fc4cd_q22",
+      "source_paper_id": "cbse_academic_sqp_2023_24_42deb58fc4cd",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 22,
+      "section": null,
+      "marks": null,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_42deb58fc4cd_q35",
+      "source_paper_id": "cbse_academic_sqp_2023_24_42deb58fc4cd",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 35,
+      "section": null,
+      "marks": null,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "table"
+      ],
+      "redraw_guidance": [
+        "Redraw as an original, minimal 2D SVG diagram illustrating only the stated measurements, relationships, and labels."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_928296c5c1e4_q31",
+      "source_paper_id": "cbse_academic_sqp_2023_24_928296c5c1e4",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/MathsStandard-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 31,
+      "section": "C",
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "table"
+      ],
+      "redraw_guidance": [
+        "Redraw as an original, minimal 2D SVG diagram illustrating only the stated measurements, relationships, and labels."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_928296c5c1e4_q33",
+      "source_paper_id": "cbse_academic_sqp_2023_24_928296c5c1e4",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/MathsStandard-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 33,
+      "section": "D",
+      "marks": 5,
+      "archetype": "mcq",
+      "chapter_slug": "coordinate_geometry",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_928296c5c1e4_q37",
+      "source_paper_id": "cbse_academic_sqp_2023_24_928296c5c1e4",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/MathsStandard-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 37,
+      "section": "E",
+      "marks": 4,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "graph"
+      ],
+      "redraw_guidance": [
+        "Redraw as an original, minimal 2D SVG diagram illustrating only the stated measurements, relationships, and labels."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q13",
+      "source_paper_id": "cbse_academic_sqp_2023_24_73151374fae6",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 13,
+      "section": "A",
+      "marks": 1,
+      "archetype": "mcq",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q14",
+      "source_paper_id": "cbse_academic_sqp_2023_24_73151374fae6",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 14,
+      "section": "A",
+      "marks": 1,
+      "archetype": "mcq",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q25",
+      "source_paper_id": "cbse_academic_sqp_2023_24_73151374fae6",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 25,
+      "section": "B",
+      "marks": 2,
+      "archetype": "subjective",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q31",
+      "source_paper_id": "cbse_academic_sqp_2023_24_73151374fae6",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 31,
+      "section": "C",
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram",
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions.",
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q32",
+      "source_paper_id": "cbse_academic_sqp_2023_24_73151374fae6",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 32,
+      "section": "C",
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q33",
+      "source_paper_id": "cbse_academic_sqp_2023_24_73151374fae6",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 33,
+      "section": "C",
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q36",
+      "source_paper_id": "cbse_academic_sqp_2023_24_73151374fae6",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 36,
+      "section": "D",
+      "marks": 5,
+      "archetype": "subjective",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram",
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions.",
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q39",
+      "source_paper_id": "cbse_academic_sqp_2023_24_73151374fae6",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2023_24/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "exam_type": "sqp",
+      "q_num": 39,
+      "section": "E",
+      "marks": 4,
+      "archetype": "mcq",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q5",
+      "source_paper_id": "cbse_academic_sqp_2024_25_02a00dd134fe",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 5,
+      "section": null,
+      "marks": null,
+      "archetype": "mcq",
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q8",
+      "source_paper_id": "cbse_academic_sqp_2024_25_02a00dd134fe",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 8,
+      "section": null,
+      "marks": 1,
+      "archetype": "mcq",
+      "chapter_slug": "triangles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q11",
+      "source_paper_id": "cbse_academic_sqp_2024_25_02a00dd134fe",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 11,
+      "section": null,
+      "marks": 1,
+      "archetype": "mcq",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q20",
+      "source_paper_id": "cbse_academic_sqp_2024_25_02a00dd134fe",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 20,
+      "section": null,
+      "marks": null,
+      "archetype": "assertion_reason",
+      "chapter_slug": "real_numbers",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q30",
+      "source_paper_id": "cbse_academic_sqp_2024_25_02a00dd134fe",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 30,
+      "section": null,
+      "marks": null,
+      "archetype": "subjective",
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_3151fc5822a3_q7",
+      "source_paper_id": "cbse_academic_sqp_2024_25_3151fc5822a3",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/MathsStandard-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 7,
+      "section": null,
+      "marks": 1,
+      "archetype": "mcq",
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q3",
+      "source_paper_id": "cbse_academic_sqp_2024_25_975255211c85",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 3,
+      "section": null,
+      "marks": 1,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q13",
+      "source_paper_id": "cbse_academic_sqp_2024_25_975255211c85",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 13,
+      "section": null,
+      "marks": 1,
+      "archetype": "subjective",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q19",
+      "source_paper_id": "cbse_academic_sqp_2024_25_975255211c85",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 19,
+      "section": null,
+      "marks": null,
+      "archetype": "assertion_reason",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q24",
+      "source_paper_id": "cbse_academic_sqp_2024_25_975255211c85",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 24,
+      "section": null,
+      "marks": null,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram",
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions.",
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q25",
+      "source_paper_id": "cbse_academic_sqp_2024_25_975255211c85",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 25,
+      "section": null,
+      "marks": 2,
+      "archetype": "subjective",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit",
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows.",
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q31",
+      "source_paper_id": "cbse_academic_sqp_2024_25_975255211c85",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 31,
+      "section": null,
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "human_eye_colourful_world",
+      "diagram_types": [
+        "ray_diagram",
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions.",
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q39",
+      "source_paper_id": "cbse_academic_sqp_2024_25_975255211c85",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2024_25/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "exam_type": "sqp",
+      "q_num": 39,
+      "section": null,
+      "marks": 4,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_8a9535d6d424_q11",
+      "source_paper_id": "cbse_academic_sqp_2025_26_8a9535d6d424",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 11,
+      "section": null,
+      "marks": null,
+      "archetype": "mcq",
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_8a9535d6d424_q16",
+      "source_paper_id": "cbse_academic_sqp_2025_26_8a9535d6d424",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 16,
+      "section": null,
+      "marks": null,
+      "archetype": "mcq",
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_8a9535d6d424_q27",
+      "source_paper_id": "cbse_academic_sqp_2025_26_8a9535d6d424",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/MathsBasic-SQP.pdf",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 27,
+      "section": null,
+      "marks": null,
+      "archetype": "subjective",
+      "chapter_slug": "statistics",
+      "diagram_types": [
+        "table"
+      ],
+      "redraw_guidance": [
+        "Redraw as an original, minimal 2D SVG diagram illustrating only the stated measurements, relationships, and labels."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_1ea8608ea81e_q25",
+      "source_paper_id": "cbse_academic_sqp_2025_26_1ea8608ea81e",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP_hi.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 25,
+      "section": null,
+      "marks": 2,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q27",
+      "source_paper_id": "cbse_academic_sqp_2025_26_92f90daf441d",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 27,
+      "section": null,
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q30",
+      "source_paper_id": "cbse_academic_sqp_2025_26_92f90daf441d",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 30,
+      "section": null,
+      "marks": 1,
+      "archetype": "subjective",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q32",
+      "source_paper_id": "cbse_academic_sqp_2025_26_92f90daf441d",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 32,
+      "section": null,
+      "marks": 1,
+      "archetype": "assertion_reason",
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q33",
+      "source_paper_id": "cbse_academic_sqp_2025_26_92f90daf441d",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 33,
+      "section": null,
+      "marks": 2,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q34",
+      "source_paper_id": "cbse_academic_sqp_2025_26_92f90daf441d",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 34,
+      "section": null,
+      "marks": 2,
+      "archetype": "subjective",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit",
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows.",
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q35",
+      "source_paper_id": "cbse_academic_sqp_2025_26_92f90daf441d",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 35,
+      "section": null,
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q36",
+      "source_paper_id": "cbse_academic_sqp_2025_26_92f90daf441d",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 36,
+      "section": null,
+      "marks": 3,
+      "archetype": "subjective",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q38",
+      "source_paper_id": "cbse_academic_sqp_2025_26_92f90daf441d",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 38,
+      "section": null,
+      "marks": 4,
+      "archetype": "subjective",
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "redraw_guidance": [
+        "Optical principal axis, concave/convex lens or mirror symbol, F and 2F/C markers, incident/refracted rays with directional arrows, dashed virtual extensions."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q39",
+      "source_paper_id": "cbse_academic_sqp_2025_26_92f90daf441d",
+      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP.pdf",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "exam_type": "sqp",
+      "q_num": 39,
+      "section": null,
+      "marks": 5,
+      "archetype": "subjective",
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit",
+        "geometry_figure"
+      ],
+      "redraw_guidance": [
+        "Standard IEC/NCERT circuit symbols (battery, resistor zigzag, ammeter/voltmeter circles, switch), orthogonal wires, current direction arrows.",
+        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
+      ],
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "pending_original_svg"
+    }
+  ]
+}
