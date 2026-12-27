@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T16:06:47.176581+00:00",
+  "generated_at": "2026-12-27T16:11:03.977632+00:00",
   "ai_tokens_used": 0,
   "priority_weights": {
     "high": 1.0,
@@ -198,7 +198,7 @@
       "subject": "science",
       "exam_type": "sqp",
       "track_id": "class_10_science",
-      "taxonomy_available": false,
+      "taxonomy_available": true,
       "paper_count": 6,
       "verified_paper_count": 3,
       "years": [
@@ -210,7 +210,7 @@
       "avg_question_count": 39.0,
       "avg_total_marks": 74.3,
       "total_questions_analyzed": 234,
-      "unmapped_questions": 234,
+      "unmapped_questions": 133,
       "redraw_spec_total": 30,
       "latest_section_rules": {
         "A": {
@@ -255,10 +255,114 @@
         {
           "slug": "unmapped",
           "title": "Unmapped / General",
-          "question_count": 234,
-          "marks": 411,
-          "marks_share_pct": 100.0,
-          "redraw_count": 30
+          "question_count": 133,
+          "marks": 230,
+          "marks_share_pct": 56.0,
+          "redraw_count": 8
+        },
+        {
+          "slug": "electricity",
+          "title": "Electricity",
+          "question_count": 15,
+          "marks": 39,
+          "marks_share_pct": 9.5,
+          "redraw_count": 10
+        },
+        {
+          "slug": "light_reflection_refraction",
+          "title": "Light - Reflection and Refraction",
+          "question_count": 12,
+          "marks": 25,
+          "marks_share_pct": 6.1,
+          "redraw_count": 10
+        },
+        {
+          "slug": "acids_bases_salts",
+          "title": "Acids, Bases and Salts",
+          "question_count": 11,
+          "marks": 19,
+          "marks_share_pct": 4.6,
+          "redraw_count": 0
+        },
+        {
+          "slug": "our_environment",
+          "title": "Our Environment",
+          "question_count": 13,
+          "marks": 15,
+          "marks_share_pct": 3.6,
+          "redraw_count": 0
+        },
+        {
+          "slug": "how_do_organisms_reproduce",
+          "title": "How do Organisms Reproduce?",
+          "question_count": 6,
+          "marks": 15,
+          "marks_share_pct": 3.6,
+          "redraw_count": 0
+        },
+        {
+          "slug": "carbon_and_compounds",
+          "title": "Carbon and its Compounds",
+          "question_count": 7,
+          "marks": 13,
+          "marks_share_pct": 3.2,
+          "redraw_count": 0
+        },
+        {
+          "slug": "heredity",
+          "title": "Heredity",
+          "question_count": 8,
+          "marks": 11,
+          "marks_share_pct": 2.7,
+          "redraw_count": 0
+        },
+        {
+          "slug": "life_processes",
+          "title": "Life Processes",
+          "question_count": 7,
+          "marks": 11,
+          "marks_share_pct": 2.7,
+          "redraw_count": 0
+        },
+        {
+          "slug": "chemical_reactions_equations",
+          "title": "Chemical Reactions and Equations",
+          "question_count": 8,
+          "marks": 10,
+          "marks_share_pct": 2.4,
+          "redraw_count": 0
+        },
+        {
+          "slug": "metals_and_non_metals",
+          "title": "Metals and Non-metals",
+          "question_count": 7,
+          "marks": 9,
+          "marks_share_pct": 2.2,
+          "redraw_count": 0
+        },
+        {
+          "slug": "magnetic_effects_electric_current",
+          "title": "Magnetic Effects of Electric Current",
+          "question_count": 3,
+          "marks": 7,
+          "marks_share_pct": 1.7,
+          "redraw_count": 0
+        },
+        {
+          "slug": "human_eye_colourful_world",
+          "title": "The Human Eye and the Colourful World",
+          "question_count": 2,
+          "marks": 5,
+          "marks_share_pct": 1.2,
+          "redraw_count": 2
+        },
+        {
+          "slug": "control_and_coordination",
+          "title": "Control and Coordination",
+          "question_count": 2,
+          "marks": 2,
+          "marks_share_pct": 0.5,
+          "redraw_count": 0
         }
       ]
     }

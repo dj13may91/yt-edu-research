@@ -185,3 +185,85 @@ tracks:
         match_patterns: ["\\bprobability\\b"]
         queries:
           - "Class 10 Maths Probability one shot"
+
+  class_10_science:
+    chapters:
+      - slug: chemical_reactions_equations
+        title: Chemical Reactions and Equations
+        ncert_chapter_no: 1
+        match_patterns: ["chemical\\s*reactions?", "chemical\\s*equations?", "redox", "oxidation", "reduction", "corrosion", "rancidity"]
+        queries:
+          - "Class 10 Science Chemical Reactions and Equations one shot"
+      - slug: acids_bases_salts
+        title: Acids, Bases and Salts
+        ncert_chapter_no: 2
+        match_patterns: ["\\bacids?\\b", "\\bbases?\\b", "\\bsalts?\\b", "\\bph\\b", "baking\\s*soda", "washing\\s*soda", "bleaching\\s*powder", "plaster\\s*of\\s*paris"]
+        queries:
+          - "Class 10 Science Acids Bases and Salts one shot"
+      - slug: metals_and_non_metals
+        title: Metals and Non-metals
+        ncert_chapter_no: 3
+        match_patterns: ["\\bmetals?\\b", "non[- ]?metals?", "reactivity\\s*series", "metallurg", "ionic\\s*compound", "amphoteric", "alloy"]
+        queries:
+          - "Class 10 Science Metals and Non-metals one shot"
+      - slug: carbon_and_compounds
+        title: Carbon and its Compounds
+        ncert_chapter_no: 4
+        match_patterns: ["\\bcarbon\\b", "covalent", "homologous\\s*series", "hydrocarbons?", "ethanol", "ethanoic\\s*acid", "esterification", "saponification", "soaps?\\s*and\\s*detergents?"]
+        queries:
+          - "Class 10 Science Carbon and its Compounds one shot"
+      - slug: life_processes
+        title: Life Processes
+        ncert_chapter_no: 5
+        match_patterns: ["life\\s*process", "photosynthesis", "respiration", "digestion", "nephron", "excretion", "xylem", "phloem", "transpiration", "alveoli"]
+        queries:
+          - "Class 10 Science Life Processes one shot"
+      - slug: control_and_coordination
+        title: Control and Coordination
+        ncert_chapter_no: 6
+        match_patterns: ["control\\s*and\\s*coordination", "reflex\\s*arc", "neuron", "synapse", "hormone", "auxin", "gibberellin", "endocrine", "thyroid", "insulin", "adrenaline"]
+        queries:
+          - "Class 10 Science Control and Coordination one shot"
+      - slug: how_do_organisms_reproduce
+        title: How do Organisms Reproduce?
+        ncert_chapter_no: 7
+        match_patterns: ["reproduc", "binary\\s*fission", "budding", "regeneration", "vegetative\\s*propagation", "pollination", "fertilis", "menstrua", "contracept"]
+        queries:
+          - "Class 10 Science How do Organisms Reproduce one shot"
+      - slug: heredity
+        title: Heredity
+        ncert_chapter_no: 8
+        match_patterns: ["heredity", "mendel", "monohybrid", "dihybrid", "dominant", "recessive", "genotype", "phenotype", "allele", "sex\\s*determination", "chromosome"]
+        queries:
+          - "Class 10 Science Heredity one shot"
+      - slug: light_reflection_refraction
+        title: Light - Reflection and Refraction
+        ncert_chapter_no: 9
+        match_patterns: ["reflection", "refraction", "concave\\s*mirror", "convex\\s*mirror", "concave\\s*lens", "convex\\s*lens", "focal\\s*length", "refractive\\s*index", "snell", "mirror\\s*formula", "lens\\s*formula"]
+        queries:
+          - "Class 10 Science Light Reflection and Refraction one shot"
+      - slug: human_eye_colourful_world
+        title: The Human Eye and the Colourful World
+        ncert_chapter_no: 10
+        match_patterns: ["human\\s*eye", "myopia", "hypermetropia", "presbyopia", "accommodation", "prism", "dispersion", "rainbow", "tyndall", "scattering\\s*of\\s*light", "atmospheric\\s*refraction"]
+        queries:
+          - "Class 10 Science Human Eye and Colourful World one shot"
+      - slug: electricity
+        title: Electricity
+        ncert_chapter_no: 11
+        match_patterns: ["\\belectric", "ohm'?s\\s*law", "resist", "potential\\s*difference", "voltmeter", "ammeter", "joule'?s\\s*law", "kilowatt", "kwh", "circuit"]
+        queries:
+          - "Class 10 Science Electricity one shot"
+      - slug: magnetic_effects_electric_current
+        title: Magnetic Effects of Electric Current
+        ncert_chapter_no: 12
+        match_patterns: ["magnetic\\s*field", "solenoid", "electromagnet", "fleming", "right[- ]?hand\\s*thumb", "bar\\s*magnet", "short\\s*circuit", "overloading", "fuse\\s*wire"]
+        queries:
+          - "Class 10 Science Magnetic Effects of Electric Current one shot"
+      - slug: our_environment
+        title: Our Environment
+        ncert_chapter_no: 13
+        match_patterns: ["ecosystem", "food\\s*chain", "food\\s*web", "trophic\\s*level", "biomagnification", "biological\\s*magnification", "ozone", "biodegradable", "non[- ]?biodegradable"]
+        queries:
+          - "Class 10 Science Our Environment one shot"
+
