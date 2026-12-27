@@ -142,6 +142,8 @@ app.get('/api/papers', (_req, res) => {
   const manifest = readJsonSafe(path.join(papersDir, 'manifest.json')) || { entries: [] };
   const blueprints = readJsonSafe(path.join(papersDir, 'blueprints.json')) || { papers: [] };
   const patterns = readJsonSafe(path.join(papersDir, 'patterns.json')) || { groups: [] };
+  const redraw = readJsonSafe(path.join(papersDir, 'redraw_specs.json')) || { specs: [] };
+  const generated = readJsonSafe(path.join(papersDir, 'generated_blueprints.json')) || { templates: [] };
   res.json({
     updatedAt: manifest.updated_at || null,
     driveFolderId: manifest.drive_folder_id || null,
@@ -149,6 +151,8 @@ app.get('/api/papers', (_req, res) => {
     entries: Array.isArray(manifest.entries) ? manifest.entries : [],
     blueprints: Array.isArray(blueprints.papers) ? blueprints.papers : [],
     patterns: Array.isArray(patterns.groups) ? patterns.groups : [],
+    redrawSpecs: Array.isArray(redraw.specs) ? redraw.specs : [],
+    generatedBlueprints: Array.isArray(generated.templates) ? generated.templates : [],
   });
 });
 
