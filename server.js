@@ -141,12 +141,14 @@ app.get('/api/papers', (_req, res) => {
   const papersDir = path.join(__dirname, 'data', 'papers');
   const manifest = readJsonSafe(path.join(papersDir, 'manifest.json')) || { entries: [] };
   const blueprints = readJsonSafe(path.join(papersDir, 'blueprints.json')) || { papers: [] };
+  const patterns = readJsonSafe(path.join(papersDir, 'patterns.json')) || { groups: [] };
   res.json({
     updatedAt: manifest.updated_at || null,
     driveFolderId: manifest.drive_folder_id || null,
     policy: manifest.policy || { allow_cropped_images: false, diagram_mode: 'redraw_spec_only' },
     entries: Array.isArray(manifest.entries) ? manifest.entries : [],
     blueprints: Array.isArray(blueprints.papers) ? blueprints.papers : [],
+    patterns: Array.isArray(patterns.groups) ? patterns.groups : [],
   });
 });
 

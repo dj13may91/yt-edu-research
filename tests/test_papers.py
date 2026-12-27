@@ -232,5 +232,47 @@ class TestPapersPairingAndVerify(unittest.TestCase):
                 mock_sleep.assert_called_once_with(2)
 
 
+class TestPapersPatterns(unittest.TestCase):
+    def test_tag_question_and_weighted_patterns(self):
+        from src.papers_patterns import build_patterns_summary, tag_question_chapter
+
+        taxonomy = {
+            "class_10_maths": {
+                "chapters": [
+                    {"slug": "real_numbers", "title": "Real Numbers", "match_patterns": ["real\\s*numbers?"]},
+                    {"slug": "probability", "title": "Probability", "match_patterns": ["\\bprobability\\b"]},
+                ]
+            }
+        }
+        self.assertEqual(tag_question_chapter("Given that sqrt(3) is irrational, prove 5+2sqrt(3) is irrational.", taxonomy["class_10_maths"]["chapters"]), "real_numbers")
+        self.assertEqual(tag_question_chapter("Two dice are rolled simultaneously. Find probability of 6.", taxonomy["class_10_maths"]["chapters"]), "probability")
+        self.assertEqual(tag_question_chapter("Write an essay on trees.", taxonomy["class_10_maths"]["chapters"]), "unmapped")
+
+        bps = [
+            {
+                "class": 10,
+                "subject": "mathematics",
+                "exam_type": "sqp",
+                "academic_year": "2024-25",
+                "priority": "high",
+                "verification_status": "verified_checksum",
+                "question_count": 2,
+                "total_marks": 5,
+                "archetype_counts": {"mcq": 1, "subjective": 1},
+                "questions": [
+                    {"marks": 1, "snippet": "Two dice rolled. Find probability.", "needs_diagram_redraw": False},
+                    {"marks": 4, "snippet": "Prove sqrt(2) is irrational.", "needs_diagram_redraw": False},
+                ],
+            }
+        ]
+        summary = build_patterns_summary(bps, taxonomy)
+        self.assertEqual(summary["ai_tokens_used"], 0)
+        self.assertEqual(len(summary["groups"]), 1)
+        g = summary["groups"][0]
+        self.assertEqual(g["unmapped_questions"], 0)
+        self.assertEqual(g["chapter_heatmap"][0]["slug"], "real_numbers")
+        self.assertEqual(g["chapter_heatmap"][0]["marks_share_pct"], 80.0)
+
+
 if __name__ == "__main__":
     unittest.main()
