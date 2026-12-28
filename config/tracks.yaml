@@ -195,7 +195,7 @@ tracks:
       - "\\b7th\\b"
       - "\\bclass\\s*vii\\b"
     subject_patterns:
-      - "physics"
+      - "physics(?!\\s*wallah)"
       - "\\bheat\\b"
       - "motion\\s*and\\s*time"
       - "electric\\s*current"
@@ -206,8 +206,6 @@ tracks:
       - "thermometer"
       - "speed"
       - "pendulum"
-      - "science"
-      - "ncert"
     other_grade_patterns:
       - "class\\s*[-]?\\s*(5|6|8|9|10|11|12)\\b"
       - "\\b(5|6|8|9|10|11|12)th\\b"
@@ -236,7 +234,7 @@ tracks:
       - "\\b8th\\b"
       - "\\bclass\\s*viii\\b"
     subject_patterns:
-      - "physics"
+      - "physics(?!\\s*wallah)"
       - "force"
       - "pressure"
       - "friction"
@@ -247,8 +245,6 @@ tracks:
       - "chemical\\s*effects"
       - "lightning"
       - "earthquake"
-      - "science"
-      - "ncert"
     other_grade_patterns:
       - "class\\s*[-]?\\s*(5|6|7|9|10|11|12)\\b"
       - "\\b(5|6|7|9|10|11|12)th\\b"
@@ -277,7 +273,7 @@ tracks:
       - "\\b9th\\b"
       - "\\bclass\\s*ix\\b"
     subject_patterns:
-      - "physics"
+      - "physics(?!\\s*wallah)"
       - "\\bmotion\\b"
       - "force"
       - "laws\\s*of\\s*motion"
@@ -286,8 +282,6 @@ tracks:
       - "archimedes"
       - "work\\s*and\\s*energy"
       - "\\bsound\\b"
-      - "science"
-      - "ncert"
     other_grade_patterns:
       - "class\\s*[-]?\\s*(6|7|8|10|11|12)\\b"
       - "\\b(6|7|8|10|11|12)th\\b"

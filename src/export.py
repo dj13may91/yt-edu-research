@@ -13,6 +13,12 @@ from src.db import ResearchDB, utc_now
 logger = logging.getLogger(__name__)
 
 
+def _fmt_subs(v) -> str:
+    """Zero-quota (yt-dlp) discovery cannot read subscriber counts; show unknown, not 0."""
+    n = int(v or 0)
+    return f"{n:,}" if n > 0 else "—"
+
+
 def _fmt_duration(sec: int) -> str:
     sec = max(0, int(sec or 0))
     h, rem = divmod(sec, 3600)
@@ -241,7 +247,7 @@ def run_export(
     ]
     for r in top_channels:
         lines.append(
-            f"| {r['rank']} | {r['title']} | {r['handle']} | {int(r['subscriber_count']):,} | {int(r['view_count']):,} | {r['relevance_score']:.1f} |"
+            f"| {r['rank']} | {r['title']} | {r['handle']} | {_fmt_subs(r['subscriber_count'])} | {int(r['view_count']):,} | {r['relevance_score']:.1f} |"
         )
 
     lines.extend(
@@ -254,7 +260,7 @@ def run_export(
     )
     for r in similar_channels:
         lines.append(
-            f"| {r['rank']} | {r['title']} | {r['handle']} | {int(r['subscriber_count']):,} | {r['relevance_score']:.1f} |"
+            f"| {r['rank']} | {r['title']} | {r['handle']} | {_fmt_subs(r['subscriber_count'])} | {r['relevance_score']:.1f} |"
         )
 
     lines.extend(

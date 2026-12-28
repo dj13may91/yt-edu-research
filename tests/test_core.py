@@ -879,7 +879,22 @@ class TestPipelineCore(unittest.TestCase):
         self.assertEqual(len(payload["selected_queries"]), 1)
         self.assertEqual(payload["estimated_quota_units"], 100)
 
+class PhysicsTrackConfigTests(unittest.TestCase):
+    def test_physics_tracks_and_filters(self):
+        import yaml
+        from src.discover import matches_track
+        import re
+        cfg = yaml.safe_load(open("config/tracks.yaml"))["tracks"]
+        for c in (7, 8, 9, 10):
+            self.assertIn(f"class_{c}_physics", cfg)
+        t = cfg["class_9_physics"]
+        g = [re.compile(p, re.I) for p in t["grade_patterns"]]
+        s = [re.compile(p, re.I) for p in t["subject_patterns"]]
+        o = [re.compile(p, re.I) for p in t["other_grade_patterns"]]
+        self.assertTrue(matches_track("Class 9 Physics Motion one shot", g, s, o))
+        self.assertFalse(matches_track("Class 9 NCERT Science Atoms and Molecules", g, s, o))
+        self.assertFalse(matches_track("Class 9 Maths by Physics Wallah", g, s, o))
+
 
 if __name__ == "__main__":
     unittest.main()
-
