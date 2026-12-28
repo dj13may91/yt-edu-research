@@ -1203,7 +1203,15 @@ function renderPapersTab() {
   if (!state.papersData) {
     return '<div class="card"><p class="muted">Loading past papers…</p></div>';
   }
-  const { entries = [], blueprints = [], patterns = [], driveFolderId, policy } = state.papersData;
+  const {
+    entries = [],
+    blueprints = [],
+    patterns = [],
+    redrawSpecs = [],
+    generatedBlueprints = [],
+    driveFolderId,
+    policy,
+  } = state.papersData;
   const pairedCount = entries.filter((e) => e.paired_ms_url).length;
   const verifiedCount = blueprints.filter((b) => b.verification_status === 'verified_checksum').length;
   const driveCount = entries.filter((e) => e.drive_file_id).length;
@@ -1326,12 +1334,79 @@ function renderPapersTab() {
     )
     .join('');
 
+  const generatorCards = generatedBlueprints.length
+    ? generatedBlueprints
+        .map((t) => {
+          const secTags = (t.sections || [])
+            .map((s) => `<span class="tag">Sec ${esc(s.section)}: ${esc(s.question_count)}×${esc(s.marks_each)}m</span>`)
+            .join('');
+          const archTags = (t.archetype_targets || [])
+            .map((a) => `<span class="tag">${esc(fmtLabel(a.archetype))}: ${esc(a.target_questions)}</span>`)
+            .join('');
+          const chRows = (t.chapter_mark_targets || [])
+            .map((c) => `<tr><td>${esc(c.title)}</td><td>${esc(c.target_marks)} marks</td></tr>`)
+            .join('');
+          return `
+            <div class="card mt-12">
+              <div class="bp-head">
+                <div>
+                  <div class="bp-title">Original Blueprint · Class ${esc(t.class)} ${esc(fmtLabel(t.subject))} (${esc(fmtLabel(t.exam_type))})</div>
+                  <div class="small muted">${esc(t.target_questions)} Qs · ${esc(t.target_marks)} marks · ${esc(t.recommended_original_diagrams)} original diagrams · Based on ${esc(t.based_on_paper_count)} papers</div>
+                </div>
+                <span class="tag tag-ok">Original slots only</span>
+              </div>
+              <div style="margin-bottom:8px">${secTags}</div>
+              <div style="margin-bottom:10px">${archTags}</div>
+              ${chRows ? `<div class="table-wrap"><table><thead><tr><th>Chapter</th><th>Target Marks</th></tr></thead><tbody>${chRows}</tbody></table></div>` : ''}
+            </div>
+          `;
+        })
+        .join('')
+    : '<div class="card"><p class="muted small">No generated practice blueprints yet.</p></div>';
+
+  const redrawRows = redrawSpecs
+    .slice(0, 120)
+    .map(
+      (s) => `
+        <tr>
+          <td>Class ${esc(s.class)} · ${esc(fmtLabel(s.subject))}</td>
+          <td>${esc(s.academic_year || '—')} · Q${esc(s.q_num)}</td>
+          <td>${esc(fmtLabel(s.chapter_slug || 'unmapped'))}</td>
+          <td>${(s.diagram_types || []).map((d) => `<span class="tag">${esc(fmtLabel(d))}</span>`).join(' ')}</td>
+          <td><span class="tag tag-muted">${esc(fmtLabel(s.status || 'pending_original_svg'))}</span></td>
+          <td>${s.source_url ? `<a class="btn-link small" href="${esc(safeUrl(s.source_url))}" target="_blank" rel="noopener noreferrer">Ref PDF ↗</a>` : '—'}</td>
+        </tr>
+      `
+    )
+    .join('');
+
+  const generatorAndRedrawView = `
+    ${generatorCards}
+    <div class="card mt-12">
+      <div class="bp-head">
+        <div>
+          <div class="bp-title">Diagram Redraw Queue (${redrawSpecs.length})</div>
+          <div class="small muted">Structured redraw specs only — no source PDF images extracted or cropped.</div>
+        </div>
+        <span class="tag tag-ok">redraw_spec_only</span>
+      </div>
+      <div class="table-wrap mt-12">
+        <table>
+          <thead><tr><th>Subject</th><th>Paper / Q</th><th>Chapter</th><th>Types</th><th>Status</th><th>Source</th></tr></thead>
+          <tbody>${redrawRows || '<tr><td colspan="6" class="muted">No redraw specs queued.</td></tr>'}</tbody>
+        </table>
+      </div>
+    </div>
+  `;
+
   const body =
     state.paperView === 'blueprints'
       ? `<div class="bp-grid">${bpCards}</div>`
       : state.paperView === 'patterns'
         ? patternCards
-        : `
+        : state.paperView === 'generator'
+          ? generatorAndRedrawView
+          : `
         <div class="card">
           <div class="filter-bar">
             <input id="paper-search" type="search" placeholder="Search subject, source, year…" value="${esc(state.paperSearch)}" />
@@ -1367,6 +1442,7 @@ function renderPapersTab() {
       <div class="subtabs" style="margin-bottom:0">
         <button class="subtab ${state.paperView === 'blueprints' ? 'active' : ''}" data-paper-view="blueprints">Parsed Blueprints (${blueprints.length})</button>
         <button class="subtab ${state.paperView === 'patterns' ? 'active' : ''}" data-paper-view="patterns">Patterns (${patterns.length})</button>
+        <button class="subtab ${state.paperView === 'generator' ? 'active' : ''}" data-paper-view="generator">Generator &amp; Redraw (${redrawSpecs.length})</button>
         <button class="subtab ${state.paperView === 'all' ? 'active' : ''}" data-paper-view="all">All Papers (${entries.length})</button>
       </div>
       <div>
