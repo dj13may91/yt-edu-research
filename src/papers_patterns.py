@@ -159,7 +159,7 @@ def build_patterns_summary(
             sr = bp.get("section_rules") or {}
             if sr:
                 sr_marks = sum(int(r.get("count") or 0) * int(r.get("marks_each") or 0) for r in sr.values())
-                is_complete = 1 if (bp.get("total_marks") and sr_marks == int(bp["total_marks"])) else 0
+                is_complete = 1 if (bp.get("total_marks") and sr_marks == int(float(bp["total_marks"]))) else 0
                 rank = (is_complete, bp_year)
                 if rank >= latest_rules_rank:
                     section_rule_samples = dict(sr)
