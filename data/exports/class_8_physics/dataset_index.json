@@ -1,22 +1,22 @@
 {
   "track_id": "class_8_physics",
-  "exported_at": "2026-12-28T14:52:56+00:00",
+  "exported_at": "2026-12-28T20:32:55+00:00",
   "stats": {
     "top_channels": 10,
     "similar_channels": 15,
-    "videos": 59,
+    "videos": 44,
     "duration_buckets": {
-      "under_30m": 22,
-      "30m_to_1h": 10,
-      "1h_to_2h": 25,
+      "under_30m": 19,
+      "30m_to_1h": 6,
+      "1h_to_2h": 17,
       "over_2h": 2
     },
-    "comments_total": 2514,
+    "comments_total": 766,
     "comment_categories": {
-      "missing_or_request": 834,
-      "liked": 1100,
-      "both": 148,
-      "other": 432
+      "missing_or_request": 173,
+      "liked": 365,
+      "both": 41,
+      "other": 187
     },
     "transcripts_ok": 0,
     "transcripts_no_captions": 0,
@@ -25,88 +25,180 @@
   },
   "subtag_breakdown": {
     "track_id": "class_8_physics",
-    "total_request_comments": 982,
-    "untagged_request_comments": 561,
+    "total_request_comments": 214,
+    "untagged_request_comments": 115,
     "subtags": {
-      "concept_confusion": 174,
-      "notes_pdf_request": 112,
-      "next_part": 47,
-      "missing_example_or_pyq": 33,
-      "quality_issue": 25,
-      "mistake_or_error": 23,
-      "syllabus_mismatch": 16,
-      "pacing_too_fast": 3,
-      "pacing_too_slow": 1
+      "concept_confusion": 45,
+      "missing_example_or_pyq": 19,
+      "next_part": 11,
+      "notes_pdf_request": 11,
+      "syllabus_mismatch": 8,
+      "quality_issue": 5,
+      "pacing_too_fast": 1,
+      "mistake_or_error": 0,
+      "pacing_too_slow": 0
     }
   },
   "chapter_coverage": {
     "track_id": "class_8_physics",
-    "total_videos": 59,
-    "mapped_videos": 0,
-    "unmapped_videos": 59,
+    "total_videos": 44,
+    "mapped_videos": 44,
+    "unmapped_videos": 0,
     "multi_chapter_videos": 0,
-    "chapters": []
+    "chapters": [
+      {
+        "chapter_slug": "force_and_pressure",
+        "videos": 20,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 10738387,
+        "avg_views_per_day": null,
+        "request_comments": 61,
+        "top_subtags": {
+          "concept_confusion": 15,
+          "missing_example_or_pyq": 12,
+          "next_part": 4,
+          "notes_pdf_request": 3
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "friction",
+        "videos": 5,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 4169798,
+        "avg_views_per_day": null,
+        "request_comments": 15,
+        "top_subtags": {
+          "syllabus_mismatch": 4,
+          "missing_example_or_pyq": 3,
+          "concept_confusion": 2,
+          "notes_pdf_request": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "light",
+        "videos": 10,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 3435860,
+        "avg_views_per_day": null,
+        "request_comments": 69,
+        "top_subtags": {
+          "concept_confusion": 10,
+          "next_part": 7,
+          "notes_pdf_request": 5,
+          "syllabus_mismatch": 3
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "sound",
+        "videos": 5,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 2923498,
+        "avg_views_per_day": null,
+        "request_comments": 52,
+        "top_subtags": {
+          "concept_confusion": 16,
+          "quality_issue": 3,
+          "notes_pdf_request": 2,
+          "missing_example_or_pyq": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "chemical_effects_electric_current",
+        "videos": 4,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 2512991,
+        "avg_views_per_day": null,
+        "request_comments": 17,
+        "top_subtags": {
+          "concept_confusion": 2,
+          "missing_example_or_pyq": 1,
+          "syllabus_mismatch": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      }
+    ]
   },
   "top_channels": [
     {
       "rank": 1,
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "handle": "@MagnetBrainsEducation",
-      "title": "Magnet Brains",
-      "subscriber_count": 0,
-      "view_count": 17804032,
-      "video_count": 0,
-      "relevance_score": 317.505
-    },
-    {
-      "rank": 2,
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "handle": "@class_8_pw",
       "title": "PW Class 8 ",
       "subscriber_count": 0,
-      "view_count": 11270089,
+      "view_count": 8149483,
       "video_count": 0,
-      "relevance_score": 315.519
+      "relevance_score": 314.111
+    },
+    {
+      "rank": 2,
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "handle": "@MagnetBrainsEducation",
+      "title": "Magnet Brains",
+      "subscriber_count": 0,
+      "view_count": 11613628,
+      "video_count": 0,
+      "relevance_score": 291.65
     },
     {
       "rank": 3,
-      "channel_id": "UCUDn71vKyDmdfZY10qBOlcw",
-      "handle": "@PrashantKiradJuniors",
-      "title": "Prashant Kirad Juniors",
-      "subscriber_count": 0,
-      "view_count": 3656853,
-      "video_count": 0,
-      "relevance_score": 244.631
-    },
-    {
-      "rank": 4,
-      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
-      "handle": "@byjus-class-678",
-      "title": "BYJU'S - Class 6, 7 & 8",
-      "subscriber_count": 0,
-      "view_count": 2736056,
-      "video_count": 0,
-      "relevance_score": 243.371
-    },
-    {
-      "rank": 5,
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "handle": "@PW-Foundation",
       "title": "Physics Wallah Foundation",
       "subscriber_count": 0,
-      "view_count": 14065965,
+      "view_count": 17364557,
       "video_count": 0,
-      "relevance_score": 232.482
+      "relevance_score": 239.397
     },
     {
-      "rank": 6,
+      "rank": 4,
+      "channel_id": "UCUDn71vKyDmdfZY10qBOlcw",
+      "handle": "@PrashantKiradJuniors",
+      "title": "Prashant Kirad Juniors",
+      "subscriber_count": 0,
+      "view_count": 3033098,
+      "video_count": 0,
+      "relevance_score": 231.819
+    },
+    {
+      "rank": 5,
       "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
       "handle": "@mannukagyanscience",
       "title": "Mannu Ka Gyan Science",
       "subscriber_count": 0,
-      "view_count": 1415696,
+      "view_count": 1173864,
       "video_count": 0,
-      "relevance_score": 222.51
+      "relevance_score": 215.696
+    },
+    {
+      "rank": 6,
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "handle": "@byjus-class-678",
+      "title": "BYJU'S - Class 6, 7 & 8",
+      "subscriber_count": 0,
+      "view_count": 2570463,
+      "video_count": 0,
+      "relevance_score": 212.1
     },
     {
       "rank": 7,
@@ -114,50 +206,50 @@
       "handle": "@NextToppers.Juniors",
       "title": "Next Toppers Juniors",
       "subscriber_count": 0,
-      "view_count": 2031147,
+      "view_count": 932314,
       "video_count": 0,
-      "relevance_score": 180.077
+      "relevance_score": 183.696
     },
     {
       "rank": 8,
-      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
-      "handle": "@conceptcorridor678",
-      "title": "Concept Corridor",
+      "channel_id": "UCVFCFqvbfYit1JtZLq8qlGQ",
+      "handle": "@DAVGURU",
+      "title": "DAV GURU",
       "subscriber_count": 0,
-      "view_count": 424920,
+      "view_count": 660335,
       "video_count": 0,
-      "relevance_score": 155.283
+      "relevance_score": 176.198
     },
     {
       "rank": 9,
-      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
-      "handle": "@pwicse_class6-7-8",
-      "title": "PW ICSE Class 6, 7 & 8",
-      "subscriber_count": 0,
-      "view_count": 308217,
-      "video_count": 0,
-      "relevance_score": 153.889
-    },
-    {
-      "rank": 10,
       "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
       "handle": "@NCERTTUTORIAL2.0",
       "title": "NCERT TUTORIAL 6,7 and 8",
       "subscriber_count": 0,
-      "view_count": 263053,
+      "view_count": 231149,
       "video_count": 0,
-      "relevance_score": 153.2
+      "relevance_score": 171.639
+    },
+    {
+      "rank": 10,
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "handle": "@conceptcorridor678",
+      "title": "Concept Corridor",
+      "subscriber_count": 0,
+      "view_count": 425320,
+      "video_count": 0,
+      "relevance_score": 155.287
     }
   ],
   "similar_channels": [
     {
       "rank": 11,
-      "channel_id": "UCVFCFqvbfYit1JtZLq8qlGQ",
-      "handle": "@DAVGURU",
-      "title": "DAV GURU",
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "handle": "@pwicse_class6-7-8",
+      "title": "PW ICSE Class 6, 7 & 8",
       "subscriber_count": 0,
-      "view_count": 660106,
-      "relevance_score": 151.196
+      "view_count": 308915,
+      "relevance_score": 153.898
     },
     {
       "rank": 12,
@@ -165,8 +257,8 @@
       "handle": "@AnubhavSir-6th7th8th",
       "title": "Anubhav Sir - 6th, 7th & 8th",
       "subscriber_count": 0,
-      "view_count": 297822,
-      "relevance_score": 147.74
+      "view_count": 299196,
+      "relevance_score": 147.76
     },
     {
       "rank": 13,
@@ -174,89 +266,89 @@
       "handle": "@MagnetBrainsHindimedium",
       "title": "Magnet Brains Hindi Medium",
       "subscriber_count": 0,
-      "view_count": 183458,
-      "relevance_score": 145.635
+      "view_count": 135925,
+      "relevance_score": 138.333
     },
     {
       "rank": 14,
-      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
-      "handle": "@LearnoHubClass678",
-      "title": "LearnoHub - Class 6,7,8",
-      "subscriber_count": 0,
-      "view_count": 221424,
-      "relevance_score": 115.452
-    },
-    {
-      "rank": 15,
-      "channel_id": "UCDsOzLlWF-f6GkDykHrUUyA",
-      "handle": "@RitikMishra-6th7th8th",
-      "title": "Ritik Mishra- 6th, 7th & 8th ",
-      "subscriber_count": 0,
-      "view_count": 197088,
-      "relevance_score": 114.947
-    },
-    {
-      "rank": 16,
-      "channel_id": "UC4nQ8UaXT6ar_CcpDH0Hreg",
-      "handle": "@SamridhiSharmaYT",
-      "title": "Samridhi Sharma - 8th, 9th & 10th",
-      "subscriber_count": 0,
-      "view_count": 113909,
-      "relevance_score": 106.566
-    },
-    {
-      "rank": 17,
-      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
-      "handle": "@xylemclass8cbse",
-      "title": "Xylem class 8 CBSE",
-      "subscriber_count": 0,
-      "view_count": 94632,
-      "relevance_score": 98.76
-    },
-    {
-      "rank": 18,
-      "channel_id": "UCrunggqw1ZRMcOD1a_g1qHA",
-      "handle": "@VidyapeakLearning",
-      "title": "Vidyapeak",
-      "subscriber_count": 0,
-      "view_count": 17,
-      "relevance_score": 92.0
-    },
-    {
-      "rank": 19,
-      "channel_id": "UC9ojDGjDozoskCUmD3e5omg",
-      "handle": "@BPSCWallahPW",
-      "title": "BPSC Wallah",
-      "subscriber_count": 0,
-      "view_count": 656638,
-      "relevance_score": 89.173
-    },
-    {
-      "rank": 20,
-      "channel_id": "UCMIgfomhGEqdWVMAzU5i13w",
-      "handle": "@MKGacademy",
-      "title": "MKG Academy",
-      "subscriber_count": 0,
-      "view_count": 370795,
-      "relevance_score": 86.691
-    },
-    {
-      "rank": 21,
-      "channel_id": "UCFvo2l5kEwViRsq00hbezQA",
-      "handle": "@Exp_class-8",
-      "title": "Exp class 8",
-      "subscriber_count": 0,
-      "view_count": 361324,
-      "relevance_score": 86.579
-    },
-    {
-      "rank": 22,
       "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
       "handle": "@PWLittleChamps",
       "title": "PW Little Champs 6th, 7th & 8th",
       "subscriber_count": 0,
-      "view_count": 194767,
-      "relevance_score": 83.895
+      "view_count": 691650,
+      "relevance_score": 126.399
+    },
+    {
+      "rank": 15,
+      "channel_id": "UC90N0KPp8fDzTZi0Qc6wTMQ",
+      "handle": "@xylemclass8cbse",
+      "title": "Xylem class 8 CBSE",
+      "subscriber_count": 0,
+      "view_count": 101573,
+      "relevance_score": 124.068
+    },
+    {
+      "rank": 16,
+      "channel_id": "UCFvo2l5kEwViRsq00hbezQA",
+      "handle": "@Exp_class-8",
+      "title": "Exp class 8",
+      "subscriber_count": 0,
+      "view_count": 730222,
+      "relevance_score": 120.635
+    },
+    {
+      "rank": 17,
+      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
+      "handle": "@LearnoHubClass678",
+      "title": "LearnoHub - Class 6,7,8",
+      "subscriber_count": 0,
+      "view_count": 221662,
+      "relevance_score": 115.457
+    },
+    {
+      "rank": 18,
+      "channel_id": "UCDsOzLlWF-f6GkDykHrUUyA",
+      "handle": "@RitikMishra-6th7th8th",
+      "title": "Ritik Mishra- 6th, 7th & 8th ",
+      "subscriber_count": 0,
+      "view_count": 199190,
+      "relevance_score": 114.993
+    },
+    {
+      "rank": 19,
+      "channel_id": "UC4nQ8UaXT6ar_CcpDH0Hreg",
+      "handle": "@SamridhiSharmaYT",
+      "title": "Samridhi Sharma - 8th, 9th & 10th",
+      "subscriber_count": 0,
+      "view_count": 114173,
+      "relevance_score": 106.576
+    },
+    {
+      "rank": 20,
+      "channel_id": "UCrunggqw1ZRMcOD1a_g1qHA",
+      "handle": "@VidyapeakLearning",
+      "title": "Vidyapeak",
+      "subscriber_count": 0,
+      "view_count": 19,
+      "relevance_score": 92.0
+    },
+    {
+      "rank": 21,
+      "channel_id": "UCMIgfomhGEqdWVMAzU5i13w",
+      "handle": "@MKGacademy",
+      "title": "MKG Academy",
+      "subscriber_count": 0,
+      "view_count": 370807,
+      "relevance_score": 86.691
+    },
+    {
+      "rank": 22,
+      "channel_id": "UCrXKpEuyE_T5b2nB3bAEBTA",
+      "handle": "@TheNumericalKusumTiwari",
+      "title": "The Numerical",
+      "subscriber_count": 0,
+      "view_count": 262338,
+      "relevance_score": 85.189
     },
     {
       "rank": 23,
@@ -264,17 +356,17 @@
       "handle": "@TicTacLearnEnglish",
       "title": "TicTacLearn English",
       "subscriber_count": 0,
-      "view_count": 134914,
+      "view_count": 134918,
       "relevance_score": 82.301
     },
     {
       "rank": 24,
-      "channel_id": "UCxev0_drz4JHYYPJb6qCkfw",
-      "handle": "@studyiqiasenglish",
-      "title": "StudyIQ IAS: English",
+      "channel_id": "UCZ66fgy4YeJheQdu-G4U2Mg",
+      "handle": "@mlearningindia",
+      "title": "M Learning India",
       "subscriber_count": 0,
-      "view_count": 72067,
-      "relevance_score": 79.577
+      "view_count": 64793,
+      "relevance_score": 79.115
     },
     {
       "rank": 25,
@@ -282,56 +374,31 @@
       "handle": "@pwcuriousjr",
       "title": "CuriousJr (Powered by PW)",
       "subscriber_count": 0,
-      "view_count": 56071,
-      "relevance_score": 78.487
+      "view_count": 56133,
+      "relevance_score": 78.492
     }
   ],
   "videos": [
-    {
-      "video_id": "I3vp_4WIiVo",
-      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
-      "channel_title": "Physics Wallah Foundation",
-      "title": "Understanding Quadrilateral in One Shot | Maths - Class 8th | Umang | Physics Wallah",
-      "published_at": "2022-01-19",
-      "duration_sec": 5244,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 4072967,
-      "views_per_day": 2257.0,
-      "like_count": 87536,
-      "comment_count": 11000,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/I3vp_4WIiVo/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 6,
-        "liked": 27,
-        "missing_or_request": 17
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
     {
       "video_id": "8xsLE8uJC_g",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
       "title": "Force and Pressure in One Shot | Physics - Class 8th | Umang | Physics Wallah",
-      "published_at": "2022-01-10",
+      "published_at": "",
       "duration_sec": 4543,
       "duration_bucket": "1h+",
       "format_bucket": "long",
-      "view_count": 3297996,
-      "views_per_day": 1818.5,
-      "like_count": 65090,
-      "comment_count": 14000,
+      "view_count": 3298042,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/8xsLE8uJC_g/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
       "comment_buckets": {
         "both": 9,
         "liked": 33,
@@ -342,23 +409,50 @@
       }
     },
     {
+      "video_id": "g1kMb7DTIuM",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Force and Pressure Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 11",
+      "published_at": "",
+      "duration_sec": 2905,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 2541756,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/g1kMb7DTIuM/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
       "video_id": "gOb0tjuG-rc",
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
       "title": "Light in One Shot | Physics - Class 8th | Umang | Physics Wallah",
-      "published_at": "2022-02-14",
-      "duration_sec": 3722,
+      "published_at": "",
+      "duration_sec": 3723,
       "duration_bucket": "1h+",
       "format_bucket": "long",
-      "view_count": 2378506,
-      "views_per_day": 1337.3,
-      "like_count": 49875,
-      "comment_count": 13000,
+      "view_count": 2378584,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/gOb0tjuG-rc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "light"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 23,
@@ -374,19 +468,21 @@
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
       "title": "Sound in One Shot | Physics - Class 8th | Umang | Physics Wallah",
-      "published_at": "2022-01-24",
-      "duration_sec": 2945,
+      "published_at": "",
+      "duration_sec": 2946,
       "duration_bucket": "30-60m",
       "format_bucket": "long",
-      "view_count": 2238401,
-      "views_per_day": 1243.8,
-      "like_count": 42297,
-      "comment_count": 8600,
+      "view_count": 2238498,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/eCTnAyc9m3k/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "sound"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 22,
@@ -402,19 +498,21 @@
       "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
       "channel_title": "Physics Wallah Foundation",
       "title": "Chemical Effects of Electric Current in One Shot | Physics - Class 8th | Umang | Physics Wallah",
-      "published_at": "2022-01-31",
+      "published_at": "",
       "duration_sec": 3423,
       "duration_bucket": "30-60m",
       "format_bucket": "long",
-      "view_count": 1987929,
-      "views_per_day": 1109.0,
-      "like_count": 38831,
-      "comment_count": 7800,
+      "view_count": 1987991,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/b05uHcyK-Xw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "chemical_effects_electric_current"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 18,
@@ -426,29 +524,51 @@
       }
     },
     {
-      "video_id": "mM2_KS7V9pw",
-      "channel_id": "UCUDn71vKyDmdfZY10qBOlcw",
-      "channel_title": "Prashant Kirad Juniors",
-      "title": "Health: The Ultimate Treasure🔥 | Chapter 3 | Class 8th Science - One Shot | Prashant Kirad",
-      "published_at": "2026-08-29",
-      "duration_sec": 4149,
+      "video_id": "v80neRqgK3o",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Friction Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 12",
+      "published_at": "",
+      "duration_sec": 1871,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 1817751,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/v80neRqgK3o/hqdefault.jpg",
+      "chapter_slugs": [
+        "friction"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "o1QvgUco9jQ",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Friction in One Shot | Physics - Class 8th | Umang | Physics Wallah",
+      "published_at": "",
+      "duration_sec": 3920,
       "duration_bucket": "1h+",
       "format_bucket": "long",
-      "view_count": 728052,
-      "views_per_day": 5986.4,
-      "like_count": 11349,
-      "comment_count": 4300,
+      "view_count": 1534178,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "one_shot"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/mM2_KS7V9pw/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 2,
-        "liked": 17,
-        "missing_or_request": 30,
-        "other": 1
-      },
+      "thumbnail_url": "https://i.ytimg.com/vi/o1QvgUco9jQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "friction"
+      ],
+      "comment_buckets": {},
       "transcript": {
         "status": "missing"
       }
@@ -458,19 +578,21 @@
       "channel_id": "UCUDn71vKyDmdfZY10qBOlcw",
       "channel_title": "Prashant Kirad Juniors",
       "title": "Pressure, Winds, Storms and Cyclones 🔥 | Chapter 6 | Class 8th Science - One Shot | Prashant Kirad",
-      "published_at": "2026-09-27",
-      "duration_sec": 4490,
+      "published_at": "",
+      "duration_sec": 4491,
       "duration_bucket": "1h+",
       "format_bucket": "long",
-      "view_count": 687021,
-      "views_per_day": 7417.7,
-      "like_count": 10259,
-      "comment_count": 5400,
+      "view_count": 688000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/vuexMdAwCNQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 30,
@@ -481,193 +603,77 @@
       }
     },
     {
-      "video_id": "OmMdW1Ket4g",
-      "channel_id": "UCUDn71vKyDmdfZY10qBOlcw",
-      "channel_title": "Prashant Kirad Juniors",
-      "title": "The Invisible Living World: Beyond Our Naked Eye🔥| Class 8th Science | Chapter 2 | Prashant Kirad",
-      "published_at": "2026-08-01",
-      "duration_sec": 4693,
+      "video_id": "xDoHlk8vJFs",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Force and Pressure - Full Chapter Explanation & NCERT Solutions | Class 8 Science Chapter 11",
+      "published_at": "",
+      "duration_sec": 41877,
       "duration_bucket": "1h+",
       "format_bucket": "long",
-      "view_count": 647709,
-      "views_per_day": 4329.1,
-      "like_count": 12522,
-      "comment_count": 3900,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/OmMdW1Ket4g/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 3,
-        "liked": 18,
-        "missing_or_request": 29
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "QUS-sW4comE",
-      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
-      "channel_title": "PW Class 8 ",
-      "title": "The Invisible Living World : Beyond Our Naked Eye | One Shot | Science | Class 8th | Rapid Revision",
-      "published_at": "2026-05-27",
-      "duration_sec": 2887,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 591624,
-      "views_per_day": 2743.8,
-      "like_count": 9140,
-      "comment_count": 2700,
-      "title_patterns": [
-        "one_shot",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/QUS-sW4comE/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 2,
-        "liked": 35,
-        "missing_or_request": 5,
-        "other": 8
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "es6RKnLLY9E",
-      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
-      "channel_title": "PW Class 8 ",
-      "title": "Electricity: Magnetic And Heating Effects Class 8 || NEW NCERT || Science || Complete Chapter",
-      "published_at": "2026-01-17",
-      "duration_sec": 1138,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 563593,
-      "views_per_day": 1630.7,
-      "like_count": 6552,
-      "comment_count": 1400,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/es6RKnLLY9E/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 4,
-        "liked": 27,
-        "missing_or_request": 19
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "uvUfB4UQ62k",
-      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
-      "channel_title": "Mannu Ka Gyan Science",
-      "title": "Crop Production and Management Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 1",
-      "published_at": "2023-06-26",
-      "duration_sec": 1842,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 512364,
-      "views_per_day": 399.8,
-      "like_count": 9226,
-      "comment_count": 1900,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/uvUfB4UQ62k/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 3,
-        "liked": 34,
-        "missing_or_request": 7,
-        "other": 6
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "3VpkC4Y134g",
-      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
-      "channel_title": "PW Class 8 ",
-      "title": "Nature of Matter: Elements, Compounds and Mixtures | Science | One Shot Revision | Class 8th",
-      "published_at": "2026-08-17",
-      "duration_sec": 3521,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 502713,
-      "views_per_day": 3762.3,
+      "view_count": 503406,
+      "views_per_day": null,
       "like_count": 0,
-      "comment_count": 1400,
+      "comment_count": 0,
       "title_patterns": [
-        "one_shot",
-        "revision"
+        "full_chapter",
+        "ncert_solutions"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/3VpkC4Y134g/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 4,
-        "liked": 26,
-        "missing_or_request": 15,
-        "other": 5
-      },
+      "thumbnail_url": "https://i.ytimg.com/vi/xDoHlk8vJFs/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
       "transcript": {
         "status": "missing"
       }
     },
     {
-      "video_id": "ml_i-khufwc",
-      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
-      "channel_title": "Mannu Ka Gyan Science",
-      "title": "Microorganisms - Friend and Foe Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 2",
-      "published_at": "2023-07-03",
-      "duration_sec": 1797,
-      "duration_bucket": "15-30m",
+      "video_id": "etiXue4wo5c",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 8 Science Chapter 12 | Friction Full Chapter Explanation (Part 1)",
+      "published_at": "",
+      "duration_sec": 6299,
+      "duration_bucket": "1h+",
       "format_bucket": "long",
-      "view_count": 477654,
-      "views_per_day": 374.7,
-      "like_count": 7590,
-      "comment_count": 5000,
+      "view_count": 486869,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "full_chapter"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/ml_i-khufwc/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 17,
-        "missing_or_request": 10,
-        "other": 23
-      },
+      "thumbnail_url": "https://i.ytimg.com/vi/etiXue4wo5c/hqdefault.jpg",
+      "chapter_slugs": [
+        "friction"
+      ],
+      "comment_buckets": {},
       "transcript": {
         "status": "missing"
       }
     },
     {
-      "video_id": "T7G-lTVOLxw",
-      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
-      "channel_title": "Mannu Ka Gyan Science",
-      "title": "Reproduction in Animals Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 6",
-      "published_at": "2023-09-12",
-      "duration_sec": 1138,
-      "duration_bucket": "15-30m",
+      "video_id": "1mk0DJPawUE",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 8 Science Chapter 11 | Force And Pressure Full Chapter Explanation (Part 1)",
+      "published_at": "",
+      "duration_sec": 8008,
+      "duration_bucket": "1h+",
       "format_bucket": "long",
-      "view_count": 445111,
-      "views_per_day": 369.8,
-      "like_count": 5680,
-      "comment_count": 1300,
+      "view_count": 471786,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "full_chapter"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/T7G-lTVOLxw/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 16,
-        "missing_or_request": 20,
-        "other": 14
-      },
+      "thumbnail_url": "https://i.ytimg.com/vi/1mk0DJPawUE/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
       "transcript": {
         "status": "missing"
       }
@@ -677,19 +683,21 @@
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "channel_title": "PW Class 8 ",
       "title": "Exploring Forces Class 8 || NEW NCERT || Science || Complete Chapter",
-      "published_at": "2026-01-20",
+      "published_at": "",
       "duration_sec": 1753,
       "duration_bucket": "15-30m",
       "format_bucket": "long",
-      "view_count": 419071,
-      "views_per_day": 1223.1,
-      "like_count": 5274,
-      "comment_count": 1300,
+      "view_count": 419000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/fIhjFWk5P1Y/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 37,
@@ -700,106 +708,26 @@
       }
     },
     {
-      "video_id": "gWNoChuMXuM",
-      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
-      "channel_title": "Next Toppers Juniors",
-      "title": "World Geography: Some Glimpses🌍| Class 8 SST Part 2: Chapter 1 | ONE SHOT | New Ncert 📔#class8 #cbse",
-      "published_at": "2026-10-28",
-      "duration_sec": 5157,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 389647,
-      "views_per_day": 6323.5,
-      "like_count": 3545,
-      "comment_count": 1400,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/gWNoChuMXuM/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 5,
-        "liked": 13,
-        "missing_or_request": 32
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "GdpQFZsfb8Y",
-      "channel_id": "UCUDn71vKyDmdfZY10qBOlcw",
-      "channel_title": "Prashant Kirad Juniors",
-      "title": "Electricity: Magnetic and Heating Effects🔥| Chapter 4| Class 8th Science - One Shot | Prashant Kirad",
-      "published_at": "2026-09-21",
-      "duration_sec": 4415,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 382930,
-      "views_per_day": 3882.9,
-      "like_count": 6186,
-      "comment_count": 4400,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/GdpQFZsfb8Y/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 5,
-        "liked": 34,
-        "missing_or_request": 11
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "RaSlN72K8q4",
-      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
-      "channel_title": "Next Toppers Juniors",
-      "title": "India's Long Road to Independence🛣️ l Class 8 SST l One Shot🔥Chapter 2 l New NCERT Term 2 #class8",
-      "published_at": "2026-11-03",
-      "duration_sec": 6518,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 371580,
-      "views_per_day": 6680.8,
-      "like_count": 3001,
-      "comment_count": 561,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/RaSlN72K8q4/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 3,
-        "liked": 20,
-        "missing_or_request": 26,
-        "other": 1
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "EBrTvUcbhGo",
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "channel_title": "PW Class 8 ",
       "title": "Light Science Class 8 || Complete Chapter In 15 Minutes 🎯",
-      "published_at": "2026-01-19",
+      "published_at": "",
       "duration_sec": 785,
       "duration_bucket": "5-15m",
       "format_bucket": "long",
-      "view_count": 360677,
-      "views_per_day": 1049.6,
-      "like_count": 4856,
-      "comment_count": 912,
+      "view_count": 360000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "full_chapter",
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/EBrTvUcbhGo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "light"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 28,
@@ -810,241 +738,257 @@
       }
     },
     {
-      "video_id": "Mq1agP_K5sw",
+      "video_id": "Gi2g8PhmG2s",
+      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
+      "channel_title": "PW Class 8 ",
+      "title": "Pressure, Winds, Storms And Cyclones Science Class 8 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "",
+      "duration_sec": 718,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 338000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Gi2g8PhmG2s/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1BaLB_qhNfk",
       "channel_id": "UCUDn71vKyDmdfZY10qBOlcw",
       "channel_title": "Prashant Kirad Juniors",
-      "title": "Particulate Nature of Matter🔥 | Chapter 7 | Class 8th Science - One Shot | Prashant Kirad",
-      "published_at": "2026-10-30",
-      "duration_sec": 3591,
+      "title": "Exploring Forces 🔥 | Chapter 5 | Class 8th Science - One Shot | Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 4063,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 331000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1BaLB_qhNfk/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 39,
+        "missing_or_request": 5
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "zUSHBijzeiI",
+      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
+      "channel_title": "PW Class 8 ",
+      "title": "Pressure, Winds, Storms and Cyclones | Science | One Shot Revision | Class 8th | Exam Preparation",
+      "published_at": "",
+      "duration_sec": 5681,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 324000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zUSHBijzeiI/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ViGNcJlE1OI",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 Science Chapter 6 | Pressure, Winds, Storms, & Cyclones l One Shot | New NCERT l NextToppers",
+      "published_at": "",
+      "duration_sec": 4925,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 307808,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ViGNcJlE1OI/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "lM6t3y7Si4w",
+      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
+      "channel_title": "PW Class 8 ",
+      "title": "Pressure, Winds, Storms and Cyclones in 25 Minutes 🔥 | Class 8 Science Rapid Revision",
+      "published_at": "",
+      "duration_sec": 1519,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 284000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/lM6t3y7Si4w/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "abhIqzYjxHs",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 Science Chapter 5 | Exploring Forces l One Shot | New NCERT l Next Toppers",
+      "published_at": "",
+      "duration_sec": 4948,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 274589,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/abhIqzYjxHs/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ntADcmklFwE",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Force and Pressure Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 8",
+      "published_at": "",
+      "duration_sec": 1574,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 269000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ntADcmklFwE/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "apv30D1Ervc",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Sound Full Chapter Class 8 Science | Class 8 Sound | NCERT Science Class 8 Chapter 10",
+      "published_at": "",
+      "duration_sec": 1412,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 254000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/apv30D1Ervc/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oisfZckPX8Q",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Light Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 13",
+      "published_at": "",
+      "duration_sec": 2041,
       "duration_bucket": "30-60m",
       "format_bucket": "long",
-      "view_count": 358704,
-      "views_per_day": 6016.6,
-      "like_count": 5071,
-      "comment_count": 3000,
+      "view_count": 242000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
-        "one_shot"
+        "full_chapter"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Mq1agP_K5sw/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 7,
-        "liked": 11,
-        "missing_or_request": 32
-      },
+      "thumbnail_url": "https://i.ytimg.com/vi/oisfZckPX8Q/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
       "transcript": {
         "status": "missing"
       }
     },
     {
-      "video_id": "d9qNfe9HG9o",
+      "video_id": "rSvbuBnSqeo",
       "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
       "channel_title": "Mannu Ka Gyan Science",
-      "title": "Reaching the Age of Adolescence Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 7",
-      "published_at": "2023-12-06",
-      "duration_sec": 1730,
+      "title": "Chemical Effects of Electric Current Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 11",
+      "published_at": "",
+      "duration_sec": 1054,
       "duration_bucket": "15-30m",
       "format_bucket": "long",
-      "view_count": 343673,
-      "views_per_day": 307.2,
-      "like_count": 4632,
-      "comment_count": 1400,
+      "view_count": 213000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "full_chapter"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/d9qNfe9HG9o/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 4,
-        "liked": 19,
-        "missing_or_request": 7,
-        "other": 20
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "33nxAgnu2Go",
-      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
-      "channel_title": "Mannu Ka Gyan Science",
-      "title": "Conservation of Plants and Animals Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 5",
-      "published_at": "2023-09-08",
-      "duration_sec": 1256,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 292306,
-      "views_per_day": 242.1,
-      "like_count": 4618,
-      "comment_count": 1800,
-      "title_patterns": [
-        "full_chapter"
+      "thumbnail_url": "https://i.ytimg.com/vi/rSvbuBnSqeo/hqdefault.jpg",
+      "chapter_slugs": [
+        "chemical_effects_electric_current"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/33nxAgnu2Go/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 1,
-        "liked": 28,
-        "missing_or_request": 5,
-        "other": 16
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "LQHLUHqDqLA",
-      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
-      "channel_title": "NCERT TUTORIAL 6,7 and 8",
-      "title": "Crop Production and Management : Class 8 Science Chapter 1 [Full Chapter]",
-      "published_at": "2023-06-05",
-      "duration_sec": 6806,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 284268,
-      "views_per_day": 218.2,
-      "like_count": 5063,
-      "comment_count": 397,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/LQHLUHqDqLA/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 1,
-        "liked": 35,
-        "missing_or_request": 14
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "4TDyyI5BvV8",
-      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
-      "channel_title": "NCERT TUTORIAL 6,7 and 8",
-      "title": "Microorganisms : Friend and Foe - Class 8 science chapter 2 [Full Chapter]",
-      "published_at": "2023-07-21",
-      "duration_sec": 5689,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 242136,
-      "views_per_day": 192.7,
-      "like_count": 4176,
-      "comment_count": 518,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/4TDyyI5BvV8/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 3,
-        "liked": 36,
-        "missing_or_request": 11
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "HR1PB3vF18w",
-      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
-      "channel_title": "Next Toppers Juniors",
-      "title": "Class 8 Periodic Test 2 | 4 Subjects in 2 Hours 🔥 Most Important NCERT Questions #class8",
-      "published_at": "2026-11-29",
-      "duration_sec": 7891,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 242003,
-      "views_per_day": 8170.5,
-      "like_count": 2708,
-      "comment_count": 549,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/HR1PB3vF18w/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 1,
-        "liked": 19,
-        "missing_or_request": 30
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "OkoFbXM5Ytg",
-      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
-      "channel_title": "Concept Corridor",
-      "title": "Nature of Matter: Elements, Compounds and Mixtures | Chapter 8 | Class 8 Science Curiosity",
-      "published_at": "2025-10-23",
-      "duration_sec": 5268,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 215543,
-      "views_per_day": 499.4,
-      "like_count": 2203,
-      "comment_count": 518,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/OkoFbXM5Ytg/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 16,
-        "liked": 26,
-        "missing_or_request": 8
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "YymcY5ILKc4",
-      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
-      "channel_title": "BYJU'S - Class 6, 7 & 8",
-      "title": "Reaching the Age of Adolescence | Chapter Summary under 30 mins | Class 8 Science",
-      "published_at": "2024-02-02",
-      "duration_sec": 1440,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 210594,
-      "views_per_day": 198.6,
-      "like_count": 3215,
-      "comment_count": 643,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/YymcY5ILKc4/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 3,
-        "liked": 34,
-        "missing_or_request": 9,
-        "other": 4
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "8NZRPeklrhk",
-      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
-      "channel_title": "Next Toppers Juniors",
-      "title": "THE BAUDHĀYANA PYTHAGORAS THEOREM | Class 8th l Maths Part 2: Ch - 2 l One Shot🔥 | New Ncert #class8",
-      "published_at": "2026-11-04",
-      "duration_sec": 6632,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 206681,
-      "views_per_day": 3784.0,
-      "like_count": 2079,
-      "comment_count": 456,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/8NZRPeklrhk/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 17,
-        "missing_or_request": 24,
-        "other": 9
-      },
+      "comment_buckets": {},
       "transcript": {
         "status": "missing"
       }
@@ -1054,20 +998,22 @@
       "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
       "channel_title": "BYJU'S - Class 6, 7 & 8",
       "title": "Chemical Effects of Electric Current | Full Chapter Revision under 30 mins | Class 8 Science",
-      "published_at": "2024-02-10",
+      "published_at": "",
       "duration_sec": 1105,
       "duration_bucket": "15-30m",
       "format_bucket": "long",
-      "view_count": 202251,
-      "views_per_day": 192.1,
-      "like_count": 2671,
-      "comment_count": 554,
+      "view_count": 202000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "full_chapter",
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/KKMMiVqgAS4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "chemical_effects_electric_current"
+      ],
       "comment_buckets": {
         "liked": 23,
         "missing_or_request": 7,
@@ -1078,51 +1024,26 @@
       }
     },
     {
-      "video_id": "F3Av8pj1yv4",
-      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
-      "channel_title": "Next Toppers Juniors",
-      "title": "Class 8th l  Maths Part 2 l FRACTIONS IN DISGUISE l Chapter 1 l One Shot | New Ncert #maths #class8",
-      "published_at": "2026-10-29",
-      "duration_sec": 8561,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 201422,
-      "views_per_day": 3322.8,
-      "like_count": 2153,
-      "comment_count": 521,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/F3Av8pj1yv4/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 2,
-        "liked": 19,
-        "missing_or_request": 29
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "-KnxvssmTWo",
       "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
       "channel_title": "BYJU'S - Class 6, 7 & 8",
       "title": "Friction | Full Chapter Revision under 30 mins | Class 8 Science",
-      "published_at": "2024-02-05",
+      "published_at": "",
       "duration_sec": 1257,
       "duration_bucket": "15-30m",
       "format_bucket": "long",
-      "view_count": 195674,
-      "views_per_day": 185.0,
-      "like_count": 2888,
-      "comment_count": 696,
+      "view_count": 195000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "full_chapter",
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/-KnxvssmTWo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "friction"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 17,
@@ -1134,58 +1055,26 @@
       }
     },
     {
-      "video_id": "O-0Jpexxtts",
-      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
-      "channel_title": "BYJU'S - Class 6, 7 & 8",
-      "title": "Reproduction in Animals | Full Chapter Revision under 30 mins | Class 8 Science",
-      "published_at": "2024-02-08",
-      "duration_sec": 1359,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 186938,
-      "views_per_day": 177.3,
-      "like_count": 2065,
-      "comment_count": 410,
-      "title_patterns": [
-        "full_chapter",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/O-0Jpexxtts/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 4,
-        "liked": 26,
-        "missing_or_request": 12,
-        "other": 8
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "iLdyouIDBUY",
-      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
-      "channel_title": "Concept Corridor",
-      "title": "Health: The Ultimate Treasure | Class 8 Science Chapter 3 | One Shot Full Chapter | Easy Explanation",
-      "published_at": "2026-05-10",
-      "duration_sec": 4907,
+      "video_id": "lv00PCHa_HE",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 8 Science Chapter 10 | Light – Mirrors and Lenses | One Shot l  CBSE New NCERT",
+      "published_at": "",
+      "duration_sec": 4108,
       "duration_bucket": "1h+",
       "format_bucket": "long",
-      "view_count": 181272,
-      "views_per_day": 779.3,
-      "like_count": 1816,
-      "comment_count": 321,
+      "view_count": 191576,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
-        "one_shot",
-        "full_chapter"
+        "one_shot"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/iLdyouIDBUY/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 3,
-        "liked": 25,
-        "missing_or_request": 22
-      },
+      "thumbnail_url": "https://i.ytimg.com/vi/lv00PCHa_HE/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
       "transcript": {
         "status": "missing"
       }
@@ -1195,19 +1084,21 @@
       "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
       "channel_title": "NCERT TUTORIAL 6,7 and 8",
       "title": "Sound - Class 8 Science Chapter 10 [Full Chapter]",
-      "published_at": "2023-12-16",
-      "duration_sec": 4548,
+      "published_at": "",
+      "duration_sec": 4549,
       "duration_bucket": "1h+",
       "format_bucket": "long",
-      "view_count": 172970,
-      "views_per_day": 156.0,
-      "like_count": 2048,
-      "comment_count": 304,
+      "view_count": 173000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/_1FvyeXCx_Y/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "sound"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 32,
@@ -1219,51 +1110,26 @@
       }
     },
     {
-      "video_id": "fSdsp-e-6WI",
-      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
-      "channel_title": "Concept Corridor",
-      "title": "Particulate Nature of Matter | Chapter 7 One Shot | Class 8 Science | NCERT Curiosity",
-      "published_at": "2025-10-09",
-      "duration_sec": 4189,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 172923,
-      "views_per_day": 388.1,
-      "like_count": 1719,
-      "comment_count": 703,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/fSdsp-e-6WI/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 2,
-        "liked": 31,
-        "missing_or_request": 17
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "oerfY7B5eac",
       "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
       "channel_title": "BYJU'S - Class 6, 7 & 8",
       "title": "Sound | Full Chapter Revision under 30 mins | Class 8 Science",
-      "published_at": "2024-02-06",
+      "published_at": "",
       "duration_sec": 1199,
       "duration_bucket": "15-30m",
       "format_bucket": "long",
-      "view_count": 165747,
-      "views_per_day": 156.9,
-      "like_count": 3159,
-      "comment_count": 662,
+      "view_count": 165000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
       "title_patterns": [
         "full_chapter",
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/oerfY7B5eac/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "sound"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 24,
@@ -1275,318 +1141,362 @@
       }
     },
     {
-      "video_id": "7CDFF14M50s",
-      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
-      "channel_title": "NCERT TUTORIAL 6,7 and 8",
-      "title": "Crop Production and Management: Class 8 Science Chapter 1 [Full Chapter]",
-      "published_at": "2025-06-27",
-      "duration_sec": 5672,
-      "duration_bucket": "1h+",
+      "video_id": "-FyGnoax67g",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Force and Pressure | Full Chapter Revision under 30 mins | Class 8 Science",
+      "published_at": "",
+      "duration_sec": 1257,
+      "duration_bucket": "15-30m",
       "format_bucket": "long",
-      "view_count": 163940,
-      "views_per_day": 298.3,
-      "like_count": 2642,
-      "comment_count": 283,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/7CDFF14M50s/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 2,
-        "liked": 32,
-        "missing_or_request": 14,
-        "other": 2
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "NNKIKo56NhI",
-      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
-      "channel_title": "Concept Corridor",
-      "title": "Class 8 SST Part 2 Chapter 2 | India’s Long Road to Independence | 1858–1916 | NCERT 2026",
-      "published_at": "2026-10-21",
-      "duration_sec": 5804,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 162833,
-      "views_per_day": 2373.0,
-      "like_count": 1543,
-      "comment_count": 172,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/NNKIKo56NhI/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 9,
-        "liked": 14,
-        "missing_or_request": 27
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "Lgk8QelEDO8",
-      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
-      "channel_title": "NCERT TUTORIAL 6,7 and 8",
-      "title": "Reproduction in Animals - Class 8 Science Chapter 6 [Full Chapter]",
-      "published_at": "2023-09-01",
-      "duration_sec": 3291,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 160022,
-      "views_per_day": 131.7,
-      "like_count": 1580,
-      "comment_count": 221,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Lgk8QelEDO8/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 2,
-        "liked": 39,
-        "missing_or_request": 9
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "dYLZNZzIOYE",
-      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
-      "channel_title": "Concept Corridor",
-      "title": "The Amazing World of Solute, Solvent and Solutions | Chapter 9 One Shot | Class 8 Science Curiosity",
-      "published_at": "2025-12-19",
-      "duration_sec": 4539,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 143488,
-      "views_per_day": 383.0,
-      "like_count": 1330,
-      "comment_count": 364,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/dYLZNZzIOYE/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 10,
-        "liked": 19,
-        "missing_or_request": 21
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "NPJkserzYoQ",
-      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
-      "channel_title": "PW ICSE Class 6, 7 & 8",
-      "title": "Light Energy  || Science || Complete Chapter || Class 8 | ICSE",
-      "published_at": "2025-09-15",
-      "duration_sec": 3232,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 133715,
-      "views_per_day": 284.7,
-      "like_count": 1590,
-      "comment_count": 189,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/NPJkserzYoQ/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 2,
-        "liked": 20,
-        "missing_or_request": 28
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "AQn_b9faSpA",
-      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
-      "channel_title": "PW ICSE Class 6, 7 & 8",
-      "title": "Circulatory System | ICSE Class 8 Science Chapter 2 | Complete Chapter",
-      "published_at": "2025-11-10",
-      "duration_sec": 6172,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 124160,
-      "views_per_day": 300.2,
-      "like_count": 1822,
-      "comment_count": 849,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/AQn_b9faSpA/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 1,
-        "liked": 4,
-        "missing_or_request": 45
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "Y3Kb6GT5PH8",
-      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
-      "channel_title": "PW ICSE Class 6, 7 & 8",
-      "title": "Chemical Reactions Class 8 Science || Complete Chapter || ICSE",
-      "published_at": "2025-10-10",
-      "duration_sec": 4317,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 105822,
-      "views_per_day": 238.0,
-      "like_count": 1298,
-      "comment_count": 258,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Y3Kb6GT5PH8/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 3,
-        "liked": 13,
-        "missing_or_request": 34
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "0RwF8LE_vYk",
-      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
-      "channel_title": "PW ICSE Class 6, 7 & 8",
-      "title": "Force and Pressure | ICSE Class 8 Physics | One Shot By Dev Sir",
-      "published_at": "2026-07-22",
-      "duration_sec": 5959,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 96417,
-      "views_per_day": 604.0,
-      "like_count": 1355,
-      "comment_count": 344,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/0RwF8LE_vYk/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 1,
-        "liked": 22,
-        "missing_or_request": 21,
-        "other": 6
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "NEAqt53hNwQ",
-      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
-      "channel_title": "PW ICSE Class 6, 7 & 8",
-      "title": "Heat Transfer Class 8 Science || Complete Chapter || ICSE",
-      "published_at": "2025-10-27",
-      "duration_sec": 4100,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 91230,
-      "views_per_day": 213.3,
-      "like_count": 1178,
-      "comment_count": 189,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/NEAqt53hNwQ/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 1,
-        "liked": 19,
-        "missing_or_request": 21,
-        "other": 9
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "f6AmPc8gx1A",
-      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
-      "channel_title": "Next Toppers Juniors",
-      "title": "Gang is Back😎🦾 #nexttoppers #exam #cbse #super30 #ncert #class8 #class7 #nexttoppersjuniors",
-      "published_at": "2026-12-26",
-      "duration_sec": 11,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 59402,
-      "views_per_day": 22680.0,
-      "like_count": 1740,
-      "comment_count": 80,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/f6AmPc8gx1A/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 2,
-        "missing_or_request": 14,
-        "other": 34
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "WZ_ndgVZKVw",
-      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
-      "channel_title": "Next Toppers Juniors",
-      "title": "Are you an Extrovert or an Omnivert?😂#english #grammar #nexttoppers #cbse #ncert #class8 #class7",
-      "published_at": "2026-12-19",
-      "duration_sec": 50,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 39577,
-      "views_per_day": 4114.4,
-      "like_count": 1154,
-      "comment_count": 80,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/WZ_ndgVZKVw/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "missing_or_request": 14,
-        "other": 36
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "qmZkgDHlbEU",
-      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
-      "channel_title": "PW Class 8 ",
-      "title": "Cutest Rapid Fire ✨❣️ #pwshorts #physicswallah",
-      "published_at": "2026-12-05",
-      "duration_sec": 58,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 38496,
-      "views_per_day": 1629.9,
+      "view_count": 146000,
+      "views_per_day": null,
       "like_count": 0,
-      "comment_count": 39,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/qmZkgDHlbEU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-FyGnoax67g/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RZxvHCZ_4tw",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Pressure, Winds, Storms And Cyclones | Chapter 6 One Shot | Class 8 Science Curiosity",
+      "published_at": "",
+      "duration_sec": 5688,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 140000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/RZxvHCZ_4tw/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wxS_YYJqdOY",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Friction Full Chapter Class 8 Science | Class 8 Friction | NCERT Science Class 8 Chapter 9",
+      "published_at": "",
+      "duration_sec": 1019,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 136000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wxS_YYJqdOY/hqdefault.jpg",
+      "chapter_slugs": [
+        "friction"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "rKQHXqMFDJY",
+      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
+      "channel_title": "NCERT TUTORIAL 6,7 and 8",
+      "title": "Force and Pressure - Class 8 Science chapter 8 [Full Chapter]",
+      "published_at": "",
+      "duration_sec": 6224,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 118000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/rKQHXqMFDJY/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gGO9OnFy4r0",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Light | Full Chapter Revision under 30 mins | Class 8 Science",
+      "published_at": "",
+      "duration_sec": 1589,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 111000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gGO9OnFy4r0/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "q04XZxmCgmA",
+      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
+      "channel_title": "NCERT TUTORIAL 6,7 and 8",
+      "title": "Chemical Effects of Electric Current - Class 8 science Chapter 11 | Full Chapter | 2024-25",
+      "published_at": "",
+      "duration_sec": 3998,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 110000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/q04XZxmCgmA/hqdefault.jpg",
+      "chapter_slugs": [
+        "chemical_effects_electric_current"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wv3nnOa3fnM",
+      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
+      "channel_title": "NCERT TUTORIAL 6,7 and 8",
+      "title": "Force and Pressure - Class 8 Science chapter 8 [Full Chapter]",
+      "published_at": "",
+      "duration_sec": 7024,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 106000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wv3nnOa3fnM/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "XQQf6S__vzg",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Light: Mirrors and Lenses | Class 8 Science | Chaper 10 | One Shot 🔥 Trem 2 #class8 #cbse",
+      "published_at": "",
+      "duration_sec": 1666,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 95000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/XQQf6S__vzg/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oJ0U4GWjxxM",
+      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
+      "channel_title": "NCERT TUTORIAL 6,7 and 8",
+      "title": "Sound - Class 8 Science Chapter 10 | Full Chapter | 2024-25",
+      "published_at": "",
+      "duration_sec": 3475,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 93000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oJ0U4GWjxxM/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
       "comment_buckets": {
+        "both": 2,
+        "liked": 27,
+        "missing_or_request": 10,
+        "other": 11
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "sk3OcceO9PE",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Pressure, Winds, Stroms And Cyclones | Class 8 Science | Chapter 6 | Rapid Revision | 15 Minutes⚡",
+      "published_at": "",
+      "duration_sec": 921,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 87000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/sk3OcceO9PE/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "zlkU6COTXCY",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Exploring Forces in One Shot | Chapter 5 | Class 8 science | New NCERT Curiosity",
+      "published_at": "",
+      "duration_sec": 4925,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 72000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zlkU6COTXCY/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1do3GEBNkvc",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Light – Mirrors and Lenses | Chapter 10 In Oneshot | Class 8 Science Curiosity",
+      "published_at": "",
+      "duration_sec": 4149,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 54000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1do3GEBNkvc/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "h0ajV9wgYwU",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Class 8 Science Chapter 5 NCERT Solutions | Exploring Forces | All Questions & Activities | 2026-27",
+      "published_at": "",
+      "duration_sec": 1035,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 19000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/h0ajV9wgYwU/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_pressure"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "FJdSxykt-58",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Class 8 Science Chapter 11 | Light, Mirrors and Lenses | Complete NCERT Q&A | Score 100%",
+      "published_at": "",
+      "duration_sec": 1021,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 3700,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/FJdSxykt-58/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {
+        "both": 1,
         "liked": 1,
-        "missing_or_request": 6,
-        "other": 30
+        "missing_or_request": 14,
+        "other": 9
       },
       "transcript": {
         "status": "missing"
@@ -1596,18 +1506,20 @@
       "video_id": "C9mELpV4x9o",
       "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
       "channel_title": "PW Class 8 ",
-      "title": "Light Chapter’s MOST Important Concept 🔥 #class8 #pw",
-      "published_at": "2026-12-14",
-      "duration_sec": 20,
+      "title": "Light Chapter’s MOST Important Concept 🔥 #class8 #pw #shorts",
+      "published_at": "",
+      "duration_sec": 45,
       "duration_bucket": "<5m",
       "format_bucket": "short",
-      "view_count": 21756,
-      "views_per_day": 1488.2,
+      "view_count": 0,
+      "views_per_day": null,
       "like_count": 0,
-      "comment_count": 73,
+      "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/C9mELpV4x9o/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "light"
+      ],
       "comment_buckets": {
         "liked": 8,
         "missing_or_request": 7,
@@ -1618,245 +1530,27 @@
       }
     },
     {
-      "video_id": "uwYbqT5Ap6c",
+      "video_id": "OEa1UUyVCBA",
       "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
       "channel_title": "Next Toppers Juniors",
-      "title": "Next toppers Lame jokes Ep 2🤣#nexttoppers #class8 #class7 #cbse #lamejokes #funny #ncert #super30",
-      "published_at": "2026-12-28",
-      "duration_sec": 106,
-      "duration_bucket": "<5m",
-      "format_bucket": "micro",
-      "view_count": 19771,
-      "views_per_day": 19771.0,
-      "like_count": 2172,
-      "comment_count": 49,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/uwYbqT5Ap6c/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 1,
-        "liked": 1,
-        "missing_or_request": 5,
-        "other": 37
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "ID92Cx0blzw",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "Class 8 Social Science: World Geography Quick Summary | Oceans, Continents & Maps",
-      "published_at": "2026-12-17",
-      "duration_sec": 81,
-      "duration_bucket": "<5m",
-      "format_bucket": "micro",
-      "view_count": 13745,
-      "views_per_day": 1183.0,
-      "like_count": 379,
-      "comment_count": 5,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/ID92Cx0blzw/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "other": 4
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "K0Qts6fN-Mo",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "World Geography: Some Glimpses - One Shot Revision | Class 8 Social Science (Part 2) | Ch 1 | CBSE",
-      "published_at": "2026-12-13",
-      "duration_sec": 5077,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 11717,
-      "views_per_day": 750.2,
-      "like_count": 54,
-      "comment_count": 7,
-      "title_patterns": [
-        "one_shot",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/K0Qts6fN-Mo/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 2,
-        "other": 2
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "Ww2yVrJKRWI",
-      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
-      "channel_title": "PW ICSE Class 6, 7 & 8",
-      "title": "Class 8 | Science | Matter-Kinetic Theory of Matter 🔥😱 !!",
-      "published_at": "2026-09-01",
-      "duration_sec": 43,
+      "title": "🚨Ye Topics Kar Lo!! LIGHT Chapter Mein Full Marks Pakke💯#science #class8 #cbse #ncert #clss8science #shorts",
+      "published_at": "",
+      "duration_sec": 45,
       "duration_bucket": "<5m",
       "format_bucket": "short",
-      "view_count": 8712,
-      "views_per_day": 73.4,
-      "like_count": 263,
-      "comment_count": 10,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/Ww2yVrJKRWI/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 6,
-        "missing_or_request": 1,
-        "other": 3
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "yaDLyreUONA",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "World Geography: Some Glimpses - Multiple Choice Questions | Class 8 Social Science (Part 2) | Ch 1",
-      "published_at": "2026-12-20",
-      "duration_sec": 1387,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 5443,
-      "views_per_day": 631.6,
-      "like_count": 23,
-      "comment_count": 3,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/yaDLyreUONA/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "other": 3
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "8s85UdX-U2I",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "India's Long Road to Independence - One Shot Revision | Class 8 Social Science (Part 2) | Chapter 2",
-      "published_at": "2026-12-23",
-      "duration_sec": 6210,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 5389,
-      "views_per_day": 959.2,
-      "like_count": 12,
-      "comment_count": 11,
-      "title_patterns": [
-        "one_shot",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/8s85UdX-U2I/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "other": 8
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "QxzVFj-dX7o",
-      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
-      "channel_title": "PW ICSE Class 6, 7 & 8",
-      "title": "Class 8 | Science | Matter🔥😱 !!",
-      "published_at": "2026-09-02",
-      "duration_sec": 62,
-      "duration_bucket": "<5m",
-      "format_bucket": "micro",
-      "view_count": 5045,
-      "views_per_day": 42.9,
-      "like_count": 130,
-      "comment_count": 1,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/QxzVFj-dX7o/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "other": 1
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "ReEdSbiEq-E",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "Class 8 & 9 Social Science Strategy: Score Higher Marks | Magnet Brains",
-      "published_at": "2026-12-08",
-      "duration_sec": 49,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 3913,
-      "views_per_day": 189.8,
-      "like_count": 35,
-      "comment_count": 2,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/ReEdSbiEq-E/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "other": 1
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "Oc4Ihw1hxuw",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "World Geography: Some Glimpses - NCERT Solutions | Class 8 Social Science (Part 2) | Ch 1 | CBSE",
-      "published_at": "2026-12-17",
-      "duration_sec": 1988,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 3691,
-      "views_per_day": 317.7,
-      "like_count": 13,
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
       "comment_count": 0,
-      "title_patterns": [
-        "ncert_solutions"
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/OEa1UUyVCBA/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
       ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Oc4Ihw1hxuw/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "QtD-A7Vlrfo",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "World Geography: Some Glimpses - Most Important Questions | Class 8 Social Science (Part 2) | Ch 1 |",
-      "published_at": "2026-12-24",
-      "duration_sec": 2002,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 3683,
-      "views_per_day": 797.5,
-      "like_count": 19,
-      "comment_count": 4,
-      "title_patterns": [
-        "important_questions"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/QtD-A7Vlrfo/hqdefault.jpg",
-      "chapter_slugs": [],
       "comment_buckets": {
-        "liked": 1,
-        "other": 1
+        "liked": 3,
+        "missing_or_request": 11,
+        "other": 27
       },
       "transcript": {
         "status": "missing"
