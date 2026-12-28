@@ -144,6 +144,7 @@ def build_patterns_summary(
         total_questions = 0
         unmapped_questions = 0
         section_rule_samples: dict[str, dict[str, int]] = {}
+        latest_rules_rank: tuple[int, str] = (-1, "")
 
         for bp in papers:
             w = PRIORITY_WEIGHTS.get(str(bp.get("priority", "high")), 1.0)
@@ -152,10 +153,17 @@ def build_patterns_summary(
             weighted_marks += w * float(bp.get("total_marks") or bp.get("parsed_marks_sum") or 0)
             if bp.get("verification_status") == "verified_checksum":
                 verified_papers += 1
-            if bp.get("academic_year"):
-                years.append(str(bp["academic_year"]))
-            if not section_rule_samples and bp.get("section_rules"):
-                section_rule_samples = dict(bp["section_rules"])
+            bp_year = str(bp.get("academic_year") or "")
+            if bp_year:
+                years.append(bp_year)
+            sr = bp.get("section_rules") or {}
+            if sr:
+                sr_marks = sum(int(r.get("count") or 0) * int(r.get("marks_each") or 0) for r in sr.values())
+                is_complete = 1 if (bp.get("total_marks") and sr_marks == int(float(bp["total_marks"]))) else 0
+                rank = (is_complete, bp_year)
+                if rank >= latest_rules_rank:
+                    section_rule_samples = dict(sr)
+                    latest_rules_rank = rank
 
             for arch, cnt in (bp.get("archetype_counts") or {}).items():
                 archetype_totals[arch] += int(cnt)

@@ -141,10 +141,35 @@ def infer_academic_year(url: str, label: str, default_year: str) -> str:
     return default_year
 
 
+def infer_language(url: str, label: str) -> str:
+    combined = f"{urllib.parse.unquote(url)} {label}"
+    if re.search(r"(?:[-_]hi(?![a-z])|\(hindi\)|\bhindi\b|उत्तरमाला|[\u0900-\u097F]{2,})", combined, re.I):
+        return "hi"
+    return "en"
+
+
+def infer_variant(url: str, label: str) -> str:
+    combined = f"{urllib.parse.unquote(url)} {label}".lower()
+    parts: list[str] = []
+    if re.search(r"basic", combined):
+        parts.append("basic")
+    elif re.search(r"standard|\bstd\b", combined):
+        parts.append("standard")
+    if re.search(r"vic(?![a-z])", combined):
+        parts.append("vic")
+    if infer_language(url, label) == "hi":
+        parts.append("hi")
+    return "_".join(parts)
+
+
 def infer_exam_type(url: str, label: str, default_type: str) -> str:
-    combined = f"{url} {label}"
-    if re.search(r"(?:-ms\b|_ms\b|marking[\s_-]*scheme|\bms\b)", combined, re.I):
+    combined = f"{urllib.parse.unquote(url)} {label}"
+    if re.search(r"(?:[-_]ms(?![a-z])|marking[\s_-]*scheme|\bms\b)", combined, re.I):
         return "marking_scheme"
+    if re.search(r"(?:\banswers?\b|answer[\s_-]*key|उत्तरमाला)", combined, re.I):
+        return "answer_key"
+    if default_type == "exemplar":
+        return "exemplar"
     if re.search(r"(?:-pq\b|additional.*practice)", combined, re.I):
         return "apq"
     if re.search(r"sahodaya|pre[\s_-]*board", combined, re.I):
@@ -202,6 +227,8 @@ def discover_source_entries(
                 "subject": infer_subject(abs_url, label),
                 "academic_year": year,
                 "exam_type": infer_exam_type(abs_url, label, str(source.get("exam_type", "unknown"))),
+                "language": infer_language(abs_url, label),
+                "variant": infer_variant(abs_url, label),
                 "priority": infer_priority(year, str(source.get("priority", "high"))),
                 "index_url": index_url,
                 "download_url": abs_url,
@@ -256,17 +283,21 @@ def load_manifest(path: Path) -> dict[str, Any]:
 
 
 def pair_marking_schemes(entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Pair each SQP entry with its matching official Marking Scheme PDF by metadata key."""
-    ms_index: dict[tuple[str, int, str, str], dict[str, Any]] = {}
+    """Pair each SQP entry with its matching official Marking Scheme PDF by metadata + variant key."""
+    ms_index: dict[tuple[str, int, str, str, str], dict[str, Any]] = {}
     for e in entries:
+        e.pop("paired_ms_id", None)
+        e.pop("paired_ms_url", None)
         class_val = e.get("class")
         if e.get("exam_type") == "marking_scheme" and class_val is not None:
-            key = (e["source_id"], int(class_val), e["subject"], e["academic_year"])
+            variant = str(e.get("variant") if e.get("variant") is not None else infer_variant(str(e.get("download_url") or ""), str(e.get("label") or "")))
+            key = (e["source_id"], int(class_val), e["subject"], e["academic_year"], variant)
             ms_index[key] = e
     for e in entries:
         class_val = e.get("class")
         if e.get("exam_type") == "sqp" and class_val is not None:
-            key = (e["source_id"], int(class_val), e["subject"], e["academic_year"])
+            variant = str(e.get("variant") if e.get("variant") is not None else infer_variant(str(e.get("download_url") or ""), str(e.get("label") or "")))
+            key = (e["source_id"], int(class_val), e["subject"], e["academic_year"], variant)
             match = ms_index.get(key)
             if match:
                 e["paired_ms_id"] = match["id"]

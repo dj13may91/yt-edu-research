@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T20:37:14.090357+00:00",
+  "generated_at": "2026-12-28T14:40:18.119860+00:00",
   "ai_tokens_used": 0,
   "policy": {
     "allow_cropped_images": false,
@@ -20,7 +20,7 @@
         "2024-25",
         "2025-26"
       ],
-      "target_questions": 36,
+      "target_questions": 38,
       "target_marks": 80,
       "recommended_original_diagrams": 2,
       "diagram_mode": "redraw_spec_only",
@@ -61,11 +61,11 @@
       "archetype_targets": [
         {
           "archetype": "subjective",
-          "target_questions": 18
+          "target_questions": 19
         },
         {
           "archetype": "mcq",
-          "target_questions": 15
+          "target_questions": 16
         },
         {
           "archetype": "assertion_reason",
