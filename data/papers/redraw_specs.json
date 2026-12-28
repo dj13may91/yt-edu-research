@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T20:37:14.090197+00:00",
+  "generated_at": "2026-12-28T14:40:18.119659+00:00",
   "ai_tokens_used": 0,
   "policy": {
     "allow_cropped_images": false,
     "diagram_mode": "redraw_spec_only"
   },
-  "total_redraw_specs": 52,
+  "total_redraw_specs": 51,
   "counts_by_subject": {
     "mathematics": 22,
-    "science": 30
+    "science": 29
   },
   "counts_by_diagram_type": {
-    "geometry_figure": 28,
+    "geometry_figure": 27,
     "ray_diagram": 17,
     "circuit": 10,
     "table": 3,
@@ -990,29 +990,6 @@
       ],
       "redraw_guidance": [
         "Redraw as an original, minimal 2D SVG diagram illustrating only the stated measurements, relationships, and labels."
-      ],
-      "diagram_mode": "redraw_spec_only",
-      "allow_cropped_images": false,
-      "status": "pending_original_svg"
-    },
-    {
-      "spec_id": "cbse_academic_sqp_2025_26_1ea8608ea81e_q25",
-      "source_paper_id": "cbse_academic_sqp_2025_26_1ea8608ea81e",
-      "source_url": "https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/Science-SQP_hi.pdf",
-      "class": 10,
-      "subject": "science",
-      "academic_year": "2025-26",
-      "exam_type": "sqp",
-      "q_num": 25,
-      "section": null,
-      "marks": 2,
-      "archetype": "subjective",
-      "chapter_slug": "unmapped",
-      "diagram_types": [
-        "geometry_figure"
-      ],
-      "redraw_guidance": [
-        "Clean vector linework on light gridless canvas, black primary strokes, subtle accent angle arcs, bold italic vertex labels (A, B, C, ...), right-angle square markers."
       ],
       "diagram_mode": "redraw_spec_only",
       "allow_cropped_images": false,

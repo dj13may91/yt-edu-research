@@ -58,6 +58,9 @@ def extract_redraw_specs(
     compiled_cache: dict[str, tuple[list[dict[str, Any]], list[tuple[str, list[Any]]]]] = {}
 
     for bp in blueprints:
+        lang = str(bp.get("language") or "").strip().lower()
+        if lang == "hi" or bp.get("verification_status") == "hindi_medium_skip":
+            continue
         grade = bp.get("class")
         subject = str(bp.get("subject", "unknown"))
         track_id = resolve_track_id(grade, subject)
@@ -142,23 +145,7 @@ def generate_practice_blueprints(
         subject = str(group.get("subject", "unknown"))
         exam_type = str(group.get("exam_type", "sqp"))
 
-        target_qs = int(round(float(group.get("avg_question_count") or default_target_questions))) or default_target_questions
-        target_marks = int(round(float(group.get("avg_total_marks") or default_target_marks))) or default_target_marks
-
-        # Use mapped chapters only for chapter slot allocation
-        mapped = [
-            c for c in (group.get("chapter_heatmap") or [])
-            if c.get("slug") != "unmapped" and float(c.get("marks_share_pct") or 0) > 0
-        ]
-        chapter_weights = [(str(c["slug"]), str(c.get("title", c["slug"])), float(c["marks_share_pct"])) for c in mapped]
-        chapter_alloc = _allocate_counts(chapter_weights, target_marks)
-
-        # Build archetype mix targets
-        arch_mix = group.get("archetype_mix") or []
-        arch_weights = [(str(a["archetype"]), str(a["archetype"]), float(a.get("share_pct") or 0)) for a in arch_mix]
-        arch_alloc = _allocate_counts(arch_weights, target_qs)
-
-        # Expand section rules if available, else create balanced CBSE-style sections
+        # Expand section rules first so headline target_questions/marks match sections & archetypes
         section_rules = group.get("latest_section_rules") or {}
         sections: list[dict[str, Any]] = []
         if section_rules:
@@ -174,11 +161,30 @@ def generate_practice_blueprints(
                         "section_marks": cnt * marks_each,
                     }
                 )
+            sec_qs = sum(s["question_count"] for s in sections)
+            sec_marks = sum(s["section_marks"] for s in sections)
+            target_qs = sec_qs or default_target_questions
+            target_marks = sec_marks or default_target_marks
         else:
+            target_qs = int(round(float(group.get("avg_question_count") or default_target_questions))) or default_target_questions
+            target_marks = int(round(float(group.get("avg_total_marks") or default_target_marks))) or default_target_marks
             sections = [
                 {"section": "A", "question_count": max(1, target_qs // 2), "marks_each": 1, "section_marks": max(1, target_qs // 2)},
                 {"section": "B", "question_count": max(1, target_qs - (target_qs // 2)), "marks_each": max(1, round((target_marks - max(1, target_qs // 2)) / max(1, target_qs - (target_qs // 2)))), "section_marks": max(0, target_marks - max(1, target_qs // 2))},
             ]
+
+        # Use mapped chapters only for chapter slot allocation
+        mapped = [
+            c for c in (group.get("chapter_heatmap") or [])
+            if c.get("slug") != "unmapped" and float(c.get("marks_share_pct") or 0) > 0
+        ]
+        chapter_weights = [(str(c["slug"]), str(c.get("title", c["slug"])), float(c["marks_share_pct"])) for c in mapped]
+        chapter_alloc = _allocate_counts(chapter_weights, target_marks)
+
+        # Build archetype mix targets
+        arch_mix = group.get("archetype_mix") or []
+        arch_weights = [(str(a["archetype"]), str(a["archetype"]), float(a.get("share_pct") or 0)) for a in arch_mix]
+        arch_alloc = _allocate_counts(arch_weights, target_qs)
 
         redraw_ratio = 0.0
         total_q_analyzed = int(group.get("total_questions_analyzed") or 0)

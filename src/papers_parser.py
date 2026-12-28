@@ -321,14 +321,29 @@ def parse_paper_blueprint(
     unique_nums = [q["q_num"] for q in questions]
     numbering_contiguous = bool(unique_nums) and unique_nums == list(range(1, unique_nums[-1] + 1))
 
+    sample_text = " ".join(
+        [str(meta.get("download_url") or ""), str(meta.get("label") or ""), text[:2000]]
+        + [str(q.get("snippet") or "") for q in questions[:5]]
+    )
+    meta_lang = str(meta.get("language") or "").strip().lower()
+    if meta_lang in {"hi", "en"}:
+        language = meta_lang
+    elif re.search(r"(?:[-_]hi(?![a-z])|\(hindi\))", sample_text, re.I) or len(re.findall(r"[\u0900-\u097F]", sample_text)) >= 10:
+        language = "hi"
+    else:
+        language = "en"
+
     garbled = any(q["has_garbled_unicode"] for q in questions)
     if total_marks and parsed_marks_sum == total_marks and numbering_contiguous and not garbled:
         verification_status = "verified_checksum"
+    elif language == "hi":
+        verification_status = "hindi_medium_skip"
     else:
         verification_status = "needs_review"
 
     return {
         **meta,
+        "language": language,
         "allow_cropped_images": False,
         "diagram_mode": "redraw_spec_only",
         "verification_status": verification_status,

@@ -461,7 +461,67 @@ class TestPapersGenerator(unittest.TestCase):
         self.assertEqual(tpl["recommended_original_diagrams"], 2)
 
 
+class TestPostMergeReviewFixes(unittest.TestCase):
+    def test_infer_exam_type_language_and_variant_pairing(self):
+        from src.papers_fetcher import infer_exam_type, infer_language, infer_variant, pair_marking_schemes
+
+        self.assertEqual(infer_exam_type("https://cbseacademic.nic.in/Science-MS_hi.pdf", "", "sqp"), "marking_scheme")
+        self.assertEqual(infer_language("https://cbseacademic.nic.in/Science-MS_hi.pdf", ""), "hi")
+        self.assertEqual(infer_language("https://ncert.nic.in/textbook/pdf/(hindi)/jemh.pdf", "Exemplar"), "hi")
+        self.assertEqual(infer_exam_type("https://ncert.nic.in/exemplar/ans.pdf", "Answers", "exemplar"), "answer_key")
+        self.assertEqual(infer_exam_type("https://ncert.nic.in/exemplar/ans.pdf", "उत्तरमाला", "exemplar"), "answer_key")
+        self.assertEqual(infer_exam_type("https://ncert.nic.in/exemplar/unit1.pdf", "Sample Question Paper Unit", "exemplar"), "exemplar")
+        self.assertEqual(infer_variant("https://example.com/MathsStandardVIC-SQP.pdf", ""), "standard_vic")
+        self.assertEqual(infer_variant("https://example.com/MathsBasic-SQP.pdf", ""), "basic")
+
+        entries = [
+            {"id": "std_sqp", "source_id": "s", "class": 10, "subject": "mathematics", "academic_year": "2024-25", "exam_type": "sqp", "download_url": "https://x/MathsStandard-SQP.pdf", "label": ""},
+            {"id": "bas_sqp", "source_id": "s", "class": 10, "subject": "mathematics", "academic_year": "2024-25", "exam_type": "sqp", "download_url": "https://x/MathsBasic-SQP.pdf", "label": ""},
+            {"id": "std_ms", "source_id": "s", "class": 10, "subject": "mathematics", "academic_year": "2024-25", "exam_type": "marking_scheme", "download_url": "https://x/MathsStandard-MS.pdf", "label": ""},
+            {"id": "bas_ms", "source_id": "s", "class": 10, "subject": "mathematics", "academic_year": "2024-25", "exam_type": "marking_scheme", "download_url": "https://x/MathsBasic-MS.pdf", "label": ""},
+        ]
+        pair_marking_schemes(entries)
+        self.assertEqual(entries[0]["paired_ms_id"], "std_ms")
+        self.assertEqual(entries[1]["paired_ms_id"], "bas_ms")
+
+    def test_parser_sets_hindi_language_and_redraw_skips_hindi(self):
+        from src.papers_generator import extract_redraw_specs
+
+        hi_text = (
+            "1. उस समूह का चयन करें जिसमें सभी जीवों के पोषण का तरीका समान हो। सही विकल्प चुनिए।\n"
+            "2. दिए गए चित्र को ध्यानपूर्वक देखें और संबंधित प्रश्नों के संक्षिप्त उत्तर अपनी उत्तर-पुस्तिका में लिखें।"
+        )
+        bp = parse_paper_blueprint(hi_text, {"id": "hi_test"})
+        self.assertEqual(bp["language"], "hi")
+        self.assertEqual(bp["verification_status"], "hindi_medium_skip")
+
+        redraw = extract_redraw_specs(
+            [
+                {
+                    "id": "hi_paper",
+                    "class": 10,
+                    "subject": "science",
+                    "language": "hi",
+                    "verification_status": "hindi_medium_skip",
+                    "questions": [{"q_num": 1, "needs_diagram_redraw": True, "snippet": "चित्र देखें", "diagram_types": ["generic_figure"]}],
+                },
+                {
+                    "id": "en_paper",
+                    "class": 10,
+                    "subject": "science",
+                    "language": "en",
+                    "verification_status": "verified_checksum",
+                    "questions": [{"q_num": 2, "needs_diagram_redraw": True, "snippet": "In the given circuit", "diagram_types": ["circuit"]}],
+                },
+            ],
+            {},
+        )
+        self.assertEqual(redraw["total_redraw_specs"], 1)
+        self.assertEqual(redraw["specs"][0]["source_paper_id"], "en_paper")
+
+
 if __name__ == "__main__":
     unittest.main()
+
 
 

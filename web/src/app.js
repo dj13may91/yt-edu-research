@@ -1390,6 +1390,7 @@ function renderPapersTab() {
         </div>
         <span class="tag tag-ok">redraw_spec_only</span>
       </div>
+      <p class="small muted mt-12">Showing ${Math.min(redrawSpecs.length, 120)} of ${redrawSpecs.length} redraw specs</p>
       <div class="table-wrap mt-12">
         <table>
           <thead><tr><th>Subject</th><th>Paper / Q</th><th>Chapter</th><th>Types</th><th>Status</th><th>Source</th></tr></thead>
