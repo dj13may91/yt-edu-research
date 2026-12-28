@@ -560,7 +560,8 @@
           "diagram_spec_status": "not_required",
           "section": "E"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2022_23_ead5f6194257",
@@ -1122,7 +1123,8 @@
           "diagram_spec_status": "not_required",
           "section": "E"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2022_23_b4c1537e3958",
@@ -1695,7 +1697,8 @@
           "diagram_spec_status": "not_required",
           "section": "E"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2023_24_42deb58fc4cd",
@@ -2209,7 +2212,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2023_24_928296c5c1e4",
@@ -2766,7 +2770,8 @@
           "diagram_spec_status": "not_required",
           "section": "E"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2023_24_73151374fae6",
@@ -3347,7 +3352,8 @@
           "diagram_spec_status": "pending",
           "section": "E"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2024_25_02a00dd134fe",
@@ -3794,7 +3800,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2024_25_2d2df8790169",
@@ -4291,7 +4298,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2024_25_3151fc5822a3",
@@ -4790,7 +4798,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2024_25_ff00f296ecea",
@@ -5239,7 +5248,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2024_25_975255211c85",
@@ -5759,7 +5769,8 @@
           ],
           "diagram_spec_status": "pending"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2025_26_0ca1e218b17c",
@@ -6209,7 +6220,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2025_26_406c8e30f8c3",
@@ -6224,7 +6236,7 @@
       "extraction_method": "pdfplumber",
       "allow_cropped_images": false,
       "diagram_mode": "redraw_spec_only",
-      "verification_status": "needs_review",
+      "verification_status": "hindi_medium_skip",
       "total_marks": null,
       "duration_minutes": null,
       "sections": [],
@@ -6658,7 +6670,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "hi"
     },
     {
       "id": "cbse_academic_sqp_2025_26_5d004f5d6f4e",
@@ -6673,7 +6686,7 @@
       "extraction_method": "pdfplumber",
       "allow_cropped_images": false,
       "diagram_mode": "redraw_spec_only",
-      "verification_status": "needs_review",
+      "verification_status": "hindi_medium_skip",
       "total_marks": null,
       "duration_minutes": null,
       "sections": [],
@@ -7107,7 +7120,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "hi"
     },
     {
       "id": "cbse_academic_sqp_2025_26_8a9535d6d424",
@@ -7570,7 +7584,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "en"
     },
     {
       "id": "cbse_academic_sqp_2025_26_1656cb86a49d",
@@ -7585,7 +7600,7 @@
       "extraction_method": "pdfplumber+tables",
       "allow_cropped_images": false,
       "diagram_mode": "redraw_spec_only",
-      "verification_status": "needs_review",
+      "verification_status": "hindi_medium_skip",
       "total_marks": null,
       "duration_minutes": null,
       "sections": [],
@@ -8067,7 +8082,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "hi"
     },
     {
       "id": "cbse_academic_sqp_2025_26_1ea8608ea81e",
@@ -8082,7 +8098,7 @@
       "extraction_method": "pdfplumber+tables",
       "allow_cropped_images": false,
       "diagram_mode": "redraw_spec_only",
-      "verification_status": "needs_review",
+      "verification_status": "hindi_medium_skip",
       "total_marks": null,
       "duration_minutes": null,
       "sections": [],
@@ -8565,7 +8581,8 @@
           "diagram_types": [],
           "diagram_spec_status": "not_required"
         }
-      ]
+      ],
+      "language": "hi"
     },
     {
       "id": "cbse_academic_sqp_2025_26_92f90daf441d",
@@ -9087,7 +9104,8 @@
           ],
           "diagram_spec_status": "pending"
         }
-      ]
+      ],
+      "language": "en"
     }
   ]
 }
