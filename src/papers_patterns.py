@@ -120,6 +120,9 @@ def build_patterns_summary(
     """Aggregate priority-weighted exam patterns and chapter heatmaps per (class, subject, exam_type)."""
     groups: dict[tuple[Any, str, str], list[dict[str, Any]]] = defaultdict(list)
     for bp in blueprints:
+        lang = str(bp.get("language") or "").strip().lower()
+        if lang == "hi" or bp.get("verification_status") == "hindi_medium_skip":
+            continue
         key = (bp.get("class"), str(bp.get("subject", "unknown")), str(bp.get("exam_type", "unknown")))
         groups[key].append(bp)
 

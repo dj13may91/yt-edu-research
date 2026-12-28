@@ -330,6 +330,52 @@ class TestPapersPatterns(unittest.TestCase):
             "control_and_coordination",
         )
 
+    def test_hindi_blueprints_excluded_from_patterns(self):
+        from src.papers_patterns import build_patterns_summary
+
+        taxonomy = {
+            "class_10_science": {
+                "chapters": [{"slug": "electricity", "title": "Electricity", "match_patterns": ["\\bresist"]}]
+            }
+        }
+        bps = [
+            {
+                "class": 10,
+                "subject": "science",
+                "exam_type": "sqp",
+                "language": "en",
+                "verification_status": "verified_checksum",
+                "question_count": 1,
+                "total_marks": 5,
+                "questions": [{"marks": 5, "snippet": "Calculate resistance.", "needs_diagram_redraw": False}],
+            },
+            {
+                "class": 10,
+                "subject": "science",
+                "exam_type": "sqp",
+                "language": "HI",
+                "verification_status": "needs_review",
+                "question_count": 1,
+                "total_marks": 5,
+                "questions": [{"marks": 5, "snippet": "प्रतिरोध की गणना करें।", "needs_diagram_redraw": False}],
+            },
+            {
+                "class": 10,
+                "subject": "science",
+                "exam_type": "sqp",
+                "verification_status": "hindi_medium_skip",
+                "question_count": 1,
+                "total_marks": 5,
+                "questions": [{"marks": 5, "snippet": "प्रश्न।", "needs_diagram_redraw": False}],
+            },
+        ]
+        summary = build_patterns_summary(bps, taxonomy)
+        self.assertEqual(len(summary["groups"]), 1)
+        g = summary["groups"][0]
+        self.assertEqual(g["paper_count"], 1)
+        self.assertEqual(g["total_questions_analyzed"], 1)
+        self.assertEqual(g["unmapped_questions"], 0)
+
 
 class TestPapersGenerator(unittest.TestCase):
     def test_extract_redraw_specs_and_generate_blueprints(self):

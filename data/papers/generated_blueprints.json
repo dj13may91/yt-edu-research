@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T16:13:31.173601+00:00",
+  "generated_at": "2026-12-27T20:37:14.090357+00:00",
   "ai_tokens_used": 0,
   "policy": {
     "allow_cropped_images": false,
@@ -13,7 +13,7 @@
       "class": 10,
       "subject": "mathematics",
       "exam_type": "sqp",
-      "based_on_paper_count": 12,
+      "based_on_paper_count": 10,
       "based_on_years": [
         "2022-23",
         "2023-24",
@@ -21,7 +21,7 @@
         "2025-26"
       ],
       "target_questions": 36,
-      "target_marks": 68,
+      "target_marks": 80,
       "recommended_original_diagrams": 2,
       "diagram_mode": "redraw_spec_only",
       "allow_cropped_images": false,
@@ -61,11 +61,11 @@
       "archetype_targets": [
         {
           "archetype": "subjective",
-          "target_questions": 19
+          "target_questions": 18
         },
         {
           "archetype": "mcq",
-          "target_questions": 14
+          "target_questions": 15
         },
         {
           "archetype": "assertion_reason",
@@ -80,17 +80,17 @@
         {
           "slug": "circles",
           "title": "Circles",
-          "target_marks": 14
+          "target_marks": 17
         },
         {
           "slug": "statistics",
           "title": "Statistics",
-          "target_marks": 10
+          "target_marks": 12
         },
         {
           "slug": "real_numbers",
           "title": "Real Numbers",
-          "target_marks": 7
+          "target_marks": 8
         },
         {
           "slug": "polynomials",
@@ -100,32 +100,32 @@
         {
           "slug": "triangles",
           "title": "Triangles",
-          "target_marks": 5
+          "target_marks": 6
         },
         {
           "slug": "coordinate_geometry",
           "title": "Coordinate Geometry",
-          "target_marks": 5
+          "target_marks": 6
         },
         {
           "slug": "probability",
           "title": "Probability",
-          "target_marks": 4
+          "target_marks": 5
         },
         {
           "slug": "introduction_to_trigonometry",
           "title": "Introduction to Trigonometry",
-          "target_marks": 4
+          "target_marks": 5
         },
         {
           "slug": "applications_of_trigonometry",
           "title": "Some Applications of Trigonometry",
-          "target_marks": 3
+          "target_marks": 4
         },
         {
           "slug": "pair_linear_equations",
           "title": "Pair of Linear Equations in Two Variables",
-          "target_marks": 3
+          "target_marks": 4
         },
         {
           "slug": "surface_areas_volumes",
@@ -154,7 +154,7 @@
       "class": 10,
       "subject": "science",
       "exam_type": "sqp",
-      "based_on_paper_count": 6,
+      "based_on_paper_count": 4,
       "based_on_years": [
         "2022-23",
         "2023-24",
@@ -162,8 +162,8 @@
         "2025-26"
       ],
       "target_questions": 39,
-      "target_marks": 74,
-      "recommended_original_diagrams": 5,
+      "target_marks": 80,
+      "recommended_original_diagrams": 7,
       "diagram_mode": "redraw_spec_only",
       "allow_cropped_images": false,
       "content_mode": "original_question_slots_only",
@@ -202,27 +202,27 @@
       "archetype_targets": [
         {
           "archetype": "subjective",
-          "target_questions": 30
+          "target_questions": 26
         },
         {
           "archetype": "mcq",
-          "target_questions": 8
+          "target_questions": 11
         },
         {
           "archetype": "assertion_reason",
-          "target_questions": 1
+          "target_questions": 2
         }
       ],
       "chapter_mark_targets": [
         {
           "slug": "electricity",
           "title": "Electricity",
-          "target_marks": 16
+          "target_marks": 17
         },
         {
           "slug": "light_reflection_refraction",
           "title": "Light - Reflection and Refraction",
-          "target_marks": 10
+          "target_marks": 11
         },
         {
           "slug": "acids_bases_salts",
@@ -232,17 +232,17 @@
         {
           "slug": "our_environment",
           "title": "Our Environment",
-          "target_marks": 6
+          "target_marks": 7
         },
         {
           "slug": "how_do_organisms_reproduce",
           "title": "How do Organisms Reproduce?",
-          "target_marks": 6
+          "target_marks": 7
         },
         {
           "slug": "carbon_and_compounds",
           "title": "Carbon and its Compounds",
-          "target_marks": 5
+          "target_marks": 6
         },
         {
           "slug": "heredity",
@@ -252,7 +252,7 @@
         {
           "slug": "life_processes",
           "title": "Life Processes",
-          "target_marks": 4
+          "target_marks": 5
         },
         {
           "slug": "chemical_reactions_equations",
