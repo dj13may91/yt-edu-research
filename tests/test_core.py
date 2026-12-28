@@ -884,7 +884,8 @@ class PhysicsTrackConfigTests(unittest.TestCase):
         import yaml
         from src.discover import matches_track
         import re
-        cfg = yaml.safe_load(open("config/tracks.yaml"))["tracks"]
+        with open("config/tracks.yaml", encoding="utf-8") as f:
+            cfg = yaml.safe_load(f)["tracks"]
         for c in (7, 8, 9, 10):
             self.assertIn(f"class_{c}_physics", cfg)
         t = cfg["class_9_physics"]
@@ -894,6 +895,13 @@ class PhysicsTrackConfigTests(unittest.TestCase):
         self.assertTrue(matches_track("Class 9 Physics Motion one shot", g, s, o))
         self.assertFalse(matches_track("Class 9 NCERT Science Atoms and Molecules", g, s, o))
         self.assertFalse(matches_track("Class 9 Maths by Physics Wallah", g, s, o))
+        t10 = cfg["class_10_physics"]
+        g10 = [re.compile(p, re.I) for p in t10["grade_patterns"]]
+        s10 = [re.compile(p, re.I) for p in t10["subject_patterns"]]
+        o10 = [re.compile(p, re.I) for p in t10["other_grade_patterns"]]
+        self.assertTrue(matches_track("Class 10 Physics Electricity one shot", g10, s10, o10))
+        self.assertFalse(matches_track("Class 10 Life Processes NCERT Biology", g10, s10, o10))
+        self.assertFalse(matches_track("Score 80/80 CRISP BIOLOGY One Shot Class 10th PhysicsWallah", g10, s10, o10))
 
 
 if __name__ == "__main__":

@@ -310,7 +310,7 @@ tracks:
       - "\\b10th\\b"
       - "\\bclass\\s*x\\b"
     subject_patterns:
-      - "physics"
+      - "physics(?!\\s*wallah)"
       - "light"
       - "reflection"
       - "refraction"
@@ -323,7 +323,6 @@ tracks:
       - "current"
       - "lens"
       - "mirror"
-      - "ncert"
     other_grade_patterns:
       - "class\\s*[-]?\\s*(6|7|8|9|11|12)\\b"
       - "\\b(6|7|8|9|11|12)th\\b"
