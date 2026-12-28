@@ -272,7 +272,7 @@ tracks:
       - slug: heat
         title: Heat
         ncert_chapter_no: 3
-        match_patterns: ["\\bheat\\b", "temperature", "thermometer", "conduction", "convection", "radiation"]
+        match_patterns: ["heat\\s*transfer", "\\bheat\\b", "temperature", "thermometer", "conduction", "convection", "radiation"]
         queries:
           - "Class 7 Science Heat one shot"
       - slug: motion_and_time
@@ -299,7 +299,7 @@ tracks:
       - slug: force_and_pressure
         title: Force and Pressure
         ncert_chapter_no: 8
-        match_patterns: ["force\\s*and\\s*pressure", "\\bforce\\b", "\\bpressure\\b", "atmospheric\\s*pressure", "contact\\s*force"]
+        match_patterns: ["exploring\\s*forces", "pressure,?\\s*winds", "cyclone", "force\\s*and\\s*pressure", "\\bforce\\b", "\\bpressure\\b", "atmospheric\\s*pressure", "contact\\s*force"]
         queries:
           - "Class 8 Science Force and Pressure one shot"
       - slug: friction
@@ -317,7 +317,7 @@ tracks:
       - slug: chemical_effects_electric_current
         title: Chemical Effects of Electric Current
         ncert_chapter_no: 11
-        match_patterns: ["chemical\\s*effects", "electroplat", "electroly", "conductor", "insulator", "\\bled\\b", "light\\s*emitting\\s*diode"]
+        match_patterns: ["chemical\\s*effects", "electroplat", "electroly", "conductor", "insulator", "(?-i:\\bLEDs?\\b)", "light\\s*emitting\\s*diode"]
         queries:
           - "Class 8 Science Chemical Effects of Electric Current one shot"
       - slug: some_natural_phenomena
@@ -338,13 +338,13 @@ tracks:
       - slug: motion
         title: Motion
         ncert_chapter_no: 7
-        match_patterns: ["\\bmotion\\b", "displacement", "velocity", "acceleration", "equations\\s*of\\s*motion", "distance[- ]?time", "velocity[- ]?time", "uniform\\s*circular"]
+        match_patterns: ["describing\\s*motion", "\\bmotion\\b", "displacement", "velocity", "acceleration", "equations\\s*of\\s*motion", "distance[- ]?time", "velocity[- ]?time", "uniform\\s*circular"]
         queries:
           - "Class 9 Physics Motion one shot"
       - slug: force_and_laws_of_motion
         title: Force and Laws of Motion
         ncert_chapter_no: 8
-        match_patterns: ["laws\\s*of\\s*motion", "newton", "inertia", "momentum", "impulse", "conservation\\s*of\\s*momentum"]
+        match_patterns: ["how\\s*force\\s*affects\\s*motion", "laws\\s*of\\s*motion", "newton", "inertia", "momentum", "impulse", "conservation\\s*of\\s*momentum"]
         queries:
           - "Class 9 Physics Force and Laws of Motion one shot"
       - slug: gravitation
@@ -356,7 +356,7 @@ tracks:
       - slug: work_and_energy
         title: Work and Energy
         ncert_chapter_no: 10
-        match_patterns: ["work\\s*and\\s*energy", "kinetic\\s*energy", "potential\\s*energy", "conservation\\s*of\\s*energy", "\\bpower\\b", "joule", "watt"]
+        match_patterns: ["simple\\s*machines", "work\\s*and\\s*energy", "kinetic\\s*energy", "potential\\s*energy", "conservation\\s*of\\s*energy", "\\bpower\\b", "joule", "watt"]
         queries:
           - "Class 9 Physics Work and Energy one shot"
       - slug: sound
