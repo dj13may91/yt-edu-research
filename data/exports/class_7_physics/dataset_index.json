@@ -1,0 +1,1674 @@
+{
+  "track_id": "class_7_physics",
+  "exported_at": "2026-12-28T14:50:14+00:00",
+  "stats": {
+    "top_channels": 10,
+    "similar_channels": 15,
+    "videos": 52,
+    "duration_buckets": {
+      "under_30m": 29,
+      "30m_to_1h": 17,
+      "1h_to_2h": 3,
+      "over_2h": 3
+    },
+    "comments_total": 2373,
+    "comment_categories": {
+      "missing_or_request": 802,
+      "liked": 978,
+      "both": 176,
+      "other": 417
+    },
+    "transcripts_ok": 0,
+    "transcripts_no_captions": 0,
+    "transcripts_error": 0,
+    "total_transcript_est_tokens": 0
+  },
+  "subtag_breakdown": {
+    "track_id": "class_7_physics",
+    "total_request_comments": 978,
+    "untagged_request_comments": 493,
+    "subtags": {
+      "concept_confusion": 221,
+      "notes_pdf_request": 128,
+      "next_part": 41,
+      "missing_example_or_pyq": 34,
+      "syllabus_mismatch": 32,
+      "quality_issue": 19,
+      "mistake_or_error": 18,
+      "pacing_too_fast": 1,
+      "pacing_too_slow": 1
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_7_physics",
+    "total_videos": 52,
+    "mapped_videos": 0,
+    "unmapped_videos": 52,
+    "multi_chapter_videos": 0,
+    "chapters": []
+  },
+  "top_channels": [
+    {
+      "rank": 1,
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "handle": "@MagnetBrainsEducation",
+      "title": "Magnet Brains",
+      "subscriber_count": 0,
+      "view_count": 24625829,
+      "video_count": 0,
+      "relevance_score": 318.914
+    },
+    {
+      "rank": 2,
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "handle": "@class_7_pw",
+      "title": "PW Class 7",
+      "subscriber_count": 0,
+      "view_count": 6867611,
+      "video_count": 0,
+      "relevance_score": 313.368
+    },
+    {
+      "rank": 3,
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "handle": "@PWLittleChamps",
+      "title": "PW Little Champs 6th, 7th & 8th",
+      "subscriber_count": 0,
+      "view_count": 8892522,
+      "video_count": 0,
+      "relevance_score": 278.49
+    },
+    {
+      "rank": 4,
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "handle": "@conceptcorridor678",
+      "title": "Concept Corridor",
+      "subscriber_count": 0,
+      "view_count": 1399282,
+      "video_count": 0,
+      "relevance_score": 234.459
+    },
+    {
+      "rank": 5,
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "handle": "@byjus-class-678",
+      "title": "BYJU'S - Class 6, 7 & 8",
+      "subscriber_count": 0,
+      "view_count": 1431018,
+      "video_count": 0,
+      "relevance_score": 203.556
+    },
+    {
+      "rank": 6,
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "handle": "@mannukagyanscience",
+      "title": "Mannu Ka Gyan Science",
+      "subscriber_count": 0,
+      "view_count": 318260,
+      "video_count": 0,
+      "relevance_score": 148.028
+    },
+    {
+      "rank": 7,
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "handle": "@MatrixMotion-o1s",
+      "title": "Matrix Motion",
+      "subscriber_count": 0,
+      "view_count": 197194,
+      "video_count": 0,
+      "relevance_score": 145.949
+    },
+    {
+      "rank": 8,
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "handle": "@studysmartaishwarya",
+      "title": "StudySmart with Aishwarya Didi",
+      "subscriber_count": 0,
+      "view_count": 23788,
+      "video_count": 0,
+      "relevance_score": 136.764
+    },
+    {
+      "rank": 9,
+      "channel_id": "UC9ojDGjDozoskCUmD3e5omg",
+      "handle": "@BPSCWallahPW",
+      "title": "BPSC Wallah",
+      "subscriber_count": 0,
+      "view_count": 1224840,
+      "video_count": 0,
+      "relevance_score": 122.881
+    },
+    {
+      "rank": 10,
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "handle": "@NextToppers.Juniors",
+      "title": "Next Toppers Juniors",
+      "subscriber_count": 0,
+      "view_count": 219527,
+      "video_count": 0,
+      "relevance_score": 121.415
+    }
+  ],
+  "similar_channels": [
+    {
+      "rank": 11,
+      "channel_id": "UCgc6BPchRUum7ASV2QPGw2g",
+      "handle": "@TicTacLearnEnglish",
+      "title": "TicTacLearn English",
+      "subscriber_count": 0,
+      "view_count": 544361,
+      "relevance_score": 119.359
+    },
+    {
+      "rank": 12,
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "handle": "@LearningNotebook",
+      "title": "Learning Notebook",
+      "subscriber_count": 0,
+      "view_count": 380355,
+      "relevance_score": 117.802
+    },
+    {
+      "rank": 13,
+      "channel_id": "UC8gnlsed8PJ1nwURyacjzzA",
+      "handle": "@Learnfatafat",
+      "title": "LearnFatafat",
+      "subscriber_count": 0,
+      "view_count": 355664,
+      "relevance_score": 117.51
+    },
+    {
+      "rank": 14,
+      "channel_id": "UCaEojug2LXylY1dfFVE4xGw",
+      "handle": "@KaliyaanTv",
+      "title": "@ Kaliyaan Tv",
+      "subscriber_count": 0,
+      "view_count": 201229,
+      "relevance_score": 115.037
+    },
+    {
+      "rank": 15,
+      "channel_id": "UCAQnXWl0XUI3jpUITQYNRuw",
+      "handle": "@AnubhavSir-6th7th8th",
+      "title": "Anubhav Sir - 6th, 7th & 8th",
+      "subscriber_count": 0,
+      "view_count": 197001,
+      "relevance_score": 114.945
+    },
+    {
+      "rank": 16,
+      "channel_id": "UCSq84LLkKkj9PRD0qUoo2tw",
+      "handle": "@qrcodestudy5871",
+      "title": "QR code study",
+      "subscriber_count": 0,
+      "view_count": 123753,
+      "relevance_score": 112.926
+    },
+    {
+      "rank": 17,
+      "channel_id": "UCEIy1QvWurRfIzb8zNhjmxQ",
+      "handle": "@real-facts-real-learning",
+      "title": "Kidzpedia",
+      "subscriber_count": 0,
+      "view_count": 8527,
+      "relevance_score": 101.308
+    },
+    {
+      "rank": 18,
+      "channel_id": "UCMIgfomhGEqdWVMAzU5i13w",
+      "handle": "@MKGacademy",
+      "title": "MKG Academy",
+      "subscriber_count": 0,
+      "view_count": 307527,
+      "relevance_score": 91.879
+    },
+    {
+      "rank": 19,
+      "channel_id": "UCu25NSQuKiC1kqHp83zc0iw",
+      "handle": "@NCERTGuruji",
+      "title": "NCERT Guruji",
+      "subscriber_count": 0,
+      "view_count": 219883,
+      "relevance_score": 84.422
+    },
+    {
+      "rank": 20,
+      "channel_id": "UCp1IKaxGFEy-TZ0mrW-oqXA",
+      "handle": "@AASOKA_Learning",
+      "title": "Aasoka",
+      "subscriber_count": 0,
+      "view_count": 171526,
+      "relevance_score": 83.343
+    },
+    {
+      "rank": 21,
+      "channel_id": "UCQ60JFypHS_hvZadpnjdGbQ",
+      "handle": "@TeachersGuild",
+      "title": "The Teachers Guild",
+      "subscriber_count": 0,
+      "view_count": 153434,
+      "relevance_score": 82.859
+    },
+    {
+      "rank": 22,
+      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
+      "handle": "@LearnoHubClass678",
+      "title": "LearnoHub - Class 6,7,8",
+      "subscriber_count": 0,
+      "view_count": 135634,
+      "relevance_score": 82.324
+    },
+    {
+      "rank": 23,
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "handle": "@pwicse_class6-7-8",
+      "title": "PW ICSE Class 6, 7 & 8",
+      "subscriber_count": 0,
+      "view_count": 50631,
+      "relevance_score": 78.044
+    },
+    {
+      "rank": 24,
+      "channel_id": "UCTj70U4QbFF-txuk1otZ0zQ",
+      "handle": "@Chapterin10",
+      "title": "Chapterin10",
+      "subscriber_count": 0,
+      "view_count": 32335,
+      "relevance_score": 76.097
+    },
+    {
+      "rank": 25,
+      "channel_id": "UCi-J9CCaQ8w427GPHmoQGHA",
+      "handle": "@Vedantu_CBSE_Foundation",
+      "title": "Vedantu CBSE Foundation",
+      "subscriber_count": 0,
+      "view_count": 30729,
+      "relevance_score": 75.875
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "6aBrvrCqbYI",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Heat Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 4",
+      "published_at": "2020-11-15",
+      "duration_sec": 2424,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 1413993,
+      "views_per_day": 632.8,
+      "like_count": 22079,
+      "comment_count": 4300,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/6aBrvrCqbYI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 11,
+        "liked": 21,
+        "missing_or_request": 18
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "tCSgVnCKXTI",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Physical and Chemical Changes Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 6",
+      "published_at": "2020-11-15",
+      "duration_sec": 1906,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 1132155,
+      "views_per_day": 506.6,
+      "like_count": 20143,
+      "comment_count": 3400,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tCSgVnCKXTI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 34,
+        "missing_or_request": 11
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "aO9Az9rAy18",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Science Chapter 4 | Heat Full Chapter Explanation & NCERT Solutions",
+      "published_at": "2022-01-02",
+      "duration_sec": 13471,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 877455,
+      "views_per_day": 481.7,
+      "like_count": 13632,
+      "comment_count": 3000,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/aO9Az9rAy18/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 11,
+        "liked": 30,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "g_2DgamRWVs",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Exploring Substances: Acidic, Basic, and Neutral Class 7 One Shot || Science || Ankita Ma'am",
+      "published_at": "2025-08-11",
+      "duration_sec": 2468,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 629551,
+      "views_per_day": 1247.6,
+      "like_count": 11081,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/g_2DgamRWVs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5M1x7eXwQ-k",
+      "channel_id": "UC9ojDGjDozoskCUmD3e5omg",
+      "channel_title": "BPSC Wallah",
+      "title": "Complete NCERT Class 7th Science in One Shot | NCERT for All Competitive Exams | BPSC Wallah",
+      "published_at": "2023-07-16",
+      "duration_sec": 14233,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 612420,
+      "views_per_day": 485.4,
+      "like_count": 11369,
+      "comment_count": 492,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5M1x7eXwQ-k/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 30,
+        "missing_or_request": 16
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Jjcs9SV8GbY",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Electricity: Circuits and their Components Class 7 One Shot || Science || Ankita Ma'am",
+      "published_at": "2025-08-20",
+      "duration_sec": 2776,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 574883,
+      "views_per_day": 1159.9,
+      "like_count": 9520,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Jjcs9SV8GbY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eniKI5bwb5o",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "The World of Metals and Non-metals Class 7 One Shot || Science || Ankita Ma'am",
+      "published_at": "2025-08-23",
+      "duration_sec": 1620,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 568463,
+      "views_per_day": 1154.0,
+      "like_count": 8050,
+      "comment_count": 2000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eniKI5bwb5o/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 29,
+        "missing_or_request": 21
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Mw3lqTsbK80",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Heat Transfer in Nature Science Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "2026-01-22",
+      "duration_sec": 762,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 428082,
+      "views_per_day": 1256.8,
+      "like_count": 4245,
+      "comment_count": 945,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Mw3lqTsbK80/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 38,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "942QPoDnDfA",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Heat Transfer in Nature | Class 7 Science | Chapter 7 | Curiosity NCERT",
+      "published_at": "2025-09-04",
+      "duration_sec": 4088,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 340651,
+      "views_per_day": 708.8,
+      "like_count": 2861,
+      "comment_count": 661,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/942QPoDnDfA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 9,
+        "liked": 25,
+        "missing_or_request": 16
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "yasFNQnSu9A",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Fibre to Fabric - One Shot Full Chapter Revision | Class 7 Science Chapter 3",
+      "published_at": "2021-12-31",
+      "duration_sec": 2104,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 336484,
+      "views_per_day": 184.5,
+      "like_count": 6694,
+      "comment_count": 1000,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/yasFNQnSu9A/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 9,
+        "liked": 32,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-1JPjXzoPLA",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Life Processes in Animals Science Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "2026-01-13",
+      "duration_sec": 768,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 308934,
+      "views_per_day": 883.6,
+      "like_count": 3156,
+      "comment_count": 790,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-1JPjXzoPLA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 36,
+        "missing_or_request": 12
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eBvyOi4ypXo",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Measurement of Motion & Time Science Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "2026-01-19",
+      "duration_sec": 615,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 301216,
+      "views_per_day": 876.6,
+      "like_count": 2681,
+      "comment_count": 602,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eBvyOi4ypXo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 38,
+        "missing_or_request": 8
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "TQUGaqOv1xc",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "The Ever-Evolving World of Science Class 7 One Shot || Science",
+      "published_at": "2025-08-04",
+      "duration_sec": 1282,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 300677,
+      "views_per_day": 587.7,
+      "like_count": 4491,
+      "comment_count": 916,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/TQUGaqOv1xc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 31,
+        "missing_or_request": 16
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9xVFtN6SNJo",
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "title": "The Rise of Empires Class 7 NCERT SST 2025 | Animated Video | Rapid Learning | Exam Prep",
+      "published_at": "2025-09-18",
+      "duration_sec": 939,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 269705,
+      "views_per_day": 578.0,
+      "like_count": 2974,
+      "comment_count": 355,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/9xVFtN6SNJo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 10,
+        "liked": 25,
+        "missing_or_request": 15
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "pB_M5gEAQbM",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Adolescence: A Stage of Growth and Change | Science | One Shot Revision | Class 7th",
+      "published_at": "2026-08-14",
+      "duration_sec": 2841,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 261949,
+      "views_per_day": 1917.4,
+      "like_count": 0,
+      "comment_count": 1000,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pB_M5gEAQbM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 7,
+        "liked": 30,
+        "missing_or_request": 13
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "s2_uME1wpXE",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Life Processes in Animals | Nutrition | Class 7 Science Chapter 9 | Science Curiosity",
+      "published_at": "2025-11-06",
+      "duration_sec": 3210,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 260172,
+      "views_per_day": 623.0,
+      "like_count": 2577,
+      "comment_count": 667,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/s2_uME1wpXE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 30,
+        "missing_or_request": 15
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "a-F3vHiU464",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Measurement of Time & Motion in One Shot 🔥 | Class 7 Science | Term 2 Revision",
+      "published_at": "2026-10-31",
+      "duration_sec": 2901,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 259781,
+      "views_per_day": 4431.9,
+      "like_count": 0,
+      "comment_count": 1300,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/a-F3vHiU464/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 29,
+        "missing_or_request": 17
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "L5TuPkqJGp0",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Nutrition in Plants Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 1",
+      "published_at": "2023-06-21",
+      "duration_sec": 1354,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 244622,
+      "views_per_day": 190.1,
+      "like_count": 3971,
+      "comment_count": 895,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/L5TuPkqJGp0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 27,
+        "missing_or_request": 12,
+        "other": 9
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "mRBkudeneUk",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Measurement of Time and Motion | Chapter 8 One Shot | Class 7 Science Curiosity",
+      "published_at": "2025-10-01",
+      "duration_sec": 4329,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 232334,
+      "views_per_day": 512.2,
+      "like_count": 2515,
+      "comment_count": 531,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mRBkudeneUk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 29,
+        "missing_or_request": 16
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "a4IG2Blp9X8",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Science Chapter 4 | Introduction to Heat",
+      "published_at": "2021-11-26",
+      "duration_sec": 1457,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 218066,
+      "views_per_day": 117.3,
+      "like_count": 4632,
+      "comment_count": 514,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/a4IG2Blp9X8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 9,
+        "liked": 35,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "BMT2fh8T4fw",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Transportation in Animals and Plants| Full Chapter Revision under 30 mins | Class 7 Science",
+      "published_at": "2024-02-09",
+      "duration_sec": 1529,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 198886,
+      "views_per_day": 188.8,
+      "like_count": 2383,
+      "comment_count": 658,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BMT2fh8T4fw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 23,
+        "missing_or_request": 12,
+        "other": 13
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "quxa6QiO5Us",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Reproduction in Plants Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 8",
+      "published_at": "2023-12-08",
+      "duration_sec": 1139,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 198032,
+      "views_per_day": 177.3,
+      "like_count": 2614,
+      "comment_count": 829,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/quxa6QiO5Us/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 10,
+        "missing_or_request": 9,
+        "other": 30
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "d-Gzy2H_Jyo",
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "title": "Geographical Diversity of India Class 7 NCERT SST 2025 | Animated Video | Rapid Learning | Exam Prep",
+      "published_at": "2025-05-10",
+      "duration_sec": 525,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 182989,
+      "views_per_day": 306.2,
+      "like_count": 1935,
+      "comment_count": 362,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/d-Gzy2H_Jyo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 22,
+        "missing_or_request": 26
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "PwZuAQFvtuc",
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "title": "New Beginnings:Cities and States Class 7 NCERT SST 2025 |Animated Video | Rapid Learning | Exam Prep",
+      "published_at": "2025-09-08",
+      "duration_sec": 696,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 163439,
+      "views_per_day": 342.9,
+      "like_count": 2410,
+      "comment_count": 280,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/PwZuAQFvtuc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 12,
+        "liked": 22,
+        "missing_or_request": 16
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8Lq8uLEQjEY",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Transportation in Animals and Plants Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 7",
+      "published_at": "2023-12-04",
+      "duration_sec": 1859,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 159865,
+      "views_per_day": 142.7,
+      "like_count": 2445,
+      "comment_count": 1100,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8Lq8uLEQjEY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 12,
+        "missing_or_request": 11,
+        "other": 26
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bVpAjcTfvu0",
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "title": "From the Rulers to the Ruled | One Shot | Animation | Class 7 SST | NCERT | 2026 |",
+      "published_at": "2026-02-12",
+      "duration_sec": 1471,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 157751,
+      "views_per_day": 493.6,
+      "like_count": 1932,
+      "comment_count": 350,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bVpAjcTfvu0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 12,
+        "liked": 24,
+        "missing_or_request": 14
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "hsYHqt3xaqY",
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "title": "The Age of Reorganization | Class 7 SST History | Animated Full Chapter Explained | CBSE 2026 NCERT",
+      "published_at": "2026-01-09",
+      "duration_sec": 1045,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 155836,
+      "views_per_day": 440.7,
+      "like_count": 2365,
+      "comment_count": 263,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hsYHqt3xaqY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 7,
+        "liked": 34,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "KS0j4A2QS6M",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "class 7 science chapter 4 - Acids, Bases and Salts | Class 7 science new book",
+      "published_at": "2023-07-21",
+      "duration_sec": 828,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 151623,
+      "views_per_day": 120.7,
+      "like_count": 2309,
+      "comment_count": 515,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/KS0j4A2QS6M/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 21,
+        "missing_or_request": 7,
+        "other": 21
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-LVJlrNLkJQ",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Physical and Chemical Changes Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 5",
+      "published_at": "2023-09-07",
+      "duration_sec": 779,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 146216,
+      "views_per_day": 121.0,
+      "like_count": 1743,
+      "comment_count": 686,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-LVJlrNLkJQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 19,
+        "missing_or_request": 9,
+        "other": 22
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "7lgOaFJTlO4",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Life Process in Plants In One Shot | Chapter 10 | Class 7 Science Curiosity",
+      "published_at": "2025-12-03",
+      "duration_sec": 2652,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 141717,
+      "views_per_day": 362.8,
+      "like_count": 1549,
+      "comment_count": 485,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7lgOaFJTlO4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 20,
+        "missing_or_request": 24
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "VJKe4WXVbL8",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "The Story of Indian Farming🌴l Class 7 SST l One Shot🔥Chapter 1 l New NCERT Term 2 #class7 #cbse",
+      "published_at": "2026-10-31",
+      "duration_sec": 3568,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 141655,
+      "views_per_day": 2416.6,
+      "like_count": 1751,
+      "comment_count": 571,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VJKe4WXVbL8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 23,
+        "missing_or_request": 22
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "3LpeMAONgA4",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Forest : Our Lifeline | Full Chapter Revision under 30 mins | Class 7 Science",
+      "published_at": "2024-02-21",
+      "duration_sec": 1012,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 119243,
+      "views_per_day": 114.5,
+      "like_count": 1970,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3LpeMAONgA4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "k9ZqiYEJ58c",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Class 7 Periodic Test 2 | 4 Subjects in 2 Hours 🔥 Most Important NCERT Questions #class7",
+      "published_at": "2026-12-04",
+      "duration_sec": 6898,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 113431,
+      "views_per_day": 4607.7,
+      "like_count": 1264,
+      "comment_count": 228,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/k9ZqiYEJ58c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 17,
+        "missing_or_request": 33
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "z2FPq3VrHHs",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "The Rise Of Empire | Chapter 5 Part 1 | Class 7 Social Science | Exploring Society India and Beyond",
+      "published_at": "2025-09-14",
+      "duration_sec": 2640,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 108768,
+      "views_per_day": 231.1,
+      "like_count": 1395,
+      "comment_count": 299,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/z2FPq3VrHHs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 20,
+        "missing_or_request": 24
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "I8NbFMfVbNo",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Empires and Kingdoms 6th to 10th Centuries 👑l Class 7 SST l Chapter 3 One Shot🔥l New NCERT Term 2",
+      "published_at": "2026-11-21",
+      "duration_sec": 2552,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 106415,
+      "views_per_day": 2828.9,
+      "like_count": 932,
+      "comment_count": 255,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/I8NbFMfVbNo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 12,
+        "missing_or_request": 30,
+        "other": 7
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gQxZhxMcVAY",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Measurement of Time and Motion⏳ l Class 7 Science l One Shot 🔥 Chapter 8 l New NCERT Term 2 #class7",
+      "published_at": "2026-11-02",
+      "duration_sec": 2336,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 96286,
+      "views_per_day": 1700.6,
+      "like_count": 811,
+      "comment_count": 212,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gQxZhxMcVAY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 14,
+        "missing_or_request": 24,
+        "other": 11
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Fp5vWk6wPAk",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Reproduction in Plants | Chapter Summary under 30 mins | Class 7 Science",
+      "published_at": "2024-02-04",
+      "duration_sec": 1332,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 93392,
+      "views_per_day": 88.2,
+      "like_count": 1173,
+      "comment_count": 292,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Fp5vWk6wPAk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 24,
+        "missing_or_request": 15,
+        "other": 11
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ppBK3sk0fiU",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "CLASS 7 HALF YEARLY 🚨 ये Questions छोड़ना मत! | Most Imp. Questions | Science, Maths & SST 🔥#class7",
+      "published_at": "2026-09-02",
+      "duration_sec": 1227,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 90693,
+      "views_per_day": 771.1,
+      "like_count": 1186,
+      "comment_count": 200,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ppBK3sk0fiU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 10,
+        "missing_or_request": 40
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "U9nSZWdZMQM",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Reproduction in Plants Class 7 Science | Complete Last Minute Revision 🔥",
+      "published_at": "2025-02-26",
+      "duration_sec": 1429,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 79632,
+      "views_per_day": 118.7,
+      "like_count": 1136,
+      "comment_count": 302,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/U9nSZWdZMQM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 23,
+        "missing_or_request": 9,
+        "other": 18
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "UjYcD7Wt_s8",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Motion and Time | Full Chapter Revision under 30 mins | Class 7 Science",
+      "published_at": "2024-02-06",
+      "duration_sec": 1066,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 78972,
+      "views_per_day": 74.7,
+      "like_count": 1062,
+      "comment_count": 376,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UjYcD7Wt_s8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 18,
+        "missing_or_request": 9,
+        "other": 22
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "iviVkpm7VwI",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Light | Full Chapter Revision under 30 mins | Class 7 Science",
+      "published_at": "2024-02-14",
+      "duration_sec": 1334,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 75374,
+      "views_per_day": 71.9,
+      "like_count": 1170,
+      "comment_count": 259,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iviVkpm7VwI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 13,
+        "missing_or_request": 22,
+        "other": 14
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "tFPz-fPLFWU",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "Class 7 Science Chapter 1 One Shot | The Ever Evolving World of Science | NCERT Class 7th Science",
+      "published_at": "2025-11-02",
+      "duration_sec": 653,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 62548,
+      "views_per_day": 148.4,
+      "like_count": 1078,
+      "comment_count": 325,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tFPz-fPLFWU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 4,
+        "missing_or_request": 44
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "f6AmPc8gx1A",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Gang is Back😎🦾 #nexttoppers #exam #cbse #super30 #ncert #class8 #class7 #nexttoppersjuniors",
+      "published_at": "2026-12-26",
+      "duration_sec": 11,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 59402,
+      "views_per_day": 22692.8,
+      "like_count": 1739,
+      "comment_count": 80,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/f6AmPc8gx1A/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 2,
+        "missing_or_request": 14,
+        "other": 34
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "WZ_ndgVZKVw",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Are you an Extrovert or an Omnivert?😂#english #grammar #nexttoppers #cbse #ncert #class8 #class7",
+      "published_at": "2026-12-19",
+      "duration_sec": 50,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 39556,
+      "views_per_day": 4112.8,
+      "like_count": 1154,
+      "comment_count": 80,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/WZ_ndgVZKVw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "missing_or_request": 14,
+        "other": 36
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "VWyO1_LaPYY",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "Class 7 Science Complete Revision for Half Yearly | NCERT Chapters 1 to 7 Complete Revision",
+      "published_at": "2026-09-10",
+      "duration_sec": 12050,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 26633,
+      "views_per_day": 243.0,
+      "like_count": 289,
+      "comment_count": 90,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/VWyO1_LaPYY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 3,
+        "missing_or_request": 32,
+        "other": 14
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Fj73MzDuseI",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "Class 7 Science Chapter 7 Heat Transfer in Nature Oneshot | Complete Chapter in 40 Minutes",
+      "published_at": "2026-08-31",
+      "duration_sec": 2407,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 24444,
+      "views_per_day": 204.4,
+      "like_count": 209,
+      "comment_count": 65,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Fj73MzDuseI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 4,
+        "missing_or_request": 23,
+        "other": 21
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "jgRbzq_S3ws",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "NCERT Class 7 Science Chapter 6 Oneshot | Adolescence: A Stage of Growth and Change",
+      "published_at": "2026-08-09",
+      "duration_sec": 2235,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 23876,
+      "views_per_day": 168.6,
+      "like_count": 264,
+      "comment_count": 136,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/jgRbzq_S3ws/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 21,
+        "missing_or_request": 27
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "uwYbqT5Ap6c",
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "title": "Next toppers Lame jokes Ep 2🤣#nexttoppers #class8 #class7 #cbse #lamejokes #funny #ncert #super30",
+      "published_at": "2026-12-28",
+      "duration_sec": 106,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 19771,
+      "views_per_day": 19771.0,
+      "like_count": 2159,
+      "comment_count": 49,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/uwYbqT5Ap6c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 1,
+        "missing_or_request": 5,
+        "other": 37
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "tNvm15oHVE0",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "NCERT Class 7 Science Chapter 4 Oneshot | The World of Metals and Non-metals",
+      "published_at": "2026-07-16",
+      "duration_sec": 2181,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 19441,
+      "views_per_day": 117.4,
+      "like_count": 272,
+      "comment_count": 85,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tNvm15oHVE0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 11,
+        "missing_or_request": 26,
+        "other": 10
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "JimLozzoQSA",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Ankita Ma’am k Cuties kaha hi aap log? #physicswallah #christmas #pwshorts",
+      "published_at": "2026-12-22",
+      "duration_sec": 20,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 10524,
+      "views_per_day": 1590.5,
+      "like_count": 0,
+      "comment_count": 30,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/JimLozzoQSA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 1,
+        "missing_or_request": 5,
+        "other": 15
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "PfMxtV4bndk",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Class 7 Ka Ultimate Study Package🔥| Junoon Infinity Pro.. #physicswallah #pwclass7",
+      "published_at": "2026-04-10",
+      "duration_sec": 152,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 9145,
+      "views_per_day": 34.8,
+      "like_count": 94,
+      "comment_count": 41,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/PfMxtV4bndk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "missing_or_request": 8,
+        "other": 18
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oSUbikN4d9Q",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Why Assam Floods Every Monsoon | Causes & Science Explained",
+      "published_at": "2026-07-31",
+      "duration_sec": 100,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 6208,
+      "views_per_day": 41.2,
+      "like_count": 0,
+      "comment_count": 45,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/oSUbikN4d9Q/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 1,
+        "missing_or_request": 3,
+        "other": 28
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    }
+  ]
+}
