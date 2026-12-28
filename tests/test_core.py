@@ -433,7 +433,9 @@ class TestPipelineCore(unittest.TestCase):
     def test_retry_no_captions_skips_ok_and_error(self) -> None:
         cfg_path = Path(__file__).resolve().parent.parent / "config" / "tracks.yaml"
         tracks_cfg = yaml.safe_load(cfg_path.read_text(encoding="utf-8"))["tracks"]
-        self.assertEqual(len(tracks_cfg), 5)
+        self.assertGreaterEqual(len(tracks_cfg), 8)
+        for phys in ("class_7_physics", "class_8_physics", "class_9_physics", "class_10_physics"):
+            self.assertIn(phys, tracks_cfg)
         for tid, tcfg in tracks_cfg.items():
             self.assertEqual(
                 tcfg["transcript_langs"],
