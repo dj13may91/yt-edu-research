@@ -317,7 +317,7 @@ tracks:
       - slug: chemical_effects_electric_current
         title: Chemical Effects of Electric Current
         ncert_chapter_no: 11
-        match_patterns: ["chemical\\s*effects", "electroplat", "electroly", "conductor", "insulator", "\\bled\\b"]
+        match_patterns: ["chemical\\s*effects", "electroplat", "electroly", "conductor", "insulator", "\\bled\\b", "light\\s*emitting\\s*diode"]
         queries:
           - "Class 8 Science Chemical Effects of Electric Current one shot"
       - slug: some_natural_phenomena
