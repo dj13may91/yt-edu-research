@@ -132,3 +132,14 @@ sources:
     priority: high
     index_url: "https://bjemschool-ii.org/page/question-bank"
     notes: "Verified HTTP 200 (117 direct PDF links including Sahodaya Pre-Board papers)."
+
+  - id: ncert_exemplar
+    name: "NCERT Exemplar Problems (Classes 7-10)"
+    tier: official
+    classes: [7, 8, 9, 10]
+    academic_year: "multi"
+    exam_type: exemplar
+    priority: high
+    index_url: "https://ncert.nic.in/exemplar-problems.php?ln=en"
+    notes: "Verified HTTP 200 (549 direct PDF links across Classes 7-10 Maths & Science)."
+
