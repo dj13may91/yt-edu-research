@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "track_id": "class_9_maths",
-  "generated_at": "2026-12-29T19:36:16+00:00",
+  "generated_at": "2026-12-29T20:03:03+00:00",
   "channel_snapshot": {
     "channel_handle": "@framesutrastudy",
     "channel_title": "Frame Sutra",
@@ -63,7 +63,7 @@
     "partial_chapters": 1,
     "missing_chapters": 11,
     "unknown_chapters": 0,
-    "total_recommended_additions": 48,
+    "total_recommended_additions": 55,
     "top_priority_gaps": [
       {
         "slug": "circles",
@@ -82,20 +82,20 @@
         "top_action": "Create or Publish Chapter Playlist (Quadrilaterals)"
       },
       {
-        "slug": "surface_areas_volumes",
-        "title": "Math of Space: Surface Area and Volume",
-        "ncert_chapter_no": 14,
-        "status": "missing",
-        "priority_score": 78,
-        "top_action": "Create or Publish Chapter Playlist (Math of Space: Surface Area and Volume)"
-      },
-      {
         "slug": "linear_equations_two_variables",
         "title": "Two Variables, One Line",
         "ncert_chapter_no": 13,
         "status": "missing",
-        "priority_score": 74,
+        "priority_score": 90,
         "top_action": "Create or Publish Chapter Playlist (Two Variables, One Line)"
+      },
+      {
+        "slug": "surface_areas_volumes",
+        "title": "Math of Space: Surface Area and Volume",
+        "ncert_chapter_no": 14,
+        "status": "missing",
+        "priority_score": 90,
+        "top_action": "Create or Publish Chapter Playlist (Math of Space: Surface Area and Volume)"
       },
       {
         "slug": "number_systems",
@@ -226,16 +226,16 @@
       "uncovered_queries": [],
       "autocomplete_queries": [
         "class 9 cbse maths orienting yourself the use of coordinates",
+        "class 9 coordinate geometry one shot",
+        "class 9 math chapter coordinate geometry",
         "class 9 maths chapter 1 orienting yourself the use of coordinates important questions",
         "class 9 maths chapter 1 orienting yourself the use of coordinates one shot",
+        "class 9 maths coordinate geometry full chapter",
         "class 9 maths coordinate geometry one shot",
         "class 9 maths orienting yourself the use of coordinates end of chapter exercise",
         "class 9 maths orienting yourself the use of coordinates ex 1.1",
         "class 9 maths orienting yourself the use of coordinates one shot",
-        "class 9 maths orienting yourself use of coordinates",
-        "class 9th maths coordinate geometry one shot",
-        "class 9th maths orienting yourself the use of coordinates end of the chapter exercise",
-        "class 9th maths orienting yourself the use of coordinates one shot"
+        "class 9 maths orienting yourself use of coordinates"
       ],
       "legacy_queries": [
         "class 9 maths ch 3 coordinate geometry one shot"
@@ -289,21 +289,21 @@
       "seo_packaging_hints": {
         "primary_keywords": [
           "class 9 cbse maths orienting yourself the use of coordinates",
+          "class 9 coordinate geometry one shot",
+          "class 9 math chapter coordinate geometry",
           "class 9 maths chapter 1 orienting yourself the use of coordinates important questions",
-          "class 9 maths chapter 1 orienting yourself the use of coordinates one shot",
-          "class 9 maths coordinate geometry one shot",
-          "class 9 maths orienting yourself the use of coordinates end of chapter exercise"
+          "class 9 maths chapter 1 orienting yourself the use of coordinates one shot"
         ],
         "tag_seeds": [
           "class 9 maths orienting yourself: the use of coordinates",
           "ganita manjari orienting yourself: the use of coordinates",
           "class 9 maths new ncert 2026-27",
           "class 9 cbse maths orienting yourself the use of coordinates",
-          "class 9 maths chapter 1 orienting yourself the use of coordinates important questions",
-          "class 9 maths chapter 1 orienting yourself the use of coordinates one shot",
-          "class 9 maths coordinate geometry one shot"
+          "class 9 coordinate geometry one shot",
+          "class 9 math chapter coordinate geometry",
+          "class 9 maths chapter 1 orienting yourself the use of coordinates important questions"
         ],
-        "tag_seeds_safe_len": 425,
+        "tag_seeds_safe_len": 385,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Orienting Yourself: The Use of Coordinates)",
           "10-sec visual check on Most Repeated / Important Qs (Orienting Yourself: The Use of Coordinates)",
@@ -386,18 +386,18 @@
       ],
       "uncovered_queries": [],
       "autocomplete_queries": [
-        "class 10 maths chapter 9 polynomials and equations important questions",
-        "class 9 cbse maths polynomials important questions",
+        "class 9 ka math chapter 3.1",
+        "class 9 math chapter 3 notes",
+        "class 9 math chapter 3.1 3.2",
+        "class 9 maths ch 2 polynomials one shot",
         "class 9 maths ch polynomials one shot",
+        "class 9 maths chapter 2 polynomials important questions",
         "class 9 maths chapter 2 polynomials one shot",
-        "class 9 maths introduction to linear polynomials important questions",
-        "class 9 maths introduction to linear polynomials one shot",
-        "class 9 maths linear polynomials one shot",
-        "class 9 maths polynomials extra questions",
-        "class 9 maths polynomials important questions",
-        "class 9 maths polynomials one shot",
-        "class 9 maths polynomials one shot rapid revision",
-        "class 9 maths polynomials one shot revision"
+        "class 9 maths chapter 3 polynomials",
+        "class 9 maths chapter 4 solution of a linear equation",
+        "class 9 maths chapter polynomials one shot",
+        "class 9 maths ganit manjari chapter 2 introduction to linear polynomials",
+        "class 9 maths ganit manjari linear polynomial"
       ],
       "legacy_queries": [],
       "top_question_types": [
@@ -452,23 +452,25 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "class 10 maths chapter 9 polynomials and equations important questions",
-          "class 9 cbse maths polynomials important questions",
-          "class 9 maths ch polynomials one shot",
-          "class 9 maths chapter 2 polynomials one shot",
-          "class 9 maths introduction to linear polynomials important questions"
+          "class 9 ka math chapter 3.1",
+          "class 9 math chapter 3 notes",
+          "class 9 math chapter 3.1 3.2",
+          "class 9 maths ch 2 polynomials one shot",
+          "class 9 maths ch polynomials one shot"
         ],
         "tag_seeds": [
           "class 9 maths introduction to linear polynomials",
           "ganita manjari introduction to linear polynomials",
           "class 9 maths new ncert 2026-27",
-          "class 10 maths chapter 9 polynomials and equations important questions",
-          "class 9 cbse maths polynomials important questions",
+          "class 9 ka math chapter 3.1",
+          "class 9 math chapter 3 notes",
+          "class 9 math chapter 3.1 3.2",
+          "class 9 maths ch 2 polynomials one shot",
           "class 9 maths ch polynomials one shot",
-          "class 9 maths chapter 2 polynomials one shot",
-          "class 9 maths introduction to linear polynomials important questions"
+          "class 9 maths chapter 2 polynomials important questions",
+          "class 9 maths chapter 2 polynomials one shot"
         ],
-        "tag_seeds_safe_len": 420,
+        "tag_seeds_safe_len": 415,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Introduction to Linear Polynomials)",
           "10-sec visual check on Most Repeated / Important Qs (Introduction to Linear Polynomials)",
@@ -557,18 +559,20 @@
       ],
       "uncovered_queries": [],
       "autocomplete_queries": [
-        "class 9 cbse maths number system important questions",
         "class 9 maths ch number system one shot",
-        "class 9 maths chapter number system important questions",
+        "class 9 maths ganit manjari ch 3 the world of numbers",
+        "class 9 maths ganit manjari chapter 3 the world of numbers",
+        "class 9 maths ganit manjari the world of numbers",
         "class 9 maths number system important questions",
+        "class 9 maths number system mcq",
+        "class 9 maths number system notes",
         "class 9 maths number system one shot",
-        "class 9th maths chapter number system one shot",
-        "ncert class 9 maths number system important questions",
-        "ncert class 9 maths number system one shot"
+        "class 9 maths number system one shot revision",
+        "class 9 maths number system revision"
       ],
       "legacy_queries": [
-        "class 9 maths chapter 1 number system important questions",
-        "class 9 maths chapter 1 number system one shot revision"
+        "class 9 maths chapter 1 number system one shot revision",
+        "class 9 maths chapter 1 vastavik sankhya"
       ],
       "top_question_types": [
         {
@@ -626,24 +630,25 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "class 9 cbse maths number system important questions",
           "class 9 maths ch number system one shot",
-          "class 9 maths chapter number system important questions",
-          "class 9 maths number system important questions",
-          "class 9 maths number system one shot"
+          "class 9 maths ganit manjari ch 3 the world of numbers",
+          "class 9 maths ganit manjari chapter 3 the world of numbers",
+          "class 9 maths ganit manjari the world of numbers",
+          "class 9 maths number system important questions"
         ],
         "tag_seeds": [
           "class 9 maths the world of numbers",
           "ganita manjari the world of numbers",
           "class 9 maths new ncert 2026-27",
-          "class 9 cbse maths number system important questions",
           "class 9 maths ch number system one shot",
-          "class 9 maths chapter number system important questions",
+          "class 9 maths ganit manjari ch 3 the world of numbers",
+          "class 9 maths ganit manjari chapter 3 the world of numbers",
+          "class 9 maths ganit manjari the world of numbers",
           "class 9 maths number system important questions",
-          "class 9 maths number system one shot",
-          "class 9th maths chapter number system one shot"
+          "class 9 maths number system mcq",
+          "class 9 maths number system notes"
         ],
-        "tag_seeds_safe_len": 401,
+        "tag_seeds_safe_len": 438,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (The World of Numbers)",
           "10-sec visual check on Most Repeated / Important Qs (The World of Numbers)",
@@ -657,9 +662,9 @@
       "ncert_chapter_no": 4,
       "legacy_ncert_chapter_no": null,
       "legacy_only": false,
-      "research_status": "not_researched",
+      "research_status": "researched",
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 55,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -682,14 +687,39 @@
           "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
           "priority": "medium",
           "kind": "shorts_funnel",
           "label": "Add Shorts Funnel (1-min visual hook / trap)",
           "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
         }
       ],
-      "uncovered_queries": [],
-      "autocomplete_queries": [],
+      "uncovered_queries": [
+        "class 9 maths algebraic identities one shot",
+        "class 9 maths ch 4 algebraic identities one shot",
+        "class 9 maths ch 4 exploring algebraic identities one shot",
+        "class 9 maths ch exploring algebraic identities one shot",
+        "class 9 maths chapter 2 algebraic identities explain"
+      ],
+      "autocomplete_queries": [
+        "class 9 maths algebraic identities one shot",
+        "class 9 maths ch 4 algebraic identities one shot",
+        "class 9 maths ch 4 exploring algebraic identities one shot",
+        "class 9 maths ch exploring algebraic identities one shot",
+        "class 9 maths chapter 2 algebraic identities explain",
+        "class 9 maths chapter 4 algebraic identities one shot",
+        "class 9 maths chapter 4 exploring algebraic identities one shot",
+        "class 9 maths chapter algebraic identities",
+        "class 9 maths chapter algebraic identities one shot",
+        "class 9 maths chapter exploring algebraic identities one shot",
+        "class 9 maths exploring algebraic identities ganita manjari",
+        "class 9 maths exploring algebraic identities one shot"
+      ],
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
@@ -703,14 +733,23 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "Class 9 Exploring Algebraic Identities"
+          "class 9 maths algebraic identities one shot",
+          "class 9 maths ch 4 algebraic identities one shot",
+          "class 9 maths ch 4 exploring algebraic identities one shot",
+          "class 9 maths ch exploring algebraic identities one shot",
+          "class 9 maths chapter 2 algebraic identities explain"
         ],
         "tag_seeds": [
           "class 9 maths exploring algebraic identities",
           "ganita manjari exploring algebraic identities",
-          "class 9 maths new ncert 2026-27"
+          "class 9 maths new ncert 2026-27",
+          "class 9 maths algebraic identities one shot",
+          "class 9 maths ch 4 algebraic identities one shot",
+          "class 9 maths ch 4 exploring algebraic identities one shot",
+          "class 9 maths ch exploring algebraic identities one shot",
+          "class 9 maths chapter 2 algebraic identities explain"
         ],
-        "tag_seeds_safe_len": 128,
+        "tag_seeds_safe_len": 400,
         "quiz_or_short_ideas": []
       }
     },
@@ -790,11 +829,11 @@
         "class 9 maths chapter 5 circles one shot",
         "class 9 maths chapter 8 circle measures important questions",
         "class 9 maths chapter circle important questions",
+        "class 9 maths chapter circle one shot",
         "class 9 maths chapter circles one shot",
         "class 9 maths circle measures important questions",
         "class 9 maths circle measures one shot",
-        "class 9 maths circles extra questions",
-        "class 9 maths circles important questions"
+        "class 9 maths circles extra questions"
       ],
       "legacy_queries": [],
       "top_question_types": [
@@ -880,9 +919,9 @@
       "ncert_chapter_no": 6,
       "legacy_ncert_chapter_no": null,
       "legacy_only": false,
-      "research_status": "not_researched",
+      "research_status": "researched",
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 55,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -905,14 +944,39 @@
           "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
           "priority": "medium",
           "kind": "shorts_funnel",
           "label": "Add Shorts Funnel (1-min visual hook / trap)",
           "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
         }
       ],
-      "uncovered_queries": [],
-      "autocomplete_queries": [],
+      "uncovered_queries": [
+        "9th class maths rekhegalu mattu konagalu",
+        "area perimeter and volume class 9",
+        "class 9 area and perimeter",
+        "class 9 math household arithmetic",
+        "class 9 math pariyojana karya"
+      ],
+      "autocomplete_queries": [
+        "9th class maths rekhegalu mattu konagalu",
+        "area perimeter and volume class 9",
+        "class 9 area and perimeter",
+        "class 9 math household arithmetic",
+        "class 9 math pariyojana karya",
+        "class 9 maths bahupadangal",
+        "class 9 maths bojro gunon",
+        "class 9 maths ch 6 measuring space perimeter and area one shot",
+        "class 9 maths ch 6 perimeter and area one shot",
+        "class 9 maths ch measuring space perimeter and area one shot",
+        "class 9 maths chapter 6 measuring space perimeter and area ganita manjari",
+        "class 9 maths chapter 6 measuring space perimeter and area one shot"
+      ],
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
@@ -926,14 +990,26 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "Class 9 Measuring Space: Perimeter and Area"
+          "9th class maths rekhegalu mattu konagalu",
+          "area perimeter and volume class 9",
+          "class 9 area and perimeter",
+          "class 9 math household arithmetic",
+          "class 9 math pariyojana karya"
         ],
         "tag_seeds": [
           "class 9 maths measuring space: perimeter and area",
           "ganita manjari measuring space: perimeter and area",
-          "class 9 maths new ncert 2026-27"
+          "class 9 maths new ncert 2026-27",
+          "9th class maths rekhegalu mattu konagalu",
+          "area perimeter and volume class 9",
+          "class 9 area and perimeter",
+          "class 9 math household arithmetic",
+          "class 9 math pariyojana karya",
+          "class 9 maths bahupadangal",
+          "class 9 maths bojro gunon",
+          "class 9 maths ch 6 measuring space perimeter and area one shot"
         ],
-        "tag_seeds_safe_len": 138,
+        "tag_seeds_safe_len": 436,
         "quiz_or_short_ideas": []
       }
     },
@@ -943,9 +1019,9 @@
       "ncert_chapter_no": 7,
       "legacy_ncert_chapter_no": null,
       "legacy_only": false,
-      "research_status": "not_researched",
+      "research_status": "researched",
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 55,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -968,14 +1044,45 @@
           "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
           "priority": "medium",
           "kind": "shorts_funnel",
           "label": "Add Shorts Funnel (1-min visual hook / trap)",
           "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
         }
       ],
-      "uncovered_queries": [],
-      "autocomplete_queries": [],
+      "uncovered_queries": [
+        "class 12 applied maths chapter 9 probability one shot",
+        "class 9 maths ch 7 probability one shot",
+        "class 9 maths chapter 1 mental maths",
+        "class 9 maths chapter 3 newgen math",
+        "class 9 maths introduction to probability one shot"
+      ],
+      "autocomplete_queries": [
+        "class 12 applied maths chapter 9 probability one shot",
+        "class 9 maths ch 7 probability one shot",
+        "class 9 maths chapter 1 mental maths",
+        "class 9 maths chapter 3 newgen math",
+        "class 9 maths introduction to probability one shot",
+        "class 9 maths probability chapter",
+        "class 9 maths probability important questions",
+        "class 9 maths probability one shot",
+        "class 9 maths telemark",
+        "class 9th maths chapter 7 probability one shot",
+        "class 9th maths chapter probability one shot",
+        "class 9th maths probability one shot"
+      ],
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
@@ -989,14 +1096,24 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "Class 9 The Mathematics of Maybe: Introduction to Probability"
+          "class 12 applied maths chapter 9 probability one shot",
+          "class 9 maths ch 7 probability one shot",
+          "class 9 maths chapter 1 mental maths",
+          "class 9 maths chapter 3 newgen math",
+          "class 9 maths introduction to probability one shot"
         ],
         "tag_seeds": [
           "class 9 maths the mathematics of maybe: introduction to probability",
           "ganita manjari the mathematics of maybe: introduction to probability",
-          "class 9 maths new ncert 2026-27"
+          "class 9 maths new ncert 2026-27",
+          "class 12 applied maths chapter 9 probability one shot",
+          "class 9 maths ch 7 probability one shot",
+          "class 9 maths chapter 1 mental maths",
+          "class 9 maths chapter 3 newgen math",
+          "class 9 maths introduction to probability one shot",
+          "class 9 maths probability chapter"
         ],
-        "tag_seeds_safe_len": 174,
+        "tag_seeds_safe_len": 438,
         "quiz_or_short_ideas": []
       }
     },
@@ -1006,9 +1123,9 @@
       "ncert_chapter_no": 8,
       "legacy_ncert_chapter_no": null,
       "legacy_only": false,
-      "research_status": "not_researched",
+      "research_status": "researched",
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 53,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1031,14 +1148,36 @@
           "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
           "priority": "medium",
           "kind": "shorts_funnel",
           "label": "Add Shorts Funnel (1-min visual hook / trap)",
           "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
         }
       ],
-      "uncovered_queries": [],
-      "autocomplete_queries": [],
+      "uncovered_queries": [
+        "class 9 maths chapter sequence and progression one shot",
+        "class 9 maths exploring sequence and progression one shot",
+        "class 9 maths predicting what comes next exploring sequences and progressions one shot",
+        "class 9 maths sequences and progressions one shot",
+        "class 9th maths exploring sequence and progression one shot"
+      ],
+      "autocomplete_queries": [
+        "class 9 maths chapter sequence and progression one shot",
+        "class 9 maths exploring sequence and progression one shot",
+        "class 9 maths predicting what comes next exploring sequences and progressions one shot",
+        "class 9 maths sequences and progressions one shot",
+        "class 9th maths exploring sequence and progression one shot",
+        "class 9th maths sequence and progression one shot",
+        "sequence and series class 9 c math",
+        "sequence and series class 9 maths",
+        "sequences and series class 9"
+      ],
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
@@ -1052,14 +1191,21 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "Class 9 Predicting What Comes Next: Exploring Sequences and Progressions"
+          "class 9 maths chapter sequence and progression one shot",
+          "class 9 maths exploring sequence and progression one shot",
+          "class 9 maths predicting what comes next exploring sequences and progressions one shot",
+          "class 9 maths sequences and progressions one shot",
+          "class 9th maths exploring sequence and progression one shot"
         ],
         "tag_seeds": [
           "class 9 maths predicting what comes next: exploring sequences and progressions",
           "ganita manjari predicting what comes next: exploring sequences and progressions",
-          "class 9 maths new ncert 2026-27"
+          "class 9 maths new ncert 2026-27",
+          "class 9 maths chapter sequence and progression one shot",
+          "class 9 maths exploring sequence and progression one shot",
+          "class 9 maths predicting what comes next exploring sequences and progressions one shot"
         ],
-        "tag_seeds_safe_len": 196,
+        "tag_seeds_safe_len": 403,
         "quiz_or_short_ideas": []
       }
     },
@@ -1069,9 +1215,9 @@
       "ncert_chapter_no": 9,
       "legacy_ncert_chapter_no": null,
       "legacy_only": false,
-      "research_status": "not_researched",
+      "research_status": "researched",
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 43,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1094,14 +1240,30 @@
           "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
           "priority": "medium",
           "kind": "shorts_funnel",
           "label": "Add Shorts Funnel (1-min visual hook / trap)",
           "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
         }
       ],
-      "uncovered_queries": [],
-      "autocomplete_queries": [],
+      "uncovered_queries": [
+        "class 9 maths chapter 9 prepositions and their converse one shot",
+        "class 9 maths part 2 chapter 1 propositions and their converse one shot",
+        "class 9 maths propositions and converse one shot",
+        "class 9 maths propositions and their converse one shot"
+      ],
+      "autocomplete_queries": [
+        "class 9 maths chapter 9 prepositions and their converse one shot",
+        "class 9 maths part 2 chapter 1 propositions and their converse one shot",
+        "class 9 maths propositions and converse one shot",
+        "class 9 maths propositions and their converse one shot"
+      ],
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
@@ -1115,14 +1277,21 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "Class 9 Propositions and their Converses"
+          "class 9 maths chapter 9 prepositions and their converse one shot",
+          "class 9 maths part 2 chapter 1 propositions and their converse one shot",
+          "class 9 maths propositions and converse one shot",
+          "class 9 maths propositions and their converse one shot"
         ],
         "tag_seeds": [
           "class 9 maths propositions and their converses",
           "ganita manjari propositions and their converses",
-          "class 9 maths new ncert 2026-27"
+          "class 9 maths new ncert 2026-27",
+          "class 9 maths chapter 9 prepositions and their converse one shot",
+          "class 9 maths part 2 chapter 1 propositions and their converse one shot",
+          "class 9 maths propositions and converse one shot",
+          "class 9 maths propositions and their converse one shot"
         ],
-        "tag_seeds_safe_len": 132,
+        "tag_seeds_safe_len": 381,
         "quiz_or_short_ideas": []
       }
     },
@@ -1283,9 +1452,9 @@
       "ncert_chapter_no": 11,
       "legacy_ncert_chapter_no": null,
       "legacy_only": false,
-      "research_status": "not_researched",
+      "research_status": "researched",
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 47,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1308,14 +1477,33 @@
           "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
           "priority": "medium",
           "kind": "shorts_funnel",
           "label": "Add Shorts Funnel (1-min visual hook / trap)",
           "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
         }
       ],
-      "uncovered_queries": [],
-      "autocomplete_queries": [],
+      "uncovered_queries": [
+        "class 9 maths ch euclid's geometry",
+        "class 9 maths chapter 1 mental maths",
+        "class 9 maths chapter 11 the world of algorithms one shot",
+        "the world of algorithms class 9 maths ncert one shot",
+        "the world of algorithms class 9 maths one shot"
+      ],
+      "autocomplete_queries": [
+        "class 9 maths ch euclid's geometry",
+        "class 9 maths chapter 1 mental maths",
+        "class 9 maths chapter 11 the world of algorithms one shot",
+        "the world of algorithms class 9 maths ncert one shot",
+        "the world of algorithms class 9 maths one shot",
+        "theorems on area class 9 wbbse"
+      ],
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
@@ -1329,14 +1517,24 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "Class 9 The World of Algorithms"
+          "class 9 maths ch euclid's geometry",
+          "class 9 maths chapter 1 mental maths",
+          "class 9 maths chapter 11 the world of algorithms one shot",
+          "the world of algorithms class 9 maths ncert one shot",
+          "the world of algorithms class 9 maths one shot"
         ],
         "tag_seeds": [
           "class 9 maths the world of algorithms",
           "ganita manjari the world of algorithms",
-          "class 9 maths new ncert 2026-27"
+          "class 9 maths new ncert 2026-27",
+          "class 9 maths ch euclid's geometry",
+          "class 9 maths chapter 1 mental maths",
+          "class 9 maths chapter 11 the world of algorithms one shot",
+          "the world of algorithms class 9 maths ncert one shot",
+          "the world of algorithms class 9 maths one shot",
+          "theorems on area class 9 wbbse"
         ],
-        "tag_seeds_safe_len": 114,
+        "tag_seeds_safe_len": 387,
         "quiz_or_short_ideas": []
       }
     },
@@ -1405,21 +1603,23 @@
         "class 9 maths 2 chapter 5 quadrilaterals one shot",
         "class 9 maths ch 12 quadrilaterals one shot",
         "class 9 maths ch quadrilaterals one shot",
-        "class 9 maths chapter 12 quadrilaterals one shot",
-        "class 9 maths part 2 chapter quadrilaterals one shot"
+        "class 9 maths chapter 12 quadrilaterals new book one shot",
+        "class 9 maths chapter quadrilaterals one shot"
       ],
       "autocomplete_queries": [
         "class 9 maths 2 chapter 5 quadrilaterals one shot",
         "class 9 maths ch 12 quadrilaterals one shot",
         "class 9 maths ch quadrilaterals one shot",
-        "class 9 maths chapter 12 quadrilaterals one shot",
+        "class 9 maths chapter 12 quadrilaterals new book one shot",
+        "class 9 maths chapter quadrilaterals one shot",
         "class 9 maths part 2 chapter quadrilaterals one shot",
+        "class 9 maths quadrilaterals important questions",
         "class 9 maths quadrilaterals one shot",
         "class 9 maths quadrilaterals one shot new ncert",
-        "class 9th maths chapter 12 quadrilaterals one shot",
-        "class 9th maths chapter quadrilaterals one shot"
+        "class 9th maths chapter 12 quadrilaterals one shot"
       ],
       "legacy_queries": [
+        "class 9 maths chapter 8 quadrilaterals one shot",
         "class 9 maths chapter 8 quadrilaterals one shot revision"
       ],
       "top_question_types": [
@@ -1481,8 +1681,8 @@
           "class 9 maths 2 chapter 5 quadrilaterals one shot",
           "class 9 maths ch 12 quadrilaterals one shot",
           "class 9 maths ch quadrilaterals one shot",
-          "class 9 maths chapter 12 quadrilaterals one shot",
-          "class 9 maths part 2 chapter quadrilaterals one shot"
+          "class 9 maths chapter 12 quadrilaterals new book one shot",
+          "class 9 maths chapter quadrilaterals one shot"
         ],
         "tag_seeds": [
           "class 9 maths quadrilaterals",
@@ -1491,12 +1691,11 @@
           "class 9 maths 2 chapter 5 quadrilaterals one shot",
           "class 9 maths ch 12 quadrilaterals one shot",
           "class 9 maths ch quadrilaterals one shot",
-          "class 9 maths chapter 12 quadrilaterals one shot",
-          "class 9 maths part 2 chapter quadrilaterals one shot",
-          "class 9 maths quadrilaterals one shot",
-          "class 9 maths quadrilaterals one shot new ncert"
+          "class 9 maths chapter 12 quadrilaterals new book one shot",
+          "class 9 maths chapter quadrilaterals one shot",
+          "class 9 maths part 2 chapter quadrilaterals one shot"
         ],
-        "tag_seeds_safe_len": 433,
+        "tag_seeds_safe_len": 400,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Quadrilaterals)",
           "10-sec visual check on Visual Proofs & Theorems (Quadrilaterals)",
@@ -1512,7 +1711,7 @@
       "legacy_only": false,
       "research_status": "researched",
       "status": "missing",
-      "priority_score": 74,
+      "priority_score": 90,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1560,10 +1759,22 @@
         }
       ],
       "uncovered_queries": [
-        "class 9 maths linear equations in two variables one shot"
+        "class 9 maths ch linear equations in two variables",
+        "class 9 maths ch linear equations in two variables one shot",
+        "class 9 maths chapter 1 problem set 2",
+        "class 9 maths chapter linear equations in two variables one shot",
+        "class 9 maths ganita manjari part 2 chapter 13 two variables one line"
       ],
       "autocomplete_queries": [
-        "class 9 maths linear equations in two variables one shot"
+        "class 9 maths ch linear equations in two variables",
+        "class 9 maths ch linear equations in two variables one shot",
+        "class 9 maths chapter 1 problem set 2",
+        "class 9 maths chapter linear equations in two variables one shot",
+        "class 9 maths ganita manjari part 2 chapter 13 two variables one line",
+        "class 9 maths ganita manjari part 2 two variables one line",
+        "class 9 maths linear equations in two variables one shot",
+        "linear equations in two variables class 9 oneshot",
+        "math class 9 lesson 15.1"
       ],
       "legacy_queries": [
         "class 9 maths ch 4 linear equations in two variables one shot"
@@ -1615,18 +1826,23 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "class 9 maths linear equations in two variables one shot"
+          "class 9 maths ch linear equations in two variables",
+          "class 9 maths ch linear equations in two variables one shot",
+          "class 9 maths chapter 1 problem set 2",
+          "class 9 maths chapter linear equations in two variables one shot",
+          "class 9 maths ganita manjari part 2 chapter 13 two variables one line"
         ],
         "tag_seeds": [
           "class 9 maths two variables one line",
           "ganita manjari two variables one line",
           "class 9 maths new ncert 2026-27",
-          "class 9 maths linear equations in two variables one shot",
-          "class 9 two variables one line ncert exercise solutions",
-          "class 9 two variables one line trick shortcut",
-          "class 9 two variables one line previous year questions (pyqs)"
+          "class 9 maths ch linear equations in two variables",
+          "class 9 maths ch linear equations in two variables one shot",
+          "class 9 maths chapter 1 problem set 2",
+          "class 9 maths chapter linear equations in two variables one shot",
+          "class 9 maths ganita manjari part 2 chapter 13 two variables one line"
         ],
-        "tag_seeds_safe_len": 341,
+        "tag_seeds_safe_len": 406,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Two Variables, One Line)",
           "10-sec visual check on trick shortcut (Two Variables, One Line)",
@@ -1642,7 +1858,7 @@
       "legacy_only": false,
       "research_status": "researched",
       "status": "missing",
-      "priority_score": 78,
+      "priority_score": 90,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1690,18 +1906,26 @@
         }
       ],
       "uncovered_queries": [
+        "class 9 math chapter surface area and volume",
         "class 9 maths chapter 14 surface area and volume one shot",
         "class 9 maths chapter surface area and volume one shot",
-        "class 9 maths surface area and volume one shot revision",
-        "class 9th maths chapter 14 math of space surface area and volume one shot"
+        "class 9 maths ncert chapter surface area and volume",
+        "class 9 maths sampath 2"
       ],
       "autocomplete_queries": [
+        "class 9 math chapter surface area and volume",
         "class 9 maths chapter 14 surface area and volume one shot",
         "class 9 maths chapter surface area and volume one shot",
+        "class 9 maths ncert chapter surface area and volume",
+        "class 9 maths sampath 2",
         "class 9 maths surface area and volume one shot revision",
+        "class 9 maths surface areas and volumes",
+        "class 9 ncert maths surface areas and volumes solutions",
         "class 9th maths chapter 14 math of space surface area and volume one shot"
       ],
-      "legacy_queries": [],
+      "legacy_queries": [
+        "class 9 ka math chapter 11.1"
+      ],
       "top_question_types": [
         {
           "type": "ncert_exercise",
@@ -1758,21 +1982,24 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
+          "class 9 math chapter surface area and volume",
           "class 9 maths chapter 14 surface area and volume one shot",
           "class 9 maths chapter surface area and volume one shot",
-          "class 9 maths surface area and volume one shot revision",
-          "class 9th maths chapter 14 math of space surface area and volume one shot"
+          "class 9 maths ncert chapter surface area and volume",
+          "class 9 maths sampath 2"
         ],
         "tag_seeds": [
           "class 9 maths math of space: surface area and volume",
           "ganita manjari math of space: surface area and volume",
           "class 9 maths new ncert 2026-27",
+          "class 9 math chapter surface area and volume",
           "class 9 maths chapter 14 surface area and volume one shot",
           "class 9 maths chapter surface area and volume one shot",
-          "class 9 maths surface area and volume one shot revision",
-          "class 9th maths chapter 14 math of space surface area and volume one shot"
+          "class 9 maths ncert chapter surface area and volume",
+          "class 9 maths sampath 2",
+          "class 9 maths surface area and volume one shot revision"
         ],
-        "tag_seeds_safe_len": 395,
+        "tag_seeds_safe_len": 446,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Math of Space: Surface Area and Volume)",
           "10-sec visual check on practice extra numericals (Math of Space: Surface Area and Volume)",
@@ -1899,9 +2126,13 @@
       "recommended_additions": [],
       "uncovered_queries": [],
       "autocomplete_queries": [
+        "class 9 chapter maths lines and angles",
         "class 9 maths ch lines and angles one shot",
+        "class 9 maths lines and angles important questions",
+        "class 9 maths lines and angles ncert",
         "class 9 maths lines and angles one shot",
         "class 9 maths lines and angles one shot revision",
+        "class 9 maths lines and angles questions",
         "class 9 ncert maths chapter 6 lines and angles one shot",
         "class 9th maths chapter lines and angles one shot",
         "class 9th maths lines and angles one shot"
@@ -1959,25 +2190,25 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
+          "class 9 chapter maths lines and angles",
           "class 9 maths ch lines and angles one shot",
-          "class 9 maths lines and angles one shot",
-          "class 9 maths lines and angles one shot revision",
-          "class 9 ncert maths chapter 6 lines and angles one shot",
-          "class 9th maths chapter lines and angles one shot"
+          "class 9 maths lines and angles important questions",
+          "class 9 maths lines and angles ncert",
+          "class 9 maths lines and angles one shot"
         ],
         "tag_seeds": [
           "class 9 maths lines and angles",
           "ganita manjari lines and angles",
           "class 9 maths new ncert 2026-27",
+          "class 9 chapter maths lines and angles",
           "class 9 maths ch lines and angles one shot",
+          "class 9 maths lines and angles important questions",
+          "class 9 maths lines and angles ncert",
           "class 9 maths lines and angles one shot",
           "class 9 maths lines and angles one shot revision",
-          "class 9 ncert maths chapter 6 lines and angles one shot",
-          "class 9th maths chapter lines and angles one shot",
-          "class 9th maths lines and angles one shot",
-          "class 9 lines and angles ncert exercise solutions"
+          "class 9 maths lines and angles questions"
         ],
-        "tag_seeds_safe_len": 444,
+        "tag_seeds_safe_len": 414,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Lines and Angles)",
           "10-sec visual check on Visual Proofs & Theorems (Lines and Angles)",
@@ -2022,13 +2253,13 @@
         "class 9 maths chapter similar triangles important questions",
         "class 9 maths chapter similar triangles one shot",
         "class 9 maths chapter triangle one shot revision",
+        "class 9 maths chapter triangles one shot",
         "class 9 maths congruence of triangles one shot",
         "class 9 maths similar triangles important questions",
         "class 9 maths similar triangles one shot",
+        "class 9 maths triangles full chapter explanation",
         "class 9 maths triangles important questions",
-        "class 9 maths triangles most important questions",
-        "class 9 maths triangles one shot",
-        "class 9 maths triangles one shot revision"
+        "class 9 maths triangles most important questions"
       ],
       "legacy_queries": [],
       "top_question_types": [
@@ -2102,10 +2333,10 @@
           "class 9 maths chapter similar triangles important questions",
           "class 9 maths chapter similar triangles one shot",
           "class 9 maths chapter triangle one shot revision",
-          "class 9 maths congruence of triangles one shot",
-          "class 9 maths similar triangles important questions"
+          "class 9 maths chapter triangles one shot",
+          "class 9 maths congruence of triangles one shot"
         ],
-        "tag_seeds_safe_len": 446,
+        "tag_seeds_safe_len": 435,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Triangles)",
           "10-sec visual check on Visual Proofs & Theorems (Triangles)",
@@ -2140,11 +2371,13 @@
       "uncovered_queries": [
         "class 9 maths heron's formula one shot",
         "class 9 maths heron's formula one shot revision",
+        "class 9th heron's formula one shot",
         "class 9th maths chapter heron's formula one shot"
       ],
       "autocomplete_queries": [
         "class 9 maths heron's formula one shot",
         "class 9 maths heron's formula one shot revision",
+        "class 9th heron's formula one shot",
         "class 9th maths chapter heron's formula one shot"
       ],
       "legacy_queries": [],
@@ -2202,6 +2435,7 @@
         "primary_keywords": [
           "class 9 maths heron's formula one shot",
           "class 9 maths heron's formula one shot revision",
+          "class 9th heron's formula one shot",
           "class 9th maths chapter heron's formula one shot"
         ],
         "tag_seeds": [
@@ -2210,12 +2444,13 @@
           "class 9 maths new ncert 2026-27",
           "class 9 maths heron's formula one shot",
           "class 9 maths heron's formula one shot revision",
+          "class 9th heron's formula one shot",
           "class 9th maths chapter heron's formula one shot",
           "class 9 heron's formula ncert exercise solutions",
           "class 9 heron's formula practice extra numericals",
           "class 9 heron's formula previous year questions (pyqs)"
         ],
-        "tag_seeds_safe_len": 400,
+        "tag_seeds_safe_len": 437,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Heron's Formula)",
           "10-sec visual check on practice extra numericals (Heron's Formula)",
