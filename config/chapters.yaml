@@ -58,14 +58,14 @@ tracks:
         title: "I'm Up and Down, and Round and Round"
         ncert_chapter_no: 5
         legacy_ncert_chapter_no: 9
-        match_patterns: ["\\bcircles?\\b", "\\bchords?\\b", "cyclic\\s*quadrilateral", "up\\s*and\\s*down", "round\\s*and\\s*round", "periodic\\s*motion"]
+        match_patterns: ["\\bcircles?\\b", "\\bchords?\\b", "cyclic\\s*quadrilateral", "up\\s*and\\s*down.*round\\s*and\\s*round", "periodic\\s*motion"]
         queries:
           - "Class 9 Maths Circles one shot"
           - "Class 9 Maths Circles important questions"
       - slug: perimeter_and_area
         title: "Measuring Space: Perimeter and Area"
         ncert_chapter_no: 6
-        match_patterns: ["measuring\\s*space", "perimeter\\s*and\\s*area", "area\\s*of\\s*parallelogram", "area\\s*of\\s*triangle"]
+        match_patterns: ["measuring\\s*space", "perimeter\\s*and\\s*area"]
         queries:
           - "Class 9 Maths Perimeter and Area one shot"
           - "Class 9 Maths Measuring Space Ganita Manjari"
@@ -86,7 +86,7 @@ tracks:
       - slug: propositions_and_converses
         title: Propositions and their Converses
         ncert_chapter_no: 9
-        match_patterns: ["propositions?\\s*and\\s*(their\\s*)?converses?", "\\bconverse\\b", "mathematical\\s*proof", "counterexample"]
+        match_patterns: ["propositions?\\s*and\\s*(?:their\\s*)?converses?", "converse\\s*of\\s*a\\s*(?:statement|proposition)", "counterexample.*(?:proposition|statement|converse)"]
         queries:
           - "Class 9 Maths Propositions and Converses one shot"
           - "Class 9 Maths Propositions and their Converses Ganita Manjari"
@@ -101,7 +101,7 @@ tracks:
       - slug: world_of_algorithms
         title: The World of Algorithms
         ncert_chapter_no: 11
-        match_patterns: ["world\\s*of\\s*algorithms?", "\\balgorithms?\\b", "flowchart", "pseudocode"]
+        match_patterns: ["world\\s*of\\s*algorithms?", "(?<!division\\s)\\balgorithms?\\b.*(?:ganita\\s*manjari|flowchart|pseudocode)", "flowchart.*pseudocode|pseudocode.*flowchart"]
         queries:
           - "Class 9 Maths World of Algorithms one shot"
           - "Class 9 Maths The World of Algorithms Ganita Manjari"

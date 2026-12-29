@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "track_id": "class_9_maths",
-  "generated_at": "2026-12-29T19:19:13+00:00",
+  "generated_at": "2026-12-29T19:36:16+00:00",
   "channel_snapshot": {
-    "channel_handle": "@motionpadhai",
+    "channel_handle": "@framesutrastudy",
     "channel_title": "Frame Sutra",
     "visibility_scope": "public_only",
     "synced_at": "2026-12-29T11:43:31+00:00",
@@ -58,12 +58,12 @@
     ]
   },
   "summary": {
-    "total_chapters": 18,
+    "total_chapters": 14,
     "covered_chapters": 2,
-    "partial_chapters": 2,
-    "missing_chapters": 14,
+    "partial_chapters": 1,
+    "missing_chapters": 11,
     "unknown_chapters": 0,
-    "total_recommended_additions": 71,
+    "total_recommended_additions": 48,
     "top_priority_gaps": [
       {
         "slug": "circles",
@@ -82,28 +82,12 @@
         "top_action": "Create or Publish Chapter Playlist (Quadrilaterals)"
       },
       {
-        "slug": "triangles",
-        "title": "Triangles",
-        "ncert_chapter_no": null,
-        "status": "missing",
-        "priority_score": 90,
-        "top_action": "Create or Publish Chapter Playlist (Triangles)"
-      },
-      {
         "slug": "surface_areas_volumes",
         "title": "Math of Space: Surface Area and Volume",
         "ncert_chapter_no": 14,
         "status": "missing",
         "priority_score": 78,
         "top_action": "Create or Publish Chapter Playlist (Math of Space: Surface Area and Volume)"
-      },
-      {
-        "slug": "herons_formula",
-        "title": "Heron's Formula",
-        "ncert_chapter_no": null,
-        "status": "missing",
-        "priority_score": 76,
-        "top_action": "Create or Publish Chapter Playlist (Heron's Formula)"
       },
       {
         "slug": "linear_equations_two_variables",
@@ -122,12 +106,28 @@
         "top_action": "Add One-Shot / Revision Lesson"
       },
       {
-        "slug": "euclids_geometry",
-        "title": "Introduction to Euclid's Geometry",
-        "ncert_chapter_no": null,
+        "slug": "statistics",
+        "title": "How Quantities Combine: Understanding Data",
+        "ncert_chapter_no": 10,
         "status": "missing",
-        "priority_score": 70,
-        "top_action": "Create or Publish Chapter Playlist (Introduction to Euclid's Geometry)"
+        "priority_score": 69,
+        "top_action": "Create or Publish Chapter Playlist (How Quantities Combine: Understanding Data)"
+      },
+      {
+        "slug": "coordinate_geometry",
+        "title": "Orienting Yourself: The Use of Coordinates",
+        "ncert_chapter_no": 1,
+        "status": "covered",
+        "priority_score": 55,
+        "top_action": "Add Important Qs / PYQ / Exam Traps"
+      },
+      {
+        "slug": "polynomials",
+        "title": "Introduction to Linear Polynomials",
+        "ncert_chapter_no": 2,
+        "status": "covered",
+        "priority_score": 55,
+        "top_action": "Add Important Qs / PYQ / Exam Traps"
       }
     ]
   },
@@ -153,6 +153,8 @@
       "title": "Orienting Yourself: The Use of Coordinates",
       "ncert_chapter_no": 1,
       "legacy_ncert_chapter_no": 3,
+      "legacy_only": false,
+      "research_status": "researched",
       "status": "covered",
       "priority_score": 55,
       "fs_coverage": {
@@ -224,7 +226,6 @@
       "uncovered_queries": [],
       "autocomplete_queries": [
         "class 9 cbse maths orienting yourself the use of coordinates",
-        "class 9 maths ch 3 coordinate geometry one shot",
         "class 9 maths chapter 1 orienting yourself the use of coordinates important questions",
         "class 9 maths chapter 1 orienting yourself the use of coordinates one shot",
         "class 9 maths coordinate geometry one shot",
@@ -235,6 +236,9 @@
         "class 9th maths coordinate geometry one shot",
         "class 9th maths orienting yourself the use of coordinates end of the chapter exercise",
         "class 9th maths orienting yourself the use of coordinates one shot"
+      ],
+      "legacy_queries": [
+        "class 9 maths ch 3 coordinate geometry one shot"
       ],
       "top_question_types": [
         {
@@ -285,21 +289,21 @@
       "seo_packaging_hints": {
         "primary_keywords": [
           "class 9 cbse maths orienting yourself the use of coordinates",
-          "class 9 maths ch 3 coordinate geometry one shot",
           "class 9 maths chapter 1 orienting yourself the use of coordinates important questions",
           "class 9 maths chapter 1 orienting yourself the use of coordinates one shot",
-          "class 9 maths coordinate geometry one shot"
+          "class 9 maths coordinate geometry one shot",
+          "class 9 maths orienting yourself the use of coordinates end of chapter exercise"
         ],
         "tag_seeds": [
           "class 9 maths orienting yourself: the use of coordinates",
           "ganita manjari orienting yourself: the use of coordinates",
           "class 9 maths new ncert 2026-27",
           "class 9 cbse maths orienting yourself the use of coordinates",
-          "class 9 maths ch 3 coordinate geometry one shot",
           "class 9 maths chapter 1 orienting yourself the use of coordinates important questions",
-          "class 9 maths chapter 1 orienting yourself the use of coordinates one shot"
+          "class 9 maths chapter 1 orienting yourself the use of coordinates one shot",
+          "class 9 maths coordinate geometry one shot"
         ],
-        "tag_seeds_safe_len": 430,
+        "tag_seeds_safe_len": 425,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Orienting Yourself: The Use of Coordinates)",
           "10-sec visual check on Most Repeated / Important Qs (Orienting Yourself: The Use of Coordinates)",
@@ -312,6 +316,8 @@
       "title": "Introduction to Linear Polynomials",
       "ncert_chapter_no": 2,
       "legacy_ncert_chapter_no": 2,
+      "legacy_only": false,
+      "research_status": "researched",
       "status": "covered",
       "priority_score": 55,
       "fs_coverage": {
@@ -393,6 +399,7 @@
         "class 9 maths polynomials one shot rapid revision",
         "class 9 maths polynomials one shot revision"
       ],
+      "legacy_queries": [],
       "top_question_types": [
         {
           "type": "ncert_exercise",
@@ -474,6 +481,8 @@
       "title": "The World of Numbers",
       "ncert_chapter_no": 3,
       "legacy_ncert_chapter_no": 1,
+      "legacy_only": false,
+      "research_status": "researched",
       "status": "partial",
       "priority_score": 73,
       "fs_coverage": {
@@ -550,14 +559,16 @@
       "autocomplete_queries": [
         "class 9 cbse maths number system important questions",
         "class 9 maths ch number system one shot",
-        "class 9 maths chapter 1 number system important questions",
-        "class 9 maths chapter 1 number system one shot revision",
         "class 9 maths chapter number system important questions",
         "class 9 maths number system important questions",
         "class 9 maths number system one shot",
         "class 9th maths chapter number system one shot",
         "ncert class 9 maths number system important questions",
         "ncert class 9 maths number system one shot"
+      ],
+      "legacy_queries": [
+        "class 9 maths chapter 1 number system important questions",
+        "class 9 maths chapter 1 number system one shot revision"
       ],
       "top_question_types": [
         {
@@ -617,9 +628,9 @@
         "primary_keywords": [
           "class 9 cbse maths number system important questions",
           "class 9 maths ch number system one shot",
-          "class 9 maths chapter 1 number system important questions",
-          "class 9 maths chapter 1 number system one shot revision",
-          "class 9 maths chapter number system important questions"
+          "class 9 maths chapter number system important questions",
+          "class 9 maths number system important questions",
+          "class 9 maths number system one shot"
         ],
         "tag_seeds": [
           "class 9 maths the world of numbers",
@@ -627,12 +638,12 @@
           "class 9 maths new ncert 2026-27",
           "class 9 cbse maths number system important questions",
           "class 9 maths ch number system one shot",
-          "class 9 maths chapter 1 number system important questions",
-          "class 9 maths chapter 1 number system one shot revision",
           "class 9 maths chapter number system important questions",
-          "class 9 maths number system important questions"
+          "class 9 maths number system important questions",
+          "class 9 maths number system one shot",
+          "class 9th maths chapter number system one shot"
         ],
-        "tag_seeds_safe_len": 431,
+        "tag_seeds_safe_len": 401,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (The World of Numbers)",
           "10-sec visual check on Most Repeated / Important Qs (The World of Numbers)",
@@ -645,6 +656,8 @@
       "title": "Exploring Algebraic Identities",
       "ncert_chapter_no": 4,
       "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "not_researched",
       "status": "missing",
       "priority_score": 35,
       "fs_coverage": {
@@ -677,6 +690,7 @@
       ],
       "uncovered_queries": [],
       "autocomplete_queries": [],
+      "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
       "student_request_subtags": [],
@@ -705,6 +719,8 @@
       "title": "I'm Up and Down, and Round and Round",
       "ncert_chapter_no": 5,
       "legacy_ncert_chapter_no": 9,
+      "legacy_only": false,
+      "research_status": "researched",
       "status": "missing",
       "priority_score": 90,
       "fs_coverage": {
@@ -780,6 +796,7 @@
         "class 9 maths circles extra questions",
         "class 9 maths circles important questions"
       ],
+      "legacy_queries": [],
       "top_question_types": [
         {
           "type": "ncert_exercise",
@@ -862,6 +879,8 @@
       "title": "Measuring Space: Perimeter and Area",
       "ncert_chapter_no": 6,
       "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "not_researched",
       "status": "missing",
       "priority_score": 35,
       "fs_coverage": {
@@ -894,6 +913,7 @@
       ],
       "uncovered_queries": [],
       "autocomplete_queries": [],
+      "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
       "student_request_subtags": [],
@@ -922,6 +942,8 @@
       "title": "The Mathematics of Maybe: Introduction to Probability",
       "ncert_chapter_no": 7,
       "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "not_researched",
       "status": "missing",
       "priority_score": 35,
       "fs_coverage": {
@@ -954,6 +976,7 @@
       ],
       "uncovered_queries": [],
       "autocomplete_queries": [],
+      "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
       "student_request_subtags": [],
@@ -982,6 +1005,8 @@
       "title": "Predicting What Comes Next: Exploring Sequences and Progressions",
       "ncert_chapter_no": 8,
       "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "not_researched",
       "status": "missing",
       "priority_score": 35,
       "fs_coverage": {
@@ -1014,6 +1039,7 @@
       ],
       "uncovered_queries": [],
       "autocomplete_queries": [],
+      "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
       "student_request_subtags": [],
@@ -1042,6 +1068,8 @@
       "title": "Propositions and their Converses",
       "ncert_chapter_no": 9,
       "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "not_researched",
       "status": "missing",
       "priority_score": 35,
       "fs_coverage": {
@@ -1074,6 +1102,7 @@
       ],
       "uncovered_queries": [],
       "autocomplete_queries": [],
+      "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
       "student_request_subtags": [],
@@ -1102,6 +1131,8 @@
       "title": "How Quantities Combine: Understanding Data",
       "ncert_chapter_no": 10,
       "legacy_ncert_chapter_no": 12,
+      "legacy_only": false,
+      "research_status": "researched",
       "status": "missing",
       "priority_score": 69,
       "fs_coverage": {
@@ -1164,6 +1195,7 @@
         "class 9 maths understanding data one shot",
         "class 9th maths statistics one shot"
       ],
+      "legacy_queries": [],
       "top_question_types": [
         {
           "type": "ncert_exercise",
@@ -1250,6 +1282,8 @@
       "title": "The World of Algorithms",
       "ncert_chapter_no": 11,
       "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "not_researched",
       "status": "missing",
       "priority_score": 35,
       "fs_coverage": {
@@ -1282,6 +1316,7 @@
       ],
       "uncovered_queries": [],
       "autocomplete_queries": [],
+      "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
       "student_request_subtags": [],
@@ -1310,6 +1345,8 @@
       "title": "Quadrilaterals",
       "ncert_chapter_no": 12,
       "legacy_ncert_chapter_no": 8,
+      "legacy_only": false,
+      "research_status": "researched",
       "status": "missing",
       "priority_score": 90,
       "fs_coverage": {
@@ -1369,19 +1406,21 @@
         "class 9 maths ch 12 quadrilaterals one shot",
         "class 9 maths ch quadrilaterals one shot",
         "class 9 maths chapter 12 quadrilaterals one shot",
-        "class 9 maths chapter 8 quadrilaterals one shot revision"
+        "class 9 maths part 2 chapter quadrilaterals one shot"
       ],
       "autocomplete_queries": [
         "class 9 maths 2 chapter 5 quadrilaterals one shot",
         "class 9 maths ch 12 quadrilaterals one shot",
         "class 9 maths ch quadrilaterals one shot",
         "class 9 maths chapter 12 quadrilaterals one shot",
-        "class 9 maths chapter 8 quadrilaterals one shot revision",
         "class 9 maths part 2 chapter quadrilaterals one shot",
         "class 9 maths quadrilaterals one shot",
         "class 9 maths quadrilaterals one shot new ncert",
         "class 9th maths chapter 12 quadrilaterals one shot",
         "class 9th maths chapter quadrilaterals one shot"
+      ],
+      "legacy_queries": [
+        "class 9 maths chapter 8 quadrilaterals one shot revision"
       ],
       "top_question_types": [
         {
@@ -1443,7 +1482,7 @@
           "class 9 maths ch 12 quadrilaterals one shot",
           "class 9 maths ch quadrilaterals one shot",
           "class 9 maths chapter 12 quadrilaterals one shot",
-          "class 9 maths chapter 8 quadrilaterals one shot revision"
+          "class 9 maths part 2 chapter quadrilaterals one shot"
         ],
         "tag_seeds": [
           "class 9 maths quadrilaterals",
@@ -1453,11 +1492,11 @@
           "class 9 maths ch 12 quadrilaterals one shot",
           "class 9 maths ch quadrilaterals one shot",
           "class 9 maths chapter 12 quadrilaterals one shot",
-          "class 9 maths chapter 8 quadrilaterals one shot revision",
           "class 9 maths part 2 chapter quadrilaterals one shot",
-          "class 9 maths quadrilaterals one shot"
+          "class 9 maths quadrilaterals one shot",
+          "class 9 maths quadrilaterals one shot new ncert"
         ],
-        "tag_seeds_safe_len": 442,
+        "tag_seeds_safe_len": 433,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Quadrilaterals)",
           "10-sec visual check on Visual Proofs & Theorems (Quadrilaterals)",
@@ -1470,6 +1509,8 @@
       "title": "Two Variables, One Line",
       "ncert_chapter_no": 13,
       "legacy_ncert_chapter_no": 4,
+      "legacy_only": false,
+      "research_status": "researched",
       "status": "missing",
       "priority_score": 74,
       "fs_coverage": {
@@ -1519,12 +1560,13 @@
         }
       ],
       "uncovered_queries": [
-        "class 9 maths ch 4 linear equations in two variables one shot",
         "class 9 maths linear equations in two variables one shot"
       ],
       "autocomplete_queries": [
-        "class 9 maths ch 4 linear equations in two variables one shot",
         "class 9 maths linear equations in two variables one shot"
+      ],
+      "legacy_queries": [
+        "class 9 maths ch 4 linear equations in two variables one shot"
       ],
       "top_question_types": [
         {
@@ -1573,20 +1615,18 @@
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "class 9 maths ch 4 linear equations in two variables one shot",
           "class 9 maths linear equations in two variables one shot"
         ],
         "tag_seeds": [
           "class 9 maths two variables one line",
           "ganita manjari two variables one line",
           "class 9 maths new ncert 2026-27",
-          "class 9 maths ch 4 linear equations in two variables one shot",
           "class 9 maths linear equations in two variables one shot",
           "class 9 two variables one line ncert exercise solutions",
           "class 9 two variables one line trick shortcut",
           "class 9 two variables one line previous year questions (pyqs)"
         ],
-        "tag_seeds_safe_len": 405,
+        "tag_seeds_safe_len": 341,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Two Variables, One Line)",
           "10-sec visual check on trick shortcut (Two Variables, One Line)",
@@ -1599,6 +1639,8 @@
       "title": "Math of Space: Surface Area and Volume",
       "ncert_chapter_no": 14,
       "legacy_ncert_chapter_no": 11,
+      "legacy_only": false,
+      "research_status": "researched",
       "status": "missing",
       "priority_score": 78,
       "fs_coverage": {
@@ -1659,6 +1701,7 @@
         "class 9 maths surface area and volume one shot revision",
         "class 9th maths chapter 14 math of space surface area and volume one shot"
       ],
+      "legacy_queries": [],
       "top_question_types": [
         {
           "type": "ncert_exercise",
@@ -1742,8 +1785,10 @@
       "title": "Introduction to Euclid's Geometry",
       "ncert_chapter_no": null,
       "legacy_ncert_chapter_no": 5,
+      "legacy_only": true,
+      "research_status": "researched",
       "status": "missing",
-      "priority_score": 70,
+      "priority_score": 0,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1758,44 +1803,14 @@
           "ncert_solutions": false
         }
       },
-      "recommended_additions": [
-        {
-          "priority": "high",
-          "kind": "playlist",
-          "label": "Create or Publish Chapter Playlist (Introduction to Euclid's Geometry)",
-          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
-        },
-        {
-          "priority": "high",
-          "kind": "one_shot",
-          "label": "Add One-Shot / Revision Lesson",
-          "reason": "High autocomplete & competitor search demand for One-Shot revision."
-        },
-        {
-          "priority": "medium",
-          "kind": "hard_questions",
-          "label": "Add Single Hard Q / Visual Proof (Tier 1)",
-          "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures."
-        },
-        {
-          "priority": "medium",
-          "kind": "ncert_solutions",
-          "label": "Add NCERT Exercise / Solved Examples",
-          "reason": "15 student/competitor mentions of NCERT exercises."
-        },
-        {
-          "priority": "medium",
-          "kind": "shorts_funnel",
-          "label": "Add Shorts Funnel (1-min visual hook / trap)",
-          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
-        }
-      ],
+      "recommended_additions": [],
       "uncovered_queries": [
         "class 9 maths euclid's geometry one shot"
       ],
       "autocomplete_queries": [
         "class 9 maths euclid's geometry one shot"
       ],
+      "legacy_queries": [],
       "top_question_types": [
         {
           "type": "ncert_exercise",
@@ -1858,8 +1873,10 @@
       "title": "Lines and Angles",
       "ncert_chapter_no": null,
       "legacy_ncert_chapter_no": 6,
+      "legacy_only": true,
+      "research_status": "researched",
       "status": "partial",
-      "priority_score": 65,
+      "priority_score": 0,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 1,
@@ -1879,44 +1896,7 @@
           "ncert_solutions": false
         }
       },
-      "recommended_additions": [
-        {
-          "priority": "high",
-          "kind": "playlist",
-          "label": "Create or Publish Chapter Playlist (Lines and Angles)",
-          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
-        },
-        {
-          "priority": "high",
-          "kind": "one_shot",
-          "label": "Add One-Shot / Revision Lesson",
-          "reason": "High autocomplete & competitor search demand for One-Shot revision."
-        },
-        {
-          "priority": "high",
-          "kind": "important_questions",
-          "label": "Add Important Qs / PYQ / Exam Traps",
-          "reason": "Strong student demand for exam-focused & repeated questions."
-        },
-        {
-          "priority": "medium",
-          "kind": "hard_questions",
-          "label": "Add Single Hard Q / Visual Proof (Tier 1)",
-          "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures."
-        },
-        {
-          "priority": "medium",
-          "kind": "ncert_solutions",
-          "label": "Add NCERT Exercise / Solved Examples",
-          "reason": "20 student/competitor mentions of NCERT exercises."
-        },
-        {
-          "priority": "medium",
-          "kind": "shorts_funnel",
-          "label": "Add Shorts Funnel (1-min visual hook / trap)",
-          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
-        }
-      ],
+      "recommended_additions": [],
       "uncovered_queries": [],
       "autocomplete_queries": [
         "class 9 maths ch lines and angles one shot",
@@ -1926,6 +1906,7 @@
         "class 9th maths chapter lines and angles one shot",
         "class 9th maths lines and angles one shot"
       ],
+      "legacy_queries": [],
       "top_question_types": [
         {
           "type": "ncert_exercise",
@@ -2009,8 +1990,10 @@
       "title": "Triangles",
       "ncert_chapter_no": null,
       "legacy_ncert_chapter_no": 7,
+      "legacy_only": true,
+      "research_status": "researched",
       "status": "missing",
-      "priority_score": 90,
+      "priority_score": 0,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -2025,44 +2008,7 @@
           "ncert_solutions": false
         }
       },
-      "recommended_additions": [
-        {
-          "priority": "high",
-          "kind": "playlist",
-          "label": "Create or Publish Chapter Playlist (Triangles)",
-          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
-        },
-        {
-          "priority": "high",
-          "kind": "one_shot",
-          "label": "Add One-Shot / Revision Lesson",
-          "reason": "High autocomplete & competitor search demand for One-Shot revision."
-        },
-        {
-          "priority": "high",
-          "kind": "important_questions",
-          "label": "Add Important Qs / PYQ / Exam Traps",
-          "reason": "Strong student demand for exam-focused & repeated questions."
-        },
-        {
-          "priority": "medium",
-          "kind": "hard_questions",
-          "label": "Add Single Hard Q / Visual Proof (Tier 1)",
-          "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures."
-        },
-        {
-          "priority": "medium",
-          "kind": "ncert_solutions",
-          "label": "Add NCERT Exercise / Solved Examples",
-          "reason": "22 student/competitor mentions of NCERT exercises."
-        },
-        {
-          "priority": "medium",
-          "kind": "shorts_funnel",
-          "label": "Add Shorts Funnel (1-min visual hook / trap)",
-          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
-        }
-      ],
+      "recommended_additions": [],
       "uncovered_queries": [
         "class 9 cbse maths triangles one shot",
         "class 9 maths chapter 6 similar triangles one shot",
@@ -2084,6 +2030,7 @@
         "class 9 maths triangles one shot",
         "class 9 maths triangles one shot revision"
       ],
+      "legacy_queries": [],
       "top_question_types": [
         {
           "type": "ncert_exercise",
@@ -2171,8 +2118,10 @@
       "title": "Heron's Formula",
       "ncert_chapter_no": null,
       "legacy_ncert_chapter_no": 10,
+      "legacy_only": true,
+      "research_status": "researched",
       "status": "missing",
-      "priority_score": 76,
+      "priority_score": 0,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -2187,44 +2136,7 @@
           "ncert_solutions": false
         }
       },
-      "recommended_additions": [
-        {
-          "priority": "high",
-          "kind": "playlist",
-          "label": "Create or Publish Chapter Playlist (Heron's Formula)",
-          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
-        },
-        {
-          "priority": "high",
-          "kind": "one_shot",
-          "label": "Add One-Shot / Revision Lesson",
-          "reason": "High autocomplete & competitor search demand for One-Shot revision."
-        },
-        {
-          "priority": "high",
-          "kind": "important_questions",
-          "label": "Add Important Qs / PYQ / Exam Traps",
-          "reason": "Strong student demand for exam-focused & repeated questions."
-        },
-        {
-          "priority": "medium",
-          "kind": "hard_questions",
-          "label": "Add Single Hard Q / Visual Proof (Tier 1)",
-          "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures."
-        },
-        {
-          "priority": "medium",
-          "kind": "ncert_solutions",
-          "label": "Add NCERT Exercise / Solved Examples",
-          "reason": "12 student/competitor mentions of NCERT exercises."
-        },
-        {
-          "priority": "medium",
-          "kind": "shorts_funnel",
-          "label": "Add Shorts Funnel (1-min visual hook / trap)",
-          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
-        }
-      ],
+      "recommended_additions": [],
       "uncovered_queries": [
         "class 9 maths heron's formula one shot",
         "class 9 maths heron's formula one shot revision",
@@ -2235,6 +2147,7 @@
         "class 9 maths heron's formula one shot revision",
         "class 9th maths chapter heron's formula one shot"
       ],
+      "legacy_queries": [],
       "top_question_types": [
         {
           "type": "ncert_exercise",

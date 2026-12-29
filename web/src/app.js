@@ -1614,7 +1614,7 @@ function renderSeoGapsTab(detail) {
         <div>
           <h3 style="margin:0 0 4px;">Frame Sutra Playlist Sync &amp; SEO Bridge</h3>
           <p class="small muted" style="margin:0;">
-            Channel: <strong>${esc(snap.channel_title || 'Frame Sutra')}</strong> (${esc(snap.channel_handle || '@motionpadhai')})
+            Channel: <strong>${esc(snap.channel_title || 'Frame Sutra')}</strong> (${esc(snap.channel_handle || '@framesutrastudy')})
             · <strong>${snap.matched_playlist_count ?? 0}</strong> matched playlists
             · <strong>${snap.matched_video_count ?? 0}</strong> videos
             ${snap.visibility_scope === 'public_only' ? '· <span class="tag tag-muted">Public playlists only</span>' : ''}

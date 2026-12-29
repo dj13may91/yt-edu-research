@@ -367,14 +367,32 @@ tracks:
             self.assertGreaterEqual(circles["priority_score"], 55)
 
     def test_class_9_maths_ganita_manjari_taxonomy_and_handle(self) -> None:
-        from src.seo_brief import parse_args
+        import yaml
+        from src.seo_brief import _compile_chapter_patterns, match_chapter_slugs, parse_args
 
         self.assertEqual(parse_args([]).channel_handle, "@framesutrastudy")
 
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             exports = root / "exports"
-            (exports / "class_9_maths").mkdir(parents=True)
+            track_dir = exports / "class_9_maths"
+            track_dir.mkdir(parents=True)
+            (track_dir / "autocomplete_gaps.json").write_text(
+                json.dumps(
+                    {
+                        "chapter_gaps": [
+                            {
+                                "chapter": "coordinate_geometry",
+                                "queries": [
+                                    "class 9 maths ch 3 coordinate geometry one shot",
+                                    "class 9 maths coordinate geometry one shot",
+                                ],
+                            }
+                        ]
+                    }
+                ),
+                encoding="utf-8",
+            )
             brief = build_seo_brief(
                 "class_9_maths",
                 exports_root=exports,
@@ -383,16 +401,63 @@ tracks:
                 playlists_path=root / "missing_playlists.json",
                 write_file=False,
             )
-            by_no = brief["chapters_by_no"]
-            self.assertEqual(len(by_no), 14)
-            self.assertEqual(by_no["1"], "coordinate_geometry")
-            self.assertEqual(by_no["2"], "polynomials")
-            self.assertEqual(by_no["3"], "number_systems")
-            self.assertEqual(by_no["11"], "world_of_algorithms")
-            self.assertEqual(by_no["14"], "surface_areas_volumes")
-            self.assertEqual(brief["chapters"]["number_systems"]["legacy_ncert_chapter_no"], 1)
-            self.assertIsNone(brief["chapters"]["triangles"]["ncert_chapter_no"])
+            expected_by_no = {
+                "1": "coordinate_geometry",
+                "2": "polynomials",
+                "3": "number_systems",
+                "4": "algebraic_identities",
+                "5": "circles",
+                "6": "perimeter_and_area",
+                "7": "probability",
+                "8": "sequences_and_progressions",
+                "9": "propositions_and_converses",
+                "10": "statistics",
+                "11": "world_of_algorithms",
+                "12": "quadrilaterals",
+                "13": "linear_equations_two_variables",
+                "14": "surface_areas_volumes",
+            }
+            self.assertEqual(brief["chapters_by_no"], expected_by_no)
+            self.assertEqual(brief["summary"]["total_chapters"], 14)
+
+            # Legacy-only chapters stay in chapters for historical lookup but are excluded from gaps.
+            gap_slugs = {g["slug"] for g in brief["summary"]["top_priority_gaps"]}
+            for legacy_slug, legacy_no in [
+                ("euclids_geometry", 5),
+                ("lines_and_angles", 6),
+                ("triangles", 7),
+                ("herons_formula", 10),
+            ]:
+                ch = brief["chapters"][legacy_slug]
+                self.assertIsNone(ch["ncert_chapter_no"])
+                self.assertEqual(ch["legacy_ncert_chapter_no"], legacy_no)
+                self.assertTrue(ch["legacy_only"])
+                self.assertEqual(ch["recommended_additions"], [])
+                self.assertNotIn(legacy_slug, gap_slugs)
+
+            # Unresearched new chapters are explicitly flagged.
+            self.assertEqual(brief["chapters"]["world_of_algorithms"]["research_status"], "not_researched")
+            self.assertEqual(brief["chapters"]["coordinate_geometry"]["research_status"], "researched")
+
+            # Mismatched legacy chapter-numbered queries are separated from active queries & tag_seeds.
+            coord = brief["chapters"]["coordinate_geometry"]
+            self.assertEqual(coord["legacy_queries"], ["class 9 maths ch 3 coordinate geometry one shot"])
+            self.assertNotIn("class 9 maths ch 3 coordinate geometry one shot", coord["autocomplete_queries"])
+            self.assertNotIn("class 9 maths ch 3 coordinate geometry one shot", coord["seo_packaging_hints"]["tag_seeds"])
+            self.assertIn("class 9 maths coordinate geometry one shot", coord["autocomplete_queries"])
             self.assertEqual(brief["channel_snapshot"]["channel_handle"], "@framesutrastudy")
+
+        # Positive & negative pattern matching checks for tightened patterns.
+        raw_cfg = yaml.safe_load(Path("config/chapters.yaml").read_text(encoding="utf-8"))
+        compiled = _compile_chapter_patterns(raw_cfg["tracks"]["class_9_maths"]["chapters"])
+        self.assertNotIn("world_of_algorithms", match_chapter_slugs("Euclid's Division Algorithm Class 10", compiled))
+        self.assertIn("world_of_algorithms", match_chapter_slugs("The World of Algorithms | Class 9 Ganita Manjari", compiled))
+        self.assertNotIn("propositions_and_converses", match_chapter_slugs("Converse of Mid Point Theorem Class 9", compiled))
+        self.assertIn("propositions_and_converses", match_chapter_slugs("Propositions and their Converses One-Shot", compiled))
+        self.assertNotIn("perimeter_and_area", match_chapter_slugs("Area of Triangle using Heron's Formula", compiled))
+        self.assertIn("perimeter_and_area", match_chapter_slugs("Measuring Space: Perimeter and Area Class 9", compiled))
+        self.assertNotIn("circles", match_chapter_slugs("Moving Up and Down the Number Line", compiled))
+        self.assertIn("circles", match_chapter_slugs("I'm Up and Down, and Round and Round Class 9", compiled))
 
 
 if __name__ == "__main__":
