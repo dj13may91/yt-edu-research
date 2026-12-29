@@ -377,18 +377,15 @@ tracks:
             exports = root / "exports"
             track_dir = exports / "class_9_maths"
             track_dir.mkdir(parents=True)
-            (track_dir / "autocomplete_gaps.json").write_text(
+            (track_dir / "autocomplete.json").write_text(
                 json.dumps(
                     {
-                        "chapter_gaps": [
-                            {
-                                "chapter": "coordinate_geometry",
-                                "queries": [
-                                    "class 9 maths ch 3 coordinate geometry one shot",
-                                    "class 9 maths coordinate geometry one shot",
-                                ],
-                            }
-                        ]
+                        "chapters": {
+                            "coordinate_geometry": [
+                                "class 9 maths ch 3 coordinate geometry one shot",
+                                "class 9 maths coordinate geometry one shot",
+                            ]
+                        }
                     }
                 ),
                 encoding="utf-8",
