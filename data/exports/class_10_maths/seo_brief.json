@@ -1,0 +1,2284 @@
+{
+  "schema_version": 1,
+  "track_id": "class_10_maths",
+  "generated_at": "2026-12-29T11:43:31+00:00",
+  "channel_snapshot": {
+    "channel_handle": "@motionpadhai",
+    "channel_title": "Frame Sutra",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
+    "matched_playlist_count": 0,
+    "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
+    "playlists": []
+  },
+  "summary": {
+    "total_chapters": 14,
+    "covered_chapters": 0,
+    "partial_chapters": 0,
+    "missing_chapters": 14,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 73,
+    "top_priority_gaps": [
+      {
+        "slug": "circles",
+        "title": "Circles",
+        "ncert_chapter_no": 10,
+        "status": "missing",
+        "priority_score": 94,
+        "top_action": "Create or Publish Chapter Playlist (Circles)"
+      },
+      {
+        "slug": "statistics",
+        "title": "Statistics",
+        "ncert_chapter_no": 13,
+        "status": "missing",
+        "priority_score": 89,
+        "top_action": "Create or Publish Chapter Playlist (Statistics)"
+      },
+      {
+        "slug": "introduction_to_trigonometry",
+        "title": "Introduction to Trigonometry",
+        "ncert_chapter_no": 8,
+        "status": "missing",
+        "priority_score": 83,
+        "top_action": "Create or Publish Chapter Playlist (Introduction to Trigonometry)"
+      },
+      {
+        "slug": "triangles",
+        "title": "Triangles",
+        "ncert_chapter_no": 6,
+        "status": "missing",
+        "priority_score": 82,
+        "top_action": "Create or Publish Chapter Playlist (Triangles)"
+      },
+      {
+        "slug": "coordinate_geometry",
+        "title": "Coordinate Geometry",
+        "ncert_chapter_no": 7,
+        "status": "missing",
+        "priority_score": 81,
+        "top_action": "Create or Publish Chapter Playlist (Coordinate Geometry)"
+      },
+      {
+        "slug": "arithmetic_progressions",
+        "title": "Arithmetic Progressions",
+        "ncert_chapter_no": 5,
+        "status": "missing",
+        "priority_score": 79,
+        "top_action": "Create or Publish Chapter Playlist (Arithmetic Progressions)"
+      },
+      {
+        "slug": "polynomials",
+        "title": "Polynomials",
+        "ncert_chapter_no": 2,
+        "status": "missing",
+        "priority_score": 78,
+        "top_action": "Create or Publish Chapter Playlist (Polynomials)"
+      },
+      {
+        "slug": "real_numbers",
+        "title": "Real Numbers",
+        "ncert_chapter_no": 1,
+        "status": "missing",
+        "priority_score": 76,
+        "top_action": "Create or Publish Chapter Playlist (Real Numbers)"
+      }
+    ]
+  },
+  "chapters_by_no": {
+    "1": "real_numbers",
+    "2": "polynomials",
+    "3": "pair_linear_equations",
+    "4": "quadratic_equations",
+    "5": "arithmetic_progressions",
+    "6": "triangles",
+    "7": "coordinate_geometry",
+    "8": "introduction_to_trigonometry",
+    "9": "applications_of_trigonometry",
+    "10": "circles",
+    "11": "areas_related_to_circles",
+    "12": "surface_areas_volumes",
+    "13": "statistics",
+    "14": "probability"
+  },
+  "chapters": {
+    "real_numbers": {
+      "slug": "real_numbers",
+      "title": "Real Numbers",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "priority_score": 76,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Real Numbers)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (6.7% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "hard_questions",
+          "label": "Add Single Hard Q / Visual Proof (Tier 1)",
+          "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "22 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 maths real numbers one shot",
+        "class 10 maths real numbers one shot revision",
+        "ncert class 10 maths chapter 1 real numbers one shot",
+        "ncert class 10 maths real numbers one shot"
+      ],
+      "autocomplete_queries": [
+        "class 10 maths real numbers one shot",
+        "class 10 maths real numbers one shot revision",
+        "ncert class 10 maths chapter 1 real numbers one shot",
+        "ncert class 10 maths real numbers one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 22
+        },
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 19
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 11
+        },
+        {
+          "type": "proof_theorem",
+          "label": "Visual Proofs & Theorems",
+          "count": 8
+        },
+        {
+          "type": "trick_shortcut",
+          "label": "Trick Shortcut",
+          "count": 4
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 26
+        },
+        {
+          "book": "together_with_full_marks",
+          "count": 2
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 1
+        }
+      ],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 27,
+        "marks": 29,
+        "marks_share_pct": 6.7,
+        "redraw_count": 1,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 42,
+        "avg_views_per_day": 5220.3,
+        "caption_coverage_pct": 35.7,
+        "request_comments": 242
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 maths real numbers one shot",
+          "class 10 maths real numbers one shot revision",
+          "ncert class 10 maths chapter 1 real numbers one shot",
+          "ncert class 10 maths real numbers one shot"
+        ],
+        "tag_seeds": [
+          "class 10 maths real numbers",
+          "class 10 maths ch 1",
+          "ncert class 10 maths",
+          "class 10 maths real numbers one shot",
+          "class 10 maths real numbers one shot revision",
+          "ncert class 10 maths chapter 1 real numbers one shot",
+          "ncert class 10 maths real numbers one shot",
+          "class 10 real numbers ncert exercise solutions",
+          "class 10 real numbers most repeated / important qs",
+          "class 10 real numbers previous year questions (pyqs)"
+        ],
+        "tag_seeds_safe_len": 418,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on NCERT Exercise Solutions (Real Numbers)",
+          "10-sec visual check on Most Repeated / Important Qs (Real Numbers)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Real Numbers)"
+        ]
+      }
+    },
+    "polynomials": {
+      "slug": "polynomials",
+      "title": "Polynomials",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "priority_score": 78,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Polynomials)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (5.5% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "17 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 cbse maths polynomials one shot",
+        "class 10 maths polynomials one shot",
+        "class 10 maths polynomials one shot revision",
+        "class 10th maths polynomials one shot",
+        "ncert class 10 maths polynomials one shot"
+      ],
+      "autocomplete_queries": [
+        "class 10 cbse maths polynomials one shot",
+        "class 10 maths polynomials one shot",
+        "class 10 maths polynomials one shot revision",
+        "class 10th maths polynomials one shot",
+        "ncert class 10 maths polynomials one shot",
+        "xylem class 10 maths polynomials one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 18
+        },
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 17
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 8
+        },
+        {
+          "type": "mcq_objective",
+          "label": "Mcq Objective",
+          "count": 4
+        },
+        {
+          "type": "trick_shortcut",
+          "label": "Trick Shortcut",
+          "count": 4
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 22
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 1
+        }
+      ],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 20,
+        "marks": 24,
+        "marks_share_pct": 5.5,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 46,
+        "avg_views_per_day": 5527.9,
+        "caption_coverage_pct": 39.1,
+        "request_comments": 294
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 cbse maths polynomials one shot",
+          "class 10 maths polynomials one shot",
+          "class 10 maths polynomials one shot revision",
+          "class 10th maths polynomials one shot",
+          "ncert class 10 maths polynomials one shot"
+        ],
+        "tag_seeds": [
+          "class 10 maths polynomials",
+          "class 10 maths ch 2",
+          "ncert class 10 maths",
+          "class 10 cbse maths polynomials one shot",
+          "class 10 maths polynomials one shot",
+          "class 10 maths polynomials one shot revision",
+          "class 10th maths polynomials one shot",
+          "ncert class 10 maths polynomials one shot",
+          "xylem class 10 maths polynomials one shot",
+          "class 10 polynomials most repeated / important qs",
+          "class 10 polynomials ncert exercise solutions"
+        ],
+        "tag_seeds_safe_len": 429,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on Most Repeated / Important Qs (Polynomials)",
+          "10-sec visual check on NCERT Exercise Solutions (Polynomials)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Polynomials)"
+        ]
+      }
+    },
+    "pair_linear_equations": {
+      "slug": "pair_linear_equations",
+      "title": "Pair of Linear Equations in Two Variables",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "priority_score": 67,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Pair of Linear Equations in Two Variables)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (3.0% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "17 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "cbse class 10 maths pair of linear equations in two variables one shot",
+        "class 10 maths pair of linear equations in two variables one shot",
+        "xylem cbse class 10 maths pair of linear equations in two variables one shot"
+      ],
+      "autocomplete_queries": [
+        "cbse class 10 maths pair of linear equations in two variables one shot",
+        "class 10 maths pair of linear equations in two variables one shot",
+        "xylem cbse class 10 maths pair of linear equations in two variables one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 17
+        },
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 12
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 8
+        },
+        {
+          "type": "mcq_objective",
+          "label": "Mcq Objective",
+          "count": 3
+        },
+        {
+          "type": "word_problems",
+          "label": "Word Problems",
+          "count": 2
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 19
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 1
+        }
+      ],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 10,
+        "marks": 13,
+        "marks_share_pct": 3.0,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 35,
+        "avg_views_per_day": 4903.6,
+        "caption_coverage_pct": 40.0,
+        "request_comments": 210
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "cbse class 10 maths pair of linear equations in two variables one shot",
+          "class 10 maths pair of linear equations in two variables one shot",
+          "xylem cbse class 10 maths pair of linear equations in two variables one shot"
+        ],
+        "tag_seeds": [
+          "class 10 maths pair of linear equations in two variables",
+          "class 10 maths ch 3",
+          "ncert class 10 maths",
+          "cbse class 10 maths pair of linear equations in two variables one shot",
+          "class 10 maths pair of linear equations in two variables one shot",
+          "xylem cbse class 10 maths pair of linear equations in two variables one shot",
+          "class 10 pair of linear equations in two variables ncert exercise solutions"
+        ],
+        "tag_seeds_safe_len": 401,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on NCERT Exercise Solutions (Pair of Linear Equations in Two Variables)",
+          "10-sec visual check on Most Repeated / Important Qs (Pair of Linear Equations in Two Variables)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Pair of Linear Equations in Two Variables)"
+        ]
+      }
+    },
+    "quadratic_equations": {
+      "slug": "quadratic_equations",
+      "title": "Quadratic Equations",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "priority_score": 73,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Quadratic Equations)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (1.8% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "16 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 icse maths quadratic equations one shot",
+        "class 10 maths chapter 2 quadratic equations one shot",
+        "class 10 maths quadratic equations one shot",
+        "class 10 maths quadratic equations one shot revision",
+        "class 10th maths chapter quadratic equations one shot"
+      ],
+      "autocomplete_queries": [
+        "class 10 icse maths quadratic equations one shot",
+        "class 10 maths chapter 2 quadratic equations one shot",
+        "class 10 maths quadratic equations one shot",
+        "class 10 maths quadratic equations one shot revision",
+        "class 10th maths chapter quadratic equations one shot",
+        "ncert class 10 maths quadratic equations one shot",
+        "quadratic equations class 10 galaxy of maths one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 16
+        },
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 14
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 9
+        },
+        {
+          "type": "trick_shortcut",
+          "label": "Trick Shortcut",
+          "count": 4
+        },
+        {
+          "type": "word_problems",
+          "label": "Word Problems",
+          "count": 2
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 18
+        },
+        {
+          "book": "together_with_full_marks",
+          "count": 1
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 1
+        }
+      ],
+      "student_request_subtags": [
+        "concept_confusion",
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 13,
+        "marks": 8,
+        "marks_share_pct": 1.8,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 36,
+        "avg_views_per_day": 5731.3,
+        "caption_coverage_pct": 41.7,
+        "request_comments": 255
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 icse maths quadratic equations one shot",
+          "class 10 maths chapter 2 quadratic equations one shot",
+          "class 10 maths quadratic equations one shot",
+          "class 10 maths quadratic equations one shot revision",
+          "class 10th maths chapter quadratic equations one shot"
+        ],
+        "tag_seeds": [
+          "class 10 maths quadratic equations",
+          "class 10 maths ch 4",
+          "ncert class 10 maths",
+          "class 10 icse maths quadratic equations one shot",
+          "class 10 maths chapter 2 quadratic equations one shot",
+          "class 10 maths quadratic equations one shot",
+          "class 10 maths quadratic equations one shot revision",
+          "class 10th maths chapter quadratic equations one shot",
+          "ncert class 10 maths quadratic equations one shot"
+        ],
+        "tag_seeds_safe_len": 397,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on NCERT Exercise Solutions (Quadratic Equations)",
+          "10-sec visual check on Most Repeated / Important Qs (Quadratic Equations)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Quadratic Equations)"
+        ]
+      }
+    },
+    "arithmetic_progressions": {
+      "slug": "arithmetic_progressions",
+      "title": "Arithmetic Progressions",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "priority_score": 79,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Arithmetic Progressions)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (2.1% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "21 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 icse maths arithmetic progression one shot",
+        "class 10 maths 1 arithmetic progression one shot",
+        "class 10 maths 1 chapter 3 arithmetic progression one shot",
+        "class 10 maths arithmetic progression one shot",
+        "class 10 maths arithmetic progression one shot revision"
+      ],
+      "autocomplete_queries": [
+        "class 10 icse maths arithmetic progression one shot",
+        "class 10 maths 1 arithmetic progression one shot",
+        "class 10 maths 1 chapter 3 arithmetic progression one shot",
+        "class 10 maths arithmetic progression one shot",
+        "class 10 maths arithmetic progression one shot revision",
+        "class 10 maths arithmetic sequence and algebra one shot",
+        "class 10 maths arithmetic sequence one shot",
+        "class 10 maths ch 5 arithmetic progression one shot",
+        "class 10 maths chapter 1 arithmetic sequences one shot",
+        "exam winner class 10 maths arithmetic sequence one shot",
+        "ncert class 10 maths chapter arithmetic progression one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 21
+        },
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 12
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 9
+        },
+        {
+          "type": "trick_shortcut",
+          "label": "Trick Shortcut",
+          "count": 3
+        },
+        {
+          "type": "sample_paper_exam",
+          "label": "Sample Paper / Exam Qs",
+          "count": 2
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 24
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 4
+        },
+        {
+          "book": "together_with_full_marks",
+          "count": 2
+        },
+        {
+          "book": "oswaal",
+          "count": 2
+        }
+      ],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 14,
+        "marks": 9,
+        "marks_share_pct": 2.1,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 44,
+        "avg_views_per_day": 5318.7,
+        "caption_coverage_pct": 38.6,
+        "request_comments": 282
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 icse maths arithmetic progression one shot",
+          "class 10 maths 1 arithmetic progression one shot",
+          "class 10 maths 1 chapter 3 arithmetic progression one shot",
+          "class 10 maths arithmetic progression one shot",
+          "class 10 maths arithmetic progression one shot revision"
+        ],
+        "tag_seeds": [
+          "class 10 maths arithmetic progressions",
+          "class 10 maths ch 5",
+          "ncert class 10 maths",
+          "class 10 icse maths arithmetic progression one shot",
+          "class 10 maths 1 arithmetic progression one shot",
+          "class 10 maths 1 chapter 3 arithmetic progression one shot",
+          "class 10 maths arithmetic progression one shot",
+          "class 10 maths arithmetic progression one shot revision",
+          "class 10 maths arithmetic sequence and algebra one shot"
+        ],
+        "tag_seeds_safe_len": 416,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on NCERT Exercise Solutions (Arithmetic Progressions)",
+          "10-sec visual check on Most Repeated / Important Qs (Arithmetic Progressions)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Arithmetic Progressions)"
+        ]
+      }
+    },
+    "triangles": {
+      "slug": "triangles",
+      "title": "Triangles",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "priority_score": 82,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Triangles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (5.3% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "hard_questions",
+          "label": "Add Single Hard Q / Visual Proof (Tier 1)",
+          "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "18 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 maths chapter triangle one shot revision",
+        "class 10 maths similar triangle one shot",
+        "class 10 maths triangles one shot",
+        "class 10 maths triangles one shot in hindi",
+        "class 10 maths triangles one shot ncert"
+      ],
+      "autocomplete_queries": [
+        "class 10 maths chapter triangle one shot revision",
+        "class 10 maths similar triangle one shot",
+        "class 10 maths triangles one shot",
+        "class 10 maths triangles one shot in hindi",
+        "class 10 maths triangles one shot ncert",
+        "class 10 maths triangles one shot revision",
+        "class 10 maths triangles one shot tamil",
+        "ncert class 10 maths chapter triangles one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 18
+        },
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 17
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 13
+        },
+        {
+          "type": "proof_theorem",
+          "label": "Visual Proofs & Theorems",
+          "count": 5
+        },
+        {
+          "type": "trick_shortcut",
+          "label": "Trick Shortcut",
+          "count": 4
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 23
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 3
+        }
+      ],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 19,
+        "marks": 23,
+        "marks_share_pct": 5.3,
+        "redraw_count": 3,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 47,
+        "avg_views_per_day": 5293.1,
+        "caption_coverage_pct": 36.2,
+        "request_comments": 279
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 maths chapter triangle one shot revision",
+          "class 10 maths similar triangle one shot",
+          "class 10 maths triangles one shot",
+          "class 10 maths triangles one shot in hindi",
+          "class 10 maths triangles one shot ncert"
+        ],
+        "tag_seeds": [
+          "class 10 maths triangles",
+          "class 10 maths ch 6",
+          "ncert class 10 maths",
+          "class 10 maths chapter triangle one shot revision",
+          "class 10 maths similar triangle one shot",
+          "class 10 maths triangles one shot",
+          "class 10 maths triangles one shot in hindi",
+          "class 10 maths triangles one shot ncert",
+          "class 10 maths triangles one shot revision",
+          "class 10 maths triangles one shot tamil",
+          "ncert class 10 maths chapter triangles one shot"
+        ],
+        "tag_seeds_safe_len": 426,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on NCERT Exercise Solutions (Triangles)",
+          "10-sec visual check on Most Repeated / Important Qs (Triangles)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Triangles)"
+        ]
+      }
+    },
+    "coordinate_geometry": {
+      "slug": "coordinate_geometry",
+      "title": "Coordinate Geometry",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "priority_score": 81,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Coordinate Geometry)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (4.8% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "18 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 maths coordinate geometry one shot",
+        "class 10 maths coordinate geometry one shot revision",
+        "class 10 opt math coordinate geometry one shot",
+        "class 10th maths 2 coordinate geometry one shot",
+        "coordinate geometry class 10 galaxy of maths one shot"
+      ],
+      "autocomplete_queries": [
+        "class 10 maths coordinate geometry one shot",
+        "class 10 maths coordinate geometry one shot revision",
+        "class 10 opt math coordinate geometry one shot",
+        "class 10th maths 2 coordinate geometry one shot",
+        "coordinate geometry class 10 galaxy of maths one shot",
+        "ncert class 10 maths chapter coordinate geometry one shot",
+        "ncert class 10 maths coordinate geometry one shot",
+        "xylem class 10 maths coordinate geometry one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 18
+        },
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 12
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 9
+        },
+        {
+          "type": "sample_paper_exam",
+          "label": "Sample Paper / Exam Qs",
+          "count": 2
+        },
+        {
+          "type": "mcq_objective",
+          "label": "Mcq Objective",
+          "count": 2
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 21
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 2
+        },
+        {
+          "book": "oswaal",
+          "count": 1
+        }
+      ],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 18,
+        "marks": 21,
+        "marks_share_pct": 4.8,
+        "redraw_count": 2,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 36,
+        "avg_views_per_day": 4764.4,
+        "caption_coverage_pct": 38.9,
+        "request_comments": 226
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 maths coordinate geometry one shot",
+          "class 10 maths coordinate geometry one shot revision",
+          "class 10 opt math coordinate geometry one shot",
+          "class 10th maths 2 coordinate geometry one shot",
+          "coordinate geometry class 10 galaxy of maths one shot"
+        ],
+        "tag_seeds": [
+          "class 10 maths coordinate geometry",
+          "class 10 maths ch 7",
+          "ncert class 10 maths",
+          "class 10 maths coordinate geometry one shot",
+          "class 10 maths coordinate geometry one shot revision",
+          "class 10 opt math coordinate geometry one shot",
+          "class 10th maths 2 coordinate geometry one shot",
+          "coordinate geometry class 10 galaxy of maths one shot",
+          "ncert class 10 maths chapter coordinate geometry one shot",
+          "ncert class 10 maths coordinate geometry one shot"
+        ],
+        "tag_seeds_safe_len": 449,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on NCERT Exercise Solutions (Coordinate Geometry)",
+          "10-sec visual check on Most Repeated / Important Qs (Coordinate Geometry)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Coordinate Geometry)"
+        ]
+      }
+    },
+    "introduction_to_trigonometry": {
+      "slug": "introduction_to_trigonometry",
+      "title": "Introduction to Trigonometry",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "priority_score": 83,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Introduction to Trigonometry)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (4.1% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "22 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "cbse class 10 maths trigonometry important questions",
+        "class 10 maths applications of trigonometry important questions",
+        "class 10 maths ch trigonometry extra questions",
+        "class 10 maths trigonometry extra questions",
+        "class 10 maths trigonometry imp questions"
+      ],
+      "autocomplete_queries": [
+        "cbse class 10 maths trigonometry important questions",
+        "class 10 maths applications of trigonometry important questions",
+        "class 10 maths ch trigonometry extra questions",
+        "class 10 maths trigonometry extra questions",
+        "class 10 maths trigonometry imp questions",
+        "class 10 maths trigonometry important questions",
+        "class 10 maths trigonometry one shot",
+        "class 10 maths trigonometry one shot 2026",
+        "class 10 maths trigonometry one shot in hindi",
+        "class 10 maths trigonometry one shot ncert",
+        "class 10 maths trigonometry one shot rapid revision",
+        "class 10 maths trigonometry one shot revision"
+      ],
+      "top_question_types": [
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 22
+        },
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 18
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 12
+        },
+        {
+          "type": "trick_shortcut",
+          "label": "Trick Shortcut",
+          "count": 10
+        },
+        {
+          "type": "sample_paper_exam",
+          "label": "Sample Paper / Exam Qs",
+          "count": 4
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 26
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 5
+        },
+        {
+          "book": "together_with_full_marks",
+          "count": 1
+        }
+      ],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 12,
+        "marks": 18,
+        "marks_share_pct": 4.1,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 52,
+        "avg_views_per_day": 5962.4,
+        "caption_coverage_pct": 36.5,
+        "request_comments": 306
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "cbse class 10 maths trigonometry important questions",
+          "class 10 maths applications of trigonometry important questions",
+          "class 10 maths ch trigonometry extra questions",
+          "class 10 maths trigonometry extra questions",
+          "class 10 maths trigonometry imp questions"
+        ],
+        "tag_seeds": [
+          "class 10 maths introduction to trigonometry",
+          "class 10 maths ch 8",
+          "ncert class 10 maths",
+          "cbse class 10 maths trigonometry important questions",
+          "class 10 maths applications of trigonometry important questions",
+          "class 10 maths ch trigonometry extra questions",
+          "class 10 maths trigonometry extra questions",
+          "class 10 maths trigonometry imp questions",
+          "class 10 maths trigonometry important questions",
+          "class 10 maths trigonometry one shot"
+        ],
+        "tag_seeds_safe_len": 439,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on NCERT Exercise Solutions (Introduction to Trigonometry)",
+          "10-sec visual check on Most Repeated / Important Qs (Introduction to Trigonometry)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Introduction to Trigonometry)"
+        ]
+      }
+    },
+    "applications_of_trigonometry": {
+      "slug": "applications_of_trigonometry",
+      "title": "Some Applications of Trigonometry",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "priority_score": 66,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Some Applications of Trigonometry)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (3.4% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "3 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 icse maths height and distance one shot",
+        "class 10 maths height and distance one shot"
+      ],
+      "autocomplete_queries": [
+        "class 10 icse maths height and distance one shot",
+        "class 10 maths height and distance one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 12
+        },
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 3
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 2
+        },
+        {
+          "type": "practice_extra_numericals",
+          "label": "Practice Extra Numericals",
+          "count": 2
+        },
+        {
+          "type": "sample_paper_exam",
+          "label": "Sample Paper / Exam Qs",
+          "count": 1
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 4
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 2
+        }
+      ],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 8,
+        "marks": 15,
+        "marks_share_pct": 3.4,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 17,
+        "avg_views_per_day": 9858.6,
+        "caption_coverage_pct": 64.7,
+        "request_comments": 181
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 icse maths height and distance one shot",
+          "class 10 maths height and distance one shot"
+        ],
+        "tag_seeds": [
+          "class 10 maths some applications of trigonometry",
+          "class 10 maths ch 9",
+          "ncert class 10 maths",
+          "class 10 icse maths height and distance one shot",
+          "class 10 maths height and distance one shot",
+          "class 10 some applications of trigonometry most repeated / important qs",
+          "class 10 some applications of trigonometry ncert exercise solutions",
+          "class 10 some applications of trigonometry previous year questions (pyqs)"
+        ],
+        "tag_seeds_safe_len": 412,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on Most Repeated / Important Qs (Some Applications of Trigonometry)",
+          "10-sec visual check on NCERT Exercise Solutions (Some Applications of Trigonometry)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Some Applications of Trigonometry)"
+        ]
+      }
+    },
+    "circles": {
+      "slug": "circles",
+      "title": "Circles",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "priority_score": 94,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Circles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (14.5% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "hard_questions",
+          "label": "Add Single Hard Q / Visual Proof (Tier 1)",
+          "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "14 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 maths chapter circles one shot revision",
+        "class 10 maths circles one shot",
+        "class 10 maths circles one shot in hindi",
+        "class 10 maths circles one shot in tamil",
+        "class 10 maths circles one shot ncert"
+      ],
+      "autocomplete_queries": [
+        "class 10 maths chapter circles one shot revision",
+        "class 10 maths circles one shot",
+        "class 10 maths circles one shot in hindi",
+        "class 10 maths circles one shot in tamil",
+        "class 10 maths circles one shot ncert",
+        "class 10th maths circles one shot",
+        "ncert class 10 maths chapter circles one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 17
+        },
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 14
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 7
+        },
+        {
+          "type": "proof_theorem",
+          "label": "Visual Proofs & Theorems",
+          "count": 5
+        },
+        {
+          "type": "trick_shortcut",
+          "label": "Trick Shortcut",
+          "count": 4
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 18
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 6
+        }
+      ],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 58,
+        "marks": 63,
+        "marks_share_pct": 14.5,
+        "redraw_count": 8,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 39,
+        "avg_views_per_day": 6179.4,
+        "caption_coverage_pct": 35.9,
+        "request_comments": 219
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 maths chapter circles one shot revision",
+          "class 10 maths circles one shot",
+          "class 10 maths circles one shot in hindi",
+          "class 10 maths circles one shot in tamil",
+          "class 10 maths circles one shot ncert"
+        ],
+        "tag_seeds": [
+          "class 10 maths circles",
+          "class 10 maths ch 10",
+          "ncert class 10 maths",
+          "class 10 maths chapter circles one shot revision",
+          "class 10 maths circles one shot",
+          "class 10 maths circles one shot in hindi",
+          "class 10 maths circles one shot in tamil",
+          "class 10 maths circles one shot ncert",
+          "class 10th maths circles one shot",
+          "ncert class 10 maths chapter circles one shot",
+          "class 10 circles most repeated / important qs"
+        ],
+        "tag_seeds_safe_len": 413,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on Most Repeated / Important Qs (Circles)",
+          "10-sec visual check on NCERT Exercise Solutions (Circles)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Circles)"
+        ]
+      }
+    },
+    "areas_related_to_circles": {
+      "slug": "areas_related_to_circles",
+      "title": "Areas Related to Circles",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "priority_score": 63,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Areas Related to Circles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (0.7% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "2 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 maths areas related to circles one shot",
+        "class 10 maths ch 11 areas related to circle one shot",
+        "class 10 maths ch area related to circles one shot",
+        "class 10 maths chapter 11 areas related to circles one shot",
+        "class 10th maths area related to circles one shot"
+      ],
+      "autocomplete_queries": [
+        "class 10 maths areas related to circles one shot",
+        "class 10 maths ch 11 areas related to circle one shot",
+        "class 10 maths ch area related to circles one shot",
+        "class 10 maths chapter 11 areas related to circles one shot",
+        "class 10th maths area related to circles one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 12
+        },
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 2
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 1
+        },
+        {
+          "type": "sample_paper_exam",
+          "label": "Sample Paper / Exam Qs",
+          "count": 1
+        },
+        {
+          "type": "trick_shortcut",
+          "label": "Trick Shortcut",
+          "count": 1
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 3
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 2
+        }
+      ],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 3,
+        "marks": 3,
+        "marks_share_pct": 0.7,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 19,
+        "avg_views_per_day": 10031.9,
+        "caption_coverage_pct": 63.2,
+        "request_comments": 199
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 maths areas related to circles one shot",
+          "class 10 maths ch 11 areas related to circle one shot",
+          "class 10 maths ch area related to circles one shot",
+          "class 10 maths chapter 11 areas related to circles one shot",
+          "class 10th maths area related to circles one shot"
+        ],
+        "tag_seeds": [
+          "class 10 maths areas related to circles",
+          "class 10 maths ch 11",
+          "ncert class 10 maths",
+          "class 10 maths areas related to circles one shot",
+          "class 10 maths ch 11 areas related to circle one shot",
+          "class 10 maths ch area related to circles one shot",
+          "class 10 maths chapter 11 areas related to circles one shot",
+          "class 10th maths area related to circles one shot",
+          "class 10 areas related to circles most repeated / important qs"
+        ],
+        "tag_seeds_safe_len": 426,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on Most Repeated / Important Qs (Areas Related to Circles)",
+          "10-sec visual check on NCERT Exercise Solutions (Areas Related to Circles)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Areas Related to Circles)"
+        ]
+      }
+    },
+    "surface_areas_volumes": {
+      "slug": "surface_areas_volumes",
+      "title": "Surface Areas and Volumes",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "priority_score": 65,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Surface Areas and Volumes)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (2.1% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "11 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 maths ch surface area and volume one shot",
+        "class 10 maths surface areas and volumes one shot",
+        "class 10th maths surface area and volumes one shot"
+      ],
+      "autocomplete_queries": [
+        "class 10 maths ch surface area and volume one shot",
+        "class 10 maths surface areas and volumes one shot",
+        "class 10th maths surface area and volumes one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 12
+        },
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 11
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 7
+        },
+        {
+          "type": "sample_paper_exam",
+          "label": "Sample Paper / Exam Qs",
+          "count": 3
+        },
+        {
+          "type": "olympiad_foundation",
+          "label": "Olympiad Foundation",
+          "count": 2
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 15
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 4
+        }
+      ],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 16,
+        "marks": 9,
+        "marks_share_pct": 2.1,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 28,
+        "avg_views_per_day": 6277.3,
+        "caption_coverage_pct": 46.4,
+        "request_comments": 222
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 maths ch surface area and volume one shot",
+          "class 10 maths surface areas and volumes one shot",
+          "class 10th maths surface area and volumes one shot"
+        ],
+        "tag_seeds": [
+          "class 10 maths surface areas and volumes",
+          "class 10 maths ch 12",
+          "ncert class 10 maths",
+          "class 10 maths ch surface area and volume one shot",
+          "class 10 maths surface areas and volumes one shot",
+          "class 10th maths surface area and volumes one shot",
+          "class 10 surface areas and volumes most repeated / important qs",
+          "class 10 surface areas and volumes ncert exercise solutions",
+          "class 10 surface areas and volumes previous year questions (pyqs)"
+        ],
+        "tag_seeds_safe_len": 442,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on Most Repeated / Important Qs (Surface Areas and Volumes)",
+          "10-sec visual check on NCERT Exercise Solutions (Surface Areas and Volumes)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Surface Areas and Volumes)"
+        ]
+      }
+    },
+    "statistics": {
+      "slug": "statistics",
+      "title": "Statistics",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "priority_score": 89,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Statistics)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (10.1% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "8 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 maths statistics one shot",
+        "class 10 maths statistics one shot in hindi",
+        "class 10 maths statistics one shot in tamil",
+        "class 10 maths statistics one shot ncert",
+        "class 10 maths statistics one shot rapid revision"
+      ],
+      "autocomplete_queries": [
+        "class 10 maths statistics one shot",
+        "class 10 maths statistics one shot in hindi",
+        "class 10 maths statistics one shot in tamil",
+        "class 10 maths statistics one shot ncert",
+        "class 10 maths statistics one shot rapid revision",
+        "class 10 maths statistics one shot revision",
+        "ncert class 10 maths chapter statistics one shot"
+      ],
+      "top_question_types": [
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 16
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 8
+        },
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 8
+        },
+        {
+          "type": "trick_shortcut",
+          "label": "Trick Shortcut",
+          "count": 5
+        },
+        {
+          "type": "sample_paper_exam",
+          "label": "Sample Paper / Exam Qs",
+          "count": 4
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 12
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 4
+        },
+        {
+          "book": "together_with_full_marks",
+          "count": 2
+        }
+      ],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 29,
+        "marks": 44,
+        "marks_share_pct": 10.1,
+        "redraw_count": 1,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 29,
+        "avg_views_per_day": 6130.9,
+        "caption_coverage_pct": 44.8,
+        "request_comments": 201
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 maths statistics one shot",
+          "class 10 maths statistics one shot in hindi",
+          "class 10 maths statistics one shot in tamil",
+          "class 10 maths statistics one shot ncert",
+          "class 10 maths statistics one shot rapid revision"
+        ],
+        "tag_seeds": [
+          "class 10 maths statistics",
+          "class 10 maths ch 13",
+          "ncert class 10 maths",
+          "class 10 maths statistics one shot",
+          "class 10 maths statistics one shot in hindi",
+          "class 10 maths statistics one shot in tamil",
+          "class 10 maths statistics one shot ncert",
+          "class 10 maths statistics one shot rapid revision",
+          "class 10 maths statistics one shot revision",
+          "ncert class 10 maths chapter statistics one shot",
+          "class 10 statistics most repeated / important qs"
+        ],
+        "tag_seeds_safe_len": 445,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on Most Repeated / Important Qs (Statistics)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Statistics)",
+          "10-sec visual check on NCERT Exercise Solutions (Statistics)"
+        ]
+      }
+    },
+    "probability": {
+      "slug": "probability",
+      "title": "Probability",
+      "ncert_chapter_no": 14,
+      "status": "missing",
+      "priority_score": 75,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Probability)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (4.1% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "ncert_solutions",
+          "label": "Add NCERT Exercise / Solved Examples",
+          "reason": "6 student/competitor mentions of NCERT exercises."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 10 cbse maths probability one shot",
+        "class 10 maths probability one shot",
+        "class 10 maths probability one shot ncert",
+        "class 10th math 1 probability one shot",
+        "icse class 10 maths probability one shot"
+      ],
+      "autocomplete_queries": [
+        "class 10 cbse maths probability one shot",
+        "class 10 maths probability one shot",
+        "class 10 maths probability one shot ncert",
+        "class 10th math 1 probability one shot",
+        "icse class 10 maths probability one shot",
+        "probability class 10 one shot galaxy of maths"
+      ],
+      "top_question_types": [
+        {
+          "type": "important_repeated",
+          "label": "Most Repeated / Important Qs",
+          "count": 12
+        },
+        {
+          "type": "ncert_exercise",
+          "label": "NCERT Exercise Solutions",
+          "count": 6
+        },
+        {
+          "type": "pyq",
+          "label": "Previous Year Questions (PYQs)",
+          "count": 5
+        },
+        {
+          "type": "practice_extra_numericals",
+          "label": "Practice Extra Numericals",
+          "count": 2
+        },
+        {
+          "type": "sample_paper_exam",
+          "label": "Sample Paper / Exam Qs",
+          "count": 2
+        }
+      ],
+      "top_books": [
+        {
+          "book": "ncert",
+          "count": 8
+        },
+        {
+          "book": "question_bank_sample_paper",
+          "count": 2
+        },
+        {
+          "book": "together_with_full_marks",
+          "count": 1
+        }
+      ],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": {
+        "question_count": 20,
+        "marks": 18,
+        "marks_share_pct": 4.1,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 23,
+        "avg_views_per_day": 6861.1,
+        "caption_coverage_pct": 52.2,
+        "request_comments": 184
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 10 cbse maths probability one shot",
+          "class 10 maths probability one shot",
+          "class 10 maths probability one shot ncert",
+          "class 10th math 1 probability one shot",
+          "icse class 10 maths probability one shot"
+        ],
+        "tag_seeds": [
+          "class 10 maths probability",
+          "class 10 maths ch 14",
+          "ncert class 10 maths",
+          "class 10 cbse maths probability one shot",
+          "class 10 maths probability one shot",
+          "class 10 maths probability one shot ncert",
+          "class 10th math 1 probability one shot",
+          "icse class 10 maths probability one shot",
+          "probability class 10 one shot galaxy of maths",
+          "class 10 probability most repeated / important qs",
+          "class 10 probability ncert exercise solutions"
+        ],
+        "tag_seeds_safe_len": 431,
+        "quiz_or_short_ideas": [
+          "10-sec visual check on Most Repeated / Important Qs (Probability)",
+          "10-sec visual check on NCERT Exercise Solutions (Probability)",
+          "10-sec visual check on Previous Year Questions (PYQs) (Probability)"
+        ]
+      }
+    }
+  }
+}

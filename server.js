@@ -82,6 +82,7 @@ app.get('/api/tracks/:trackId', (req, res) => {
   const idx = readJsonSafe(path.join(trackDir, 'dataset_index.json'));
   const autocomplete = readJsonSafe(path.join(trackDir, 'autocomplete.json'));
   const questionResearch = readJsonSafe(path.join(trackDir, 'question_research.json'));
+  const seoBrief = readJsonSafe(path.join(trackDir, 'seo_brief.json'));
   const questionReportMd = readTextSafe(path.join(trackDir, 'question_analysis_report.md'));
   const reportMd = readTextSafe(path.join(trackDir, 'analysis_report.md'));
   const summaryMd = readTextSafe(path.join(trackDir, 'summary.md'));
@@ -105,6 +106,7 @@ app.get('/api/tracks/:trackId', (req, res) => {
     chapterCoverage: idx?.chapter_coverage || null,
     autocomplete: autocomplete || null,
     questionResearch: questionResearch || null,
+    seoBrief: seoBrief || null,
     questionReportMd,
     reportMd,
     summaryMd,
@@ -135,6 +137,35 @@ app.get('/api/tracks/:trackId', (req, res) => {
       transcriptLangs: Array.isArray(cfg.transcript_langs) ? cfg.transcript_langs : ['en', 'hi'],
     },
   });
+});
+
+app.get('/api/tracks/:trackId/seo-brief', (req, res) => {
+  const trackId = String(req.params.trackId || '').replace(/[^a-z0-9_]/gi, '');
+  const tracksCfg = loadTracksConfig();
+  if (!trackId || !tracksCfg[trackId]) {
+    return res.status(404).json({ error: 'Track not found' });
+  }
+  const seoBrief = readJsonSafe(path.join(EXPORTS_DIR, trackId, 'seo_brief.json'));
+  if (!seoBrief) {
+    return res.status(404).json({ error: 'SEO brief not generated yet for this track' });
+  }
+  const chapterQuery = String(req.query.chapter || '').trim();
+  if (chapterQuery) {
+    const byNo = seoBrief.chapters_by_no || {};
+    const chaptersMap = seoBrief.chapters || {};
+    const slug = Object.hasOwn(byNo, chapterQuery) ? byNo[chapterQuery] : chapterQuery;
+    const ch = Object.hasOwn(chaptersMap, slug) ? chaptersMap[slug] : null;
+    if (!ch) {
+      return res.status(404).json({ error: `Chapter '${chapterQuery}' not found in ${trackId}` });
+    }
+    return res.json({
+      track_id: seoBrief.track_id,
+      generated_at: seoBrief.generated_at,
+      channel_snapshot: seoBrief.channel_snapshot,
+      chapter: ch,
+    });
+  }
+  res.json(seoBrief);
 });
 
 app.get('/api/papers', (_req, res) => {

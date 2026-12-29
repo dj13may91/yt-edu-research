@@ -24,6 +24,26 @@ import {
 
 marked.setOptions({ gfm: true, breaks: false });
 
+const SEO_CHECKLIST_KEY = 'yt_edu_seo_playlist_checklist_v1';
+
+function loadSeoChecklist() {
+  try {
+    const raw = localStorage.getItem(SEO_CHECKLIST_KEY);
+    const parsed = raw ? JSON.parse(raw) : {};
+    return parsed && typeof parsed === 'object' ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveSeoChecklist(map) {
+  try {
+    localStorage.setItem(SEO_CHECKLIST_KEY, JSON.stringify(map));
+  } catch {
+    // ignore storage quota / private mode errors
+  }
+}
+
 const state = {
   tracks: [],
   activeTrackId: null,
@@ -47,6 +67,9 @@ const state = {
   paperClassFilter: 'all',
   paperTypeFilter: 'all',
   paperStatusFilter: 'all',
+  seoStatusFilter: 'all',
+  seoSearch: '',
+  seoChecklist: loadSeoChecklist(),
 };
 
 function fmtTrackName(trackId) {
@@ -330,6 +353,7 @@ async function fetchPapers() {
 function renderTabs() {
   const tabs = [
     { id: 'analysis', label: 'Analysis' },
+    { id: 'seo', label: 'SEO & Gaps' },
     { id: 'papers', label: 'Papers' },
     { id: 'notes', label: 'My Notes' },
     { id: 'channels', label: 'Channels' },
@@ -337,10 +361,12 @@ function renderTabs() {
   ];
   const el = document.getElementById('tabs');
   if (!el) return;
+  el.setAttribute('role', 'tablist');
+  el.setAttribute('aria-label', 'Workspace sections');
   el.innerHTML = tabs
     .map(
       (t) =>
-        `<button class="tab ${state.activeTab === t.id ? 'active' : ''}" data-tab="${t.id}">${t.label}</button>`
+        `<button type="button" role="tab" aria-selected="${state.activeTab === t.id ? 'true' : 'false'}" class="tab ${state.activeTab === t.id ? 'active' : ''}" data-tab="${t.id}">${t.label}</button>`
     )
     .join('');
   el.querySelectorAll('.tab').forEach((btn) => {
@@ -1509,6 +1535,303 @@ function attachPapersHandlers() {
   }
 }
 
+let seoSearchTimer = null;
+
+function safeHttpUrl(url) {
+  const s = String(url || '').trim();
+  return /^https?:\/\//i.test(s) ? s : '#';
+}
+
+function copyTextToClipboard(text, label) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard
+      .writeText(text)
+      .then(() => setBanner('ok', `Copied ${label} to clipboard.`))
+      .catch(() => setBanner('info', `Clipboard blocked — copy manually from the snippet.`));
+  } else {
+    setBanner('info', `Clipboard unavailable in this browser context.`);
+  }
+}
+
+function renderSeoGapsTab(detail) {
+  const brief = detail.seoBrief;
+  if (!brief) {
+    return `
+      <div class="card">
+        <h3>SEO Brief &amp; Playlist Gaps</h3>
+        <p class="muted">No <code>seo_brief.json</code> generated for <strong>${esc(fmtTrackName(detail.trackId))}</strong> yet.</p>
+        <p class="small muted">Run <code>python3 -m src.seo_brief --sync-playlists --track ${esc(detail.trackId)}</code> to sync live playlists and build chapter gaps.</p>
+      </div>
+    `;
+  }
+
+  const snap = brief.channel_snapshot || {};
+  const summary = brief.summary || {};
+  const allChapters = Object.values(brief.chapters || {}).sort(
+    (a, b) => (b.priority_score || 0) - (a.priority_score || 0) || (a.ncert_chapter_no || 999) - (b.ncert_chapter_no || 999)
+  );
+  const q = state.seoSearch.trim().toLowerCase();
+  const filtered = allChapters.filter((ch) => {
+    if (state.seoStatusFilter !== 'all' && ch.status !== state.seoStatusFilter) return false;
+    if (q) {
+      const hay = [
+        ch.title,
+        ch.slug,
+        ...(ch.autocomplete_queries || []),
+        ...(ch.recommended_additions || []).map((r) => r.label),
+      ]
+        .join(' ')
+        .toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  const ghCmd = `gh api repos/dj13may91/yt-edu-research/contents/data/exports/${detail.trackId}/seo_brief.json --jq '.content' | base64 -d`;
+
+  return `
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-val">${summary.covered_chapters ?? 0} / ${summary.total_chapters ?? 0}</div>
+        <div class="stat-lbl">Chapters Covered</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">${summary.partial_chapters ?? 0}</div>
+        <div class="stat-lbl">Partial (Needs Formats)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">${summary.missing_chapters ?? 0}</div>
+        <div class="stat-lbl">Missing Playlists</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-val">${summary.total_recommended_additions ?? 0}</div>
+        <div class="stat-lbl">Recommended Additions</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="policy-row">
+        <div>
+          <h3 style="margin:0 0 4px;">Frame Sutra Playlist Sync &amp; SEO Bridge</h3>
+          <p class="small muted" style="margin:0;">
+            Channel: <strong>${esc(snap.channel_title || 'Frame Sutra')}</strong> (${esc(snap.channel_handle || '@motionpadhai')})
+            · <strong>${snap.matched_playlist_count ?? 0}</strong> matched playlists
+            · <strong>${snap.matched_video_count ?? 0}</strong> videos
+            ${snap.visibility_scope === 'public_only' ? '· <span class="tag tag-muted">Public playlists only</span>' : ''}
+            ${snap.synced_at ? `· Synced ${esc(String(snap.synced_at).slice(0, 10))}` : ''}
+          </p>
+        </div>
+        <button type="button" id="btn-copy-gh-cmd" class="btn btn-secondary">Copy SEO Skill Pull Command</button>
+      </div>
+      <div class="seo-cmd-box">
+        <code class="mono">${esc(ghCmd)}</code>
+      </div>
+    </div>
+
+    <div class="card mt-16">
+      <div class="filter-bar">
+        <input id="seo-search" type="search" placeholder="Search chapter, query, or gap..." value="${esc(state.seoSearch)}" />
+        <select id="seo-status-filter" aria-label="Filter by playlist coverage status">
+          <option value="all" ${state.seoStatusFilter === 'all' ? 'selected' : ''}>All chapters (${allChapters.length})</option>
+          <option value="missing" ${state.seoStatusFilter === 'missing' ? 'selected' : ''}>Missing public playlist (${summary.missing_chapters ?? 0})</option>
+          <option value="partial" ${state.seoStatusFilter === 'partial' ? 'selected' : ''}>Partial / expand (${summary.partial_chapters ?? 0})</option>
+          <option value="covered" ${state.seoStatusFilter === 'covered' ? 'selected' : ''}>Covered (${summary.covered_chapters ?? 0})</option>
+          ${(summary.unknown_chapters ?? 0) > 0 ? `<option value="unknown" ${state.seoStatusFilter === 'unknown' ? 'selected' : ''}>Fetch incomplete (${summary.unknown_chapters})</option>` : ''}
+        </select>
+      </div>
+
+      <p class="muted small mt-12">Showing ${filtered.length} of ${allChapters.length} chapters (sorted by Priority Score)</p>
+
+      <div tabindex="0" role="region" aria-label="Playlist Gaps and SEO Brief" class="seo-table-wrap table-wrap mt-12">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Chapter &amp; Priority</th>
+              <th scope="col">Current FS Playlists</th>
+              <th scope="col">Missing / Recommended to Add</th>
+              <th scope="col">SEO Keywords, Tags &amp; Demand</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${
+              filtered.length === 0
+                ? '<tr><td colspan="4" class="muted">No chapters match these filters.</td></tr>'
+                : filtered
+                    .map((ch) => {
+                      const statusBadge =
+                        ch.status === 'covered'
+                          ? '<span class="tag tag-ok">Covered</span>'
+                          : ch.status === 'partial'
+                            ? '<span class="tag tag-warn">Partial</span>'
+                            : ch.status === 'unknown'
+                              ? '<span class="tag tag-muted">Fetch Incomplete</span>'
+                              : '<span class="tag tag-danger">Missing (Public)</span>';
+                      const checkKey = `${detail.trackId}::${ch.slug}`;
+                      const isPlanned = Boolean(state.seoChecklist[checkKey]);
+                      const playlists = ch.fs_coverage?.playlists || [];
+                      const recs = ch.recommended_additions || [];
+                      const queries = (ch.autocomplete_queries || []).slice(0, 4);
+                      const qTypes = (ch.top_question_types || []).slice(0, 3);
+                      const exam = ch.exam_weightage;
+
+                      return `
+                        <tr>
+                          <th scope="row">
+                            <div>${ch.ncert_chapter_no ? `Ch ${esc(ch.ncert_chapter_no)}: ` : ''}${esc(ch.title)}</div>
+                            <div class="mt-12" style="margin-top:6px;">
+                              ${statusBadge}
+                              <span class="tag">Priority ${esc(ch.priority_score)}/100</span>
+                            </div>
+                            <div class="seo-actions">
+                              <button type="button" class="toggle-btn ${isPlanned ? 'on' : 'off'} btn-seo-plan" data-slug="${esc(ch.slug)}">
+                                ${isPlanned ? 'Queued / Planned' : 'Mark Planned'}
+                              </button>
+                            </div>
+                          </th>
+                          <td data-label="Current FS Playlists">
+                            ${
+                              playlists.length === 0
+                                ? '<span class="muted small">Not in any public Frame Sutra playlist yet</span>'
+                                : playlists
+                                    .map(
+                                      (p) => `
+                                    <div class="small" style="margin-bottom:6px;">
+                                      <a href="${esc(safeHttpUrl(p.url))}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>
+                                      <div class="muted">${p.fetch_status && p.fetch_status !== 'ok' ? `Fetch ${esc(p.fetch_status)} (re-sync)` : `${esc(p.video_count ?? 0)} videos`}${p.is_shorts_playlist ? ' · Shorts' : ''}</div>
+                                    </div>
+                                  `
+                                    )
+                                    .join('')
+                            }
+                          </td>
+                          <td data-label="Missing / Recommended to Add">
+                            ${
+                              recs.length === 0
+                                ? '<span class="tag tag-ok">All core formats present</span>'
+                                : `<ul class="seo-rec-list">${recs
+                                    .map(
+                                      (r) => `
+                                    <li class="seo-rec-item">
+                                      <span class="tag ${r.priority === 'high' ? 'tag-danger' : 'tag-status'}">${esc(r.priority)}</span>
+                                      <strong>${esc(r.label)}</strong>
+                                      <div class="muted">${esc(r.reason)}</div>
+                                    </li>
+                                  `
+                                    )
+                                    .join('')}</ul>`
+                            }
+                            ${
+                              (ch.uncovered_queries || []).length
+                                ? `<div class="small muted" style="margin-top:8px;"><strong>Uncovered search queries:</strong> ${ch.uncovered_queries
+                                    .slice(0, 3)
+                                    .map((uq) => `<code>${esc(uq)}</code>`)
+                                    .join(', ')}</div>`
+                                : ''
+                            }
+                          </td>
+                          <td data-label="SEO Keywords, Tags & Demand">
+                            ${
+                              exam
+                                ? `<div class="small" style="margin-bottom:6px;"><span class="tag tag-warn">Exam: ${esc(exam.marks_share_pct)}% marks (${esc(exam.question_count)} Qs)</span></div>`
+                                : ''
+                            }
+                            ${
+                              qTypes.length
+                                ? `<div class="small" style="margin-bottom:6px;">${qTypes
+                                    .map((qt) => `<span class="tag">${esc(qt.label)} (${esc(qt.count)})</span>`)
+                                    .join(' ')}</div>`
+                                : ''
+                            }
+                            ${
+                              queries.length
+                                ? `<div class="small muted" style="margin-bottom:6px;"><strong>Top queries:</strong> ${queries.map((x) => esc(x)).join(' · ')}</div>`
+                                : '<div class="small muted">No autocomplete queries fetched yet.</div>'
+                            }
+                            <div class="seo-actions">
+                              <button type="button" class="btn-xs btn-copy-tags" data-slug="${esc(ch.slug)}">Copy Tags (${(ch.seo_packaging_hints?.tag_seeds || []).length})</button>
+                              <button type="button" class="btn-xs btn-copy-brief" data-slug="${esc(ch.slug)}">Copy Chapter JSON</button>
+                            </div>
+                          </td>
+                        </tr>
+                      `;
+                    })
+                    .join('')
+            }
+          </tbody>
+        </table>
+      </div>
+    </div>
+  `;
+}
+
+function attachSeoGapsHandlers(detail) {
+  const brief = detail.seoBrief;
+  if (!brief) return;
+
+  const copyGhBtn = document.getElementById('btn-copy-gh-cmd');
+  if (copyGhBtn) {
+    copyGhBtn.addEventListener('click', () => {
+      const cmd = `gh api repos/dj13may91/yt-edu-research/contents/data/exports/${detail.trackId}/seo_brief.json --jq '.content' | base64 -d`;
+      copyTextToClipboard(cmd, 'SEO skill pull command');
+    });
+  }
+
+  const search = document.getElementById('seo-search');
+  if (search) {
+    search.addEventListener('input', (e) => {
+      state.seoSearch = e.target.value;
+      const pos = e.target.selectionStart;
+      if (seoSearchTimer) clearTimeout(seoSearchTimer);
+      seoSearchTimer = setTimeout(() => {
+        renderMain();
+        const next = document.getElementById('seo-search');
+        if (next) {
+          next.focus();
+          if (typeof pos === 'number') next.setSelectionRange(pos, pos);
+        }
+      }, 150);
+    });
+  }
+
+  const statusSel = document.getElementById('seo-status-filter');
+  if (statusSel) {
+    statusSel.addEventListener('change', (e) => {
+      state.seoStatusFilter = e.target.value;
+      renderMain();
+    });
+  }
+
+  document.querySelectorAll('.btn-seo-plan').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const slug = btn.dataset.slug;
+      const key = `${detail.trackId}::${slug}`;
+      if (state.seoChecklist[key]) {
+        delete state.seoChecklist[key];
+      } else {
+        state.seoChecklist[key] = { plannedAt: new Date().toISOString() };
+      }
+      saveSeoChecklist(state.seoChecklist);
+      renderMain();
+    });
+  });
+
+  document.querySelectorAll('.btn-copy-tags').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const ch = brief.chapters?.[btn.dataset.slug];
+      const tags = ch?.seo_packaging_hints?.tag_seeds || [];
+      copyTextToClipboard(tags.join(', '), `${ch?.title || 'chapter'} tags`);
+    });
+  });
+
+  document.querySelectorAll('.btn-copy-brief').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const ch = brief.chapters?.[btn.dataset.slug];
+      if (!ch) return;
+      copyTextToClipboard(JSON.stringify(ch, null, 2), `${ch.title} SEO JSON`);
+    });
+  });
+}
+
 function renderMain() {
   const el = document.getElementById('main-content');
   if (!el) return;
@@ -1523,7 +1846,11 @@ function renderMain() {
   }
   const detail = state.trackDetail;
   if (state.activeTab === 'analysis') el.innerHTML = renderAnalysisTab(detail);
-  else if (state.activeTab === 'notes') el.innerHTML = renderNotesTab(detail);
+  else if (state.activeTab === 'seo') {
+    el.innerHTML = renderSeoGapsTab(detail);
+    attachSeoGapsHandlers(detail);
+    return;
+  } else if (state.activeTab === 'notes') el.innerHTML = renderNotesTab(detail);
   else if (state.activeTab === 'channels') el.innerHTML = renderChannelsTab(detail);
   else if (state.activeTab === 'settings') el.innerHTML = renderSettingsTab(detail);
   attachMainHandlers(detail);

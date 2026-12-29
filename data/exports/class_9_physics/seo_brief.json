@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "track_id": "class_9_physics",
+  "generated_at": "2026-12-29T11:43:32+00:00",
+  "channel_snapshot": {
+    "channel_handle": "@motionpadhai",
+    "channel_title": "Frame Sutra",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
+    "matched_playlist_count": 0,
+    "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
+    "playlists": []
+  },
+  "summary": {
+    "total_chapters": 5,
+    "covered_chapters": 0,
+    "partial_chapters": 0,
+    "missing_chapters": 5,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 15,
+    "top_priority_gaps": [
+      {
+        "slug": "motion",
+        "title": "Motion",
+        "ncert_chapter_no": 7,
+        "status": "missing",
+        "priority_score": 50,
+        "top_action": "Create or Publish Chapter Playlist (Motion)"
+      },
+      {
+        "slug": "sound",
+        "title": "Sound",
+        "ncert_chapter_no": 11,
+        "status": "missing",
+        "priority_score": 46,
+        "top_action": "Create or Publish Chapter Playlist (Sound)"
+      },
+      {
+        "slug": "force_and_laws_of_motion",
+        "title": "Force and Laws of Motion",
+        "ncert_chapter_no": 8,
+        "status": "missing",
+        "priority_score": 44,
+        "top_action": "Create or Publish Chapter Playlist (Force and Laws of Motion)"
+      },
+      {
+        "slug": "gravitation",
+        "title": "Gravitation",
+        "ncert_chapter_no": 9,
+        "status": "missing",
+        "priority_score": 43,
+        "top_action": "Create or Publish Chapter Playlist (Gravitation)"
+      },
+      {
+        "slug": "work_and_energy",
+        "title": "Work and Energy",
+        "ncert_chapter_no": 10,
+        "status": "missing",
+        "priority_score": 40,
+        "top_action": "Create or Publish Chapter Playlist (Work and Energy)"
+      }
+    ]
+  },
+  "chapters_by_no": {
+    "7": "motion",
+    "8": "force_and_laws_of_motion",
+    "9": "gravitation",
+    "10": "work_and_energy",
+    "11": "sound"
+  },
+  "chapters": {
+    "motion": {
+      "slug": "motion",
+      "title": "Motion",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "priority_score": 50,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Motion)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "notes_pdf_request",
+        "missing_example_or_pyq"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 28,
+        "avg_views_per_day": 8683.5,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 234
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Motion"
+        ],
+        "tag_seeds": [
+          "class 9 physics motion",
+          "class 9 physics ch 7",
+          "ncert class 9 physics"
+        ],
+        "tag_seeds_safe_len": 71,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "force_and_laws_of_motion": {
+      "slug": "force_and_laws_of_motion",
+      "title": "Force and Laws of Motion",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "priority_score": 44,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Force and Laws of Motion)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "next_part",
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 9,
+        "avg_views_per_day": 7790.3,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 29
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Force and Laws of Motion"
+        ],
+        "tag_seeds": [
+          "class 9 physics force and laws of motion",
+          "class 9 physics ch 8",
+          "ncert class 9 physics"
+        ],
+        "tag_seeds_safe_len": 89,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "gravitation": {
+      "slug": "gravitation",
+      "title": "Gravitation",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "priority_score": 43,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Gravitation)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 8,
+        "avg_views_per_day": 5538.6,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 8
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Gravitation"
+        ],
+        "tag_seeds": [
+          "class 9 physics gravitation",
+          "class 9 physics ch 9",
+          "ncert class 9 physics"
+        ],
+        "tag_seeds_safe_len": 76,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "work_and_energy": {
+      "slug": "work_and_energy",
+      "title": "Work and Energy",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "priority_score": 40,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Work and Energy)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "syllabus_mismatch",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 5,
+        "avg_views_per_day": 11521.1,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 27
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Work and Energy"
+        ],
+        "tag_seeds": [
+          "class 9 physics work and energy",
+          "class 9 physics ch 10",
+          "ncert class 9 physics"
+        ],
+        "tag_seeds_safe_len": 81,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "sound": {
+      "slug": "sound",
+      "title": "Sound",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "priority_score": 46,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Sound)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "notes_pdf_request",
+        "quality_issue"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 11,
+        "avg_views_per_day": 5359.1,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 64
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Sound"
+        ],
+        "tag_seeds": [
+          "class 9 physics sound",
+          "class 9 physics ch 11",
+          "ncert class 9 physics"
+        ],
+        "tag_seeds_safe_len": 71,
+        "quiz_or_short_ideas": []
+      }
+    }
+  }
+}

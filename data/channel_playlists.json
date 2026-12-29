@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "visibility_scope": "public_only",
+  "synced_at": "2026-12-29T11:43:31+00:00",
+  "channel_handle": "@motionpadhai",
+  "channel_id": "UCI81FloMdvDLciRDGQ7bjmw",
+  "channel_title": "Frame Sutra",
+  "playlist_count": 4,
+  "failed_playlist_fetches": 0,
+  "total_videos": 27,
+  "playlists": [
+    {
+      "playlist_id": "PLJd_013yZ21U",
+      "title": "Class 9 Maths Ch 1 Shorts | Coordinates | Ganita Manjari",
+      "url": "https://www.youtube.com/playlist?list=PLJd_013yZ21U",
+      "is_shorts_playlist": true,
+      "fetch_status": "ok",
+      "video_count": 2,
+      "videos": [
+        {
+          "video_id": "Fu_BPdEjxpU",
+          "title": "Distance Between Two Points | Class 9 Maths #shorts",
+          "duration_sec": null
+        },
+        {
+          "video_id": "_pGisrRJkBo",
+          "title": "4 Quadrants & Point Signs Trick | Class 9 Maths #shorts",
+          "duration_sec": null
+        }
+      ]
+    },
+    {
+      "playlist_id": "PLXF4oZN5GAkc",
+      "title": "Class 9 Maths Chapter 1: Orienting Yourself (Coordinate Geometry) | NCERT Ganita Manjari",
+      "url": "https://www.youtube.com/playlist?list=PLXF4oZN5GAkc",
+      "is_shorts_playlist": false,
+      "fetch_status": "ok",
+      "video_count": 8,
+      "videos": [
+        {
+          "video_id": "BgO6ih5os_A",
+          "title": "Why Do We Need Coordinates? Grid Basics | Class 9 Maths Ch 1 L01",
+          "duration_sec": 589
+        },
+        {
+          "video_id": "86s08AS0kgg",
+          "title": "Axes, Origin & Points on the Axes | Class 9 Maths Ch 1 L02",
+          "duration_sec": 729
+        },
+        {
+          "video_id": "M2t3YBKdkiQ",
+          "title": "Quadrants & Coordinates of Any Point | Class 9 Maths Ch 1 L03",
+          "duration_sec": 781
+        },
+        {
+          "video_id": "BBMECeCzVq4",
+          "title": "Distance Formula Between Two Points | Class 9 Maths Ch 1 L04",
+          "duration_sec": 725
+        },
+        {
+          "video_id": "HX0rbuoIcaE",
+          "title": "Reflection Keeps Lengths the Same | Class 9 Maths Ch 1 L05",
+          "duration_sec": 574
+        },
+        {
+          "video_id": "6asHw4zC1Sw",
+          "title": "Class 9 Maths Ch 1 One-Shot Revision | Coordinate Geometry",
+          "duration_sec": 620
+        },
+        {
+          "video_id": "hMCImjDZJZ4",
+          "title": "Coordinates Practice Questions & Solutions | Class 9 Maths Ch 1 L07",
+          "duration_sec": 936
+        },
+        {
+          "video_id": "l-UTLp-JBAM",
+          "title": "Coordinates Quick Practice & Test Intro | Class 9 Maths Ch 1 L08",
+          "duration_sec": 58
+        }
+      ]
+    },
+    {
+      "playlist_id": "PLOQxFWpNQeM0",
+      "title": "Class 9 Maths Chapter 3: The World of Numbers | Ganita Manjari",
+      "url": "https://www.youtube.com/playlist?list=PLOQxFWpNQeM0",
+      "is_shorts_playlist": false,
+      "fetch_status": "ok",
+      "video_count": 7,
+      "videos": [
+        {
+          "video_id": "plr95G-hmaY",
+          "title": "Irrational Numbers: Proof √2 ≠ Fraction | Class 9 Maths Ch 3 L07",
+          "duration_sec": 715
+        },
+        {
+          "video_id": "8Orq7ZIjLp4",
+          "title": "Find Rational Numbers Between Two (Density) | Class 9 Maths Ch 3 L06",
+          "duration_sec": 577
+        },
+        {
+          "video_id": "cFxITVGU29I",
+          "title": "Number Line & Absolute Value | Class 9 Maths Ch 3 L05",
+          "duration_sec": 688
+        },
+        {
+          "video_id": "g7SymcmJinU",
+          "title": "Arithmetic with Rational Numbers & Laws | Class 9 Maths Ch 3 L04",
+          "duration_sec": 754
+        },
+        {
+          "video_id": "aCC8Cy0hFYw",
+          "title": "Rational Numbers & Equivalent Forms | Class 9 Maths Ch 3 L03",
+          "duration_sec": 629
+        },
+        {
+          "video_id": "X4yLjgvD54I",
+          "title": "Integers & Brahmagupta's Rules | Class 9 Maths Ch 3 L02",
+          "duration_sec": 737
+        },
+        {
+          "video_id": "B_Ej7Kq-0G8",
+          "title": "Counting, Place Value & Birth of Zero | Class 9 Maths Ch 3 L01",
+          "duration_sec": 660
+        }
+      ]
+    },
+    {
+      "playlist_id": "PLU3ueREOTC1g",
+      "title": "Class 9 Maths Chapter 2: Introduction to Linear Polynomials | Ganita Manjari",
+      "url": "https://www.youtube.com/playlist?list=PLU3ueREOTC1g",
+      "is_shorts_playlist": false,
+      "fetch_status": "ok",
+      "video_count": 10,
+      "videos": [
+        {
+          "video_id": "zi_UlbfP0Nc",
+          "title": "Linear Polynomials: Machine & Equation | Class 9 Maths Ch 2 L02",
+          "duration_sec": 779
+        },
+        {
+          "video_id": "EbzX8Fic1gU",
+          "title": "From Expressions to Polynomials | Class 9 Maths Ch 2 L01",
+          "duration_sec": 776
+        },
+        {
+          "video_id": "NnVmU3ATuLo",
+          "title": "Linear Patterns & the nth Term | Class 9 Maths Ch 2 L03",
+          "duration_sec": 771
+        },
+        {
+          "video_id": "ulxueBDsX50",
+          "title": "Class 9 Maths Ch 2 One-Shot Revision | Linear Polynomials",
+          "duration_sec": 596
+        },
+        {
+          "video_id": "_vFIYSKaVPQ",
+          "title": "Linear Growth & Linear Decay | Class 9 Maths Ch 2 L04",
+          "duration_sec": 680
+        },
+        {
+          "video_id": "elcYNk6X6tU",
+          "title": "How to Find a & b in y = ax + b | Class 9 Maths Ch 2 L05",
+          "duration_sec": 659
+        },
+        {
+          "video_id": "dWS6OwiQtjc",
+          "title": "Plotting a Line & Slope (y = ax + b) | Class 9 Maths Ch 2 L06",
+          "duration_sec": 820
+        },
+        {
+          "video_id": "dfilqQSp5VY",
+          "title": "Linear Polynomials Quick Test Intro | Class 9 Maths Ch 2 L10",
+          "duration_sec": 56
+        },
+        {
+          "video_id": "bxmY2T9RGAQ",
+          "title": "Slope Signs, y-Intercept & Parallel Lines | Class 9 Maths Ch 2 L07",
+          "duration_sec": 854
+        },
+        {
+          "video_id": "obEeeoOGl1Y",
+          "title": "Linear Polynomials Practice & Solutions | Class 9 Maths Ch 2 L09",
+          "duration_sec": 1126
+        }
+      ]
+    }
+  ]
+}

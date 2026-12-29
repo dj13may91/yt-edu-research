@@ -9,6 +9,7 @@ from typing import Any, Dict, List
 
 import query_db
 from src.db import ResearchDB, utc_now
+from src.seo_brief import build_seo_brief
 
 logger = logging.getLogger(__name__)
 
@@ -286,9 +287,23 @@ def run_export(
 
     summary_path = out_dir / "summary.md"
     summary_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    logger.info("Exported %s and %s", summary_path, index_path)
+
+    repo_root = Path(__file__).resolve().parent.parent
+    seo_brief = build_seo_brief(
+        track_id,
+        exports_root=exports_root,
+        chapters_path=repo_root / "config" / "chapters.yaml",
+        patterns_path=repo_root / "data" / "papers" / "patterns.json",
+        playlists_path=repo_root / "data" / "channel_playlists.json",
+        write_file=True,
+    )
+    seo_brief_path = out_dir / "seo_brief.json"
+
+    logger.info("Exported %s, %s, and %s", summary_path, index_path, seo_brief_path)
     return {
         "summary_path": str(summary_path),
         "index_path": str(index_path),
+        "seo_brief_path": str(seo_brief_path),
+        "seo_brief_summary": seo_brief["summary"],
         "stats": dataset_index["stats"],
     }

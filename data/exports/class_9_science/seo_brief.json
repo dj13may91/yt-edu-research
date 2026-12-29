@@ -1,0 +1,1021 @@
+{
+  "schema_version": 1,
+  "track_id": "class_9_science",
+  "generated_at": "2026-12-29T11:43:33+00:00",
+  "channel_snapshot": {
+    "channel_handle": "@motionpadhai",
+    "channel_title": "Frame Sutra",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
+    "matched_playlist_count": 0,
+    "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
+    "playlists": []
+  },
+  "summary": {
+    "total_chapters": 14,
+    "covered_chapters": 0,
+    "partial_chapters": 0,
+    "missing_chapters": 14,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 41,
+    "top_priority_gaps": [
+      {
+        "slug": "tissues",
+        "title": "Tissues",
+        "ncert_chapter_no": 6,
+        "status": "missing",
+        "priority_score": 42,
+        "top_action": "Create or Publish Chapter Playlist (Tissues)"
+      },
+      {
+        "slug": "work_and_energy",
+        "title": "Work and Energy",
+        "ncert_chapter_no": 10,
+        "status": "missing",
+        "priority_score": 40,
+        "top_action": "Create or Publish Chapter Playlist (Work and Energy)"
+      },
+      {
+        "slug": "structure_of_the_atom",
+        "title": "Structure of the Atom",
+        "ncert_chapter_no": 4,
+        "status": "missing",
+        "priority_score": 39,
+        "top_action": "Create or Publish Chapter Playlist (Structure of the Atom)"
+      },
+      {
+        "slug": "sound",
+        "title": "Sound",
+        "ncert_chapter_no": 11,
+        "status": "missing",
+        "priority_score": 39,
+        "top_action": "Create or Publish Chapter Playlist (Sound)"
+      },
+      {
+        "slug": "is_matter_around_us_pure",
+        "title": "Is Matter Around Us Pure?",
+        "ncert_chapter_no": 2,
+        "status": "missing",
+        "priority_score": 38,
+        "top_action": "Create or Publish Chapter Playlist (Is Matter Around Us Pure?)"
+      },
+      {
+        "slug": "motion",
+        "title": "Motion",
+        "ncert_chapter_no": 7,
+        "status": "missing",
+        "priority_score": 38,
+        "top_action": "Create or Publish Chapter Playlist (Motion)"
+      },
+      {
+        "slug": "earth_as_a_system",
+        "title": "Earth as a System",
+        "ncert_chapter_no": 13,
+        "status": "missing",
+        "priority_score": 38,
+        "top_action": "Create or Publish Chapter Playlist (Earth as a System)"
+      },
+      {
+        "slug": "reproduction_how_life_continues",
+        "title": "Reproduction: How Life Continues",
+        "ncert_chapter_no": 14,
+        "status": "missing",
+        "priority_score": 38,
+        "top_action": "Create or Publish Chapter Playlist (Reproduction: How Life Continues)"
+      }
+    ]
+  },
+  "chapters_by_no": {
+    "1": "matter_in_our_surroundings",
+    "2": "is_matter_around_us_pure",
+    "3": "atoms_and_molecules",
+    "4": "structure_of_the_atom",
+    "5": "fundamental_unit_of_life",
+    "6": "tissues",
+    "7": "motion",
+    "8": "force_and_laws_of_motion",
+    "9": "gravitation",
+    "10": "work_and_energy",
+    "11": "sound",
+    "12": "improvement_in_food_resources",
+    "13": "earth_as_a_system",
+    "14": "reproduction_how_life_continues"
+  },
+  "chapters": {
+    "matter_in_our_surroundings": {
+      "slug": "matter_in_our_surroundings",
+      "title": "Matter in Our Surroundings",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Matter in Our Surroundings)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Matter in Our Surroundings"
+        ],
+        "tag_seeds": [
+          "class 9 science matter in our surroundings",
+          "class 9 science ch 1",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 91,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "is_matter_around_us_pure": {
+      "slug": "is_matter_around_us_pure",
+      "title": "Is Matter Around Us Pure?",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "priority_score": 38,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Is Matter Around Us Pure?)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 3,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Is Matter Around Us Pure?"
+        ],
+        "tag_seeds": [
+          "class 9 science is matter around us pure?",
+          "class 9 science ch 2",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 90,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "atoms_and_molecules": {
+      "slug": "atoms_and_molecules",
+      "title": "Atoms and Molecules",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "priority_score": 37,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Atoms and Molecules)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 2,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Atoms and Molecules"
+        ],
+        "tag_seeds": [
+          "class 9 science atoms and molecules",
+          "class 9 science ch 3",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 84,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "structure_of_the_atom": {
+      "slug": "structure_of_the_atom",
+      "title": "Structure of the Atom",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "priority_score": 39,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Structure of the Atom)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 4,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Structure of the Atom"
+        ],
+        "tag_seeds": [
+          "class 9 science structure of the atom",
+          "class 9 science ch 4",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 86,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "fundamental_unit_of_life": {
+      "slug": "fundamental_unit_of_life",
+      "title": "The Fundamental Unit of Life",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "priority_score": 37,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (The Fundamental Unit of Life)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 2,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 The Fundamental Unit of Life"
+        ],
+        "tag_seeds": [
+          "class 9 science the fundamental unit of life",
+          "class 9 science ch 5",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 93,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "tissues": {
+      "slug": "tissues",
+      "title": "Tissues",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "priority_score": 42,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Tissues)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 7,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Tissues"
+        ],
+        "tag_seeds": [
+          "class 9 science tissues",
+          "class 9 science ch 6",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 72,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "motion": {
+      "slug": "motion",
+      "title": "Motion",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "priority_score": 38,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Motion)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 3,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Motion"
+        ],
+        "tag_seeds": [
+          "class 9 science motion",
+          "class 9 science ch 7",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 71,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "force_and_laws_of_motion": {
+      "slug": "force_and_laws_of_motion",
+      "title": "Force and Laws of Motion",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "priority_score": 36,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Force and Laws of Motion)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 1,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Force and Laws of Motion"
+        ],
+        "tag_seeds": [
+          "class 9 science force and laws of motion",
+          "class 9 science ch 8",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 89,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "gravitation": {
+      "slug": "gravitation",
+      "title": "Gravitation",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "priority_score": 36,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Gravitation)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 1,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Gravitation"
+        ],
+        "tag_seeds": [
+          "class 9 science gravitation",
+          "class 9 science ch 9",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 76,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "work_and_energy": {
+      "slug": "work_and_energy",
+      "title": "Work and Energy",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "priority_score": 40,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Work and Energy)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "syllabus_mismatch",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 5,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 27
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Work and Energy"
+        ],
+        "tag_seeds": [
+          "class 9 science work and energy",
+          "class 9 science ch 10",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 81,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "sound": {
+      "slug": "sound",
+      "title": "Sound",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "priority_score": 39,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Sound)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "quality_issue",
+        "notes_pdf_request",
+        "syllabus_mismatch"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 4,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 35
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Sound"
+        ],
+        "tag_seeds": [
+          "class 9 science sound",
+          "class 9 science ch 11",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 71,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "improvement_in_food_resources": {
+      "slug": "improvement_in_food_resources",
+      "title": "Improvement in Food Resources",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "priority_score": 36,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Improvement in Food Resources)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 1,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Improvement in Food Resources"
+        ],
+        "tag_seeds": [
+          "class 9 science improvement in food resources",
+          "class 9 science ch 12",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 95,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "earth_as_a_system": {
+      "slug": "earth_as_a_system",
+      "title": "Earth as a System",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "priority_score": 38,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Earth as a System)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 3,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Earth as a System"
+        ],
+        "tag_seeds": [
+          "class 9 science earth as a system",
+          "class 9 science ch 13",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 83,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "reproduction_how_life_continues": {
+      "slug": "reproduction_how_life_continues",
+      "title": "Reproduction: How Life Continues",
+      "ncert_chapter_no": 14,
+      "status": "missing",
+      "priority_score": 38,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Reproduction: How Life Continues)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 3,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 9 Reproduction: How Life Continues"
+        ],
+        "tag_seeds": [
+          "class 9 science reproduction: how life continues",
+          "class 9 science ch 14",
+          "ncert class 9 science"
+        ],
+        "tag_seeds_safe_len": 98,
+        "quiz_or_short_ideas": []
+      }
+    }
+  }
+}
