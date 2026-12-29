@@ -433,7 +433,9 @@ class TestPipelineCore(unittest.TestCase):
     def test_retry_no_captions_skips_ok_and_error(self) -> None:
         cfg_path = Path(__file__).resolve().parent.parent / "config" / "tracks.yaml"
         tracks_cfg = yaml.safe_load(cfg_path.read_text(encoding="utf-8"))["tracks"]
-        self.assertEqual(len(tracks_cfg), 5)
+        self.assertGreaterEqual(len(tracks_cfg), 8)
+        for phys in ("class_7_physics", "class_8_physics", "class_9_physics", "class_10_physics"):
+            self.assertIn(phys, tracks_cfg)
         for tid, tcfg in tracks_cfg.items():
             self.assertEqual(
                 tcfg["transcript_langs"],
@@ -877,7 +879,30 @@ class TestPipelineCore(unittest.TestCase):
         self.assertEqual(len(payload["selected_queries"]), 1)
         self.assertEqual(payload["estimated_quota_units"], 100)
 
+class PhysicsTrackConfigTests(unittest.TestCase):
+    def test_physics_tracks_and_filters(self):
+        import yaml
+        from src.discover import matches_track
+        import re
+        with open("config/tracks.yaml", encoding="utf-8") as f:
+            cfg = yaml.safe_load(f)["tracks"]
+        for c in (7, 8, 9, 10):
+            self.assertIn(f"class_{c}_physics", cfg)
+        t = cfg["class_9_physics"]
+        g = [re.compile(p, re.I) for p in t["grade_patterns"]]
+        s = [re.compile(p, re.I) for p in t["subject_patterns"]]
+        o = [re.compile(p, re.I) for p in t["other_grade_patterns"]]
+        self.assertTrue(matches_track("Class 9 Physics Motion one shot", g, s, o))
+        self.assertFalse(matches_track("Class 9 NCERT Science Atoms and Molecules", g, s, o))
+        self.assertFalse(matches_track("Class 9 Maths by Physics Wallah", g, s, o))
+        t10 = cfg["class_10_physics"]
+        g10 = [re.compile(p, re.I) for p in t10["grade_patterns"]]
+        s10 = [re.compile(p, re.I) for p in t10["subject_patterns"]]
+        o10 = [re.compile(p, re.I) for p in t10["other_grade_patterns"]]
+        self.assertTrue(matches_track("Class 10 Physics Electricity one shot", g10, s10, o10))
+        self.assertFalse(matches_track("Class 10 Life Processes NCERT Biology", g10, s10, o10))
+        self.assertFalse(matches_track("Score 80/80 CRISP BIOLOGY One Shot Class 10th PhysicsWallah", g10, s10, o10))
+
 
 if __name__ == "__main__":
     unittest.main()
-

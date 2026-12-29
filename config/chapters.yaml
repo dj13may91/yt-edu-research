@@ -267,3 +267,130 @@ tracks:
         queries:
           - "Class 10 Science Our Environment one shot"
 
+  class_7_physics:
+    chapters:
+      - slug: heat
+        title: Heat
+        ncert_chapter_no: 3
+        match_patterns: ["heat\\s*transfer", "\\bheat\\b", "temperature", "thermometer", "conduction", "convection", "radiation"]
+        queries:
+          - "Class 7 Science Heat one shot"
+      - slug: motion_and_time
+        title: Motion and Time
+        ncert_chapter_no: 9
+        match_patterns: ["motion\\s*and\\s*time", "pendulum", "\\bspeed\\b", "distance[- ]?time\\s*graph"]
+        queries:
+          - "Class 7 Science Motion and Time one shot"
+      - slug: electric_current_and_effects
+        title: Electric Current and its Effects
+        ncert_chapter_no: 10
+        match_patterns: ["electric\\s*current", "circuit", "electromagnet", "electric\\s*bell", "heating\\s*effect", "\\bfuse\\b"]
+        queries:
+          - "Class 7 Science Electric Current and its Effects one shot"
+      - slug: light
+        title: Light
+        ncert_chapter_no: 11
+        match_patterns: ["\\blight\\b", "reflection", "spherical\\s*mirror", "concave", "convex", "\\blens\\b", "prism", "rainbow"]
+        queries:
+          - "Class 7 Science Light one shot"
+
+  class_8_physics:
+    chapters:
+      - slug: force_and_pressure
+        title: Force and Pressure
+        ncert_chapter_no: 8
+        match_patterns: ["exploring\\s*forces", "pressure,?\\s*winds", "cyclone", "force\\s*and\\s*pressure", "\\bforce\\b", "\\bpressure\\b", "atmospheric\\s*pressure", "contact\\s*force"]
+        queries:
+          - "Class 8 Science Force and Pressure one shot"
+      - slug: friction
+        title: Friction
+        ncert_chapter_no: 9
+        match_patterns: ["\\bfriction\\b", "rolling\\s*friction", "sliding\\s*friction", "static\\s*friction", "lubricant"]
+        queries:
+          - "Class 8 Science Friction one shot"
+      - slug: sound
+        title: Sound
+        ncert_chapter_no: 10
+        match_patterns: ["\\bsound\\b", "vibration", "amplitude", "frequency", "pitch", "loudness", "audible"]
+        queries:
+          - "Class 8 Science Sound one shot"
+      - slug: chemical_effects_electric_current
+        title: Chemical Effects of Electric Current
+        ncert_chapter_no: 11
+        match_patterns: ["chemical\\s*effects", "electroplat", "electroly", "conductor", "insulator", "(?-i:\\bLEDs?\\b)", "light\\s*emitting\\s*diode"]
+        queries:
+          - "Class 8 Science Chemical Effects of Electric Current one shot"
+      - slug: some_natural_phenomena
+        title: Some Natural Phenomena
+        ncert_chapter_no: 12
+        match_patterns: ["natural\\s*phenomena", "lightning", "earthquake", "electroscope", "seismograph", "richter"]
+        queries:
+          - "Class 8 Science Some Natural Phenomena one shot"
+      - slug: light
+        title: Light
+        ncert_chapter_no: 13
+        match_patterns: ["\\blight\\b", "laws\\s*of\\s*reflection", "kaleidoscope", "multiple\\s*reflection", "human\\s*eye", "braille"]
+        queries:
+          - "Class 8 Science Light one shot"
+
+  class_9_physics:
+    chapters:
+      - slug: motion
+        title: Motion
+        ncert_chapter_no: 7
+        match_patterns: ["describing\\s*motion", "\\bmotion\\b", "displacement", "velocity", "acceleration", "equations\\s*of\\s*motion", "distance[- ]?time", "velocity[- ]?time", "uniform\\s*circular"]
+        queries:
+          - "Class 9 Physics Motion one shot"
+      - slug: force_and_laws_of_motion
+        title: Force and Laws of Motion
+        ncert_chapter_no: 8
+        match_patterns: ["how\\s*force\\s*affects\\s*motion", "laws\\s*of\\s*motion", "newton", "inertia", "momentum", "impulse", "conservation\\s*of\\s*momentum"]
+        queries:
+          - "Class 9 Physics Force and Laws of Motion one shot"
+      - slug: gravitation
+        title: Gravitation
+        ncert_chapter_no: 9
+        match_patterns: ["gravitation", "gravity", "free\\s*fall", "mass\\s*and\\s*weight", "thrust", "buoyancy", "archimedes", "relative\\s*density"]
+        queries:
+          - "Class 9 Physics Gravitation one shot"
+      - slug: work_and_energy
+        title: Work and Energy
+        ncert_chapter_no: 10
+        match_patterns: ["simple\\s*machines", "work\\s*and\\s*energy", "kinetic\\s*energy", "potential\\s*energy", "conservation\\s*of\\s*energy", "\\bpower\\b", "joule", "watt"]
+        queries:
+          - "Class 9 Physics Work and Energy one shot"
+      - slug: sound
+        title: Sound
+        ncert_chapter_no: 11
+        match_patterns: ["\\bsound\\b", "wavelength", "amplitude", "frequency", "echo", "reverberation", "ultrasound", "sonar", "longitudinal"]
+        queries:
+          - "Class 9 Physics Sound one shot"
+
+  class_10_physics:
+    chapters:
+      - slug: light_reflection_refraction
+        title: Light - Reflection and Refraction
+        ncert_chapter_no: 9
+        match_patterns: ["reflection", "refraction", "concave\\s*mirror", "convex\\s*mirror", "concave\\s*lens", "convex\\s*lens", "focal\\s*length", "refractive\\s*index", "snell", "mirror\\s*formula", "lens\\s*formula"]
+        queries:
+          - "Class 10 Physics Light Reflection and Refraction one shot"
+      - slug: human_eye_colourful_world
+        title: The Human Eye and the Colourful World
+        ncert_chapter_no: 10
+        match_patterns: ["human\\s*eye", "myopia", "hypermetropia", "presbyopia", "accommodation", "prism", "dispersion", "rainbow", "tyndall", "scattering\\s*of\\s*light", "atmospheric\\s*refraction"]
+        queries:
+          - "Class 10 Physics Human Eye and Colourful World one shot"
+      - slug: electricity
+        title: Electricity
+        ncert_chapter_no: 11
+        match_patterns: ["\\belectric", "ohm'?s\\s*law", "resist", "potential\\s*difference", "voltmeter", "ammeter", "joule'?s\\s*law", "kilowatt", "kwh", "circuit"]
+        queries:
+          - "Class 10 Physics Electricity one shot"
+      - slug: magnetic_effects_electric_current
+        title: Magnetic Effects of Electric Current
+        ncert_chapter_no: 12
+        match_patterns: ["magnetic\\s*field", "solenoid", "electromagnet", "fleming", "right[- ]?hand\\s*thumb", "bar\\s*magnet", "short\\s*circuit", "overloading", "fuse\\s*wire"]
+        queries:
+          - "Class 10 Physics Magnetic Effects of Electric Current one shot"
+
+
