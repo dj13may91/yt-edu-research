@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "track_id": "class_7_science",
-  "generated_at": "2026-12-29T09:25:25+00:00",
+  "generated_at": "2026-12-29T11:43:32+00:00",
   "channel_snapshot": {
     "channel_handle": "@motionpadhai",
     "channel_title": "Frame Sutra",
-    "synced_at": "2026-12-29T09:25:25+00:00",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
     "matched_playlist_count": 0,
     "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
     "playlists": []
   },
   "summary": {
@@ -15,71 +17,72 @@
     "covered_chapters": 0,
     "partial_chapters": 0,
     "missing_chapters": 15,
-    "total_recommended_additions": 30,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 43,
     "top_priority_gaps": [
-      {
-        "slug": "nutrition_in_plants",
-        "title": "Nutrition in Plants",
-        "ncert_chapter_no": 1,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Nutrition in Plants)"
-      },
       {
         "slug": "nutrition_in_animals",
         "title": "Nutrition in Animals",
         "ncert_chapter_no": 2,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Nutrition in Animals)"
+        "priority_score": 41,
+        "top_action": "Create or Publish Chapter Playlist (Nutrition in Animals)"
+      },
+      {
+        "slug": "nutrition_in_plants",
+        "title": "Nutrition in Plants",
+        "ncert_chapter_no": 1,
+        "status": "missing",
+        "priority_score": 40,
+        "top_action": "Create or Publish Chapter Playlist (Nutrition in Plants)"
       },
       {
         "slug": "heat",
         "title": "Heat",
         "ncert_chapter_no": 3,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Heat)"
+        "priority_score": 39,
+        "top_action": "Create or Publish Chapter Playlist (Heat)"
       },
       {
-        "slug": "acids_bases_and_salts",
-        "title": "Acids, Bases and Salts",
-        "ncert_chapter_no": 4,
+        "slug": "motion_and_time",
+        "title": "Motion and Time",
+        "ncert_chapter_no": 9,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Acids, Bases and Salts)"
-      },
-      {
-        "slug": "physical_and_chemical_changes",
-        "title": "Physical and Chemical Changes",
-        "ncert_chapter_no": 5,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Physical and Chemical Changes)"
-      },
-      {
-        "slug": "respiration_in_organisms",
-        "title": "Respiration in Organisms",
-        "ncert_chapter_no": 6,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Respiration in Organisms)"
-      },
-      {
-        "slug": "transportation_in_animals_and_plants",
-        "title": "Transportation in Animals and Plants",
-        "ncert_chapter_no": 7,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Transportation in Animals and Plants)"
+        "priority_score": 39,
+        "top_action": "Create or Publish Chapter Playlist (Motion and Time)"
       },
       {
         "slug": "reproduction_in_plants",
         "title": "Reproduction in Plants",
         "ncert_chapter_no": 8,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Reproduction in Plants)"
+        "priority_score": 38,
+        "top_action": "Create or Publish Chapter Playlist (Reproduction in Plants)"
+      },
+      {
+        "slug": "electric_current_and_effects",
+        "title": "Electric Current and Its Effects",
+        "ncert_chapter_no": 10,
+        "status": "missing",
+        "priority_score": 37,
+        "top_action": "Create or Publish Chapter Playlist (Electric Current and Its Effects)"
+      },
+      {
+        "slug": "acids_bases_and_salts",
+        "title": "Acids, Bases and Salts",
+        "ncert_chapter_no": 4,
+        "status": "missing",
+        "priority_score": 36,
+        "top_action": "Create or Publish Chapter Playlist (Acids, Bases and Salts)"
+      },
+      {
+        "slug": "respiration_in_organisms",
+        "title": "Respiration in Organisms",
+        "ncert_chapter_no": 6,
+        "status": "missing",
+        "priority_score": 36,
+        "top_action": "Create or Publish Chapter Playlist (Respiration in Organisms)"
       }
     ]
   },
@@ -106,10 +109,11 @@
       "title": "Nutrition in Plants",
       "ncert_chapter_no": 1,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 40,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -124,8 +128,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Nutrition in Plants)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Nutrition in Plants)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -141,9 +151,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 5,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -163,10 +174,11 @@
       "title": "Nutrition in Animals",
       "ncert_chapter_no": 2,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 41,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -181,8 +193,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Nutrition in Animals)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Nutrition in Animals)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -198,9 +216,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 6,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -220,10 +239,11 @@
       "title": "Heat",
       "ncert_chapter_no": 3,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 39,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -238,8 +258,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Heat)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Heat)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -252,12 +278,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "quality_issue",
+        "syllabus_mismatch"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 4,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 66
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -277,10 +309,11 @@
       "title": "Acids, Bases and Salts",
       "ncert_chapter_no": 4,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -295,8 +328,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Acids, Bases and Salts)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Acids, Bases and Salts)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -312,9 +351,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -338,6 +378,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -352,8 +393,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Physical and Chemical Changes)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Physical and Chemical Changes)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "medium",
@@ -371,7 +412,8 @@
       "competitor_metrics": {
         "video_count": 0,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": null,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -391,10 +433,11 @@
       "title": "Respiration in Organisms",
       "ncert_chapter_no": 6,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -409,8 +452,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Respiration in Organisms)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Respiration in Organisms)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -426,9 +475,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -448,10 +498,11 @@
       "title": "Transportation in Animals and Plants",
       "ncert_chapter_no": 7,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -466,8 +517,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Transportation in Animals and Plants)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Transportation in Animals and Plants)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -483,9 +540,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -505,10 +563,11 @@
       "title": "Reproduction in Plants",
       "ncert_chapter_no": 8,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 38,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -523,8 +582,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Reproduction in Plants)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Reproduction in Plants)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -540,9 +605,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 3,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -562,10 +628,11 @@
       "title": "Motion and Time",
       "ncert_chapter_no": 9,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 39,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -580,8 +647,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Motion and Time)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Motion and Time)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -597,9 +670,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 4,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -619,10 +693,11 @@
       "title": "Electric Current and Its Effects",
       "ncert_chapter_no": 10,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 37,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -637,8 +712,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Electric Current and Its Effects)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Electric Current and Its Effects)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -651,12 +732,17 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "quality_issue"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 2,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 29
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -676,10 +762,11 @@
       "title": "Light",
       "ncert_chapter_no": 11,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -694,8 +781,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Light)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Light)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -711,9 +804,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -733,10 +827,11 @@
       "title": "Forests Our Lifeline",
       "ncert_chapter_no": 12,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -751,8 +846,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Forests Our Lifeline)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Forests Our Lifeline)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -768,9 +869,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -794,6 +896,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -808,8 +911,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Wastewater Story)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Wastewater Story)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "medium",
@@ -827,7 +930,8 @@
       "competitor_metrics": {
         "video_count": 0,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": null,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -847,10 +951,11 @@
       "title": "The World of Metals and Non-metals",
       "ncert_chapter_no": 14,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -865,8 +970,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (The World of Metals and Non-metals)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (The World of Metals and Non-metals)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -882,9 +993,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -904,10 +1016,11 @@
       "title": "Adolescence: A Stage of Growth and Change",
       "ncert_chapter_no": 15,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -922,8 +1035,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Adolescence: A Stage of Growth and Change)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Adolescence: A Stage of Growth and Change)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -939,9 +1058,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [

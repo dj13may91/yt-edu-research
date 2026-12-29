@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "track_id": "class_7_physics",
-  "generated_at": "2026-12-29T09:25:25+00:00",
+  "generated_at": "2026-12-29T11:43:31+00:00",
   "channel_snapshot": {
     "channel_handle": "@motionpadhai",
     "channel_title": "Frame Sutra",
-    "synced_at": "2026-12-29T09:25:25+00:00",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
     "matched_playlist_count": 0,
     "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
     "playlists": []
   },
   "summary": {
@@ -15,39 +17,40 @@
     "covered_chapters": 0,
     "partial_chapters": 0,
     "missing_chapters": 4,
-    "total_recommended_additions": 8,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 12,
     "top_priority_gaps": [
       {
         "slug": "heat",
         "title": "Heat",
         "ncert_chapter_no": 3,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Heat)"
-      },
-      {
-        "slug": "motion_and_time",
-        "title": "Motion and Time",
-        "ncert_chapter_no": 9,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Motion and Time)"
+        "priority_score": 50,
+        "top_action": "Create or Publish Chapter Playlist (Heat)"
       },
       {
         "slug": "electric_current_and_effects",
         "title": "Electric Current and its Effects",
         "ncert_chapter_no": 10,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Electric Current and its Effects)"
+        "priority_score": 48,
+        "top_action": "Create or Publish Chapter Playlist (Electric Current and its Effects)"
       },
       {
         "slug": "light",
         "title": "Light",
         "ncert_chapter_no": 11,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Light)"
+        "priority_score": 46,
+        "top_action": "Create or Publish Chapter Playlist (Light)"
+      },
+      {
+        "slug": "motion_and_time",
+        "title": "Motion and Time",
+        "ncert_chapter_no": 9,
+        "status": "missing",
+        "priority_score": 41,
+        "top_action": "Create or Publish Chapter Playlist (Motion and Time)"
       }
     ]
   },
@@ -63,10 +66,11 @@
       "title": "Heat",
       "ncert_chapter_no": 3,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 50,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -81,8 +85,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Heat)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Heat)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -95,12 +105,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "quality_issue",
+        "missing_example_or_pyq"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 18,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 126
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -120,10 +136,11 @@
       "title": "Motion and Time",
       "ncert_chapter_no": 9,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 41,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -138,8 +155,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Motion and Time)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Motion and Time)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -155,9 +178,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 6,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -177,10 +201,11 @@
       "title": "Electric Current and its Effects",
       "ncert_chapter_no": 10,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 48,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -195,8 +220,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Electric Current and its Effects)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Electric Current and its Effects)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -212,9 +243,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 13,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -234,10 +266,11 @@
       "title": "Light",
       "ncert_chapter_no": 11,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 46,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -252,8 +285,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Light)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Light)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -269,9 +308,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 11,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [

@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "track_id": "class_10_maths",
-  "generated_at": "2026-12-29T09:25:25+00:00",
+  "generated_at": "2026-12-29T11:43:31+00:00",
   "channel_snapshot": {
     "channel_handle": "@motionpadhai",
     "channel_title": "Frame Sutra",
-    "synced_at": "2026-12-29T09:25:25+00:00",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
     "matched_playlist_count": 0,
     "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
     "playlists": []
   },
   "summary": {
@@ -15,6 +17,7 @@
     "covered_chapters": 0,
     "partial_chapters": 0,
     "missing_chapters": 14,
+    "unknown_chapters": 0,
     "total_recommended_additions": 73,
     "top_priority_gaps": [
       {
@@ -22,8 +25,8 @@
         "title": "Circles",
         "ncert_chapter_no": 10,
         "status": "missing",
-        "priority_score": 96,
-        "top_action": "Create Chapter Playlist (Circles)"
+        "priority_score": 94,
+        "top_action": "Create or Publish Chapter Playlist (Circles)"
       },
       {
         "slug": "statistics",
@@ -31,15 +34,7 @@
         "ncert_chapter_no": 13,
         "status": "missing",
         "priority_score": 89,
-        "top_action": "Create Chapter Playlist (Statistics)"
-      },
-      {
-        "slug": "coordinate_geometry",
-        "title": "Coordinate Geometry",
-        "ncert_chapter_no": 7,
-        "status": "missing",
-        "priority_score": 83,
-        "top_action": "Create Chapter Playlist (Coordinate Geometry)"
+        "top_action": "Create or Publish Chapter Playlist (Statistics)"
       },
       {
         "slug": "introduction_to_trigonometry",
@@ -47,7 +42,7 @@
         "ncert_chapter_no": 8,
         "status": "missing",
         "priority_score": 83,
-        "top_action": "Create Chapter Playlist (Introduction to Trigonometry)"
+        "top_action": "Create or Publish Chapter Playlist (Introduction to Trigonometry)"
       },
       {
         "slug": "triangles",
@@ -55,15 +50,15 @@
         "ncert_chapter_no": 6,
         "status": "missing",
         "priority_score": 82,
-        "top_action": "Create Chapter Playlist (Triangles)"
+        "top_action": "Create or Publish Chapter Playlist (Triangles)"
       },
       {
-        "slug": "real_numbers",
-        "title": "Real Numbers",
-        "ncert_chapter_no": 1,
+        "slug": "coordinate_geometry",
+        "title": "Coordinate Geometry",
+        "ncert_chapter_no": 7,
         "status": "missing",
-        "priority_score": 80,
-        "top_action": "Create Chapter Playlist (Real Numbers)"
+        "priority_score": 81,
+        "top_action": "Create or Publish Chapter Playlist (Coordinate Geometry)"
       },
       {
         "slug": "arithmetic_progressions",
@@ -71,7 +66,7 @@
         "ncert_chapter_no": 5,
         "status": "missing",
         "priority_score": 79,
-        "top_action": "Create Chapter Playlist (Arithmetic Progressions)"
+        "top_action": "Create or Publish Chapter Playlist (Arithmetic Progressions)"
       },
       {
         "slug": "polynomials",
@@ -79,7 +74,15 @@
         "ncert_chapter_no": 2,
         "status": "missing",
         "priority_score": 78,
-        "top_action": "Create Chapter Playlist (Polynomials)"
+        "top_action": "Create or Publish Chapter Playlist (Polynomials)"
+      },
+      {
+        "slug": "real_numbers",
+        "title": "Real Numbers",
+        "ncert_chapter_no": 1,
+        "status": "missing",
+        "priority_score": 76,
+        "top_action": "Create or Publish Chapter Playlist (Real Numbers)"
       }
     ]
   },
@@ -105,10 +108,11 @@
       "title": "Real Numbers",
       "ncert_chapter_no": 1,
       "status": "missing",
-      "priority_score": 80,
+      "priority_score": 76,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -123,8 +127,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Real Numbers)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Real Numbers)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -161,16 +165,13 @@
         "class 10 maths real numbers one shot",
         "class 10 maths real numbers one shot revision",
         "ncert class 10 maths chapter 1 real numbers one shot",
-        "ncert class 10 maths real numbers one shot",
-        "xylem class 10 cbse maths chapter 1 real numbers one shot"
+        "ncert class 10 maths real numbers one shot"
       ],
       "autocomplete_queries": [
         "class 10 maths real numbers one shot",
         "class 10 maths real numbers one shot revision",
         "ncert class 10 maths chapter 1 real numbers one shot",
-        "ncert class 10 maths real numbers one shot",
-        "xylem class 10 cbse maths chapter 1 real numbers one shot",
-        "xylem class 10 cbse maths real numbers one shot"
+        "ncert class 10 maths real numbers one shot"
       ],
       "top_question_types": [
         {
@@ -213,7 +214,12 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 27,
         "marks": 29,
@@ -224,17 +230,17 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 42,
+        "avg_views_per_day": 5220.3,
+        "caption_coverage_pct": 35.7,
+        "request_comments": 242
       },
       "seo_packaging_hints": {
         "primary_keywords": [
           "class 10 maths real numbers one shot",
           "class 10 maths real numbers one shot revision",
           "ncert class 10 maths chapter 1 real numbers one shot",
-          "ncert class 10 maths real numbers one shot",
-          "xylem class 10 cbse maths chapter 1 real numbers one shot"
+          "ncert class 10 maths real numbers one shot"
         ],
         "tag_seeds": [
           "class 10 maths real numbers",
@@ -244,11 +250,11 @@
           "class 10 maths real numbers one shot revision",
           "ncert class 10 maths chapter 1 real numbers one shot",
           "ncert class 10 maths real numbers one shot",
-          "xylem class 10 cbse maths chapter 1 real numbers one shot",
-          "xylem class 10 cbse maths real numbers one shot",
-          "class 10 real numbers ncert exercise solutions"
+          "class 10 real numbers ncert exercise solutions",
+          "class 10 real numbers most repeated / important qs",
+          "class 10 real numbers previous year questions (pyqs)"
         ],
-        "tag_seeds_safe_len": 420,
+        "tag_seeds_safe_len": 418,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Real Numbers)",
           "10-sec visual check on Most Repeated / Important Qs (Real Numbers)",
@@ -265,6 +271,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -279,8 +286,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Polynomials)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Polynomials)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -359,7 +366,12 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 20,
         "marks": 24,
@@ -370,9 +382,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 46,
+        "avg_views_per_day": 5527.9,
+        "caption_coverage_pct": 39.1,
+        "request_comments": 294
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -412,6 +425,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -426,8 +440,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Pair of Linear Equations in Two Variables)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Pair of Linear Equations in Two Variables)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -501,7 +515,12 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 10,
         "marks": 13,
@@ -512,9 +531,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 35,
+        "avg_views_per_day": 4903.6,
+        "caption_coverage_pct": 40.0,
+        "request_comments": 210
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -548,6 +568,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -562,8 +583,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Quadratic Equations)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Quadratic Equations)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -647,7 +668,12 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 13,
         "marks": 8,
@@ -658,9 +684,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 36,
+        "avg_views_per_day": 5731.3,
+        "caption_coverage_pct": 41.7,
+        "request_comments": 255
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -698,6 +725,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -712,8 +740,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Arithmetic Progressions)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Arithmetic Progressions)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -805,7 +833,12 @@
           "count": 2
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 14,
         "marks": 9,
@@ -816,9 +849,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 44,
+        "avg_views_per_day": 5318.7,
+        "caption_coverage_pct": 38.6,
+        "request_comments": 282
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -856,6 +890,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -870,8 +905,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Triangles)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Triangles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -958,7 +993,12 @@
           "count": 3
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 19,
         "marks": 23,
@@ -969,9 +1009,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 47,
+        "avg_views_per_day": 5293.1,
+        "caption_coverage_pct": 36.2,
+        "request_comments": 279
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1007,10 +1048,11 @@
       "title": "Coordinate Geometry",
       "ncert_chapter_no": 7,
       "status": "missing",
-      "priority_score": 83,
+      "priority_score": 81,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1025,8 +1067,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Coordinate Geometry)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Coordinate Geometry)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1068,7 +1110,6 @@
         "coordinate geometry class 10 galaxy of maths one shot",
         "ncert class 10 maths chapter coordinate geometry one shot",
         "ncert class 10 maths coordinate geometry one shot",
-        "xylem class 10 cbse maths coordinate geometry one shot",
         "xylem class 10 maths coordinate geometry one shot"
       ],
       "top_question_types": [
@@ -1112,7 +1153,12 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 18,
         "marks": 21,
@@ -1123,9 +1169,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 36,
+        "avg_views_per_day": 4764.4,
+        "caption_coverage_pct": 38.9,
+        "request_comments": 226
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1164,6 +1211,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1178,8 +1226,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Introduction to Trigonometry)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Introduction to Trigonometry)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1268,7 +1316,12 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 12,
         "marks": 18,
@@ -1279,9 +1332,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 52,
+        "avg_views_per_day": 5962.4,
+        "caption_coverage_pct": 36.5,
+        "request_comments": 306
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1320,6 +1374,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1334,8 +1389,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Some Applications of Trigonometry)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Some Applications of Trigonometry)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1407,7 +1462,12 @@
           "count": 2
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 8,
         "marks": 15,
@@ -1418,9 +1478,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 17,
+        "avg_views_per_day": 9858.6,
+        "caption_coverage_pct": 64.7,
+        "request_comments": 181
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1450,10 +1511,11 @@
       "title": "Circles",
       "ncert_chapter_no": 10,
       "status": "missing",
-      "priority_score": 96,
+      "priority_score": 94,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1468,8 +1530,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Circles)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Circles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1515,7 +1577,6 @@
         "class 10 maths circles one shot in hindi",
         "class 10 maths circles one shot in tamil",
         "class 10 maths circles one shot ncert",
-        "class 10 maths circles one shot prashant sir",
         "class 10th maths circles one shot",
         "ncert class 10 maths chapter circles one shot"
       ],
@@ -1556,7 +1617,12 @@
           "count": 6
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 58,
         "marks": 63,
@@ -1567,9 +1633,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 39,
+        "avg_views_per_day": 6179.4,
+        "caption_coverage_pct": 35.9,
+        "request_comments": 219
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1588,11 +1655,11 @@
           "class 10 maths circles one shot in hindi",
           "class 10 maths circles one shot in tamil",
           "class 10 maths circles one shot ncert",
-          "class 10 maths circles one shot prashant sir",
           "class 10th maths circles one shot",
-          "ncert class 10 maths chapter circles one shot"
+          "ncert class 10 maths chapter circles one shot",
+          "class 10 circles most repeated / important qs"
         ],
-        "tag_seeds_safe_len": 412,
+        "tag_seeds_safe_len": 413,
         "quiz_or_short_ideas": [
           "10-sec visual check on Most Repeated / Important Qs (Circles)",
           "10-sec visual check on NCERT Exercise Solutions (Circles)",
@@ -1609,6 +1676,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1623,8 +1691,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Areas Related to Circles)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Areas Related to Circles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1702,7 +1770,12 @@
           "count": 2
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 3,
         "marks": 3,
@@ -1713,9 +1786,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 19,
+        "avg_views_per_day": 10031.9,
+        "caption_coverage_pct": 63.2,
+        "request_comments": 199
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1753,6 +1827,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1767,8 +1842,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Surface Areas and Volumes)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Surface Areas and Volumes)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1842,7 +1917,12 @@
           "count": 4
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 16,
         "marks": 9,
@@ -1853,9 +1933,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 28,
+        "avg_views_per_day": 6277.3,
+        "caption_coverage_pct": 46.4,
+        "request_comments": 222
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1891,6 +1972,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1905,8 +1987,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Statistics)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Statistics)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1990,7 +2072,12 @@
           "count": 2
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 29,
         "marks": 44,
@@ -2001,9 +2088,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 29,
+        "avg_views_per_day": 6130.9,
+        "caption_coverage_pct": 44.8,
+        "request_comments": 201
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -2039,10 +2127,11 @@
       "title": "Probability",
       "ncert_chapter_no": 14,
       "status": "missing",
-      "priority_score": 77,
+      "priority_score": 75,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -2057,8 +2146,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Probability)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Probability)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -2098,8 +2187,7 @@
         "class 10 maths probability one shot ncert",
         "class 10th math 1 probability one shot",
         "icse class 10 maths probability one shot",
-        "probability class 10 one shot galaxy of maths",
-        "xylem class 10 cbse maths probability one shot"
+        "probability class 10 one shot galaxy of maths"
       ],
       "top_question_types": [
         {
@@ -2142,7 +2230,12 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 20,
         "marks": 18,
@@ -2153,9 +2246,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 23,
+        "avg_views_per_day": 6861.1,
+        "caption_coverage_pct": 52.2,
+        "request_comments": 184
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -2175,10 +2269,10 @@
           "class 10th math 1 probability one shot",
           "icse class 10 maths probability one shot",
           "probability class 10 one shot galaxy of maths",
-          "xylem class 10 cbse maths probability one shot",
-          "class 10 probability most repeated / important qs"
+          "class 10 probability most repeated / important qs",
+          "class 10 probability ncert exercise solutions"
         ],
-        "tag_seeds_safe_len": 432,
+        "tag_seeds_safe_len": 431,
         "quiz_or_short_ideas": [
           "10-sec visual check on Most Repeated / Important Qs (Probability)",
           "10-sec visual check on NCERT Exercise Solutions (Probability)",

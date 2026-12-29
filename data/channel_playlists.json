@@ -1,17 +1,20 @@
 {
   "schema_version": 1,
-  "synced_at": "2026-12-29T09:25:25+00:00",
+  "visibility_scope": "public_only",
+  "synced_at": "2026-12-29T11:43:31+00:00",
   "channel_handle": "@motionpadhai",
   "channel_id": "UCI81FloMdvDLciRDGQ7bjmw",
   "channel_title": "Frame Sutra",
   "playlist_count": 4,
-  "total_videos": 26,
+  "failed_playlist_fetches": 0,
+  "total_videos": 27,
   "playlists": [
     {
       "playlist_id": "PLJd_013yZ21U",
       "title": "Class 9 Maths Ch 1 Shorts | Coordinates | Ganita Manjari",
       "url": "https://www.youtube.com/playlist?list=PLJd_013yZ21U",
       "is_shorts_playlist": true,
+      "fetch_status": "ok",
       "video_count": 2,
       "videos": [
         {
@@ -31,6 +34,7 @@
       "title": "Class 9 Maths Chapter 1: Orienting Yourself (Coordinate Geometry) | NCERT Ganita Manjari",
       "url": "https://www.youtube.com/playlist?list=PLXF4oZN5GAkc",
       "is_shorts_playlist": false,
+      "fetch_status": "ok",
       "video_count": 8,
       "videos": [
         {
@@ -80,8 +84,14 @@
       "title": "Class 9 Maths Chapter 3: The World of Numbers | Ganita Manjari",
       "url": "https://www.youtube.com/playlist?list=PLOQxFWpNQeM0",
       "is_shorts_playlist": false,
-      "video_count": 6,
+      "fetch_status": "ok",
+      "video_count": 7,
       "videos": [
+        {
+          "video_id": "plr95G-hmaY",
+          "title": "Irrational Numbers: Proof √2 ≠ Fraction | Class 9 Maths Ch 3 L07",
+          "duration_sec": 715
+        },
         {
           "video_id": "8Orq7ZIjLp4",
           "title": "Find Rational Numbers Between Two (Density) | Class 9 Maths Ch 3 L06",
@@ -119,6 +129,7 @@
       "title": "Class 9 Maths Chapter 2: Introduction to Linear Polynomials | Ganita Manjari",
       "url": "https://www.youtube.com/playlist?list=PLU3ueREOTC1g",
       "is_shorts_playlist": false,
+      "fetch_status": "ok",
       "video_count": 10,
       "videos": [
         {

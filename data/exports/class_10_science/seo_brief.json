@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "track_id": "class_10_science",
-  "generated_at": "2026-12-29T09:25:25+00:00",
+  "generated_at": "2026-12-29T11:43:31+00:00",
   "channel_snapshot": {
     "channel_handle": "@motionpadhai",
     "channel_title": "Frame Sutra",
-    "synced_at": "2026-12-29T09:25:25+00:00",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
     "matched_playlist_count": 0,
     "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
     "playlists": []
   },
   "summary": {
@@ -15,7 +17,8 @@
     "covered_chapters": 0,
     "partial_chapters": 0,
     "missing_chapters": 13,
-    "total_recommended_additions": 32,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 44,
     "top_priority_gaps": [
       {
         "slug": "electricity",
@@ -23,7 +26,7 @@
         "ncert_chapter_no": 11,
         "status": "missing",
         "priority_score": 60,
-        "top_action": "Create Chapter Playlist (Electricity)"
+        "top_action": "Create or Publish Chapter Playlist (Electricity)"
       },
       {
         "slug": "light_reflection_refraction",
@@ -31,7 +34,7 @@
         "ncert_chapter_no": 9,
         "status": "missing",
         "priority_score": 53,
-        "top_action": "Create Chapter Playlist (Light - Reflection and Refraction)"
+        "top_action": "Create or Publish Chapter Playlist (Light - Reflection and Refraction)"
       },
       {
         "slug": "acids_bases_salts",
@@ -39,7 +42,7 @@
         "ncert_chapter_no": 2,
         "status": "missing",
         "priority_score": 48,
-        "top_action": "Create Chapter Playlist (Acids, Bases and Salts)"
+        "top_action": "Create or Publish Chapter Playlist (Acids, Bases and Salts)"
       },
       {
         "slug": "how_do_organisms_reproduce",
@@ -47,7 +50,7 @@
         "ncert_chapter_no": 7,
         "status": "missing",
         "priority_score": 46,
-        "top_action": "Create Chapter Playlist (How do Organisms Reproduce?)"
+        "top_action": "Create or Publish Chapter Playlist (How do Organisms Reproduce?)"
       },
       {
         "slug": "our_environment",
@@ -55,7 +58,7 @@
         "ncert_chapter_no": 13,
         "status": "missing",
         "priority_score": 46,
-        "top_action": "Create Chapter Playlist (Our Environment)"
+        "top_action": "Create or Publish Chapter Playlist (Our Environment)"
       },
       {
         "slug": "carbon_and_compounds",
@@ -63,7 +66,7 @@
         "ncert_chapter_no": 4,
         "status": "missing",
         "priority_score": 44,
-        "top_action": "Create Chapter Playlist (Carbon and its Compounds)"
+        "top_action": "Create or Publish Chapter Playlist (Carbon and its Compounds)"
       },
       {
         "slug": "life_processes",
@@ -71,7 +74,7 @@
         "ncert_chapter_no": 5,
         "status": "missing",
         "priority_score": 43,
-        "top_action": "Create Chapter Playlist (Life Processes)"
+        "top_action": "Create or Publish Chapter Playlist (Life Processes)"
       },
       {
         "slug": "heredity",
@@ -79,7 +82,7 @@
         "ncert_chapter_no": 8,
         "status": "missing",
         "priority_score": 43,
-        "top_action": "Create Chapter Playlist (Heredity)"
+        "top_action": "Create or Publish Chapter Playlist (Heredity)"
       }
     ]
   },
@@ -108,6 +111,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -122,8 +126,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Chemical Reactions and Equations)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Chemical Reactions and Equations)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -136,7 +146,12 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "syllabus_mismatch",
+        "notes_pdf_request",
+        "missing_example_or_pyq"
+      ],
       "exam_weightage": {
         "question_count": 8,
         "marks": 10,
@@ -147,9 +162,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 5,
+        "avg_views_per_day": 831.1,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 59
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -173,6 +189,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -187,8 +204,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Acids, Bases and Salts)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Acids, Bases and Salts)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "high",
@@ -207,7 +230,12 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "notes_pdf_request",
+        "mistake_or_error",
+        "concept_confusion",
+        "missing_example_or_pyq"
+      ],
       "exam_weightage": {
         "question_count": 10,
         "marks": 18,
@@ -218,9 +246,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 4,
+        "avg_views_per_day": 817.7,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 39
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -244,6 +273,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -258,8 +288,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Metals and Non-metals)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Metals and Non-metals)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -272,7 +308,10 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part"
+      ],
       "exam_weightage": {
         "question_count": 7,
         "marks": 9,
@@ -283,9 +322,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 1,
+        "avg_views_per_day": 874.8,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 17
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -309,6 +349,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -323,8 +364,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Carbon and its Compounds)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Carbon and its Compounds)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "high",
@@ -343,7 +390,12 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "notes_pdf_request",
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "syllabus_mismatch"
+      ],
       "exam_weightage": {
         "question_count": 7,
         "marks": 13,
@@ -354,9 +406,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 4,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 44
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -380,6 +433,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -394,8 +448,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Life Processes)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Life Processes)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -408,7 +468,12 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "notes_pdf_request",
+        "concept_confusion",
+        "next_part",
+        "syllabus_mismatch"
+      ],
       "exam_weightage": {
         "question_count": 7,
         "marks": 11,
@@ -419,9 +484,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 8,
+        "avg_views_per_day": 36.5,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 69
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -445,6 +511,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -459,8 +526,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Control and Coordination)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Control and Coordination)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -473,7 +546,11 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "mistake_or_error"
+      ],
       "exam_weightage": {
         "question_count": 2,
         "marks": 2,
@@ -484,9 +561,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 3,
+        "avg_views_per_day": 55.9,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 26
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -510,6 +588,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -524,8 +603,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (How do Organisms Reproduce?)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (How do Organisms Reproduce?)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "high",
@@ -544,7 +629,11 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "missing_example_or_pyq"
+      ],
       "exam_weightage": {
         "question_count": 6,
         "marks": 15,
@@ -555,9 +644,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 7,
+        "avg_views_per_day": 161.8,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 41
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -581,6 +671,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -595,8 +686,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Heredity)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Heredity)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -609,7 +706,12 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "mistake_or_error",
+        "missing_example_or_pyq"
+      ],
       "exam_weightage": {
         "question_count": 8,
         "marks": 11,
@@ -620,9 +722,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 4,
+        "avg_views_per_day": 55.9,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 44
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -646,6 +749,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -660,8 +764,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Light - Reflection and Refraction)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Light - Reflection and Refraction)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "high",
@@ -680,7 +790,12 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
       "exam_weightage": {
         "question_count": 12,
         "marks": 25,
@@ -691,9 +806,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 3,
+        "avg_views_per_day": 20.0,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 15
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -717,6 +833,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -731,8 +848,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (The Human Eye and the Colourful World)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (The Human Eye and the Colourful World)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -745,7 +868,12 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "quality_issue",
+        "syllabus_mismatch"
+      ],
       "exam_weightage": {
         "question_count": 2,
         "marks": 5,
@@ -756,9 +884,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 5,
+        "avg_views_per_day": 20.0,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 15
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -782,6 +911,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -796,8 +926,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Electricity)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Electricity)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "high",
@@ -816,7 +952,12 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "missing_example_or_pyq",
+        "mistake_or_error"
+      ],
       "exam_weightage": {
         "question_count": 15,
         "marks": 39,
@@ -827,9 +968,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 6,
+        "avg_views_per_day": 542.0,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 42
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -853,6 +995,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -867,8 +1010,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Magnetic Effects of Electric Current)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Magnetic Effects of Electric Current)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "medium",
@@ -894,7 +1037,8 @@
       "competitor_metrics": {
         "video_count": 0,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": null,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -918,6 +1062,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -932,8 +1077,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Our Environment)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Our Environment)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "high",
@@ -963,9 +1114,10 @@
         ]
       },
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 1,
+        "avg_views_per_day": 55.9,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 3
       },
       "seo_packaging_hints": {
         "primary_keywords": [

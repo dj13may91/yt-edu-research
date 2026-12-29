@@ -38,7 +38,8 @@ COMPETITOR_NAME_RE = re.compile(
     r"next\s*toppers?|shobhit\s*nirwan|prashant\s*kirad|ritik\s*sir|mkr|green\s*board|"
     r"learnohub|ranveer\s*maths|ashish\s*4\s*students|science\s*and\s*fun|just\s*padhle|"
     r"padhle|exphub|digraj\s*sir|gyaani\s*keeda|cbse\s*class\s*videos|edumantra|"
-    r"ignite\s*india|bkp|bhai\s*ki\s*padhai|simran\s*sahni|kullu\s*sir|alakh\s*pandey"
+    r"ignite\s*india|bkp|bhai\s*ki\s*padhai|simran\s*sahni|kullu\s*sir|alakh\s*pandey|"
+    r"[a-z]+\s+(?:sir|ma'?am|mam)"
     r")\b",
     re.I,
 )
@@ -93,18 +94,39 @@ def _read_json(path: Path) -> Optional[Dict[str, Any]]:
 
 
 def _sanitize_seo_text(text: str) -> str:
-    """Clean text for YouTube metadata safety (no < > quotes, collapsed whitespace)."""
-    cleaned = re.sub(r"[<>\"']", " ", str(text or ""))
+    """Clean text for YouTube metadata safety (strip < > \", preserve apostrophes, collapse whitespace)."""
+    cleaned = re.sub(r"[<>\"]", " ", str(text or ""))
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
     return cleaned
 
 
-def is_clean_seo_query(query: str) -> bool:
+def _build_dynamic_competitor_re(dataset_index: Dict[str, Any]) -> Optional[re.Pattern[str]]:
+    """Derive a regex from discovered competitor channel titles/handles in dataset_index."""
+    generic = {"class", "maths", "math", "science", "physics", "ncert", "cbse", "board", "official", "hindi", "english"}
+    terms: List[str] = []
+    for key in ("top_channels", "similar_channels"):
+        for ch in dataset_index.get(key) or []:
+            for field in (ch.get("title"), str(ch.get("handle") or "").lstrip("@")):
+                val = re.sub(r"\s+", " ", str(field or "")).strip()
+                if len(val) < 4 or val.lower() in generic:
+                    continue
+                if "frame sutra" in val.lower() or "motionpadhai" in val.lower():
+                    continue
+                terms.append(re.escape(val))
+    if not terms:
+        return None
+    return re.compile(r"\b(?:" + "|".join(dict.fromkeys(terms)) + r")\b", re.I)
+
+
+def is_clean_seo_query(query: str, extra_competitor_re: Optional[re.Pattern[str]] = None) -> bool:
     """Return True if query is non-empty, safe, and free of competitor channel names."""
-    q = _sanitize_seo_text(query)
-    if len(q) < 4 or len(q) > 95:
+    raw = str(query or "").strip()
+    if COMPETITOR_NAME_RE.search(raw):
         return False
-    if COMPETITOR_NAME_RE.search(q):
+    if extra_competitor_re and extra_competitor_re.search(raw):
+        return False
+    q = _sanitize_seo_text(raw)
+    if len(q) < 4 or len(q) > 95:
         return False
     return True
 
@@ -173,7 +195,7 @@ def match_chapter_slugs(text: str, compiled_patterns: List[Tuple[str, List[re.Pa
     return matched
 
 
-def _fetch_playlist_videos(pid: str, timeout_sec: int) -> List[Dict[str, Any]]:
+def _fetch_playlist_videos(pid: str, timeout_sec: int) -> Tuple[List[Dict[str, Any]], str]:
     pl_url = f"https://www.youtube.com/playlist?list={pid}"
     videos: List[Dict[str, Any]] = []
     try:
@@ -186,26 +208,29 @@ def _fetch_playlist_videos(pid: str, timeout_sec: int) -> List[Dict[str, Any]]:
         )
     except subprocess.TimeoutExpired:
         logger.warning("Timed out fetching playlist %s after %ss", pid, timeout_sec)
-        return videos
-    if vproc.returncode == 0 and vproc.stdout.strip():
-        try:
-            pl_data = json.loads(vproc.stdout)
-            for ve in pl_data.get("entries") or []:
-                vid = str(ve.get("id") or "").strip()
-                vtitle = str(ve.get("title") or "").strip()
-                if not vid or not vtitle or vtitle in {"[Deleted video]", "[Private video]"}:
-                    continue
-                dur = ve.get("duration")
-                videos.append(
-                    {
-                        "video_id": vid,
-                        "title": vtitle,
-                        "duration_sec": int(dur) if isinstance(dur, (int, float)) else None,
-                    }
-                )
-        except json.JSONDecodeError:
-            logger.warning("Could not parse yt-dlp JSON for playlist %s", pid)
-    return videos
+        return videos, "timeout"
+    if vproc.returncode != 0 or not vproc.stdout.strip():
+        logger.warning("yt-dlp failed for playlist %s (rc=%s)", pid, vproc.returncode)
+        return videos, "error"
+    try:
+        pl_data = json.loads(vproc.stdout)
+        for ve in pl_data.get("entries") or []:
+            vid = str(ve.get("id") or "").strip()
+            vtitle = str(ve.get("title") or "").strip()
+            if not vid or not vtitle or vtitle in {"[Deleted video]", "[Private video]"}:
+                continue
+            dur = ve.get("duration")
+            videos.append(
+                {
+                    "video_id": vid,
+                    "title": vtitle,
+                    "duration_sec": int(dur) if isinstance(dur, (int, float)) else None,
+                }
+            )
+    except json.JSONDecodeError:
+        logger.warning("Could not parse yt-dlp JSON for playlist %s", pid)
+        return videos, "error"
+    return videos, "ok"
 
 
 def sync_channel_playlists(
@@ -246,12 +271,12 @@ def sync_channel_playlists(
         if pid and ptitle and re.match(r"^[A-Za-z0-9_-]+$", pid):
             valid_entries.append((pid, ptitle))
 
-    videos_by_pid: Dict[str, List[Dict[str, Any]]] = {}
+    results_by_pid: Dict[str, Tuple[List[Dict[str, Any]], str]] = {}
     if valid_entries:
         workers = max(1, min(int(max_workers or 1), len(valid_entries)))
         if workers == 1:
             for pid, _ in valid_entries:
-                videos_by_pid[pid] = _fetch_playlist_videos(pid, timeout_sec)
+                results_by_pid[pid] = _fetch_playlist_videos(pid, timeout_sec)
         else:
             with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
                 future_map = {
@@ -261,34 +286,41 @@ def sync_channel_playlists(
                 for fut in concurrent.futures.as_completed(future_map):
                     pid = future_map[fut]
                     try:
-                        videos_by_pid[pid] = fut.result()
+                        results_by_pid[pid] = fut.result()
                     except Exception as exc:
                         logger.warning("Playlist fetch failed for %s: %s", pid, exc)
-                        videos_by_pid[pid] = []
+                        results_by_pid[pid] = ([], "error")
 
     playlists_out: List[Dict[str, Any]] = []
     total_videos = 0
+    failed_fetches = 0
     for pid, ptitle in valid_entries:
-        videos = videos_by_pid.get(pid, [])
-        total_videos += len(videos)
+        videos, fetch_status = results_by_pid.get(pid, ([], "error"))
+        if fetch_status == "ok":
+            total_videos += len(videos)
+        else:
+            failed_fetches += 1
         playlists_out.append(
             {
                 "playlist_id": pid,
                 "title": ptitle,
                 "url": f"https://www.youtube.com/playlist?list={pid}",
                 "is_shorts_playlist": bool(FORMAT_PATTERNS["shorts"].search(ptitle)),
-                "video_count": len(videos),
+                "fetch_status": fetch_status,
+                "video_count": len(videos) if fetch_status == "ok" else None,
                 "videos": videos,
             }
         )
 
     snapshot = {
         "schema_version": 1,
+        "visibility_scope": "public_only",
         "synced_at": utc_now(),
         "channel_handle": handle,
         "channel_id": channel_id,
         "channel_title": channel_title,
         "playlist_count": len(playlists_out),
+        "failed_playlist_fetches": failed_fetches,
         "total_videos": total_videos,
         "playlists": playlists_out,
     }
@@ -348,6 +380,7 @@ def _build_tag_seeds(
     chapter_no: Optional[int],
     clean_queries: List[str],
     top_q_types: List[str],
+    extra_competitor_re: Optional[re.Pattern[str]] = None,
 ) -> List[str]:
     cls_num, subject = parse_track_id(track_id)
     subject_label = "Maths" if subject == "maths" else (subject or "").title()
@@ -355,7 +388,9 @@ def _build_tag_seeds(
 
     if cls_num and subject_label:
         candidates.append(f"class {cls_num} {subject_label.lower()} {chapter_title.lower()}")
-        if chapter_no is not None:
+        # Omit ambiguous numeric chapter tag for class_9_maths because Ganita Manjari 2026-27
+        # renumbered chapters (Ch 1 = Coordinates, Ch 3 = World of Numbers) vs old NCERT.
+        if chapter_no is not None and track_id != "class_9_maths":
             candidates.append(f"class {cls_num} {subject_label.lower()} ch {chapter_no}")
         if track_id == "class_9_maths":
             candidates.append(f"ganita manjari {chapter_title.lower()}")
@@ -375,10 +410,13 @@ def _build_tag_seeds(
     tags: List[str] = []
     seen = set()
     for raw in candidates:
-        t = _sanitize_seo_text(raw).replace(",", "").strip()
-        if len(t) < 2 or len(t) > 95:
+        raw_str = str(raw or "").strip()
+        if COMPETITOR_NAME_RE.search(raw_str):
             continue
-        if COMPETITOR_NAME_RE.search(t):
+        if extra_competitor_re and extra_competitor_re.search(raw_str):
+            continue
+        t = _sanitize_seo_text(raw_str).replace(",", "").strip()
+        if len(t) < 2 or len(t) > 95:
             continue
         key = t.lower()
         if key in seen:
@@ -409,13 +447,15 @@ def build_seo_brief(
 
     chapter_defs = _load_track_chapters(Path(chapters_path), track_id)
     compiled_patterns = _compile_chapter_patterns(chapter_defs)
+    dynamic_competitor_re = _build_dynamic_competitor_re(dataset_index)
 
-    # Index dataset_index chapter_coverage by slug.
+    # Index dataset_index chapter_coverage by canonical chapter_slug (query_db.get_chapter_coverage schema).
     cov_by_slug: Dict[str, Dict[str, Any]] = {}
     cov_block = dataset_index.get("chapter_coverage") or {}
     for row in cov_block.get("chapters") or []:
-        if row.get("slug"):
-            cov_by_slug[row["slug"]] = row
+        c_slug = row.get("chapter_slug") or row.get("slug")
+        if c_slug:
+            cov_by_slug[c_slug] = row
 
     # Index question_research chapter_matrix by slug.
     qr_by_slug: Dict[str, Dict[str, Any]] = {}
@@ -430,6 +470,7 @@ def build_seo_brief(
     exam_by_slug = _index_exam_patterns(patterns_data, track_id)
 
     # Filter Frame Sutra playlists to those belonging to this track.
+    visibility_scope = playlists_data.get("visibility_scope") or "public_only"
     track_playlists: List[Dict[str, Any]] = []
     playlists_by_slug: Dict[str, List[Dict[str, Any]]] = {}
     videos_by_slug: Dict[str, List[Dict[str, Any]]] = {}
@@ -440,30 +481,50 @@ def build_seo_brief(
             continue
         matched_slugs = match_chapter_slugs(ptitle, compiled_patterns)
         pl_videos = pl.get("videos") or []
+        fetch_status = pl.get("fetch_status") or "ok"
+        pl_video_count = pl.get("video_count")
+        if pl_video_count is None and fetch_status == "ok":
+            pl_video_count = len(pl_videos)
+
         pl_summary = {
             "playlist_id": pl.get("playlist_id"),
             "title": ptitle,
             "url": pl.get("url"),
             "is_shorts_playlist": bool(pl.get("is_shorts_playlist")),
-            "video_count": int(pl.get("video_count") or len(pl_videos)),
+            "fetch_status": fetch_status,
+            "video_count": pl_video_count,
             "matched_chapters": matched_slugs,
         }
         track_playlists.append(pl_summary)
 
-        for slug in matched_slugs:
+        # Attribute each video by its own title first; only inherit playlist chapter when
+        # the playlist resolves unambiguously to a single chapter slug.
+        attributed_slugs_from_videos: set[str] = set()
+        for v in pl_videos:
+            vtitle = str(v.get("title") or "")
+            v_slugs = match_chapter_slugs(vtitle, compiled_patterns)
+            if not v_slugs and len(matched_slugs) == 1:
+                v_slugs = matched_slugs
+            if not v_slugs:
+                continue
+            vid_entry = {
+                "video_id": v.get("video_id"),
+                "title": vtitle,
+                "duration_sec": v.get("duration_sec"),
+                "playlist_id": pl.get("playlist_id"),
+                "is_short": bool(pl.get("is_shorts_playlist"))
+                or bool(FORMAT_PATTERNS["shorts"].search(vtitle))
+                or (isinstance(v.get("duration_sec"), int) and 0 < v["duration_sec"] <= 180),
+            }
+            for slug in v_slugs:
+                attributed_slugs_from_videos.add(slug)
+                videos_by_slug.setdefault(slug, []).append(vid_entry)
+
+        # Attach playlist summary only to unambiguous single-chapter playlists or chapters
+        # actually matched by at least one video inside the playlist.
+        pl_target_slugs = set(matched_slugs) if len(matched_slugs) == 1 else attributed_slugs_from_videos
+        for slug in sorted(pl_target_slugs):
             playlists_by_slug.setdefault(slug, []).append(pl_summary)
-            for v in pl_videos:
-                videos_by_slug.setdefault(slug, []).append(
-                    {
-                        "video_id": v.get("video_id"),
-                        "title": v.get("title"),
-                        "duration_sec": v.get("duration_sec"),
-                        "playlist_id": pl.get("playlist_id"),
-                        "is_short": bool(pl.get("is_shorts_playlist"))
-                        or bool(FORMAT_PATTERNS["shorts"].search(str(v.get("title") or "")))
-                        or (isinstance(v.get("duration_sec"), int) and 0 < v["duration_sec"] <= 180),
-                    }
-                )
 
     # If chapter_defs is empty (track not in chapters.yaml), synthesize from available slugs.
     if not chapter_defs:
@@ -475,7 +536,7 @@ def build_seo_brief(
 
     chapters_out: Dict[str, Dict[str, Any]] = {}
     chapters_by_no: Dict[str, str] = {}
-    status_counts = {"covered": 0, "partial": 0, "missing": 0}
+    status_counts = {"covered": 0, "partial": 0, "missing": 0, "unknown": 0}
 
     for ch in chapter_defs:
         slug = ch["slug"]
@@ -485,7 +546,11 @@ def build_seo_brief(
             chapters_by_no[str(ch_no)] = slug
 
         raw_ac = ac_by_slug.get(slug) or []
-        clean_queries = [_sanitize_seo_text(q) for q in raw_ac if is_clean_seo_query(q)]
+        clean_queries = [
+            _sanitize_seo_text(q)
+            for q in raw_ac
+            if is_clean_seo_query(q, extra_competitor_re=dynamic_competitor_re)
+        ]
         # Deduplicate preserving order.
         clean_queries = list(dict.fromkeys(clean_queries))[:12]
 
@@ -496,7 +561,14 @@ def build_seo_brief(
         top_books = [k for k, _ in sorted(books_dict.items(), key=lambda kv: kv[1], reverse=True)][:4]
 
         cov = cov_by_slug.get(slug) or {}
-        subtags = cov.get("top_request_subtags") or []
+        comp_video_count = int(cov.get("videos") if cov.get("videos") is not None else (cov.get("video_count") or 0))
+        comp_captions_ok = cov.get("captions_ok")
+        if comp_video_count > 0 and comp_captions_ok is not None:
+            comp_caption_pct: Optional[float] = round(100.0 * int(comp_captions_ok) / comp_video_count, 1)
+        else:
+            comp_caption_pct = cov.get("caption_coverage_pct")
+
+        subtags = cov.get("top_subtags") or cov.get("top_request_subtags") or {}
         if isinstance(subtags, dict):
             subtags_list = [k for k, _ in sorted(subtags.items(), key=lambda kv: kv[1], reverse=True)][:5]
         else:
@@ -515,6 +587,8 @@ def build_seo_brief(
                 seen_vids.add(vid)
                 dedup_vids.append(v)
 
+        fetch_incomplete = any(p.get("fetch_status", "ok") != "ok" for p in fs_pls)
+
         all_fs_titles_blob = " \n ".join(
             [p["title"] for p in fs_pls] + [str(v.get("title") or "") for v in dedup_vids]
         )
@@ -526,7 +600,9 @@ def build_seo_brief(
         has_ncert_sol = bool(FORMAT_PATTERNS["ncert_solutions"].search(all_fs_titles_blob))
         has_proof_hard = bool(FORMAT_PATTERNS["proof_or_hard"].search(all_fs_titles_blob))
 
-        if not fs_pls and not dedup_vids:
+        if fetch_incomplete and not dedup_vids:
+            status = "unknown"
+        elif not fs_pls and not dedup_vids:
             status = "missing"
         elif has_main_playlist and len(dedup_vids) >= 3 and (has_one_shot or has_important_qs or has_shorts):
             status = "covered"
@@ -537,76 +613,101 @@ def build_seo_brief(
         # Build prioritized actionable recommendations (what is NOT added yet & can/should be added).
         recommended: List[Dict[str, str]] = []
         cls_num, _ = parse_track_id(track_id)
-        if not has_main_playlist:
-            recommended.append(
-                {
-                    "priority": "high",
-                    "kind": "playlist",
-                    "label": f"Create Chapter Playlist ({title})",
-                    "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet.",
-                }
-            )
-        if not has_one_shot and (
-            any(FORMAT_PATTERNS["one_shot"].search(q) for q in clean_queries) or int(cov.get("video_count") or 0) > 0
-        ):
-            recommended.append(
-                {
-                    "priority": "high",
-                    "kind": "one_shot",
-                    "label": "Add One-Shot / Revision Lesson",
-                    "reason": "High autocomplete & competitor search demand for One-Shot revision.",
-                }
-            )
-        if not has_important_qs and (
-            any(k in q_types_dict for k in ("important_repeated", "pyq", "sample_paper_exam", "mcq", "case_study"))
-            or (exam and exam.get("marks_share_pct", 0) >= 4.0)
-            or any(FORMAT_PATTERNS["important_questions"].search(q) for q in clean_queries)
-        ):
-            extra = f" ({exam['marks_share_pct']}% exam marks)" if exam and exam.get("marks_share_pct") else ""
-            recommended.append(
-                {
-                    "priority": "high",
-                    "kind": "important_questions",
-                    "label": f"Add Important Qs / PYQ / Exam Traps{extra}",
-                    "reason": "Strong student demand for exam-focused & repeated questions.",
-                }
-            )
-        if not has_proof_hard and any(k in q_types_dict for k in ("proof_theorem", "hots_tricky")):
+        if fetch_incomplete:
             recommended.append(
                 {
                     "priority": "medium",
-                    "kind": "hard_questions",
-                    "label": "Add Single Hard Q / Visual Proof (Tier 1)",
-                    "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures.",
+                    "kind": "resync_playlist",
+                    "label": "Re-sync Playlist (Fetch Timed Out / Failed)",
+                    "reason": "Playlist item fetch did not complete cleanly; re-run --sync-playlists before assuming missing formats.",
                 }
             )
-        if not has_ncert_sol and "ncert_exercise" in q_types_dict:
-            recommended.append(
-                {
-                    "priority": "medium",
-                    "kind": "ncert_solutions",
-                    "label": "Add NCERT Exercise / Solved Examples",
-                    "reason": f"{q_types_dict['ncert_exercise']} student/competitor mentions of NCERT exercises.",
-                }
-            )
-        if not has_shorts:
-            recommended.append(
-                {
-                    "priority": "medium",
-                    "kind": "shorts_funnel",
-                    "label": "Add Shorts Funnel (1-min visual hook / trap)",
-                    "reason": "No Shorts linked to this chapter yet to drive discovery into long-form.",
-                }
-            )
+        else:
+            if not has_main_playlist:
+                pub_label = (
+                    f"Create or Publish Chapter Playlist ({title})"
+                    if visibility_scope == "public_only"
+                    else f"Create Chapter Playlist ({title})"
+                )
+                pub_reason = (
+                    "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+                    if visibility_scope == "public_only"
+                    else "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+                )
+                recommended.append(
+                    {
+                        "priority": "high",
+                        "kind": "playlist",
+                        "label": pub_label,
+                        "reason": pub_reason,
+                    }
+                )
+            if not has_one_shot and (
+                any(FORMAT_PATTERNS["one_shot"].search(q) for q in clean_queries) or comp_video_count > 0
+            ):
+                recommended.append(
+                    {
+                        "priority": "high",
+                        "kind": "one_shot",
+                        "label": "Add One-Shot / Revision Lesson",
+                        "reason": "High autocomplete & competitor search demand for One-Shot revision.",
+                    }
+                )
+            if not has_important_qs and (
+                any(k in q_types_dict for k in ("important_repeated", "pyq", "sample_paper_exam", "mcq", "case_study"))
+                or (exam and exam.get("marks_share_pct", 0) >= 4.0)
+                or any(FORMAT_PATTERNS["important_questions"].search(q) for q in clean_queries)
+            ):
+                extra = f" ({exam['marks_share_pct']}% exam marks)" if exam and exam.get("marks_share_pct") else ""
+                recommended.append(
+                    {
+                        "priority": "high",
+                        "kind": "important_questions",
+                        "label": f"Add Important Qs / PYQ / Exam Traps{extra}",
+                        "reason": "Strong student demand for exam-focused & repeated questions.",
+                    }
+                )
+            if not has_proof_hard and any(k in q_types_dict for k in ("proof_theorem", "hots_tricky")):
+                recommended.append(
+                    {
+                        "priority": "medium",
+                        "kind": "hard_questions",
+                        "label": "Add Single Hard Q / Visual Proof (Tier 1)",
+                        "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures.",
+                    }
+                )
+            if not has_ncert_sol and "ncert_exercise" in q_types_dict:
+                recommended.append(
+                    {
+                        "priority": "medium",
+                        "kind": "ncert_solutions",
+                        "label": "Add NCERT Exercise / Solved Examples",
+                        "reason": f"{q_types_dict['ncert_exercise']} student/competitor mentions of NCERT exercises.",
+                    }
+                )
+            if not has_shorts:
+                recommended.append(
+                    {
+                        "priority": "medium",
+                        "kind": "shorts_funnel",
+                        "label": "Add Shorts Funnel (1-min visual hook / trap)",
+                        "reason": "No Shorts linked to this chapter yet to drive discovery into long-form.",
+                    }
+                )
 
         # Find top autocomplete queries not clearly echoed in current FS video titles.
         lower_blob = all_fs_titles_blob.lower()
         uncovered_queries: List[str] = []
-        for q in clean_queries:
-            tokens = [tok for tok in re.findall(r"[a-z0-9]+", q.lower()) if len(tok) >= 4 and tok not in {"class", "maths", "ncert", "chapter", "cbse"}]
-            if not tokens or not any(tok in lower_blob for tok in tokens[:2]):
-                uncovered_queries.append(q)
-        uncovered_queries = uncovered_queries[:5]
+        if not fetch_incomplete:
+            for q in clean_queries:
+                tokens = [
+                    tok
+                    for tok in re.findall(r"[a-z0-9]+", q.lower())
+                    if len(tok) >= 4 and tok not in {"class", "maths", "ncert", "chapter", "cbse"}
+                ]
+                if not tokens or not any(tok in lower_blob for tok in tokens[:2]):
+                    uncovered_queries.append(q)
+            uncovered_queries = uncovered_queries[:5]
 
         # Deterministic priority score (0-100) for sorting gaps.
         score = 0
@@ -614,15 +715,24 @@ def build_seo_brief(
             score += 35
         elif status == "partial":
             score += 18
+        elif status == "unknown":
+            score += 10
         score += min(20, len(clean_queries) * 2)
         score += min(20, sum(q_types_dict.values()))
         if exam:
             score += min(25, int(round(exam.get("marks_share_pct", 0.0) * 2.0)))
-        elif int(cov.get("video_count") or 0) > 0:
-            score += min(15, int(cov.get("video_count") or 0))
+        elif comp_video_count > 0:
+            score += min(15, comp_video_count)
         priority_score = min(100, score)
 
-        tag_seeds = _build_tag_seeds(track_id, title, ch_no, clean_queries, top_q_types)
+        tag_seeds = _build_tag_seeds(
+            track_id,
+            title,
+            ch_no,
+            clean_queries,
+            top_q_types,
+            extra_competitor_re=dynamic_competitor_re,
+        )
         quiz_ideas = [
             f"10-sec visual check on {QUESTION_TYPE_LABELS.get(qt, qt.replace('_', ' '))} ({title})"
             for qt in top_q_types[:3]
@@ -636,13 +746,15 @@ def build_seo_brief(
             "priority_score": priority_score,
             "fs_coverage": {
                 "playlist_count": len(fs_pls),
-                "video_count": len(dedup_vids),
+                "video_count": None if (fetch_incomplete and not dedup_vids) else len(dedup_vids),
+                "fetch_incomplete": fetch_incomplete,
                 "playlists": [
                     {
                         "playlist_id": p["playlist_id"],
                         "title": p["title"],
                         "url": p["url"],
                         "is_shorts_playlist": p["is_shorts_playlist"],
+                        "fetch_status": p.get("fetch_status", "ok"),
                         "video_count": p["video_count"],
                     }
                     for p in fs_pls
@@ -670,9 +782,10 @@ def build_seo_brief(
             "student_request_subtags": subtags_list,
             "exam_weightage": exam,
             "competitor_metrics": {
-                "video_count": int(cov.get("video_count") or 0),
+                "video_count": comp_video_count,
                 "avg_views_per_day": cov.get("avg_views_per_day"),
-                "caption_coverage_pct": cov.get("caption_coverage_pct"),
+                "caption_coverage_pct": comp_caption_pct,
+                "request_comments": int(cov.get("request_comments") or 0),
             },
             "seo_packaging_hints": {
                 "primary_keywords": clean_queries[:5] or ([f"Class {cls_num} {title}"] if cls_num else [title]),
@@ -706,9 +819,11 @@ def build_seo_brief(
         "channel_snapshot": {
             "channel_handle": playlists_data.get("channel_handle") or "@motionpadhai",
             "channel_title": playlists_data.get("channel_title") or "Frame Sutra",
+            "visibility_scope": visibility_scope,
             "synced_at": playlists_data.get("synced_at"),
             "matched_playlist_count": len(track_playlists),
-            "matched_video_count": sum(p["video_count"] for p in track_playlists),
+            "matched_video_count": sum(int(p["video_count"] or 0) for p in track_playlists),
+            "failed_playlist_fetches": sum(1 for p in track_playlists if p.get("fetch_status", "ok") != "ok"),
             "playlists": track_playlists,
         },
         "summary": {
@@ -716,6 +831,7 @@ def build_seo_brief(
             "covered_chapters": status_counts["covered"],
             "partial_chapters": status_counts["partial"],
             "missing_chapters": status_counts["missing"],
+            "unknown_chapters": status_counts["unknown"],
             "total_recommended_additions": sum(len(c["recommended_additions"]) for c in chapters_out.values()),
             "top_priority_gaps": top_gaps,
         },

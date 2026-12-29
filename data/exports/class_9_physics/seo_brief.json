@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "track_id": "class_9_physics",
-  "generated_at": "2026-12-29T09:25:26+00:00",
+  "generated_at": "2026-12-29T11:43:32+00:00",
   "channel_snapshot": {
     "channel_handle": "@motionpadhai",
     "channel_title": "Frame Sutra",
-    "synced_at": "2026-12-29T09:25:25+00:00",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
     "matched_playlist_count": 0,
     "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
     "playlists": []
   },
   "summary": {
@@ -15,47 +17,48 @@
     "covered_chapters": 0,
     "partial_chapters": 0,
     "missing_chapters": 5,
-    "total_recommended_additions": 10,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 15,
     "top_priority_gaps": [
       {
         "slug": "motion",
         "title": "Motion",
         "ncert_chapter_no": 7,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Motion)"
-      },
-      {
-        "slug": "force_and_laws_of_motion",
-        "title": "Force and Laws of Motion",
-        "ncert_chapter_no": 8,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Force and Laws of Motion)"
-      },
-      {
-        "slug": "gravitation",
-        "title": "Gravitation",
-        "ncert_chapter_no": 9,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Gravitation)"
-      },
-      {
-        "slug": "work_and_energy",
-        "title": "Work and Energy",
-        "ncert_chapter_no": 10,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Work and Energy)"
+        "priority_score": 50,
+        "top_action": "Create or Publish Chapter Playlist (Motion)"
       },
       {
         "slug": "sound",
         "title": "Sound",
         "ncert_chapter_no": 11,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Sound)"
+        "priority_score": 46,
+        "top_action": "Create or Publish Chapter Playlist (Sound)"
+      },
+      {
+        "slug": "force_and_laws_of_motion",
+        "title": "Force and Laws of Motion",
+        "ncert_chapter_no": 8,
+        "status": "missing",
+        "priority_score": 44,
+        "top_action": "Create or Publish Chapter Playlist (Force and Laws of Motion)"
+      },
+      {
+        "slug": "gravitation",
+        "title": "Gravitation",
+        "ncert_chapter_no": 9,
+        "status": "missing",
+        "priority_score": 43,
+        "top_action": "Create or Publish Chapter Playlist (Gravitation)"
+      },
+      {
+        "slug": "work_and_energy",
+        "title": "Work and Energy",
+        "ncert_chapter_no": 10,
+        "status": "missing",
+        "priority_score": 40,
+        "top_action": "Create or Publish Chapter Playlist (Work and Energy)"
       }
     ]
   },
@@ -72,10 +75,11 @@
       "title": "Motion",
       "ncert_chapter_no": 7,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 50,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -90,8 +94,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Motion)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Motion)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -104,12 +114,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "notes_pdf_request",
+        "missing_example_or_pyq"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 28,
+        "avg_views_per_day": 8683.5,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 234
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -129,10 +145,11 @@
       "title": "Force and Laws of Motion",
       "ncert_chapter_no": 8,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 44,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -147,8 +164,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Force and Laws of Motion)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Force and Laws of Motion)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -161,12 +184,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "next_part",
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 9,
+        "avg_views_per_day": 7790.3,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 29
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -186,10 +215,11 @@
       "title": "Gravitation",
       "ncert_chapter_no": 9,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 43,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -204,8 +234,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Gravitation)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Gravitation)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -218,12 +254,16 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 8,
+        "avg_views_per_day": 5538.6,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 8
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -243,10 +283,11 @@
       "title": "Work and Energy",
       "ncert_chapter_no": 10,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 40,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -261,8 +302,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Work and Energy)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Work and Energy)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -275,12 +322,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "syllabus_mismatch",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 5,
+        "avg_views_per_day": 11521.1,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 27
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -300,10 +353,11 @@
       "title": "Sound",
       "ncert_chapter_no": 11,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 46,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -318,8 +372,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Sound)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Sound)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -332,12 +392,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "notes_pdf_request",
+        "quality_issue"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 11,
+        "avg_views_per_day": 5359.1,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 64
       },
       "seo_packaging_hints": {
         "primary_keywords": [

@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "track_id": "class_7_maths",
-  "generated_at": "2026-12-29T09:25:25+00:00",
+  "generated_at": "2026-12-29T11:43:31+00:00",
   "channel_snapshot": {
     "channel_handle": "@motionpadhai",
     "channel_title": "Frame Sutra",
-    "synced_at": "2026-12-29T09:25:25+00:00",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
     "matched_playlist_count": 0,
     "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
     "playlists": []
   },
   "summary": {
@@ -15,6 +17,7 @@
     "covered_chapters": 0,
     "partial_chapters": 0,
     "missing_chapters": 0,
+    "unknown_chapters": 0,
     "total_recommended_additions": 0,
     "top_priority_gaps": []
   },

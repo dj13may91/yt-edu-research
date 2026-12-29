@@ -1,19 +1,22 @@
 {
   "schema_version": 1,
   "track_id": "class_9_maths",
-  "generated_at": "2026-12-29T09:25:26+00:00",
+  "generated_at": "2026-12-29T11:43:32+00:00",
   "channel_snapshot": {
     "channel_handle": "@motionpadhai",
     "channel_title": "Frame Sutra",
-    "synced_at": "2026-12-29T09:25:25+00:00",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
     "matched_playlist_count": 4,
-    "matched_video_count": 26,
+    "matched_video_count": 27,
+    "failed_playlist_fetches": 0,
     "playlists": [
       {
         "playlist_id": "PLJd_013yZ21U",
         "title": "Class 9 Maths Ch 1 Shorts | Coordinates | Ganita Manjari",
         "url": "https://www.youtube.com/playlist?list=PLJd_013yZ21U",
         "is_shorts_playlist": true,
+        "fetch_status": "ok",
         "video_count": 2,
         "matched_chapters": []
       },
@@ -22,6 +25,7 @@
         "title": "Class 9 Maths Chapter 1: Orienting Yourself (Coordinate Geometry) | NCERT Ganita Manjari",
         "url": "https://www.youtube.com/playlist?list=PLXF4oZN5GAkc",
         "is_shorts_playlist": false,
+        "fetch_status": "ok",
         "video_count": 8,
         "matched_chapters": [
           "coordinate_geometry"
@@ -32,7 +36,8 @@
         "title": "Class 9 Maths Chapter 3: The World of Numbers | Ganita Manjari",
         "url": "https://www.youtube.com/playlist?list=PLOQxFWpNQeM0",
         "is_shorts_playlist": false,
-        "video_count": 6,
+        "fetch_status": "ok",
+        "video_count": 7,
         "matched_chapters": [
           "number_systems"
         ]
@@ -42,6 +47,7 @@
         "title": "Class 9 Maths Chapter 2: Introduction to Linear Polynomials | Ganita Manjari",
         "url": "https://www.youtube.com/playlist?list=PLU3ueREOTC1g",
         "is_shorts_playlist": false,
+        "fetch_status": "ok",
         "video_count": 10,
         "matched_chapters": [
           "polynomials"
@@ -52,73 +58,74 @@
   "summary": {
     "total_chapters": 12,
     "covered_chapters": 2,
-    "partial_chapters": 1,
-    "missing_chapters": 9,
-    "total_recommended_additions": 60,
+    "partial_chapters": 2,
+    "missing_chapters": 8,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 59,
     "top_priority_gaps": [
       {
         "slug": "triangles",
         "title": "Triangles",
         "ncert_chapter_no": 7,
         "status": "missing",
-        "priority_score": 75,
-        "top_action": "Create Chapter Playlist (Triangles)"
+        "priority_score": 90,
+        "top_action": "Create or Publish Chapter Playlist (Triangles)"
       },
       {
         "slug": "quadrilaterals",
         "title": "Quadrilaterals",
         "ncert_chapter_no": 8,
         "status": "missing",
-        "priority_score": 75,
-        "top_action": "Create Chapter Playlist (Quadrilaterals)"
+        "priority_score": 90,
+        "top_action": "Create or Publish Chapter Playlist (Quadrilaterals)"
       },
       {
         "slug": "circles",
         "title": "Circles",
         "ncert_chapter_no": 9,
         "status": "missing",
-        "priority_score": 75,
-        "top_action": "Create Chapter Playlist (Circles)"
-      },
-      {
-        "slug": "lines_and_angles",
-        "title": "Lines and Angles",
-        "ncert_chapter_no": 6,
-        "status": "missing",
-        "priority_score": 67,
-        "top_action": "Create Chapter Playlist (Lines and Angles)"
+        "priority_score": 90,
+        "top_action": "Create or Publish Chapter Playlist (Circles)"
       },
       {
         "slug": "surface_areas_volumes",
         "title": "Surface Areas and Volumes",
         "ncert_chapter_no": 11,
         "status": "missing",
-        "priority_score": 63,
-        "top_action": "Create Chapter Playlist (Surface Areas and Volumes)"
+        "priority_score": 78,
+        "top_action": "Create or Publish Chapter Playlist (Surface Areas and Volumes)"
       },
       {
         "slug": "herons_formula",
         "title": "Heron's Formula",
         "ncert_chapter_no": 10,
         "status": "missing",
-        "priority_score": 61,
-        "top_action": "Create Chapter Playlist (Heron's Formula)"
+        "priority_score": 76,
+        "top_action": "Create or Publish Chapter Playlist (Heron's Formula)"
       },
       {
         "slug": "linear_equations_two_variables",
         "title": "Linear Equations in Two Variables",
         "ncert_chapter_no": 4,
         "status": "missing",
-        "priority_score": 59,
-        "top_action": "Create Chapter Playlist (Linear Equations in Two Variables)"
+        "priority_score": 74,
+        "top_action": "Create or Publish Chapter Playlist (Linear Equations in Two Variables)"
       },
       {
         "slug": "number_systems",
         "title": "Number Systems",
         "ncert_chapter_no": 1,
         "status": "partial",
-        "priority_score": 58,
+        "priority_score": 73,
         "top_action": "Add One-Shot / Revision Lesson"
+      },
+      {
+        "slug": "euclids_geometry",
+        "title": "Introduction to Euclid's Geometry",
+        "ncert_chapter_no": 5,
+        "status": "missing",
+        "priority_score": 70,
+        "top_action": "Create or Publish Chapter Playlist (Introduction to Euclid's Geometry)"
       }
     ]
   },
@@ -142,20 +149,26 @@
       "title": "Number Systems",
       "ncert_chapter_no": 1,
       "status": "partial",
-      "priority_score": 58,
+      "priority_score": 73,
       "fs_coverage": {
         "playlist_count": 1,
-        "video_count": 6,
+        "video_count": 7,
+        "fetch_incomplete": false,
         "playlists": [
           {
             "playlist_id": "PLOQxFWpNQeM0",
             "title": "Class 9 Maths Chapter 3: The World of Numbers | Ganita Manjari",
             "url": "https://www.youtube.com/playlist?list=PLOQxFWpNQeM0",
             "is_shorts_playlist": false,
-            "video_count": 6
+            "fetch_status": "ok",
+            "video_count": 7
           }
         ],
         "sample_videos": [
+          {
+            "video_id": "plr95G-hmaY",
+            "title": "Irrational Numbers: Proof √2 ≠ Fraction | Class 9 Maths Ch 3 L07"
+          },
           {
             "video_id": "8Orq7ZIjLp4",
             "title": "Find Rational Numbers Between Two (Density) | Class 9 Maths Ch 3 L06"
@@ -171,10 +184,6 @@
           {
             "video_id": "aCC8Cy0hFYw",
             "title": "Rational Numbers & Equivalent Forms | Class 9 Maths Ch 3 L03"
-          },
-          {
-            "video_id": "X4yLjgvD54I",
-            "title": "Integers & Brahmagupta's Rules | Class 9 Maths Ch 3 L02"
           }
         ],
         "formats_present": {
@@ -197,12 +206,6 @@
           "kind": "important_questions",
           "label": "Add Important Qs / PYQ / Exam Traps",
           "reason": "Strong student demand for exam-focused & repeated questions."
-        },
-        {
-          "priority": "medium",
-          "kind": "hard_questions",
-          "label": "Add Single Hard Q / Visual Proof (Tier 1)",
-          "reason": "Tier-1 beachhead queries where small channels outrank 10M-sub lectures."
         },
         {
           "priority": "medium",
@@ -271,12 +274,18 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 35,
+        "avg_views_per_day": 4008.1,
+        "caption_coverage_pct": 42.9,
+        "request_comments": 337
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -288,7 +297,6 @@
         ],
         "tag_seeds": [
           "class 9 maths number systems",
-          "class 9 maths ch 1",
           "ganita manjari number systems",
           "class 9 maths new ncert 2026-27",
           "class 9 cbse maths number system important questions",
@@ -298,7 +306,7 @@
           "class 9 maths chapter number system important questions",
           "class 9 maths number system important questions"
         ],
-        "tag_seeds_safe_len": 440,
+        "tag_seeds_safe_len": 419,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Number Systems)",
           "10-sec visual check on Most Repeated / Important Qs (Number Systems)",
@@ -311,16 +319,18 @@
       "title": "Polynomials",
       "ncert_chapter_no": 2,
       "status": "covered",
-      "priority_score": 40,
+      "priority_score": 55,
       "fs_coverage": {
         "playlist_count": 1,
-        "video_count": 10,
+        "video_count": 9,
+        "fetch_incomplete": false,
         "playlists": [
           {
             "playlist_id": "PLU3ueREOTC1g",
             "title": "Class 9 Maths Chapter 2: Introduction to Linear Polynomials | Ganita Manjari",
             "url": "https://www.youtube.com/playlist?list=PLU3ueREOTC1g",
             "is_shorts_playlist": false,
+            "fetch_status": "ok",
             "video_count": 10
           }
         ],
@@ -426,12 +436,18 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request",
+        "mistake_or_error"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 33,
+        "avg_views_per_day": 2512.1,
+        "caption_coverage_pct": 54.5,
+        "request_comments": 376
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -443,16 +459,16 @@
         ],
         "tag_seeds": [
           "class 9 maths polynomials",
-          "class 9 maths ch 2",
           "ganita manjari polynomials",
           "class 9 maths new ncert 2026-27",
           "class 10 maths chapter 9 polynomials and equations important questions",
           "class 9 cbse maths polynomials important questions",
           "class 9 maths ch polynomials one shot",
           "class 9 maths chapter 2 polynomials one shot",
-          "class 9 maths introduction to linear polynomials important questions"
+          "class 9 maths introduction to linear polynomials important questions",
+          "class 9 maths introduction to linear polynomials one shot"
         ],
-        "tag_seeds_safe_len": 395,
+        "tag_seeds_safe_len": 434,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Polynomials)",
           "10-sec visual check on Most Repeated / Important Qs (Polynomials)",
@@ -465,16 +481,18 @@
       "title": "Coordinate Geometry",
       "ncert_chapter_no": 3,
       "status": "covered",
-      "priority_score": 40,
+      "priority_score": 55,
       "fs_coverage": {
         "playlist_count": 1,
         "video_count": 8,
+        "fetch_incomplete": false,
         "playlists": [
           {
             "playlist_id": "PLXF4oZN5GAkc",
             "title": "Class 9 Maths Chapter 1: Orienting Yourself (Coordinate Geometry) | NCERT Ganita Manjari",
             "url": "https://www.youtube.com/playlist?list=PLXF4oZN5GAkc",
             "is_shorts_playlist": false,
+            "fetch_status": "ok",
             "video_count": 8
           }
         ],
@@ -570,12 +588,18 @@
           "count": 26
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "next_part",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 31,
+        "avg_views_per_day": 2342.0,
+        "caption_coverage_pct": 45.2,
+        "request_comments": 445
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -587,7 +611,6 @@
         ],
         "tag_seeds": [
           "class 9 maths coordinate geometry",
-          "class 9 maths ch 3",
           "ganita manjari coordinate geometry",
           "class 9 maths new ncert 2026-27",
           "class 9 cbse maths orienting yourself the use of coordinates",
@@ -596,7 +619,7 @@
           "class 9 maths chapter 1 orienting yourself the use of coordinates one shot",
           "class 9 maths coordinate geometry one shot"
         ],
-        "tag_seeds_safe_len": 450,
+        "tag_seeds_safe_len": 429,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Coordinate Geometry)",
           "10-sec visual check on Most Repeated / Important Qs (Coordinate Geometry)",
@@ -609,10 +632,11 @@
       "title": "Linear Equations in Two Variables",
       "ncert_chapter_no": 4,
       "status": "missing",
-      "priority_score": 59,
+      "priority_score": 74,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -627,8 +651,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Linear Equations in Two Variables)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Linear Equations in Two Variables)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -695,12 +719,18 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request",
+        "mistake_or_error"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 22,
+        "avg_views_per_day": 1163.1,
+        "caption_coverage_pct": 50.0,
+        "request_comments": 243
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -709,7 +739,6 @@
         ],
         "tag_seeds": [
           "class 9 maths linear equations in two variables",
-          "class 9 maths ch 4",
           "ganita manjari linear equations in two variables",
           "class 9 maths new ncert 2026-27",
           "class 9 maths ch 4 linear equations in two variables one shot",
@@ -717,7 +746,7 @@
           "class 9 linear equations in two variables ncert exercise solutions",
           "class 9 linear equations in two variables trick shortcut"
         ],
-        "tag_seeds_safe_len": 406,
+        "tag_seeds_safe_len": 385,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Linear Equations in Two Variables)",
           "10-sec visual check on trick shortcut (Linear Equations in Two Variables)",
@@ -730,10 +759,11 @@
       "title": "Introduction to Euclid's Geometry",
       "ncert_chapter_no": 5,
       "status": "missing",
-      "priority_score": 55,
+      "priority_score": 70,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -748,8 +778,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Introduction to Euclid's Geometry)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Introduction to Euclid's Geometry)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -777,10 +807,10 @@
         }
       ],
       "uncovered_queries": [
-        "class 9 maths euclid s geometry one shot"
+        "class 9 maths euclid's geometry one shot"
       ],
       "autocomplete_queries": [
-        "class 9 maths euclid s geometry one shot"
+        "class 9 maths euclid's geometry one shot"
       ],
       "top_question_types": [
         {
@@ -805,28 +835,33 @@
           "count": 17
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request",
+        "mistake_or_error"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 21,
+        "avg_views_per_day": 1339.6,
+        "caption_coverage_pct": 38.1,
+        "request_comments": 193
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "class 9 maths euclid s geometry one shot"
+          "class 9 maths euclid's geometry one shot"
         ],
         "tag_seeds": [
-          "class 9 maths introduction to euclid s geometry",
-          "class 9 maths ch 5",
-          "ganita manjari introduction to euclid s geometry",
+          "class 9 maths introduction to euclid's geometry",
+          "ganita manjari introduction to euclid's geometry",
           "class 9 maths new ncert 2026-27",
-          "class 9 maths euclid s geometry one shot",
-          "class 9 introduction to euclid s geometry ncert exercise solutions",
-          "class 9 introduction to euclid s geometry visual proofs & theorems",
-          "class 9 introduction to euclid s geometry practice extra numericals"
+          "class 9 maths euclid's geometry one shot",
+          "class 9 introduction to euclid's geometry ncert exercise solutions",
+          "class 9 introduction to euclid's geometry visual proofs & theorems",
+          "class 9 introduction to euclid's geometry practice extra numericals"
         ],
-        "tag_seeds_safe_len": 406,
+        "tag_seeds_safe_len": 385,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Introduction to Euclid's Geometry)",
           "10-sec visual check on Visual Proofs & Theorems (Introduction to Euclid's Geometry)",
@@ -838,13 +873,19 @@
       "slug": "lines_and_angles",
       "title": "Lines and Angles",
       "ncert_chapter_no": 6,
-      "status": "missing",
-      "priority_score": 67,
+      "status": "partial",
+      "priority_score": 65,
       "fs_coverage": {
         "playlist_count": 0,
-        "video_count": 0,
+        "video_count": 1,
+        "fetch_incomplete": false,
         "playlists": [],
-        "sample_videos": [],
+        "sample_videos": [
+          {
+            "video_id": "bxmY2T9RGAQ",
+            "title": "Slope Signs, y-Intercept & Parallel Lines | Class 9 Maths Ch 2 L07"
+          }
+        ],
         "formats_present": {
           "main_playlist": false,
           "shorts": false,
@@ -857,8 +898,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Lines and Angles)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Lines and Angles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -891,13 +932,7 @@
           "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
         }
       ],
-      "uncovered_queries": [
-        "class 9 maths ch lines and angles one shot",
-        "class 9 maths lines and angles one shot",
-        "class 9 maths lines and angles one shot revision",
-        "class 9 ncert maths chapter 6 lines and angles one shot",
-        "class 9th maths chapter lines and angles one shot"
-      ],
+      "uncovered_queries": [],
       "autocomplete_queries": [
         "class 9 maths ch lines and angles one shot",
         "class 9 maths lines and angles one shot",
@@ -943,12 +978,18 @@
           "count": 2
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 25,
+        "avg_views_per_day": 1390.2,
+        "caption_coverage_pct": 52.0,
+        "request_comments": 279
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -960,7 +1001,6 @@
         ],
         "tag_seeds": [
           "class 9 maths lines and angles",
-          "class 9 maths ch 6",
           "ganita manjari lines and angles",
           "class 9 maths new ncert 2026-27",
           "class 9 maths ch lines and angles one shot",
@@ -968,9 +1008,10 @@
           "class 9 maths lines and angles one shot revision",
           "class 9 ncert maths chapter 6 lines and angles one shot",
           "class 9th maths chapter lines and angles one shot",
-          "class 9th maths lines and angles one shot"
+          "class 9th maths lines and angles one shot",
+          "class 9 lines and angles ncert exercise solutions"
         ],
-        "tag_seeds_safe_len": 413,
+        "tag_seeds_safe_len": 444,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Lines and Angles)",
           "10-sec visual check on Visual Proofs & Theorems (Lines and Angles)",
@@ -983,10 +1024,11 @@
       "title": "Triangles",
       "ncert_chapter_no": 7,
       "status": "missing",
-      "priority_score": 75,
+      "priority_score": 90,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1001,8 +1043,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Triangles)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Triangles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1097,12 +1139,18 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request",
+        "mistake_or_error"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 32,
+        "avg_views_per_day": 1892.9,
+        "caption_coverage_pct": 56.2,
+        "request_comments": 438
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1114,7 +1162,6 @@
         ],
         "tag_seeds": [
           "class 9 maths triangles",
-          "class 9 maths ch 7",
           "ganita manjari triangles",
           "class 9 maths new ncert 2026-27",
           "class 9 cbse maths triangles one shot",
@@ -1122,9 +1169,10 @@
           "class 9 maths chapter similar triangles important questions",
           "class 9 maths chapter similar triangles one shot",
           "class 9 maths chapter triangle one shot revision",
-          "class 9 maths congruence of triangles one shot"
+          "class 9 maths congruence of triangles one shot",
+          "class 9 maths similar triangles important questions"
         ],
-        "tag_seeds_safe_len": 413,
+        "tag_seeds_safe_len": 446,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Triangles)",
           "10-sec visual check on Visual Proofs & Theorems (Triangles)",
@@ -1137,10 +1185,11 @@
       "title": "Quadrilaterals",
       "ncert_chapter_no": 8,
       "status": "missing",
-      "priority_score": 75,
+      "priority_score": 90,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1155,8 +1204,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Quadrilaterals)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Quadrilaterals)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1249,12 +1298,18 @@
           "count": 2
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request",
+        "next_part"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 26,
+        "avg_views_per_day": 2522.7,
+        "caption_coverage_pct": 46.2,
+        "request_comments": 342
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1266,7 +1321,6 @@
         ],
         "tag_seeds": [
           "class 9 maths quadrilaterals",
-          "class 9 maths ch 8",
           "ganita manjari quadrilaterals",
           "class 9 maths new ncert 2026-27",
           "class 9 maths 2 chapter 5 quadrilaterals one shot",
@@ -1274,9 +1328,10 @@
           "class 9 maths ch quadrilaterals one shot",
           "class 9 maths chapter 12 quadrilaterals one shot",
           "class 9 maths chapter 8 quadrilaterals one shot revision",
-          "class 9 maths part 2 chapter quadrilaterals one shot"
+          "class 9 maths part 2 chapter quadrilaterals one shot",
+          "class 9 maths quadrilaterals one shot"
         ],
-        "tag_seeds_safe_len": 423,
+        "tag_seeds_safe_len": 442,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Quadrilaterals)",
           "10-sec visual check on Visual Proofs & Theorems (Quadrilaterals)",
@@ -1289,10 +1344,11 @@
       "title": "Circles",
       "ncert_chapter_no": 9,
       "status": "missing",
-      "priority_score": 75,
+      "priority_score": 90,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1307,8 +1363,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Circles)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Circles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1399,12 +1455,18 @@
           "count": 2
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 21,
+        "avg_views_per_day": 1648.3,
+        "caption_coverage_pct": 42.9,
+        "request_comments": 223
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1416,7 +1478,6 @@
         ],
         "tag_seeds": [
           "class 9 maths circles",
-          "class 9 maths ch 9",
           "ganita manjari circles",
           "class 9 maths new ncert 2026-27",
           "9th class maths circles important questions",
@@ -1425,9 +1486,10 @@
           "class 9 maths ch circles one shot",
           "class 9 maths chapter 5 circles one shot",
           "class 9 maths chapter 8 circle measures important questions",
-          "class 9 maths chapter circle important questions"
+          "class 9 maths chapter circle important questions",
+          "class 9 maths chapter circles one shot"
         ],
-        "tag_seeds_safe_len": 427,
+        "tag_seeds_safe_len": 447,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Circles)",
           "10-sec visual check on Visual Proofs & Theorems (Circles)",
@@ -1440,10 +1502,11 @@
       "title": "Heron's Formula",
       "ncert_chapter_no": 10,
       "status": "missing",
-      "priority_score": 61,
+      "priority_score": 76,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1458,8 +1521,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Heron's Formula)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Heron's Formula)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1493,14 +1556,14 @@
         }
       ],
       "uncovered_queries": [
-        "class 9 maths heron s formula one shot",
-        "class 9 maths heron s formula one shot revision",
-        "class 9th maths chapter heron s formula one shot"
+        "class 9 maths heron's formula one shot",
+        "class 9 maths heron's formula one shot revision",
+        "class 9th maths chapter heron's formula one shot"
       ],
       "autocomplete_queries": [
-        "class 9 maths heron s formula one shot",
-        "class 9 maths heron s formula one shot revision",
-        "class 9th maths chapter heron s formula one shot"
+        "class 9 maths heron's formula one shot",
+        "class 9 maths heron's formula one shot revision",
+        "class 9th maths chapter heron's formula one shot"
       ],
       "top_question_types": [
         {
@@ -1539,32 +1602,37 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 16,
+        "avg_views_per_day": 1241.4,
+        "caption_coverage_pct": 50.0,
+        "request_comments": 202
       },
       "seo_packaging_hints": {
         "primary_keywords": [
-          "class 9 maths heron s formula one shot",
-          "class 9 maths heron s formula one shot revision",
-          "class 9th maths chapter heron s formula one shot"
+          "class 9 maths heron's formula one shot",
+          "class 9 maths heron's formula one shot revision",
+          "class 9th maths chapter heron's formula one shot"
         ],
         "tag_seeds": [
-          "class 9 maths heron s formula",
-          "class 9 maths ch 10",
-          "ganita manjari heron s formula",
+          "class 9 maths heron's formula",
+          "ganita manjari heron's formula",
           "class 9 maths new ncert 2026-27",
-          "class 9 maths heron s formula one shot",
-          "class 9 maths heron s formula one shot revision",
-          "class 9th maths chapter heron s formula one shot",
-          "class 9 heron s formula ncert exercise solutions",
-          "class 9 heron s formula practice extra numericals",
-          "class 9 heron s formula previous year questions (pyqs)"
+          "class 9 maths heron's formula one shot",
+          "class 9 maths heron's formula one shot revision",
+          "class 9th maths chapter heron's formula one shot",
+          "class 9 heron's formula ncert exercise solutions",
+          "class 9 heron's formula practice extra numericals",
+          "class 9 heron's formula previous year questions (pyqs)"
         ],
-        "tag_seeds_safe_len": 422,
+        "tag_seeds_safe_len": 400,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Heron's Formula)",
           "10-sec visual check on practice extra numericals (Heron's Formula)",
@@ -1577,10 +1645,11 @@
       "title": "Surface Areas and Volumes",
       "ncert_chapter_no": 11,
       "status": "missing",
-      "priority_score": 63,
+      "priority_score": 78,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1595,8 +1664,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Surface Areas and Volumes)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Surface Areas and Volumes)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1676,12 +1745,18 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 20,
+        "avg_views_per_day": 1238.0,
+        "caption_coverage_pct": 50.0,
+        "request_comments": 300
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1692,15 +1767,15 @@
         ],
         "tag_seeds": [
           "class 9 maths surface areas and volumes",
-          "class 9 maths ch 11",
           "ganita manjari surface areas and volumes",
           "class 9 maths new ncert 2026-27",
           "class 9 maths chapter 14 surface area and volume one shot",
           "class 9 maths chapter surface area and volume one shot",
           "class 9 maths surface area and volume one shot revision",
-          "class 9th maths chapter 14 math of space surface area and volume one shot"
+          "class 9th maths chapter 14 math of space surface area and volume one shot",
+          "class 9 surface areas and volumes ncert exercise solutions"
         ],
-        "tag_seeds_safe_len": 391,
+        "tag_seeds_safe_len": 430,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Surface Areas and Volumes)",
           "10-sec visual check on practice extra numericals (Surface Areas and Volumes)",
@@ -1713,10 +1788,11 @@
       "title": "Statistics",
       "ncert_chapter_no": 12,
       "status": "missing",
-      "priority_score": 58,
+      "priority_score": 69,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -1731,8 +1807,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Statistics)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Statistics)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "high",
@@ -1814,12 +1890,18 @@
           "count": 1
         }
       ],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "video_count": 11,
+        "avg_views_per_day": 1966.6,
+        "caption_coverage_pct": 36.4,
+        "request_comments": 187
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1831,7 +1913,6 @@
         ],
         "tag_seeds": [
           "class 9 maths statistics",
-          "class 9 maths ch 12",
           "ganita manjari statistics",
           "class 9 maths new ncert 2026-27",
           "class 9 maths ch statistics one shot",
@@ -1840,9 +1921,10 @@
           "class 9 maths understanding data one shot",
           "class 9th maths statistics one shot",
           "class 9 statistics ncert exercise solutions",
-          "class 9 statistics sample paper / exam qs"
+          "class 9 statistics sample paper / exam qs",
+          "class 9 statistics previous year questions (pyqs)"
         ],
-        "tag_seeds_safe_len": 418,
+        "tag_seeds_safe_len": 448,
         "quiz_or_short_ideas": [
           "10-sec visual check on NCERT Exercise Solutions (Statistics)",
           "10-sec visual check on Sample Paper / Exam Qs (Statistics)",

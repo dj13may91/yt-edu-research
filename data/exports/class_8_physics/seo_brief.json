@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "track_id": "class_8_physics",
-  "generated_at": "2026-12-29T09:25:26+00:00",
+  "generated_at": "2026-12-29T11:43:32+00:00",
   "channel_snapshot": {
     "channel_handle": "@motionpadhai",
     "channel_title": "Frame Sutra",
-    "synced_at": "2026-12-29T09:25:25+00:00",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
     "matched_playlist_count": 0,
     "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
     "playlists": []
   },
   "summary": {
@@ -15,39 +17,48 @@
     "covered_chapters": 0,
     "partial_chapters": 0,
     "missing_chapters": 6,
-    "total_recommended_additions": 12,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 17,
     "top_priority_gaps": [
       {
         "slug": "force_and_pressure",
         "title": "Force and Pressure",
         "ncert_chapter_no": 8,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Force and Pressure)"
+        "priority_score": 50,
+        "top_action": "Create or Publish Chapter Playlist (Force and Pressure)"
+      },
+      {
+        "slug": "light",
+        "title": "Light",
+        "ncert_chapter_no": 13,
+        "status": "missing",
+        "priority_score": 45,
+        "top_action": "Create or Publish Chapter Playlist (Light)"
       },
       {
         "slug": "friction",
         "title": "Friction",
         "ncert_chapter_no": 9,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Friction)"
+        "priority_score": 40,
+        "top_action": "Create or Publish Chapter Playlist (Friction)"
       },
       {
         "slug": "sound",
         "title": "Sound",
         "ncert_chapter_no": 10,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Sound)"
+        "priority_score": 40,
+        "top_action": "Create or Publish Chapter Playlist (Sound)"
       },
       {
         "slug": "chemical_effects_electric_current",
         "title": "Chemical Effects of Electric Current",
         "ncert_chapter_no": 11,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Chemical Effects of Electric Current)"
+        "priority_score": 39,
+        "top_action": "Create or Publish Chapter Playlist (Chemical Effects of Electric Current)"
       },
       {
         "slug": "some_natural_phenomena",
@@ -55,15 +66,7 @@
         "ncert_chapter_no": 12,
         "status": "missing",
         "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Some Natural Phenomena)"
-      },
-      {
-        "slug": "light",
-        "title": "Light",
-        "ncert_chapter_no": 13,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Light)"
+        "top_action": "Create or Publish Chapter Playlist (Some Natural Phenomena)"
       }
     ]
   },
@@ -81,10 +84,11 @@
       "title": "Force and Pressure",
       "ncert_chapter_no": 8,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 50,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -99,8 +103,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Force and Pressure)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Force and Pressure)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -113,12 +123,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "next_part",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 20,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 61
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -138,10 +154,11 @@
       "title": "Friction",
       "ncert_chapter_no": 9,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 40,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -156,8 +173,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Friction)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Friction)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -170,12 +193,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "syllabus_mismatch",
+        "missing_example_or_pyq",
+        "concept_confusion",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 5,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 15
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -195,10 +224,11 @@
       "title": "Sound",
       "ncert_chapter_no": 10,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 40,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -213,8 +243,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Sound)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Sound)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -227,12 +263,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "quality_issue",
+        "notes_pdf_request",
+        "missing_example_or_pyq"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 5,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 52
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -252,10 +294,11 @@
       "title": "Chemical Effects of Electric Current",
       "ncert_chapter_no": 11,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 39,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -270,8 +313,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Chemical Effects of Electric Current)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Chemical Effects of Electric Current)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -284,12 +333,17 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "syllabus_mismatch"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 4,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 17
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -313,6 +367,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -327,8 +382,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Some Natural Phenomena)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Some Natural Phenomena)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "medium",
@@ -346,7 +401,8 @@
       "competitor_metrics": {
         "video_count": 0,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": null,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -366,10 +422,11 @@
       "title": "Light",
       "ncert_chapter_no": 13,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 45,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -384,8 +441,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Light)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Light)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -398,12 +461,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "notes_pdf_request",
+        "syllabus_mismatch"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 10,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 69
       },
       "seo_packaging_hints": {
         "primary_keywords": [

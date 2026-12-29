@@ -1617,6 +1617,7 @@ function renderSeoGapsTab(detail) {
             Channel: <strong>${esc(snap.channel_title || 'Frame Sutra')}</strong> (${esc(snap.channel_handle || '@motionpadhai')})
             · <strong>${snap.matched_playlist_count ?? 0}</strong> matched playlists
             · <strong>${snap.matched_video_count ?? 0}</strong> videos
+            ${snap.visibility_scope === 'public_only' ? '· <span class="tag tag-muted">Public playlists only</span>' : ''}
             ${snap.synced_at ? `· Synced ${esc(String(snap.synced_at).slice(0, 10))}` : ''}
           </p>
         </div>
@@ -1632,9 +1633,10 @@ function renderSeoGapsTab(detail) {
         <input id="seo-search" type="search" placeholder="Search chapter, query, or gap..." value="${esc(state.seoSearch)}" />
         <select id="seo-status-filter" aria-label="Filter by playlist coverage status">
           <option value="all" ${state.seoStatusFilter === 'all' ? 'selected' : ''}>All chapters (${allChapters.length})</option>
-          <option value="missing" ${state.seoStatusFilter === 'missing' ? 'selected' : ''}>Missing playlist (${summary.missing_chapters ?? 0})</option>
+          <option value="missing" ${state.seoStatusFilter === 'missing' ? 'selected' : ''}>Missing public playlist (${summary.missing_chapters ?? 0})</option>
           <option value="partial" ${state.seoStatusFilter === 'partial' ? 'selected' : ''}>Partial / expand (${summary.partial_chapters ?? 0})</option>
           <option value="covered" ${state.seoStatusFilter === 'covered' ? 'selected' : ''}>Covered (${summary.covered_chapters ?? 0})</option>
+          ${(summary.unknown_chapters ?? 0) > 0 ? `<option value="unknown" ${state.seoStatusFilter === 'unknown' ? 'selected' : ''}>Fetch incomplete (${summary.unknown_chapters})</option>` : ''}
         </select>
       </div>
 
@@ -1661,7 +1663,9 @@ function renderSeoGapsTab(detail) {
                           ? '<span class="tag tag-ok">Covered</span>'
                           : ch.status === 'partial'
                             ? '<span class="tag tag-warn">Partial</span>'
-                            : '<span class="tag tag-danger">Missing</span>';
+                            : ch.status === 'unknown'
+                              ? '<span class="tag tag-muted">Fetch Incomplete</span>'
+                              : '<span class="tag tag-danger">Missing (Public)</span>';
                       const checkKey = `${detail.trackId}::${ch.slug}`;
                       const isPlanned = Boolean(state.seoChecklist[checkKey]);
                       const playlists = ch.fs_coverage?.playlists || [];
@@ -1687,13 +1691,13 @@ function renderSeoGapsTab(detail) {
                           <td data-label="Current FS Playlists">
                             ${
                               playlists.length === 0
-                                ? '<span class="muted small">Not in any Frame Sutra playlist yet</span>'
+                                ? '<span class="muted small">Not in any public Frame Sutra playlist yet</span>'
                                 : playlists
                                     .map(
                                       (p) => `
                                     <div class="small" style="margin-bottom:6px;">
                                       <a href="${esc(safeHttpUrl(p.url))}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>
-                                      <div class="muted">${esc(p.video_count)} videos${p.is_shorts_playlist ? ' · Shorts' : ''}</div>
+                                      <div class="muted">${p.fetch_status && p.fetch_status !== 'ok' ? `Fetch ${esc(p.fetch_status)} (re-sync)` : `${esc(p.video_count ?? 0)} videos`}${p.is_shorts_playlist ? ' · Shorts' : ''}</div>
                                     </div>
                                   `
                                     )

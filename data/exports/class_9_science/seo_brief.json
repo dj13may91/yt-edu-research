@@ -1,13 +1,15 @@
 {
   "schema_version": 1,
   "track_id": "class_9_science",
-  "generated_at": "2026-12-29T09:25:26+00:00",
+  "generated_at": "2026-12-29T11:43:33+00:00",
   "channel_snapshot": {
     "channel_handle": "@motionpadhai",
     "channel_title": "Frame Sutra",
-    "synced_at": "2026-12-29T09:25:25+00:00",
+    "visibility_scope": "public_only",
+    "synced_at": "2026-12-29T11:43:31+00:00",
     "matched_playlist_count": 0,
     "matched_video_count": 0,
+    "failed_playlist_fetches": 0,
     "playlists": []
   },
   "summary": {
@@ -15,71 +17,72 @@
     "covered_chapters": 0,
     "partial_chapters": 0,
     "missing_chapters": 14,
-    "total_recommended_additions": 28,
+    "unknown_chapters": 0,
+    "total_recommended_additions": 41,
     "top_priority_gaps": [
       {
-        "slug": "matter_in_our_surroundings",
-        "title": "Matter in Our Surroundings",
-        "ncert_chapter_no": 1,
+        "slug": "tissues",
+        "title": "Tissues",
+        "ncert_chapter_no": 6,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Matter in Our Surroundings)"
+        "priority_score": 42,
+        "top_action": "Create or Publish Chapter Playlist (Tissues)"
       },
       {
-        "slug": "is_matter_around_us_pure",
-        "title": "Is Matter Around Us Pure?",
-        "ncert_chapter_no": 2,
+        "slug": "work_and_energy",
+        "title": "Work and Energy",
+        "ncert_chapter_no": 10,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Is Matter Around Us Pure?)"
-      },
-      {
-        "slug": "atoms_and_molecules",
-        "title": "Atoms and Molecules",
-        "ncert_chapter_no": 3,
-        "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Atoms and Molecules)"
+        "priority_score": 40,
+        "top_action": "Create or Publish Chapter Playlist (Work and Energy)"
       },
       {
         "slug": "structure_of_the_atom",
         "title": "Structure of the Atom",
         "ncert_chapter_no": 4,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Structure of the Atom)"
+        "priority_score": 39,
+        "top_action": "Create or Publish Chapter Playlist (Structure of the Atom)"
       },
       {
-        "slug": "fundamental_unit_of_life",
-        "title": "The Fundamental Unit of Life",
-        "ncert_chapter_no": 5,
+        "slug": "sound",
+        "title": "Sound",
+        "ncert_chapter_no": 11,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (The Fundamental Unit of Life)"
+        "priority_score": 39,
+        "top_action": "Create or Publish Chapter Playlist (Sound)"
       },
       {
-        "slug": "tissues",
-        "title": "Tissues",
-        "ncert_chapter_no": 6,
+        "slug": "is_matter_around_us_pure",
+        "title": "Is Matter Around Us Pure?",
+        "ncert_chapter_no": 2,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Tissues)"
+        "priority_score": 38,
+        "top_action": "Create or Publish Chapter Playlist (Is Matter Around Us Pure?)"
       },
       {
         "slug": "motion",
         "title": "Motion",
         "ncert_chapter_no": 7,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Motion)"
+        "priority_score": 38,
+        "top_action": "Create or Publish Chapter Playlist (Motion)"
       },
       {
-        "slug": "force_and_laws_of_motion",
-        "title": "Force and Laws of Motion",
-        "ncert_chapter_no": 8,
+        "slug": "earth_as_a_system",
+        "title": "Earth as a System",
+        "ncert_chapter_no": 13,
         "status": "missing",
-        "priority_score": 35,
-        "top_action": "Create Chapter Playlist (Force and Laws of Motion)"
+        "priority_score": 38,
+        "top_action": "Create or Publish Chapter Playlist (Earth as a System)"
+      },
+      {
+        "slug": "reproduction_how_life_continues",
+        "title": "Reproduction: How Life Continues",
+        "ncert_chapter_no": 14,
+        "status": "missing",
+        "priority_score": 38,
+        "top_action": "Create or Publish Chapter Playlist (Reproduction: How Life Continues)"
       }
     ]
   },
@@ -109,6 +112,7 @@
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -123,8 +127,8 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Matter in Our Surroundings)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Matter in Our Surroundings)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
         },
         {
           "priority": "medium",
@@ -142,7 +146,8 @@
       "competitor_metrics": {
         "video_count": 0,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": null,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -162,10 +167,11 @@
       "title": "Is Matter Around Us Pure?",
       "ncert_chapter_no": 2,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 38,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -180,8 +186,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Is Matter Around Us Pure?)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Is Matter Around Us Pure?)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -197,9 +209,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 3,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -219,10 +232,11 @@
       "title": "Atoms and Molecules",
       "ncert_chapter_no": 3,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 37,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -237,8 +251,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Atoms and Molecules)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Atoms and Molecules)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -254,9 +274,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 2,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -276,10 +297,11 @@
       "title": "Structure of the Atom",
       "ncert_chapter_no": 4,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 39,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -294,8 +316,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Structure of the Atom)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Structure of the Atom)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -311,9 +339,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 4,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -333,10 +362,11 @@
       "title": "The Fundamental Unit of Life",
       "ncert_chapter_no": 5,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 37,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -351,8 +381,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (The Fundamental Unit of Life)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (The Fundamental Unit of Life)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -368,9 +404,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 2,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -390,10 +427,11 @@
       "title": "Tissues",
       "ncert_chapter_no": 6,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 42,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -408,8 +446,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Tissues)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Tissues)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -425,9 +469,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 7,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -447,10 +492,11 @@
       "title": "Motion",
       "ncert_chapter_no": 7,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 38,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -465,8 +511,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Motion)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Motion)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -482,9 +534,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 3,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -504,10 +557,11 @@
       "title": "Force and Laws of Motion",
       "ncert_chapter_no": 8,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -522,8 +576,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Force and Laws of Motion)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Force and Laws of Motion)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -539,9 +599,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -561,10 +622,11 @@
       "title": "Gravitation",
       "ncert_chapter_no": 9,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -579,8 +641,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Gravitation)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Gravitation)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -596,9 +664,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -618,10 +687,11 @@
       "title": "Work and Energy",
       "ncert_chapter_no": 10,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 40,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -636,8 +706,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Work and Energy)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Work and Energy)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -650,12 +726,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "syllabus_mismatch",
+        "notes_pdf_request"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 5,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 27
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -675,10 +757,11 @@
       "title": "Sound",
       "ncert_chapter_no": 11,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 39,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -693,8 +776,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Sound)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Sound)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -707,12 +796,18 @@
       "autocomplete_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "quality_issue",
+        "notes_pdf_request",
+        "syllabus_mismatch"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 4,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 35
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -732,10 +827,11 @@
       "title": "Improvement in Food Resources",
       "ncert_chapter_no": 12,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 36,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -750,8 +846,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Improvement in Food Resources)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Improvement in Food Resources)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -767,9 +869,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 1,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -789,10 +892,11 @@
       "title": "Earth as a System",
       "ncert_chapter_no": 13,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 38,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -807,8 +911,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Earth as a System)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Earth as a System)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -824,9 +934,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 3,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -846,10 +957,11 @@
       "title": "Reproduction: How Life Continues",
       "ncert_chapter_no": 14,
       "status": "missing",
-      "priority_score": 35,
+      "priority_score": 38,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
+        "fetch_incomplete": false,
         "playlists": [],
         "sample_videos": [],
         "formats_present": {
@@ -864,8 +976,14 @@
         {
           "priority": "high",
           "kind": "playlist",
-          "label": "Create Chapter Playlist (Reproduction: How Life Continues)",
-          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+          "label": "Create or Publish Chapter Playlist (Reproduction: How Life Continues)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
         },
         {
           "priority": "medium",
@@ -881,9 +999,10 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 3,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
       },
       "seo_packaging_hints": {
         "primary_keywords": [
