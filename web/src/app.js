@@ -1537,6 +1537,11 @@ function attachPapersHandlers() {
 
 let seoSearchTimer = null;
 
+function safeHttpUrl(url) {
+  const s = String(url || '').trim();
+  return /^https?:\/\//i.test(s) ? s : '#';
+}
+
 function copyTextToClipboard(text, label) {
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard
@@ -1687,7 +1692,7 @@ function renderSeoGapsTab(detail) {
                                     .map(
                                       (p) => `
                                     <div class="small" style="margin-bottom:6px;">
-                                      <a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>
+                                      <a href="${esc(safeHttpUrl(p.url))}" target="_blank" rel="noopener noreferrer">${esc(p.title)}</a>
                                       <div class="muted">${esc(p.video_count)} videos${p.is_shorts_playlist ? ' · Shorts' : ''}</div>
                                     </div>
                                   `

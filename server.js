@@ -151,8 +151,10 @@ app.get('/api/tracks/:trackId/seo-brief', (req, res) => {
   }
   const chapterQuery = String(req.query.chapter || '').trim();
   if (chapterQuery) {
-    const slug = seoBrief.chapters_by_no?.[chapterQuery] || chapterQuery;
-    const ch = seoBrief.chapters?.[slug];
+    const byNo = seoBrief.chapters_by_no || {};
+    const chaptersMap = seoBrief.chapters || {};
+    const slug = Object.hasOwn(byNo, chapterQuery) ? byNo[chapterQuery] : chapterQuery;
+    const ch = Object.hasOwn(chaptersMap, slug) ? chaptersMap[slug] : null;
     if (!ch) {
       return res.status(404).json({ error: `Chapter '${chapterQuery}' not found in ${trackId}` });
     }

@@ -208,7 +208,7 @@ def sync_channel_playlists(
     for entry in entries:
         pid = str(entry.get("id") or "").strip()
         ptitle = str(entry.get("title") or "").strip()
-        if not pid or not ptitle:
+        if not pid or not ptitle or not re.match(r"^[A-Za-z0-9_-]+$", pid):
             continue
         pl_url = f"https://www.youtube.com/playlist?list={pid}"
         videos: List[Dict[str, Any]] = []
