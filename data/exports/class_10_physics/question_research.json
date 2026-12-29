@@ -1,0 +1,1164 @@
+{
+  "track_id": "class_10_physics",
+  "generated_at": "2026-12-29T09:04:06+00:00",
+  "overview": {
+    "channels_with_videos": 5,
+    "videos_scanned": 25,
+    "formats": {
+      "long": 25,
+      "micro": 0,
+      "short": 0
+    },
+    "transcripts_scanned": 0,
+    "comments_scanned": 605,
+    "video_signal_rows": 10,
+    "comment_signal_rows": 48
+  },
+  "books_summary": [
+    {
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "supply_videos": 7,
+      "supply_explicit_meta": 7,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 7,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 3,
+      "supply_views": 45480000,
+      "demand_comments": 3,
+      "demand_requests": 2,
+      "demand_request_likes": 8,
+      "autocomplete_hits": 0,
+      "gap_score": 2.37
+    },
+    {
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 6900,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 1,
+      "autocomplete_hits": 7,
+      "gap_score": 6.76
+    },
+    {
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 6,
+      "gap_score": 7.2
+    }
+  ],
+  "question_types_summary": [
+    {
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 2100,
+      "demand_comments": 4,
+      "demand_requests": 4,
+      "demand_request_likes": 346,
+      "autocomplete_hits": 20,
+      "gap_score": 24.08
+    },
+    {
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 6900,
+      "demand_comments": 3,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 13,
+      "gap_score": 9.21
+    },
+    {
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 10,
+      "demand_requests": 10,
+      "demand_request_likes": 408,
+      "autocomplete_hits": 5,
+      "gap_score": 35.02
+    },
+    {
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 12,
+      "demand_requests": 10,
+      "demand_request_likes": 7021,
+      "autocomplete_hits": 1,
+      "gap_score": 34.49
+    },
+    {
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 14,
+      "demand_requests": 2,
+      "demand_request_likes": 7036,
+      "autocomplete_hits": 0,
+      "gap_score": 17.29
+    },
+    {
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "slug": "hots_tricky",
+      "label": "HOTS / Hard / Tricky Questions",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    }
+  ],
+  "channel_matrix": [
+    {
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 62100000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 1
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 46000000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 4597000,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 3552000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 59000,
+      "top_books": [
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "sample_paper_exam",
+          "label": "Sample Papers / Exam Papers / Mock Tests",
+          "videos": 1
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        }
+      ]
+    }
+  ],
+  "chapter_matrix": [
+    {
+      "chapter_slug": "electricity",
+      "books": {
+        "ncert": 5
+      },
+      "question_types": {
+        "important_repeated": 1
+      }
+    },
+    {
+      "chapter_slug": "human_eye_colourful_world",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "light_reflection_refraction",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    }
+  ],
+  "autocomplete_demand": {
+    "captured_at": "2026-12-29T09:04:06+00:00",
+    "base_query": "class 10 physics",
+    "queries": [
+      {
+        "query": "class 10 physics important questions",
+        "suggestions": [
+          "class 10 physics important questions",
+          "class 10 physics important questions for board exam 2026",
+          "class 10 physics important questions 2026",
+          "class 10 physics important questions 2025",
+          "class 10 physics important questions for onam exam",
+          "class 10 physics important questions christmas exam",
+          "class 10 physics important questions 2027",
+          "class 10 physics important questions for board exam 2027",
+          "class 10 physics important questions chapter 1",
+          "class 10 physics important questions 2026 cbse board"
+        ]
+      },
+      {
+        "query": "class 10 physics ncert exemplar",
+        "suggestions": [
+          "class 10 physics ncert exemplar solutions",
+          "class 10 physics chapter 2 ncert exemplar",
+          "class 10 physics ch 1 ncert exemplar",
+          "ncert exemplar class 10 physics electricity",
+          "ncert exemplar class 10 science physics",
+          "class 10 light ncert exemplar"
+        ]
+      },
+      {
+        "query": "class 10 physics rd sharma",
+        "suggestions": []
+      },
+      {
+        "query": "class 10 physics rs aggarwal",
+        "suggestions": []
+      },
+      {
+        "query": "class 10 physics mcq",
+        "suggestions": [
+          "class 10 physics mcq",
+          "class 10 physics mcq questions",
+          "class 10 physics mcqs with answers",
+          "class 10 physics mcq chapter 1",
+          "class 10 physics mcq suggestion",
+          "class 10 physics mcq one shot",
+          "class 10 physics mcq chapter 2",
+          "class 10 physics mcq ssc 2026",
+          "class 10 physics mcqs chapter 12",
+          "class 10 physics mcq chapter 4"
+        ]
+      },
+      {
+        "query": "class 10 physics case study questions",
+        "suggestions": [
+          "class 10 physics chapter 1 case study questions"
+        ]
+      },
+      {
+        "query": "class 10 physics sample paper",
+        "suggestions": [
+          "class 10 physics sample paper",
+          "class 10 physics sample paper 2026-27 solutions",
+          "class 10 physics sample paper 2025-26 solutions",
+          "class 10th physics sample paper 2026",
+          "class 10th physics sample paper solution",
+          "class 10 physics model paper 2026 federal board",
+          "class 10 physics question paper 2025",
+          "class 10 physics question paper",
+          "class 10 physics question paper 2026",
+          "class 10 physics model paper"
+        ]
+      },
+      {
+        "query": "class 10 physics extra questions",
+        "suggestions": [
+          "class 10 physics important questions",
+          "class 10 physics important questions 2026",
+          "class 10 physics important questions chapter 1",
+          "class 10 physics important questions for board exam 2027",
+          "class 10 physics important questions for onam exam",
+          "class 10 physics important questions christmas exam",
+          "class 10 physics important questions pw",
+          "class 10 physics important questions 2025 onam exam",
+          "class 10 physics important questions eduport",
+          "class 10 physics important questions 2026 onam exam"
+        ]
+      },
+      {
+        "query": "class 10 physics hots questions",
+        "suggestions": [
+          "10th class physics chapter 2 higher order thinking questions"
+        ]
+      },
+      {
+        "query": "class 10 physics previous year questions",
+        "suggestions": [
+          "class 10 physics previous year questions",
+          "class 10 physics chapter 1 previous year questions",
+          "10th class physics previous year question papers",
+          "10th class physics last year question paper",
+          "class 10th physics previous year questions",
+          "class 10 physics previous year question paper"
+        ]
+      },
+      {
+        "query": "best book for class 10 physics",
+        "suggestions": [
+          "best book for class 10 physics",
+          "best book for class 10th physics",
+          "best book for icse class 10 physics",
+          "best physics numerical book for class 10",
+          "best physics reference book for class 10",
+          "best physics book for class 10 cbse"
+        ]
+      },
+      {
+        "query": "class 10 physics best reference book",
+        "suggestions": [
+          "best physics reference book for class 10",
+          "class 10 physics reference book",
+          "class 10 physics best book"
+        ]
+      },
+      {
+        "query": "class 10 physics which book is best",
+        "suggestions": [
+          "class 10 physics best book",
+          "class 10 physics reference book",
+          "class 10 physical science reference book"
+        ]
+      }
+    ],
+    "book_suggestion_hits": {
+      "question_bank_sample_paper": 7,
+      "ncert_exemplar": 6
+    },
+    "question_type_suggestion_hits": {
+      "important_repeated": 20,
+      "sample_paper_exam": 13,
+      "mcq_objective": 10,
+      "pyq": 5,
+      "case_study": 1,
+      "hots_tricky": 1,
+      "practice_extra_numericals": 1
+    }
+  },
+  "evidence": {
+    "top_book_and_question_requests": [
+      {
+        "comment_id": "Ugxg4D4g6RT30ak4etd4AaABAg",
+        "video_id": "7PoF7KMAdOU",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Light Reflection & Refraction RAPID REVISION ⚡ | Class 10 Science | Akshay Sir",
+        "like_count": 7,
+        "signal_score": 5.155,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir please ncert exampler solve kra do"
+      },
+      {
+        "comment_id": "UgzMKOPXxkl1S56dMrR4AaABAg",
+        "video_id": "kHVAk96r05Y",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "video_title": "LIGHT - Reflection & Refraction Class 10 || Complete Chapter in ONE SHOT || Class 10 || Alakh Pandey",
+        "like_count": 1,
+        "signal_score": 3.452,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Concave mirror  case 5when object is at F ,  is wrong in ncert image would not formed"
+      },
+      {
+        "comment_id": "UgyyK3TiOVhp1ZjfN494AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 1,
+        "signal_score": 2.452,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [],
+        "text": "Sir mera course complete even maine kafi Baar chapter ko revise bhi kar liya hai par sir merko confusion ho rhi hai ki me question kha se practice karu vaise mere paas question bank hai pw ka par sir merko tab bhi confusion hai ki me question bank ke question karke shi to kar rhi hu ya nhi kyuki samriddhi mam ne abhi r"
+      },
+      {
+        "comment_id": "UgwXcSqJHUIPblj9t9R4AaABAg",
+        "video_id": "J3DvsZfYEfs",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Electricity 🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+        "like_count": 7000,
+        "signal_score": 11.768,
+        "books": [],
+        "question_types": [
+          "trick_shortcut",
+          "practice_extra_numericals"
+        ],
+        "text": "⚡  Electricity---\r\n🔹 1. Electric Current\r\n\r\nThe flow of electric charges (electrons) per unit time.\r\nFormula: I = Q / t\r\nUnit: Ampere (A).\r\n1 Ampere = 1 Coulomb of charge flowing in 1 second.\r\n\r\n🔹 2. Potential Difference (Voltage)\r\n\r\nWork done to move a unit charge from one point to another.\r\nFormula: V = W / Q\r\nUnit: "
+      },
+      {
+        "comment_id": "Ugxwl3i3Jh3KqFjLGSx4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 320,
+        "signal_score": 6.36,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "1:29 vote for pyq questions"
+      },
+      {
+        "comment_id": "UgwJUL8N7uqQyajSxD54AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 203,
+        "signal_score": 6.064,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Vote for important questions PDF"
+      },
+      {
+        "comment_id": "UgxK5eQ944Tw_aK6CTZ4AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Light in 25 Minutes🔥| Class 10th | Rapid Revision | Prashant Kirad",
+        "like_count": 130,
+        "signal_score": 5.176,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "1) I = Q/t\n2) Q = ne\n3) V = W/Q\n4) V = IR\n5) R = Rho  x  L/A\n6)Resistance in Series: Rs = R1 + R2 + R3\n7)Resistance in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 (» Reciprocal of R1+R2+R3)\n8)H = V  ×  Q\n    i) H = VIt\n    ii) H = I²Rt\n    iii) H = V²t/R\n9)  P = W/t \n    i) P = VI\n    ii) P = I²R\n    iii) P = V²/R\n10) E = P  ×"
+      },
+      {
+        "comment_id": "UgxT-hGtyZCIcqBtBKZ4AaABAg",
+        "video_id": "ZnwBLQkqgvw",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Light - Reflection and Refraction 💡 | Complete Chapter in ONE SHOT | Class 10 Science | Rakshak Sir",
+        "like_count": 58,
+        "signal_score": 4.856,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Thanks sir but we want a videos on questions practice please take live class sir on more PYQs discussion please sir a question practice live session"
+      },
+      {
+        "comment_id": "UgwReSsW-J1aiFxTJH54AaABAg",
+        "video_id": "J3DvsZfYEfs",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Electricity 🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+        "like_count": 36,
+        "signal_score": 7.352,
+        "books": [],
+        "question_types": [
+          "trick_shortcut"
+        ],
+        "text": "Electricity Cheat Sheet Notes:\n\n• Q = ±ne (where Q = Total charge, n = no. of electrons, e = 1.6 × 10⁻¹⁹ C)\n• I = Q / t and Q = It (SI unit of Current I = Ampere A or C/s)\n• V = W / Q (SI unit of potential difference V = Joule/Coulomb or V)\n• R = V / I (SI unit of Resistance R = Ohm Ω)\n• ρ = RA / l (SI unit of Resistiv"
+      },
+      {
+        "comment_id": "Ugwi3PHlqtGQFwUrwdh4AaABAg",
+        "video_id": "ZnwBLQkqgvw",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Light - Reflection and Refraction 💡 | Complete Chapter in ONE SHOT | Class 10 Science | Rakshak Sir",
+        "like_count": 21,
+        "signal_score": 4.614,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Sir sab kuch samajh mai aaya hai mere to light ke sare pyq or sample question sab ho gaye sirf isi lecture se thanku sirrrrtt🎉🎉🎉🎉🎉🎉🎉🎉😊😊😊😊😊😊❤❤❤❤❤"
+      },
+      {
+        "comment_id": "UgwpfP_pu5lqrnQZNaR4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 9,
+        "signal_score": 3.5,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "1) I = Q/t\n2) Q = ne\n3) V = W/Q\n4) V = IR\n5) R = Rho  x  L/A\n6)Resistance in Series: Rs = R1 + R2 + R3\n7)Resistance in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 (» Reciprocal of R1+R2+R3)\n8)H = V  ×  Q\n    i) H = VIt\n    ii) H = I²Rt\n    iii) H = V²t/R\n9)  P = W/t \n    i) P = VI\n    ii) P = I²R\n    iii) P = V²/R\n10) E = P  ×"
+      },
+      {
+        "comment_id": "Ugwtt8e438K9QZIpbeB4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 6,
+        "signal_score": 5.068,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Sir please refractive index numerical"
+      },
+      {
+        "comment_id": "UgwFx1SkiFSCIpFe4h94AaABAg",
+        "video_id": "7PoF7KMAdOU",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Light Reflection & Refraction RAPID REVISION ⚡ | Class 10 Science | Akshay Sir",
+        "like_count": 6,
+        "signal_score": 5.068,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Sir please ek vedio numericals ki bhi bana do"
+      },
+      {
+        "comment_id": "UgzhzYj3B00sucB581F4AaABAg",
+        "video_id": "ZnwBLQkqgvw",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Light - Reflection and Refraction 💡 | Complete Chapter in ONE SHOT | Class 10 Science | Rakshak Sir",
+        "like_count": 4,
+        "signal_score": 7.448,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Sir please one video on important question practice of light and human Eyes"
+      },
+      {
+        "comment_id": "Ugy-5Jv0IzZ-lh8dJ3N4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 4,
+        "signal_score": 4.848,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Sir please refractive index numerical please sir Vote for the Numerical of Refractive index ❤❤❤❤❤❤"
+      },
+      {
+        "comment_id": "UgxdA1UbxCNFPzNrOHJ4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 3,
+        "signal_score": 3.503,
+        "books": [],
+        "question_types": [
+          "pyq",
+          "practice_extra_numericals"
+        ],
+        "text": "VOTE  FOR  PYQ's  NUMERICAL  PRACTICE  SESSION ❤🎉🎉👍👍👍👍👍👍👍👍👍👍👍👍👍👍🔥🔥🔥🔥🔥🔥🔥🔥"
+      },
+      {
+        "comment_id": "UgyS0-s_xg8rdWzyf8l4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 3,
+        "signal_score": 3.503,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Vote for PYQ series ❤"
+      },
+      {
+        "comment_id": "UgzaWDA42FyGTtPD6-Z4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 3,
+        "signal_score": 3.503,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Vote for pyq"
+      },
+      {
+        "comment_id": "UgxfFZj6zrye5UUiJSR4AaABAg",
+        "video_id": "7PoF7KMAdOU",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Light Reflection & Refraction RAPID REVISION ⚡ | Class 10 Science | Akshay Sir",
+        "like_count": 1,
+        "signal_score": 4.452,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Please do question practice session of light"
+      },
+      {
+        "comment_id": "UgwcAF2lvHYG_7epI3t4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 1,
+        "signal_score": 4.252,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Sir please numerical practice ka ek lecture😢"
+      },
+      {
+        "comment_id": "UgxhkkMj4NPNR_tFgl94AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 0,
+        "signal_score": 6.4,
+        "books": [],
+        "question_types": [
+          "pyq",
+          "practice_extra_numericals"
+        ],
+        "text": "Sir please please 🙏 ik practice session leke aaye electricity aur light reflection and refraction vale chapters ka numerical practice session jisme sare pyq aur most probably question please sir mujhe khi par bhi aache vse question nhi mil pa rhe hai"
+      },
+      {
+        "comment_id": "Ugw1Am2lRGxfIvOu5rJ4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 0,
+        "signal_score": 3.8,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Sir please most important pyqs or questions of physics 😊"
+      },
+      {
+        "comment_id": "UgzxLNMs4LslBmAWO114AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 0,
+        "signal_score": 3.8,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Sir ek video pure physics, chemstry aur bio ke pyqs aur question solving per bhi aani chahiye sir bhut jada need hai please sir\n🙏"
+      },
+      {
+        "comment_id": "UgxFFq9TS41sd1ciWkB4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 0,
+        "signal_score": 3.8,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Sir please \nPHYSICS NUMERICALS MARATHON/SERIES\nAisa kuch start kro\nPlease sir......"
+      },
+      {
+        "comment_id": "UgysHBctPoxQ2_PCE654AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+        "like_count": 0,
+        "signal_score": 3.8,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Sir please electricity chapter ka numericals kara dijeya important series and parallel ka uppar please please please please please please please please please please please please please please please please 🙏 😢 😭 💖 ❤️ 😫 🙏 😊"
+      },
+      {
+        "comment_id": "UgzQYDBgIg2EPfKzizJ4AaABAg",
+        "video_id": "7PoF7KMAdOU",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Light Reflection & Refraction RAPID REVISION ⚡ | Class 10 Science | Akshay Sir",
+        "like_count": 0,
+        "signal_score": 3.6,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Sir pyq bhi kara diya karo please 🥺"
+      }
+    ],
+    "top_question_videos": [
+      {
+        "video_id": "J3DvsZfYEfs",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Electricity 🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 8566,
+        "view_count": 14000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "EJcnBv691cY",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "title": "Electricity Class 10 || Complete CHAPTER IN ONE SHOT || NCERT Covered || Alakh Pandey",
+        "format_bucket": "long",
+        "duration_sec": 10044,
+        "view_count": 11000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "G7zDZwrP6O4",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "title": "Human Eye and the Colourful World Class 10 | Complete CHAPTER One Shot | NCERT Covered |Alakh Pandey",
+        "format_bucket": "long",
+        "duration_sec": 6403,
+        "view_count": 10000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "lYGBsKJ0LYs",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "title": "Magnetic Effects Of Electric Current Class 10 || Complete CHAPTER IN ONE SHOT || NCERT Covered",
+        "format_bucket": "long",
+        "duration_sec": 7100,
+        "view_count": 7900000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "--tPQ4iui1c",
+        "channel_title": "Grade booster",
+        "title": "Light - Reflection & Refraction FULL CHAPTER in Animation |  NCERT Science | CBSE Class 10 Chapter 1",
+        "format_bucket": "long",
+        "duration_sec": 1478,
+        "view_count": 1300000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "2BxS3lzp8P0",
+        "channel_title": "Grade booster",
+        "title": "Electricity class 10 Full chapter in animation | NCERT Science chapter 12",
+        "format_bucket": "long",
+        "duration_sec": 1334,
+        "view_count": 709000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "hUIw4H_kt50",
+        "channel_title": "Grade booster",
+        "title": "Magnetic effect of electric current in one shot (Animation) | CLASS 10 CBSE  boards | NCERT Science",
+        "format_bucket": "long",
+        "duration_sec": 869,
+        "view_count": 571000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "Q8pLv0G_oj0",
+        "channel_title": "Xylem Class 10 CBSE",
+        "title": "Biology, Chemistry & Physics Sample Paper | Complete Analysis | Xylem Class 10 CBSE",
+        "format_bucket": "long",
+        "duration_sec": 566,
+        "view_count": 6900,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "sample_paper_exam"
+        ]
+      },
+      {
+        "video_id": "pSbF5OW0mrA",
+        "channel_title": "Xylem Class 10 CBSE",
+        "title": "Class 10 CBSE Physics | Graphs in Electricity | Most Important Questions | Xylem Class 10 CBSE",
+        "format_bucket": "long",
+        "duration_sec": 459,
+        "view_count": 2100,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ]
+      }
+    ],
+    "untagged_high_demand_requests": [
+      {
+        "comment_id": "UgxSu98QZP7D31QdgNR4AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 22000,
+        "signal_score": 8.514,
+        "text": "All Formulas of Electricity:\r\n1) I = Q/t\r\n2) Q = ne\r\n3) V = W/Q\r\n4) V = IR\r\n5) R = Rho  x  L/A\r\n6)Resistance in Series: Rs = R1 + R2 + R3\r\n7)Resistance in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 (» Reciprocal of R1+R2+R3)\r\n8)H = V  ×  Q\r\n    i) H = VIt\r\n    ii) H = I²Rt\r\n    iii) H ="
+      },
+      {
+        "comment_id": "UgyJfzv0SovQLjfwlAl4AaABAg",
+        "video_id": "8Rwv2hvdZFo",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 10000,
+        "signal_score": 8.6,
+        "text": "Dear prashant bhiya this is my fellings for u                                                                                                                                                                                                                                           "
+      },
+      {
+        "comment_id": "UgxgT8x-UkIvNXQrflR4AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 9000,
+        "signal_score": 8.131,
+        "text": "h=3cm\nF=-12cm\nU=-18cm\nNow, using Mirror formula \n1\\u +1/v = 1/f,\n1/-18 +1/v =1/f\n1/v=1/-12+ 1/18\n1/v=-3+2/36\n1/v=-1/36\nV=-36\nNow,\nm=-v/u\nm=-(-36)/-18\nm=-2\nAgain,\nm=h'\\h\n-2=h'/3\n-2×3=h'\n-6=h'\nh'=-6\nTherefore, distance of the image from the mirror is 36cm.\nHeight of the image is 6c"
+      },
+      {
+        "comment_id": "UgwzD2VxNTwqkkaGRnZ4AaABAg",
+        "video_id": "kHVAk96r05Y",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 8800,
+        "signal_score": 9.217,
+        "text": "JISNE BHI YE PADHA AND LIKE KIYA USSE PAKKA BOARDS ME 95%+ AAYENGE\n(EDIT-1)=KAISE GAYE EXAMS GUYS?\n(EDIT-2)= GUYS SIRF 8 DIN BACHE HAI RESULTS ME BEST OF LUCK.!!!(12-4-26)"
+      },
+      {
+        "comment_id": "UgyPc41TQFGw0bndIhd4AaABAg",
+        "video_id": "J3DvsZfYEfs",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 7200,
+        "signal_score": 7.786,
+        "text": "All formulas and si units of electricity\r\n1) I = Q/t\r\n2) Q = ne\r\n3) V = W/Q\r\n4) V = IR\r\n5) R = Rho  x  L/A\r\n6)Resistance in Series: Rs = R1 + R2 + R3\r\n7)Resistance in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 (» Reciprocal of R1+R2+R3)\r\n8)H = V  ×  Q\r\n    i) H = VIt\r\n    ii) H = I²Rt\r\n"
+      },
+      {
+        "comment_id": "Ugxd3yT4fPky9R2iNdN4AaABAg",
+        "video_id": "EJcnBv691cY",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 6900,
+        "signal_score": 16.858,
+        "text": "00:00 : Introduction\r\n02:11 : Topics To Be Covered  \r\n02:39 : Charge Q \r\n04:55 : Current (I)     \r\n09:46 : Potential Diffrerence (V)         \r\n14:51 : Why Current Flows? - Potential Difference (V)    \r\n21:27 : Resistance (R)      \r\n31:28 : Resistivity     \r\n54:06 : ohm's Law     "
+      },
+      {
+        "comment_id": "UgyR8yD41G-nvnLDGdN4AaABAg",
+        "video_id": "kHVAk96r05Y",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 4300,
+        "signal_score": 8.05,
+        "text": "Handwritten Notes in PW Books : https://pwbooks-app.onelink.me/y2BH/a8x0qy46\n\nClass notes in PW Books : https://pwbooks-app.onelink.me/y2BH/az15reqt"
+      },
+      {
+        "comment_id": "UgzVk83Yq_Zly6_p3Td4AaABAg",
+        "video_id": "EJcnBv691cY",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 4300,
+        "signal_score": 8.05,
+        "text": "Handwritten Notes in PW Books : https://pwbooks-app.onelink.me/y2BH/8tscc6pd\n\nClass notes in PW Books : https://pwbooks-app.onelink.me/y2BH/oczbyyhy"
+      },
+      {
+        "comment_id": "UgyScuA2tajUAlehjq54AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1700,
+        "signal_score": 5.846,
+        "text": "Bagvan ji please kal sabko pass krdena 🤍😅"
+      },
+      {
+        "comment_id": "UgwBNjw79f9oe2sC7ER4AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1200,
+        "signal_score": 5.619,
+        "text": "Batch 2026-27 Attendance pls😇😇"
+      },
+      {
+        "comment_id": "UgyJpFw4HyVUs9U35OF4AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 929,
+        "signal_score": 8.953,
+        "text": "1. Bro face ☺ 2. Bro voice😏 3. Bro content😎 4. Bro subscribers🥶 5. Bro energy🔥 6. Bro hustle🤑 7. Bro squad💪 8. Bro flex😤 9. Bro vibes🤘 10. Bro attitude😈 11. Bro style✨ 12. Bro goals🎯 13. Bro skills👑 14. Bro grind⏳ 15. Bro dreams🚀 16. Bro mindset📈 17. Bro legacy🌟 18. Bro wins🏆 19."
+      },
+      {
+        "comment_id": "UgxyRXIfvYEQb-ak_KB4AaABAg",
+        "video_id": "8huTbuCgbk0",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 921,
+        "signal_score": 7.447,
+        "text": "At 7:14, due to my mistake, I wrote the wrong value for 1 kWh.\n\nCorrect Value: 1 kWh = 3.6 x 10⁶ J"
+      },
+      {
+        "comment_id": "Ugy0Ow0okYprCwTfVQF4AaABAg",
+        "video_id": "8Rwv2hvdZFo",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 884,
+        "signal_score": 5.42,
+        "text": "August student attendance please"
+      },
+      {
+        "comment_id": "UgwdGbjZl1R5Uwo-pcF4AaABAg",
+        "video_id": "J3DvsZfYEfs",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 669,
+        "signal_score": 5.739,
+        "text": "Anyone on 26 February 2026????😅\nI wish that everyone get 99% in board exam........"
+      },
+      {
+        "comment_id": "UgwduShxREZJdkQ5OsB4AaABAg",
+        "video_id": "kHVAk96r05Y",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 642,
+        "signal_score": 7.512,
+        "text": "Anyone before 31 December 2026?🕶🤏🏻\n\n\n\n\n\n\n\n\ni wish u all will get 95% + in ur boards.. best of luck"
+      },
+      {
+        "comment_id": "UgxVA4irBSVnRAvZefZ4AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 567,
+        "signal_score": 5.632,
+        "text": "2025 mai kon kon dekh raha hai?😭(edited)"
+      },
+      {
+        "comment_id": "UgxEGCYBxNly98iJkn14AaABAg",
+        "video_id": "A_SRDAZregE",
+        "channel_title": "Grade booster",
+        "like_count": 555,
+        "signal_score": 6.618,
+        "text": "2025-2026 batch here? Your attendance pls 😂"
+      },
+      {
+        "comment_id": "UgylUj6x_-LkOqR69j94AaABAg",
+        "video_id": "kHVAk96r05Y",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 460,
+        "signal_score": 4.996,
+        "text": "Sir pls class 11th ko bhi pdha dijiye 😢\n\nEdit 1 - OMG, first time itne likes mile 😢❤😊"
+      },
+      {
+        "comment_id": "UgzMZNKfMPc_FJagZWV4AaABAg",
+        "video_id": "H_XJuPOdL1E",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 455,
+        "signal_score": 8.088,
+        "text": "Lecture Notes: https://drive.google.com/file/d/1yxZUG1A6Ph8WmDI3UOsfuGatXybYhGu8/view?usp=drive_link\n\n📌 10th Board Booster 2.0 2025 - https://physicswallah.onelink.me/ZAZB/bst52j32"
+      },
+      {
+        "comment_id": "Ugwi_6YUFrGfFqdSE_Z4AaABAg",
+        "video_id": "8Rwv2hvdZFo",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 434,
+        "signal_score": 7.258,
+        "text": "anyone on 23 feb?....all the best to all of u🤍🤍🤍"
+      },
+      {
+        "comment_id": "UgyNwzvISxowSBzwcud4AaABAg",
+        "video_id": "ZnwBLQkqgvw",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 384,
+        "signal_score": 6.478,
+        "text": "Click on the link & Enroll to get FREE NOTES 📝 \nhttps://study.pw.im/ZAZB/h05o2jio"
+      },
+      {
+        "comment_id": "UgxMwZCgmTFoYUMXec54AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 322,
+        "signal_score": 5.264,
+        "text": "1st of Feb attendance????"
+      },
+      {
+        "comment_id": "UgzQhSNeJIdJwoZHE1R4AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 303,
+        "signal_score": 4.724,
+        "text": "Vote for urgent need for class 10th \nPhysics ch 2 - human eye and colourful world 🔥\nChemistry ch -2 acid,base and salt \nThis week my exam please sir 😊"
+      },
+      {
+        "comment_id": "Ugz7xm01e5qfQE56u8Z4AaABAg",
+        "video_id": "IfWAhHZl1FY",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 275,
+        "signal_score": 5.161,
+        "text": "Any One Before Pre-Board ??"
+      },
+      {
+        "comment_id": "Ugy9vJ0C8cSzMCLzPcl4AaABAg",
+        "video_id": "H_XJuPOdL1E",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 265,
+        "signal_score": 5.137,
+        "text": "how many of ya think the comment sec should be of discussion regarding the vid if its worth watching instead of these shitty \"Jisne like nahi kiya bo exam me fail 😂\" ahh npc comments?"
+      }
+    ]
+  }
+}

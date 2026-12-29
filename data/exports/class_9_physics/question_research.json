@@ -1,0 +1,1894 @@
+{
+  "track_id": "class_9_physics",
+  "generated_at": "2026-12-29T09:04:14+00:00",
+  "overview": {
+    "channels_with_videos": 10,
+    "videos_scanned": 53,
+    "formats": {
+      "long": 50,
+      "micro": 1,
+      "short": 2
+    },
+    "transcripts_scanned": 0,
+    "comments_scanned": 722,
+    "video_signal_rows": 68,
+    "comment_signal_rows": 79
+  },
+  "books_summary": [
+    {
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "supply_videos": 31,
+      "supply_explicit_meta": 31,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 31,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 10,
+      "supply_views": 82058124,
+      "demand_comments": 16,
+      "demand_requests": 15,
+      "demand_request_likes": 595,
+      "autocomplete_hits": 0,
+      "gap_score": 8.86
+    },
+    {
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 232368,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 2.13
+    },
+    {
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 3.2
+    },
+    {
+      "slug": "selina_ml_aggarwal",
+      "label": "Selina / ML Aggarwal (ICSE)",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 3.04
+    },
+    {
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 3.6
+    },
+    {
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 3,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    }
+  ],
+  "question_types_summary": [
+    {
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "supply_videos": 6,
+      "supply_explicit_meta": 6,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 6,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 3,
+      "supply_views": 7504204,
+      "demand_comments": 7,
+      "demand_requests": 4,
+      "demand_request_likes": 514,
+      "autocomplete_hits": 1,
+      "gap_score": 6.3
+    },
+    {
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "supply_videos": 5,
+      "supply_explicit_meta": 5,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 6700000,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 1.29
+    },
+    {
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "supply_videos": 4,
+      "supply_explicit_meta": 4,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 4,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 3,
+      "supply_views": 10116088,
+      "demand_comments": 17,
+      "demand_requests": 5,
+      "demand_request_likes": 40,
+      "autocomplete_hits": 0,
+      "gap_score": 5.97
+    },
+    {
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "supply_videos": 3,
+      "supply_explicit_meta": 3,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 3,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 3,
+      "supply_views": 7381585,
+      "demand_comments": 10,
+      "demand_requests": 7,
+      "demand_request_likes": 2370,
+      "autocomplete_hits": 0,
+      "gap_score": 10.75
+    },
+    {
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "supply_videos": 2,
+      "supply_explicit_meta": 2,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 2,
+      "supply_views": 2944086,
+      "demand_comments": 6,
+      "demand_requests": 5,
+      "demand_request_likes": 29,
+      "autocomplete_hits": 20,
+      "gap_score": 18.63
+    },
+    {
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 6365,
+      "demand_comments": 4,
+      "demand_requests": 3,
+      "demand_request_likes": 2849,
+      "autocomplete_hits": 10,
+      "gap_score": 17.68
+    },
+    {
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 8925,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 8,
+      "demand_requests": 1,
+      "demand_request_likes": 499,
+      "autocomplete_hits": 0,
+      "gap_score": 11.32
+    },
+    {
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 6,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 17,
+      "gap_score": 20.4
+    }
+  ],
+  "channel_matrix": [
+    {
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "videos_total": 6,
+      "formats": {
+        "long": 5,
+        "micro": 1,
+        "short": 0
+      },
+      "views_total": 18943443,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "videos_total": 6,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 1
+      },
+      "views_total": 4112323,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 5
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 2
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "videos_total": 6,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 1
+      },
+      "views_total": 1281930,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 40600000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 4
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 28600501,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "proof_theorem",
+          "label": "Proofs / Theorems / Derivations",
+          "videos": 1
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 11053818,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 2
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 2
+        },
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 6932644,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 2
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 3
+        }
+      ]
+    },
+    {
+      "channel_id": "UC4nQ8UaXT6ar_CcpDH0Hreg",
+      "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 6700000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 5
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "pyq",
+          "label": "PYQs (Previous Year Questions)",
+          "videos": 5
+        }
+      ]
+    },
+    {
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 3974948,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 1
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 51610,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 5
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        },
+        {
+          "slug": "case_study",
+          "label": "Case-Study / Competency-Based",
+          "videos": 1
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 1
+        }
+      ]
+    }
+  ],
+  "chapter_matrix": [
+    {
+      "chapter_slug": "force_and_laws_of_motion",
+      "books": {
+        "ncert": 4
+      },
+      "question_types": {
+        "important_repeated": 1,
+        "practice_extra_numericals": 1,
+        "pyq": 1
+      }
+    },
+    {
+      "chapter_slug": "gravitation",
+      "books": {
+        "ncert": 4
+      },
+      "question_types": {
+        "proof_theorem": 1,
+        "practice_extra_numericals": 1,
+        "pyq": 1
+      }
+    },
+    {
+      "chapter_slug": "motion",
+      "books": {
+        "ncert": 16
+      },
+      "question_types": {
+        "practice_extra_numericals": 6,
+        "proof_theorem": 4,
+        "ncert_exercise": 2,
+        "pyq": 2,
+        "important_repeated": 1
+      }
+    },
+    {
+      "chapter_slug": "sound",
+      "books": {
+        "ncert": 9,
+        "question_bank_sample_paper": 1
+      },
+      "question_types": {
+        "pyq": 1,
+        "ncert_exercise": 1,
+        "important_repeated": 1,
+        "case_study": 1,
+        "mcq_objective": 1
+      }
+    },
+    {
+      "chapter_slug": "work_and_energy",
+      "books": {
+        "ncert": 3
+      },
+      "question_types": {
+        "pyq": 1
+      }
+    }
+  ],
+  "autocomplete_demand": {
+    "captured_at": "2026-12-29T09:04:14+00:00",
+    "base_query": "class 9 physics",
+    "queries": [
+      {
+        "query": "class 9 physics important questions",
+        "suggestions": [
+          "class 9 physics important questions",
+          "class 9 physics important questions for onam exam",
+          "class 9 physics important questions 2026",
+          "class 9 physics important questions for christmas exam",
+          "class 9 physics important questions for half yearly exam",
+          "class 9 physics important questions chapter 1",
+          "class 9 physics important questions 2026 onam exam",
+          "class 9 physics important questions eduport",
+          "class 9 physics important questions and answers",
+          "class 9 physics important questions for final exam 2026"
+        ]
+      },
+      {
+        "query": "class 9 physics ncert exemplar",
+        "suggestions": [
+          "class 9th physics ncert exemplar",
+          "class 12 physics chapter 9 ncert exemplar solutions",
+          "class 9 motion exemplar solutions"
+        ]
+      },
+      {
+        "query": "class 9 physics rd sharma",
+        "suggestions": [
+          "rd sharma class 9 physics"
+        ]
+      },
+      {
+        "query": "class 9 physics rs aggarwal",
+        "suggestions": []
+      },
+      {
+        "query": "class 9 physics mcq",
+        "suggestions": [
+          "class 9 physics mcq",
+          "class 9 physics mcq questions",
+          "class 9 physics mcq chapter 1",
+          "class 9 physics mcqs chapter 8",
+          "class 9 physics mcq suggestion",
+          "class 9 physics mcq oneshot",
+          "class 9 physics mcq chapter 2",
+          "class 9 physics mcqs chapter 7",
+          "class 9 physics mcqs chapter 4",
+          "class 9 physics mcq solve"
+        ]
+      },
+      {
+        "query": "class 9 physics case study questions",
+        "suggestions": []
+      },
+      {
+        "query": "class 9 physics sample paper",
+        "suggestions": [
+          "class 9th physics sample paper",
+          "class 9 physics question paper 2026",
+          "class 9 physics question paper",
+          "class 9 physics question paper 2025",
+          "class 9 physics model paper 2026",
+          "class 9 physics question paper answer key",
+          "class 9 physics question paper 2025 answer key",
+          "class 9 physics model paper",
+          "class 9 physics question paper onam exam",
+          "class 9 physics question paper discussion"
+        ]
+      },
+      {
+        "query": "class 9 physics extra questions",
+        "suggestions": [
+          "class 9 physics important questions",
+          "class 9 physics important questions for christmas exam",
+          "class 9 physics important questions for onam exam",
+          "class 9 physics important questions for half yearly exam",
+          "class 9 physics important questions chapter 1",
+          "class 9 physics important questions eduport",
+          "class 9 physics important questions and answers",
+          "class 9 physics important questions 2025 kpk board",
+          "class 9 physics important questions for final exam 2026",
+          "class 9 physics important questions 2027"
+        ]
+      },
+      {
+        "query": "class 9 physics hots questions",
+        "suggestions": []
+      },
+      {
+        "query": "class 9 physics previous year questions",
+        "suggestions": [
+          "class 9 physics previous year question analysis",
+          "class 9 physics previous year question paper",
+          "9th class physics previous year question paper",
+          "class 9 physics previous question paper"
+        ]
+      },
+      {
+        "query": "best book for class 9 physics",
+        "suggestions": [
+          "best book for class 9 physics",
+          "best book for class 9th physics",
+          "best reference books for class 9 cbse physics",
+          "best physics numerical book for class 9",
+          "best reference book for physics class 9"
+        ]
+      },
+      {
+        "query": "class 9 physics best reference book",
+        "suggestions": [
+          "class 9th physics best reference book",
+          "best reference book for physics class 9",
+          "class 9 physics reference book"
+        ]
+      },
+      {
+        "query": "class 9 physics which book is best",
+        "suggestions": [
+          "class 9 physics best book",
+          "class 9 physics reference book"
+        ]
+      }
+    ],
+    "book_suggestion_hits": {
+      "ncert_exemplar": 3,
+      "question_bank_sample_paper": 3,
+      "rd_sharma": 1
+    },
+    "question_type_suggestion_hits": {
+      "important_repeated": 20,
+      "sample_paper_exam": 17,
+      "mcq_objective": 10,
+      "pyq": 3,
+      "practice_extra_numericals": 1
+    }
+  },
+  "evidence": {
+    "top_book_and_question_requests": [
+      {
+        "comment_id": "UgwDi4RFzaLEe3atX5B4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 369,
+        "signal_score": 8.252,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Vote for work, energy and simple machines by new NCERT"
+      },
+      {
+        "comment_id": "Ugyl_xmq8lHkYK_l4YV4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 133,
+        "signal_score": 4.191,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Bhaiya new syllabus ncert ka la do youtube pe jaldi se plz bhaiya...school me old syllabus ke according pdhai nhi hoti.. h new syllabus ke sath hota h...isliye new syllabus videos are needed bhaiya...support for new syllabus class 9...➡️➡️➡️➡️➡️"
+      },
+      {
+        "comment_id": "UgyIRVWgM1yo8p-RLdB4AaABAg",
+        "video_id": "3BJ9nOgOIh0",
+        "channel_title": "PW Class 9 - NEEV",
+        "video_title": "Describing Motion Around Us Full Chapter ONE SHOT | Class 9 New Syllabus 2026-27 | Akshay Sir PW",
+        "like_count": 38,
+        "signal_score": 9.087,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "I'm from neev batch and i had a request, that is, can you please cover all the activities of our ncert book, exploration? It'll help all of us understand it better. In addition to that,they will come in exams also. It'll help us alot thank you sir"
+      },
+      {
+        "comment_id": "Ugyx7BiuHVfFACfZ0Nx4AaABAg",
+        "video_id": "EEwqHBmp7zU",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "video_title": "Motion Class 9th  Science ||  Complete Chapter || Class 9 || NCERT Covered || Alakh Pandey",
+        "like_count": 32,
+        "signal_score": 6.078,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir new ncert ke bhi lecture le aoo pls . School me kuch. Samaj nhi aa raha😥😥😥😢.vote ⤵️"
+      },
+      {
+        "comment_id": "UgxcSZVsNRxdsH4Ur9d4AaABAg",
+        "video_id": "vgLt00nUuD4",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Class 9 Science | Chapter 8 | In between Examples | Motion | NCERT",
+        "like_count": 9,
+        "signal_score": 7.1,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Thank you so much ma'am! You helped me, today in class i was facing a lot problem in the ex 8.2 and now you explained it very smoothlyy.... I am soo thankfull and now i got it and i can do it noww! Thanks a lott Ma'am! 🥰"
+      },
+      {
+        "comment_id": "UgyRjJuHgVcsZYicjZd4AaABAg",
+        "video_id": "8Fb2jRi2pAk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Equation Derivation By Graph | Chapter 8 | Motion | Class 9 Science | NCERT",
+        "like_count": 6,
+        "signal_score": 4.068,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "11 th class physics in grade 9th new ncert 😢"
+      },
+      {
+        "comment_id": "UgwTBzrxkL8yvqvPze54AaABAg",
+        "video_id": "qjjUgYhIHKQ",
+        "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+        "video_title": "MOTION IN ONE SHOT  ✅ | Class 9 Science Chapter 7 | NCERT + PYQs | Samridhi Sharma",
+        "like_count": 4,
+        "signal_score": 4.848,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Mam please new ncert ke bhi vedio dal do 😭🙏😟😭"
+      },
+      {
+        "comment_id": "UgyErTJ73nPX5DKZ99l4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 2,
+        "signal_score": 5.016,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Bhiya! \nI think that the acceleration due to gravitational for is 9.8 m s^-2 (It can be 10 m s^-2 for some quick estimations) according to new NCERT, Chapter 6: How Force affect motion, page no. 104, 4th paragraph last 2 lines. So, my question is that:\nHow many we have to estimate value of gravitational force?"
+      },
+      {
+        "comment_id": "Ugz1YaUD80NYbG1Y29V4AaABAg",
+        "video_id": "sBn-fT6T7Bk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Behind the scenes 😬 #class9sound #sound #BTS #learnwithmansi #class9science #shorts",
+        "like_count": 1,
+        "signal_score": 5.852,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Class 8 maths new Ncert book 2023 important question"
+      },
+      {
+        "comment_id": "UgwOofx0ycbpbuWfBlV4AaABAg",
+        "video_id": "EEwqHBmp7zU",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "video_title": "Motion Class 9th  Science ||  Complete Chapter || Class 9 || NCERT Covered || Alakh Pandey",
+        "like_count": 1,
+        "signal_score": 5.752,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "this is according to new NCERT?\nI think it is tell plz"
+      },
+      {
+        "comment_id": "UgyH_okAIYKdR51zms54AaABAg",
+        "video_id": "qjjUgYhIHKQ",
+        "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+        "video_title": "MOTION IN ONE SHOT  ✅ | Class 9 Science Chapter 7 | NCERT + PYQs | Samridhi Sharma",
+        "like_count": 1,
+        "signal_score": 4.452,
+        "books": [
+          "selina_ml_aggarwal"
+        ],
+        "question_types": [],
+        "text": "ma'am can you please teach selina publishers physics , chemistry , and  biology please  ma'am"
+      },
+      {
+        "comment_id": "Ugwg7CNApJ3MB7braj54AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 0,
+        "signal_score": 8.6,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Bhaiya pls iss chapter ko new ncert ke perspective se bhi ek baar one shot me samjha do pls but yeh bhi bahut ache se samajh aa gaya. Wishing best of luck wishing all get 98%+"
+      },
+      {
+        "comment_id": "UgwPCHsMjvrDjh38NjR4AaABAg",
+        "video_id": "vgLt00nUuD4",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Class 9 Science | Chapter 8 | In between Examples | Motion | NCERT",
+        "like_count": 0,
+        "signal_score": 6.0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Ex 8.2 mee 125 ÷ 9 karne saa 13.8 ans aa rha h apna 13.9 likha h am I wrong of yes pls tell meee"
+      },
+      {
+        "comment_id": "Ugw-LbMJ-OkNl0fpz2V4AaABAg",
+        "video_id": "sBn-fT6T7Bk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Behind the scenes 😬 #class9sound #sound #BTS #learnwithmansi #class9science #shorts",
+        "like_count": 0,
+        "signal_score": 6.0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Mam please kindly upload a video on introduction of ch 9 class 9 and if possible also ex 9.2.\nBut mam introduction wali video plz upload krdo jaldi se .exam mein aana hai chapter and kuch samaj nhi aa raha . Please mam"
+      },
+      {
+        "comment_id": "UgwEdOZ9iDJkpA1-cMp4AaABAg",
+        "video_id": "vgLt00nUuD4",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Class 9 Science | Chapter 8 | In between Examples | Motion | NCERT",
+        "like_count": 0,
+        "signal_score": 5.5,
+        "books": [
+          "ncert",
+          "rd_sharma"
+        ],
+        "question_types": [],
+        "text": "Good morning ma'am I am one of the subscriber if you done NCERT MATHS so please cover RD Sharma maths book of lastest edition.  I see your videos and videos are excellent 👍👍❤️❤️ my concept are clear and ma'am pl tell me class 9 which reference books did you prefer of all subjects?"
+      },
+      {
+        "comment_id": "Ugw5HX04I5_nGoqRupF4AaABAg",
+        "video_id": "sBn-fT6T7Bk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Behind the scenes 😬 #class9sound #sound #BTS #learnwithmansi #class9science #shorts",
+        "like_count": 0,
+        "signal_score": 2.0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Class 9 Ex 1.2 questions 6"
+      },
+      {
+        "comment_id": "UgxGRlKlNAkRU5hZcGd4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Sound Waves: Characteristics and Applications Complete Chapter🔥| CLASS 9th Science | Prashant Kirad",
+        "like_count": 2100,
+        "signal_score": 7.184,
+        "books": [],
+        "question_types": [
+          "ncert_exercise",
+          "mcq_objective"
+        ],
+        "text": "SMALL TIMESTAMPS \n\n00:05 - Introduction\n00:54 - Chapter Overview\n02:18 - Sound Energy\n04:36 - Vibrations\n05:12 - Sound Formation\n07:26 - Propagation\n09:31 - Waves\n11:04 - Wave Types\n13:19 - Mechanical Waves\n16:03 - Transverse Waves\n19:39 - Pressure Areas\n23:47 - Medium Requirement\n25:42 - Wave Properties\n32:56 - Amplit"
+      },
+      {
+        "comment_id": "UgxJbXsltiNISRbSx4h4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Sound Waves: Characteristics and Applications Complete Chapter🔥| CLASS 9th Science | Prashant Kirad",
+        "like_count": 499,
+        "signal_score": 8.948,
+        "books": [],
+        "question_types": [
+          "mcq_objective",
+          "trick_shortcut",
+          "practice_extra_numericals"
+        ],
+        "text": "Timestamps \n00:05 - Exploring the magic of sound in daily life.\n00:54 - Chapter on Sound covers key concepts and numerical problems.\n02:18 - Sound is a form of energy that creates hearing sensations.\n03:00 - Sound is a form of energy that follows conservation laws.\n04:36 - Vibration explained through a pendulum example"
+      },
+      {
+        "comment_id": "UgyYZSRFE_lFkQGFdch4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Sound Waves: Characteristics and Applications Complete Chapter🔥| CLASS 9th Science | Prashant Kirad",
+        "like_count": 250,
+        "signal_score": 5.8,
+        "books": [],
+        "question_types": [
+          "ncert_exercise",
+          "mcq_objective"
+        ],
+        "text": "00:05 - Introduction\r\n00:54 - Chapter Overview\r\n02:18 - Sound Energy\r\n04:36 - Vibrations\r\n05:12 - Sound Formation\r\n07:26 - Propagation\r\n09:31 - Waves\r\n11:04 - Wave Types\r\n13:19 - Mechanical Waves\r\n16:03 - Transverse Waves\r\n19:39 - Pressure Areas\r\n23:47 - Medium Requirement\r\n25:42 - Wave Properties\r\n32:56 - Amplitude\r\n3"
+      },
+      {
+        "comment_id": "UgxC0ftbztcsQoZlf9l4AaABAg",
+        "video_id": "eMEzTPOYygM",
+        "channel_title": "PW Class 9 - NEEV",
+        "video_title": "How Force Affects Motion Full Chapter ONE SHOT | Class 9 | 2026-27 | Akshay Sir Pw",
+        "like_count": 19,
+        "signal_score": 5.552,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Vote for all  chapters most important question please bhaiya"
+      },
+      {
+        "comment_id": "UgwI_d9hU1Vyezfubnt4AaABAg",
+        "video_id": "8Fb2jRi2pAk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Equation Derivation By Graph | Chapter 8 | Motion | Class 9 Science | NCERT",
+        "like_count": 17,
+        "signal_score": 7.483,
+        "books": [],
+        "question_types": [
+          "proof_theorem"
+        ],
+        "text": "I was very confused in derivation graphical method.. then i found this video it was just a blessing for me...thank you mam your explaination is just awsome"
+      },
+      {
+        "comment_id": "UgwtDiQMeTWGPrnMkpZ4AaABAg",
+        "video_id": "RcCtBc-Lgsc",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Class 9 Science | Chapter 8 | Equation Of Motion Derivation | Motion | NCERT",
+        "like_count": 14,
+        "signal_score": 5.764,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Mam please upload a video on Force and Laws of Motion Numericals..\nBtw your teaching is really Nice..!!"
+      },
+      {
+        "comment_id": "UgxXZdizoZfD0FXAEDB4AaABAg",
+        "video_id": "vgLt00nUuD4",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Class 9 Science | Chapter 8 | In between Examples | Motion | NCERT",
+        "like_count": 11,
+        "signal_score": 5.819,
+        "books": [],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Mam there was a error in example 8.2 = 125/9 is not 13.9 it's 13.8 \nThank you 😊😊"
+      },
+      {
+        "comment_id": "UgzYrY9qbgTDeIB_EJd4AaABAg",
+        "video_id": "RcCtBc-Lgsc",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Class 9 Science | Chapter 8 | Equation Of Motion Derivation | Motion | NCERT",
+        "like_count": 11,
+        "signal_score": 4.819,
+        "books": [],
+        "question_types": [
+          "proof_theorem"
+        ],
+        "text": "Thank you so much mam 🙏🏻, I was so confused due to derivations but thanks to you I understood very clearly."
+      },
+      {
+        "comment_id": "UgwkljitNIO_uvvEpe14AaABAg",
+        "video_id": "eMEzTPOYygM",
+        "channel_title": "PW Class 9 - NEEV",
+        "video_title": "How Force Affects Motion Full Chapter ONE SHOT | Class 9 | 2026-27 | Akshay Sir Pw",
+        "like_count": 8,
+        "signal_score": 2.431,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "We want important questions of this chapter please sir vote for this \n👇"
+      },
+      {
+        "comment_id": "UgylfXoPZSsQ6GSkhGF4AaABAg",
+        "video_id": "8Fb2jRi2pAk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Equation Derivation By Graph | Chapter 8 | Motion | Class 9 Science | NCERT",
+        "like_count": 6,
+        "signal_score": 5.468,
+        "books": [],
+        "question_types": [
+          "proof_theorem"
+        ],
+        "text": "Tomorrow is my science exam and I am confusing in derivation Thank you di..and pls pray for me🙏🙏♥️♥️♥️♥️"
+      },
+      {
+        "comment_id": "UgztFFhkN9l2N2BsPQV4AaABAg",
+        "video_id": "RcCtBc-Lgsc",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Class 9 Science | Chapter 8 | Equation Of Motion Derivation | Motion | NCERT",
+        "like_count": 5,
+        "signal_score": 4.667,
+        "books": [],
+        "question_types": [
+          "proof_theorem"
+        ],
+        "text": "Mam i have a doubt that why we use acceleration in the derivation of equation 1 , and in the 2nd eq. We use velocity, I don't understand that why this are used \nMam.., please answer"
+      },
+      {
+        "comment_id": "UgyuMNolFvvr2BTKQUR4AaABAg",
+        "video_id": "RcCtBc-Lgsc",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Class 9 Science | Chapter 8 | Equation Of Motion Derivation | Motion | NCERT",
+        "like_count": 1,
+        "signal_score": 6.452,
+        "books": [],
+        "question_types": [
+          "proof_theorem"
+        ],
+        "text": "Mam thnx so much 😭🤌🏻mujhe ab ache se smjh aa gya or to be honest mne 2-3 teachers ke bhi video dekhe derivation k pr mujhe smjh nhi aye \nMujhe sirf aapki hi physics smjh aati h or aap bhot acha padhati hn extremely thnx ❤️mam \nTommorow is my exam &now I'm  glad 😊 bcoz of you \nMain bhot pareshani thi pr thnx fully aapki"
+      },
+      {
+        "comment_id": "Ugx7ZtEnOVfWgrmZVQ54AaABAg",
+        "video_id": "odAKsGtK2Yk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Back Exercise Q3 & Q4 | Motion | Class 9 Science |  NCERT",
+        "like_count": 1,
+        "signal_score": 3.652,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Thanks mam really iam very happy \nBecause I can solve this numerical\nBecause app ne mujhe bhut acche se explain kiye hai thanku so much"
+      },
+      {
+        "comment_id": "UgxJkcj4C1fB4XOkfs94AaABAg",
+        "video_id": "eMEzTPOYygM",
+        "channel_title": "PW Class 9 - NEEV",
+        "video_title": "How Force Affects Motion Full Chapter ONE SHOT | Class 9 | 2026-27 | Akshay Sir Pw",
+        "like_count": 1,
+        "signal_score": 3.052,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Bhaiya tissue in action how forces affect motion and journey inside the ke important question ki ek video banaa do PT2 exam ke liye"
+      },
+      {
+        "comment_id": "UgyP2noY_P2FBMj2SJp4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 0,
+        "signal_score": 4.0,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Sir one doubt i have in top 5 question accertion and reason if we take g =10 our answer is coming different what to do????...."
+      },
+      {
+        "comment_id": "UgxzFcvURmGaL6dWreB4AaABAg",
+        "video_id": "sBn-fT6T7Bk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "video_title": "Behind the scenes 😬 #class9sound #sound #BTS #learnwithmansi #class9science #shorts",
+        "like_count": 0,
+        "signal_score": 3.6,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "hello mam please final assignment std 9th ke video bnaye please"
+      }
+    ],
+    "top_question_videos": [
+      {
+        "video_id": "EEwqHBmp7zU",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "title": "Motion Class 9th  Science ||  Complete Chapter || Class 9 || NCERT Covered || Alakh Pandey",
+        "format_bucket": "long",
+        "duration_sec": 8815,
+        "view_count": 12000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "K_gbborBB_A",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "title": "Gravitation Class 9 || Complete CHAPTER IN ONE SHOT || NCERT Covered | Alakh Pandey",
+        "format_bucket": "long",
+        "duration_sec": 7014,
+        "view_count": 10000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 5526,
+        "view_count": 9295429,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "NOu2YoxVyvY",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "title": "Work And Energy Class 9 | Complete CHAPTER IN ONE SHOT | NCERT Covered | Alakh Pandey",
+        "format_bucket": "long",
+        "duration_sec": 6920,
+        "view_count": 7000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "owksHjcLkT4",
+        "channel_title": "MKR Class 9th",
+        "title": "Motion Class 9 Science Chapter 8 Physics CBSE NCERT KVS",
+        "format_bucket": "long",
+        "duration_sec": 3537,
+        "view_count": 6898308,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "2JpCoOi2cDY",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Motion - 1 | Basics of Motion | Distance & Displacement | Class 9 | NCERT | Sprint",
+        "format_bucket": "long",
+        "duration_sec": 2928,
+        "view_count": 4896901,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "g3xdb3ZG_4w",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "MOTION in One Shot - From Zero to Hero || Class 9th",
+        "format_bucket": "long",
+        "duration_sec": 10737,
+        "view_count": 4770027,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "5PUxDlHiqdg",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Describing Motion Around Us🔥| CLASS 9th Science One Shot | New NCERT | Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 7605,
+        "view_count": 3201196,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "3BJ9nOgOIh0",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Describing Motion Around Us Full Chapter ONE SHOT | Class 9 New Syllabus 2026-27 | Akshay Sir PW",
+        "format_bucket": "long",
+        "duration_sec": 9592,
+        "view_count": 3178937,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "lKt93tG0eik",
+        "channel_title": "Exphub 9th &10th",
+        "title": "How Forces Affect Motion in 20 Minutes🔥| Class 9th New NCERT | Rapid Revision | Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 1041,
+        "view_count": 2935161,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "-sWDY2jc9nM",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "title": "SOUND Class 9 || Complete CHAPTER IN ONE SHOT 🔥 || NCERT Covered || Alakh Pandey",
+        "format_bucket": "long",
+        "duration_sec": 8545,
+        "view_count": 2900000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "qjjUgYhIHKQ",
+        "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+        "title": "MOTION IN ONE SHOT  ✅ | Class 9 Science Chapter 7 | NCERT + PYQs | Samridhi Sharma",
+        "format_bucket": "long",
+        "duration_sec": 11483,
+        "view_count": 2700000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "YbxhRu19rls",
+        "channel_title": "Physics Wallah Foundation",
+        "title": "Sound in 1 Shot | Class 9 | NCERT | Sprint",
+        "format_bucket": "long",
+        "duration_sec": 6903,
+        "view_count": 2679456,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "1KqhvSpzma8",
+        "channel_title": "MKR Class 9th",
+        "title": "Force and Laws Of Motion Class 9 By Mkr. CBSE NCERT KVS",
+        "format_bucket": "long",
+        "duration_sec": 3786,
+        "view_count": 2644777,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "eMEzTPOYygM",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "How Force Affects Motion Full Chapter ONE SHOT | Class 9 | 2026-27 | Akshay Sir Pw",
+        "format_bucket": "long",
+        "duration_sec": 7316,
+        "view_count": 1941849,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "RcCtBc-Lgsc",
+        "channel_title": "Class 9 Learn With Mansi",
+        "title": "Class 9 Science | Chapter 8 | Equation Of Motion Derivation | Motion | NCERT",
+        "format_bucket": "long",
+        "duration_sec": 676,
+        "view_count": 1334289,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "8sKai_lRK7g",
+        "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+        "title": "Force and Laws of Motion ONE SHOT 🔥 | Class 9 Science Chapter 8 | NCERT + PYQs | Samridhi Sharma",
+        "format_bucket": "long",
+        "duration_sec": 7478,
+        "view_count": 1300000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "zDPlrFpRQVo",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Describing Motion Around Us RAPID REVISION🔥 | Class 9th | Akshay Sir",
+        "format_bucket": "long",
+        "duration_sec": 1546,
+        "view_count": 1083304,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "NVGOshBQU7A",
+        "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+        "title": "Gravitation ONE SHOT | Class 9 Science Chapter 9 | NCERT + PYQs | Samridhi Sharma",
+        "format_bucket": "long",
+        "duration_sec": 11641,
+        "view_count": 1000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "MsdTp6XYVEE",
+        "channel_title": "Class 9 Learn With Mansi",
+        "title": "Back Exercise Q1 & Q2 | Motion | Class 9 Science |  NCERT",
+        "format_bucket": "long",
+        "duration_sec": 944,
+        "view_count": 991587,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "wvzzCzDUrmA",
+        "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+        "title": "Sound ONE SHOT | Class 9 Science Chapter 11 | NCERT + PYQs | Samridhi Sharma",
+        "format_bucket": "long",
+        "duration_sec": 9366,
+        "view_count": 960000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "Lv8XY6KCuHA",
+        "channel_title": "MKR Class 9th",
+        "title": "Science, Class 9th, Live Class 2, Chapter - 8 (Motion Numericals)",
+        "format_bucket": "long",
+        "duration_sec": 4500,
+        "view_count": 865481,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "8Fb2jRi2pAk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "title": "Equation Derivation By Graph | Chapter 8 | Motion | Class 9 Science | NCERT",
+        "format_bucket": "long",
+        "duration_sec": 1038,
+        "view_count": 810576,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "proof_theorem"
+        ]
+      },
+      {
+        "video_id": "Hu4aP4m00ks",
+        "channel_title": "Science and Fun Education ",
+        "title": "Motion One Shot with Live Experiment 2024-25 | Class 9th Science Physics NCERT | with Ashu Sir",
+        "format_bucket": "long",
+        "duration_sec": 7342,
+        "view_count": 770051,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "YEZ54V6DyoI",
+        "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+        "title": "Work and Energy ONE SHOT | Class 9 Science Chapter 10 | NCERT + PYQs | Samridhi Sharma",
+        "format_bucket": "long",
+        "duration_sec": 9696,
+        "view_count": 740000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "odAKsGtK2Yk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "title": "Back Exercise Q3 & Q4 | Motion | Class 9 Science |  NCERT",
+        "format_bucket": "long",
+        "duration_sec": 416,
+        "view_count": 508446,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "0u7xQ8XaGAc",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "How Force Affects Motion in 22 Minutes 🔥 | Class 9 Science | Rapid Revision",
+        "format_bucket": "long",
+        "duration_sec": 1352,
+        "view_count": 496186,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "E5k8e7MEBcw",
+        "channel_title": "Vedantu CBSE 9th",
+        "title": "Gravitation Class 9 One Shot Revision in 20 Minutes | NCERT Class 9 Science (Physics) Ch-8 #CBSE2024",
+        "format_bucket": "long",
+        "duration_sec": 1592,
+        "view_count": 474331,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "vgLt00nUuD4",
+        "channel_title": "Class 9 Learn With Mansi",
+        "title": "Class 9 Science | Chapter 8 | In between Examples | Motion | NCERT",
+        "format_bucket": "long",
+        "duration_sec": 759,
+        "view_count": 467425,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "xJ-yxCfbi1k",
+        "channel_title": "MKR Class 9th",
+        "title": "Science, Class 9th, Live Class 3, Chapter - 8 (Motion Numericals)",
+        "format_bucket": "long",
+        "duration_sec": 4680,
+        "view_count": 319056,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "z3Q5KQcX9Wo",
+        "channel_title": "PW Class 9 - NEEV",
+        "title": "Sound Waves: Characteristics and Applications Full Chapter ONE SHOT | Class 9 Science | Akshay Sir",
+        "format_bucket": "long",
+        "duration_sec": 5017,
+        "view_count": 232368,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "QDjaSIjt5Qg",
+        "channel_title": "Vedantu CBSE 9th",
+        "title": "CBSE Class 9 Students MUST Master These 100 Numericals in Motion",
+        "format_bucket": "long",
+        "duration_sec": 3449,
+        "view_count": 115577,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "37V358VJx1I",
+        "channel_title": "Magnet Brains",
+        "title": "Sound Waves Characteristics & Applications - NCERT Solutions | Class 9 Science | Ch 10 | CBSE",
+        "format_bucket": "long",
+        "duration_sec": 2681,
+        "view_count": 15852,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "hJTrXrOMiFE",
+        "channel_title": "Magnet Brains",
+        "title": "Sound Waves Characteristics & Applications - One Shot Revision | Class 9 Science | Ch 10 | CBSE",
+        "format_bucket": "long",
+        "duration_sec": 7855,
+        "view_count": 12068,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "oiGwRUf0Ajk",
+        "channel_title": "Magnet Brains",
+        "title": "Sound Waves Characteristics & Applications - Most Important Questions | Class 9 Science | Ch 10",
+        "format_bucket": "long",
+        "duration_sec": 2530,
+        "view_count": 8925,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "case_study",
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "HQyf-gaZgWY",
+        "channel_title": "Magnet Brains",
+        "title": "Sound Waves: Characteristics & Applications - Pause and Ponder | Class 9 Science | Ch 10 | CBSE",
+        "format_bucket": "long",
+        "duration_sec": 2005,
+        "view_count": 8400,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "WZHasenyTLo",
+        "channel_title": "Magnet Brains",
+        "title": "Sound Waves Characteristics & Applications - Multiple Choice Questions | Class 9 Science | Ch 10",
+        "format_bucket": "long",
+        "duration_sec": 770,
+        "view_count": 6365,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "mcq_objective"
+        ]
+      }
+    ],
+    "untagged_high_demand_requests": [
+      {
+        "comment_id": "Ugx6BAmkGWFLiDZeO1R4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 19000,
+        "signal_score": 10.018,
+        "text": "Prashant bhaiya, please create a one-shot lecture on class 9 science revision (all chapters from physics, biology, and chemistry) lecture focusing on key questions. Note: For the students reading this, like this comment as a vote so Prashant sir sees"
+      },
+      {
+        "comment_id": "UgyNTyrl9yqS7D8EVcp4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 7300,
+        "signal_score": 10.395,
+        "text": "I wish him every student's achieve 95 % above in class 9th \nVotes for next chapter \n👇👇👇👇👇👇👇❤❤❤\nDo not take rest \nBecause Prashant bhaiya is perfect and best 😂😂😂😂😂❤❤😮😮😅😅"
+      },
+      {
+        "comment_id": "UgxspLneaZfVZTtnK_B4AaABAg",
+        "video_id": "EEwqHBmp7zU",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 4200,
+        "signal_score": 8.035,
+        "text": "Class notes: https://pwbooks-app.onelink.me/y2BH/e1ym0pyt"
+      },
+      {
+        "comment_id": "UgxriytI26tCGWYg8KF4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 4200,
+        "signal_score": 6.935,
+        "text": "Anyone watching on 28th FEBRUARY?\n(Ps: omg, 1.3k likes wow)\n(OMGG, 2.3k LIKES!???)\nYes, I change dates everyday btw."
+      },
+      {
+        "comment_id": "UgzDhBhhlLvwV20mc-t4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 3000,
+        "signal_score": 7.216,
+        "text": "All Formulas of Electricity:\r\n1) I = Q/t\r\n2) Q = ne\r\n3) V = W/Q\r\n4) V = IR\r\n5) R = Rho  x  L/A\r\n6)Resistance in Series: Rs = R1 + R2 + R3\r\n7)Resistance in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 (» Reciprocal of R1+R2+R3)\r\n8)H = V  ×  Q\r\n    i) H = VIt\r\n    ii) H = I²Rt\r\n    iii) H ="
+      },
+      {
+        "comment_id": "UgyqXjNkxDqLdtiSNy94AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 2600,
+        "signal_score": 8.323,
+        "text": "1:12:32 full explanation of  answer is:\n\nMass= 10 kg\ninitial velocity= 15m/s\nfinal velocity=0(as when object is thrown vertically upwards the final velocity is considered 0)\nso at height 0 in bottom, the total energy acting in the ball would be kinetic, as the height is 0 and for"
+      },
+      {
+        "comment_id": "UgxK5uMdtZSVneI0hUh4AaABAg",
+        "video_id": "K_gbborBB_A",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 2400,
+        "signal_score": 7.671,
+        "text": "Handwritten Notes in PW Books : https://pwbooks-app.onelink.me/y2BH/ycz4hdft\n\nClass notes in PW Books :  https://pwbooks-app.onelink.me/y2BH/8v8z1l8d"
+      },
+      {
+        "comment_id": "UgwMvkzYSOybih5MhUV4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1900,
+        "signal_score": 8.718,
+        "text": "Bhaiya please \"structure of the atom\"✅✅\nvote here\n👇🏻👇🏻👇🏻\n\n\nplease😭😭 2k karwa do\n👇🏻👇🏻👇🏻"
+      },
+      {
+        "comment_id": "UgzUV0t1PXNGMCz8bLl4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1800,
+        "signal_score": 8.383,
+        "text": "1. Bro face 😎  \r\n2. Bro voice 🎤  \r\n3. Bro content 📝  \r\n4. Bro subscribers 📈  \r\n5. Bro energy ⚡  \r\n6. Bro hustle 💪  \r\n7. Bro squad 👥  \r\n8. Bro flex 💪  \r\n9. Bro vibes 🌊  \r\n10. Bro attitude 😤  \r\n11. Bro style 👔  \r\n12. Bro goals 🎯  \r\n13. Bro skills 🛠  \r\n14. Bro grind 🔨  \r\n15. Bro dre"
+      },
+      {
+        "comment_id": "UgwfZYk9UvT0hVeczKN4AaABAg",
+        "video_id": "EEwqHBmp7zU",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 1100,
+        "signal_score": 5.563,
+        "text": "Omg Alakh sir is now teaching 9th also.....😮\nAlakh sir pls 11th ke liye bhi lecture layi aap🥺🥺❤️❤️"
+      },
+      {
+        "comment_id": "Ugx-hXAC8PsQN4NuOcV4AaABAg",
+        "video_id": "b-arl_AZzL8",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 850,
+        "signal_score": 8.195,
+        "text": "RJ SIR PLEASE.... 😢"
+      },
+      {
+        "comment_id": "UgwbXtqiEviBAhuKUEd4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 816,
+        "signal_score": 5.368,
+        "text": "Parshant bhaiya  class 9th ki one shot me full science  revision  bhi kara do please"
+      },
+      {
+        "comment_id": "UgysuO_TAQhXgg3BFxp4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 756,
+        "signal_score": 8.119,
+        "text": "Bhaiya thank you soo much for uploading :face-red-heart-shape:\nP.S.- Bhaiya pls also make a sure shot series of physics, chemistry and biology for class 9, Sure shot means questions that will 101% come in exam so that it is easy to score 95%+ marks..thank you..your efforts are hi"
+      },
+      {
+        "comment_id": "UgyqmWmvyp7X5aEhxJ94AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 746,
+        "signal_score": 8.31,
+        "text": "Please upload all chapters Rapid revisions 😊 of class 9"
+      },
+      {
+        "comment_id": "Ugx9uLmP6YqxxvAr5eF4AaABAg",
+        "video_id": "3BJ9nOgOIh0",
+        "channel_title": "PW Class 9 - NEEV",
+        "like_count": 668,
+        "signal_score": 8.338,
+        "text": "Class Notes: https://drive.google.com/file/d/1bOWjrhFeRaT0muhEFtln2KOWpzOEXzBB/view?usp=sharing"
+      },
+      {
+        "comment_id": "UgxcRPn7HXYGqXVlZR54AaABAg",
+        "video_id": "eMEzTPOYygM",
+        "channel_title": "PW Class 9 - NEEV",
+        "like_count": 612,
+        "signal_score": 6.981,
+        "text": "vote for chemistry next chapter 'Journey Inside The Atom'...bhaiya hamare school main physics ke paper main hi chemistry hota hai... mere exam main ye 'how forces affect motion' physics main....aur chemistry ke liye 'Journey Inside the Atom' hai...phy cover ho gaya...monday he ex"
+      },
+      {
+        "comment_id": "UgwE_6g1MVo2fEcwoNF4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 567,
+        "signal_score": 5.132,
+        "text": "Sir pls create a sure shot (it means that the question will surely come in exam)so that we can got good marks easily❤ ... students who are seeing this comment like so that sir can see❤"
+      },
+      {
+        "comment_id": "UgxHsXv9i-VW_fXCNgN4AaABAg",
+        "video_id": "qjjUgYhIHKQ",
+        "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+        "like_count": 522,
+        "signal_score": 6.678,
+        "text": "👉Handwritten + PDF Notes Link - https://physicswallah.onelink.me/ZAZB/2c9xe064\nTelegram Channel link - https://t.me/samridhisharma_Maam"
+      },
+      {
+        "comment_id": "Ugyy2ueLV3iefGELEHp4AaABAg",
+        "video_id": "EEwqHBmp7zU",
+        "channel_title": "Alakh Pandey - Class 9th & 10th",
+        "like_count": 414,
+        "signal_score": 7.727,
+        "text": "Sir please class 11 ka bhi padhado😢❤"
+      },
+      {
+        "comment_id": "UgzIWkMpgDVzDBDEoC94AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 378,
+        "signal_score": 5.368,
+        "text": "Anyone watching this rn or on 27 dec?!?!? 🧐"
+      },
+      {
+        "comment_id": "Ugx2Tz3_zznc2P52zVl4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 322,
+        "signal_score": 4.764,
+        "text": "Meaning of our National Anthem ...\r\n🎵Jana            = People\r\n🎵Gana            = Group\r\n🎵Mana           = Mind\r\n🎵Adhinayaka= Leader\r\n🎵Jaya He      = Victory \r\n🎵Bharata       = India\r\n🎵Bhagya       = Destiny\r\n🎵Vidhata      = Disposer\r\n🎵Punjaba     = Punjab\r\n🎵Sindhu       = Indus\r"
+      },
+      {
+        "comment_id": "Ugxf0NsxfMDPma9UOHJ4AaABAg",
+        "video_id": "eMEzTPOYygM",
+        "channel_title": "PW Class 9 - NEEV",
+        "like_count": 320,
+        "signal_score": 6.36,
+        "text": "Class Notes: https://physicswallah.onelink.me/ZAZB/9g7chbow"
+      },
+      {
+        "comment_id": "UgyWvRqhq22-z_FoGPd4AaABAg",
+        "video_id": "eMEzTPOYygM",
+        "channel_title": "PW Class 9 - NEEV",
+        "like_count": 281,
+        "signal_score": 6.475,
+        "text": "Vote for next chapter Tissue in action"
+      },
+      {
+        "comment_id": "UgwrY0Su3co0l0H6_1x4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 278,
+        "signal_score": 7.268,
+        "text": "Our Dear Prashant Bhaiya... Please create a series of \"Rapid-Revision\" for all chapter of Physics, Chemistry and Biology. all these lecture should be near by 10 to 15 minutes focusing on all the key points and questions in a drive folder like how you provide us notes. I hope you "
+      },
+      {
+        "comment_id": "UgxFBQNPk9zgoWl_5FF4AaABAg",
+        "video_id": "sBn-fT6T7Bk",
+        "channel_title": "Class 9 Learn With Mansi",
+        "like_count": 239,
+        "signal_score": 7.57,
+        "text": "Mam please upload all the videos fast it's humble request 🥺"
+      }
+    ]
+  }
+}

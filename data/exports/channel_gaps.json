@@ -1,0 +1,5648 @@
+{
+  "generated_at": "2026-12-29T09:05:32+00:00",
+  "channel": {
+    "handle": "@motionpadhai",
+    "fetched_at": "2026-12-29T09:04:43+00:00",
+    "playlist_count": 4,
+    "video_count": 24,
+    "short_count": 6,
+    "playlists": [
+      {
+        "id": "PLJd_013yZ21U",
+        "title": "Class 9 Maths Ch 1 Shorts | Coordinates | Ganita Manjari",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry"
+      },
+      {
+        "id": "PLXF4oZN5GAkc",
+        "title": "Class 9 Maths Chapter 1: Orienting Yourself (Coordinate Geometry) | NCERT Ganita Manjari",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry"
+      },
+      {
+        "id": "PLOQxFWpNQeM0",
+        "title": "Class 9 Maths Chapter 3: The World of Numbers | Ganita Manjari",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems"
+      },
+      {
+        "id": "PLU3ueREOTC1g",
+        "title": "Class 9 Maths Chapter 2: Introduction to Linear Polynomials | Ganita Manjari",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials"
+      }
+    ],
+    "items": [
+      {
+        "id": "8Orq7ZIjLp4",
+        "title": "Find Rational Numbers Between Two (Density) | Class 9 Maths Ch 3 L06",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 577,
+        "view_count": 0
+      },
+      {
+        "id": "cFxITVGU29I",
+        "title": "Number Line & Absolute Value | Class 9 Maths Ch 3 L05",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 688,
+        "view_count": 3
+      },
+      {
+        "id": "g7SymcmJinU",
+        "title": "Arithmetic with Rational Numbers & Laws | Class 9 Maths Ch 3 L04",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 754,
+        "view_count": 2
+      },
+      {
+        "id": "aCC8Cy0hFYw",
+        "title": "Rational Numbers & Equivalent Forms | Class 9 Maths Ch 3 L03",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 629,
+        "view_count": 0
+      },
+      {
+        "id": "X4yLjgvD54I",
+        "title": "Integers & Brahmagupta's Rules | Class 9 Maths Ch 3 L02",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 737,
+        "view_count": 0
+      },
+      {
+        "id": "B_Ej7Kq-0G8",
+        "title": "Counting, Place Value & Birth of Zero | Class 9 Maths Ch 3 L01",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 660,
+        "view_count": 4
+      },
+      {
+        "id": "obEeeoOGl1Y",
+        "title": "Linear Polynomials Practice & Solutions | Class 9 Maths Ch 2 L09",
+        "tab": "videos",
+        "format": "practice",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 1126,
+        "view_count": 0
+      },
+      {
+        "id": "bxmY2T9RGAQ",
+        "title": "Slope Signs, y-Intercept & Parallel Lines | Class 9 Maths Ch 2 L07",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 854,
+        "view_count": 0
+      },
+      {
+        "id": "dfilqQSp5VY",
+        "title": "Linear Polynomials Quick Test Intro | Class 9 Maths Ch 2 L10",
+        "tab": "videos",
+        "format": "quick_test",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 56,
+        "view_count": 0
+      },
+      {
+        "id": "dWS6OwiQtjc",
+        "title": "Plotting a Line & Slope (y = ax + b) | Class 9 Maths Ch 2 L06",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 820,
+        "view_count": 2
+      },
+      {
+        "id": "elcYNk6X6tU",
+        "title": "How to Find a & b in y = ax + b | Class 9 Maths Ch 2 L05",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 659,
+        "view_count": 0
+      },
+      {
+        "id": "_vFIYSKaVPQ",
+        "title": "Linear Growth & Linear Decay | Class 9 Maths Ch 2 L04",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 680,
+        "view_count": 0
+      },
+      {
+        "id": "ulxueBDsX50",
+        "title": "Class 9 Maths Ch 2 One-Shot Revision | Linear Polynomials",
+        "tab": "videos",
+        "format": "one_shot",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 596,
+        "view_count": 1
+      },
+      {
+        "id": "NnVmU3ATuLo",
+        "title": "Linear Patterns & the nth Term | Class 9 Maths Ch 2 L03",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 771,
+        "view_count": 0
+      },
+      {
+        "id": "EbzX8Fic1gU",
+        "title": "From Expressions to Polynomials | Class 9 Maths Ch 2 L01",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 776,
+        "view_count": 4
+      },
+      {
+        "id": "hMCImjDZJZ4",
+        "title": "Coordinates Practice Questions & Solutions | Class 9 Maths Ch 1 L07",
+        "tab": "videos",
+        "format": "practice",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 936,
+        "view_count": 6
+      },
+      {
+        "id": "HX0rbuoIcaE",
+        "title": "Reflection Keeps Lengths the Same | Class 9 Maths Ch 1 L05",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 574,
+        "view_count": 6
+      },
+      {
+        "id": "6asHw4zC1Sw",
+        "title": "Class 9 Maths Ch 1 One-Shot Revision | Coordinate Geometry",
+        "tab": "videos",
+        "format": "one_shot",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 620,
+        "view_count": 3
+      },
+      {
+        "id": "M2t3YBKdkiQ",
+        "title": "Quadrants & Coordinates of Any Point | Class 9 Maths Ch 1 L03",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 781,
+        "view_count": 6
+      },
+      {
+        "id": "l-UTLp-JBAM",
+        "title": "Coordinates Quick Practice & Test Intro | Class 9 Maths Ch 1 L08",
+        "tab": "videos",
+        "format": "quick_test",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 58,
+        "view_count": 4
+      },
+      {
+        "id": "BBMECeCzVq4",
+        "title": "Distance Formula Between Two Points | Class 9 Maths Ch 1 L04",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 725,
+        "view_count": 6
+      },
+      {
+        "id": "86s08AS0kgg",
+        "title": "Axes, Origin & Points on the Axes | Class 9 Maths Ch 1 L02",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 729,
+        "view_count": 8
+      },
+      {
+        "id": "BgO6ih5os_A",
+        "title": "Why Do We Need Coordinates? Grid Basics | Class 9 Maths Ch 1 L01",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 589,
+        "view_count": 6
+      },
+      {
+        "id": "zi_UlbfP0Nc",
+        "title": "Linear Polynomials: Machine & Equation | Class 9 Maths Ch 2 L02",
+        "tab": "videos",
+        "format": "long_lesson",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 779,
+        "view_count": 1
+      },
+      {
+        "id": "Fu_BPdEjxpU",
+        "title": "Distance Between Two Points | Class 9 Maths #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": null,
+        "view_count": null
+      },
+      {
+        "id": "_pGisrRJkBo",
+        "title": "4 Quadrants & Point Signs Trick | Class 9 Maths #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": null,
+        "view_count": null
+      },
+      {
+        "id": "JyK3jSVITJE",
+        "title": "Can Every Length Be a Fraction? Irrational Numbers | Class 9 Maths #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": null,
+        "view_count": null
+      },
+      {
+        "id": "EDg6AfRjoYk",
+        "title": "Solve This ₹750 Linear Equation in Seconds | Class 9 Maths Chapter 2 - Polynomials in Hinglish",
+        "tab": "shorts",
+        "format": "short",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": null,
+        "view_count": null
+      },
+      {
+        "id": "0TPX-yPHr24",
+        "title": "How do you give an exact address? Class 9 Maths in Hinglish #class9 #maths #coordinategeometry",
+        "tab": "shorts",
+        "format": "short",
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": null,
+        "view_count": null
+      },
+      {
+        "id": "G4KTxps0MxY",
+        "title": "Ganita Manjari Part 1 | Class 9 Maths in Hinglish #shorts #ncert #ganitamanjariclass9",
+        "tab": "shorts",
+        "format": "short",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": null,
+        "view_count": null
+      }
+    ]
+  },
+  "summary": {
+    "tracks_total": 12,
+    "tracks_active": 1,
+    "chapters_covered": 3,
+    "chapters_missing": 100,
+    "queue_total": 98
+  },
+  "tracks": [
+    {
+      "track_id": "class_7_maths",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 0,
+      "covered_chapters": 0,
+      "missing_chapters": 0,
+      "has_question_research": true,
+      "has_autocomplete": false
+    },
+    {
+      "track_id": "class_8_maths",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 0,
+      "covered_chapters": 0,
+      "missing_chapters": 0,
+      "has_question_research": true,
+      "has_autocomplete": false
+    },
+    {
+      "track_id": "class_9_maths",
+      "active_on_channel": true,
+      "my_videos": 24,
+      "my_shorts": 6,
+      "total_chapters": 12,
+      "covered_chapters": 3,
+      "missing_chapters": 9,
+      "has_question_research": true,
+      "has_autocomplete": true
+    },
+    {
+      "track_id": "class_10_maths",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 14,
+      "covered_chapters": 0,
+      "missing_chapters": 14,
+      "has_question_research": true,
+      "has_autocomplete": true
+    },
+    {
+      "track_id": "class_7_physics",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 4,
+      "covered_chapters": 0,
+      "missing_chapters": 4,
+      "has_question_research": true,
+      "has_autocomplete": true
+    },
+    {
+      "track_id": "class_8_physics",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 6,
+      "covered_chapters": 0,
+      "missing_chapters": 6,
+      "has_question_research": true,
+      "has_autocomplete": true
+    },
+    {
+      "track_id": "class_9_physics",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 5,
+      "covered_chapters": 0,
+      "missing_chapters": 5,
+      "has_question_research": true,
+      "has_autocomplete": true
+    },
+    {
+      "track_id": "class_10_physics",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 4,
+      "covered_chapters": 0,
+      "missing_chapters": 4,
+      "has_question_research": true,
+      "has_autocomplete": true
+    },
+    {
+      "track_id": "class_10_science",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 13,
+      "covered_chapters": 0,
+      "missing_chapters": 13,
+      "has_question_research": true,
+      "has_autocomplete": true
+    },
+    {
+      "track_id": "class_9_science",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 14,
+      "covered_chapters": 0,
+      "missing_chapters": 14,
+      "has_question_research": true,
+      "has_autocomplete": true
+    },
+    {
+      "track_id": "class_8_science",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 16,
+      "covered_chapters": 0,
+      "missing_chapters": 16,
+      "has_question_research": true,
+      "has_autocomplete": true
+    },
+    {
+      "track_id": "class_7_science",
+      "active_on_channel": false,
+      "my_videos": 0,
+      "my_shorts": 0,
+      "total_chapters": 15,
+      "covered_chapters": 0,
+      "missing_chapters": 15,
+      "has_question_research": true,
+      "has_autocomplete": true
+    }
+  ],
+  "chapters": [
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "number_systems",
+      "chapter_title": "Number Systems",
+      "ncert_chapter_no": 1,
+      "status": "covered",
+      "my_total": 7,
+      "formats": {
+        "long_lesson": 6,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 1
+      },
+      "missing_formats": [
+        "one_shot",
+        "practice",
+        "quick_test"
+      ],
+      "competitor_videos": 35,
+      "competitor_views": 60409475,
+      "request_comments": 337,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "polynomials",
+      "chapter_title": "Polynomials",
+      "ncert_chapter_no": 2,
+      "status": "covered",
+      "my_total": 11,
+      "formats": {
+        "long_lesson": 7,
+        "one_shot": 1,
+        "practice": 1,
+        "quick_test": 1,
+        "short": 1
+      },
+      "missing_formats": [],
+      "competitor_videos": 33,
+      "competitor_views": 42004759,
+      "request_comments": 376,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "coordinate_geometry",
+      "chapter_title": "Coordinate Geometry",
+      "ncert_chapter_no": 3,
+      "status": "covered",
+      "my_total": 11,
+      "formats": {
+        "long_lesson": 5,
+        "one_shot": 1,
+        "practice": 1,
+        "quick_test": 1,
+        "short": 3
+      },
+      "missing_formats": [],
+      "competitor_videos": 31,
+      "competitor_views": 28391811,
+      "request_comments": 445,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "linear_equations_two_variables",
+      "chapter_title": "Linear Equations in Two Variables",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 22,
+      "competitor_views": 19502390,
+      "request_comments": 243,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "euclids_geometry",
+      "chapter_title": "Introduction to Euclid's Geometry",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 21,
+      "competitor_views": 17064872,
+      "request_comments": 193,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "lines_and_angles",
+      "chapter_title": "Lines and Angles",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 25,
+      "competitor_views": 30130174,
+      "request_comments": 279,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "triangles",
+      "chapter_title": "Triangles",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 32,
+      "competitor_views": 50224814,
+      "request_comments": 438,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "quadrilaterals",
+      "chapter_title": "Quadrilaterals",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 26,
+      "competitor_views": 34270170,
+      "request_comments": 342,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "circles",
+      "chapter_title": "Circles",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 21,
+      "competitor_views": 24088975,
+      "request_comments": 223,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "herons_formula",
+      "chapter_title": "Heron's Formula",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 16,
+      "competitor_views": 12492971,
+      "request_comments": 202,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "surface_areas_volumes",
+      "chapter_title": "Surface Areas and Volumes",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 20,
+      "competitor_views": 15037466,
+      "request_comments": 300,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_maths",
+      "chapter_slug": "statistics",
+      "chapter_title": "Statistics",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 11,
+      "competitor_views": 12082418,
+      "request_comments": 187,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "real_numbers",
+      "chapter_title": "Real Numbers",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 42,
+      "competitor_views": 137569699,
+      "request_comments": 242,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "polynomials",
+      "chapter_title": "Polynomials",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 46,
+      "competitor_views": 150452963,
+      "request_comments": 294,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "pair_linear_equations",
+      "chapter_title": "Pair of Linear Equations in Two Variables",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 35,
+      "competitor_views": 116950639,
+      "request_comments": 210,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "quadratic_equations",
+      "chapter_title": "Quadratic Equations",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 36,
+      "competitor_views": 127886382,
+      "request_comments": 255,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "arithmetic_progressions",
+      "chapter_title": "Arithmetic Progressions",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 44,
+      "competitor_views": 151789294,
+      "request_comments": 282,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "triangles",
+      "chapter_title": "Triangles",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 47,
+      "competitor_views": 145253747,
+      "request_comments": 279,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "coordinate_geometry",
+      "chapter_title": "Coordinate Geometry",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 36,
+      "competitor_views": 115113174,
+      "request_comments": 226,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "introduction_to_trigonometry",
+      "chapter_title": "Introduction to Trigonometry",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 52,
+      "competitor_views": 170491709,
+      "request_comments": 306,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "applications_of_trigonometry",
+      "chapter_title": "Some Applications of Trigonometry",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 17,
+      "competitor_views": 104199048,
+      "request_comments": 181,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "circles",
+      "chapter_title": "Circles",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 39,
+      "competitor_views": 134187314,
+      "request_comments": 219,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "areas_related_to_circles",
+      "chapter_title": "Areas Related to Circles",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 19,
+      "competitor_views": 113785073,
+      "request_comments": 199,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "surface_areas_volumes",
+      "chapter_title": "Surface Areas and Volumes",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 28,
+      "competitor_views": 113298308,
+      "request_comments": 222,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "statistics",
+      "chapter_title": "Statistics",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 29,
+      "competitor_views": 114552571,
+      "request_comments": 201,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_maths",
+      "chapter_slug": "probability",
+      "chapter_title": "Probability",
+      "ncert_chapter_no": 14,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 23,
+      "competitor_views": 103666153,
+      "request_comments": 184,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_physics",
+      "chapter_slug": "heat",
+      "chapter_title": "Heat",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 18,
+      "competitor_views": 5756788,
+      "request_comments": 126,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_physics",
+      "chapter_slug": "motion_and_time",
+      "chapter_title": "Motion and Time",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 6,
+      "competitor_views": 2400700,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_physics",
+      "chapter_slug": "electric_current_and_effects",
+      "chapter_title": "Electric Current and its Effects",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 13,
+      "competitor_views": 1671604,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_physics",
+      "chapter_slug": "light",
+      "chapter_title": "Light",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 11,
+      "competitor_views": 3043748,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_physics",
+      "chapter_slug": "force_and_pressure",
+      "chapter_title": "Force and Pressure",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 20,
+      "competitor_views": 10738387,
+      "request_comments": 61,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_physics",
+      "chapter_slug": "friction",
+      "chapter_title": "Friction",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 5,
+      "competitor_views": 4169798,
+      "request_comments": 15,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_physics",
+      "chapter_slug": "sound",
+      "chapter_title": "Sound",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 5,
+      "competitor_views": 2923498,
+      "request_comments": 52,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_physics",
+      "chapter_slug": "chemical_effects_electric_current",
+      "chapter_title": "Chemical Effects of Electric Current",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 4,
+      "competitor_views": 2512991,
+      "request_comments": 17,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_physics",
+      "chapter_slug": "some_natural_phenomena",
+      "chapter_title": "Some Natural Phenomena",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_physics",
+      "chapter_slug": "light",
+      "chapter_title": "Light",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 10,
+      "competitor_views": 3435860,
+      "request_comments": 69,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_physics",
+      "chapter_slug": "motion",
+      "chapter_title": "Motion",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 28,
+      "competitor_views": 71289753,
+      "request_comments": 234,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_physics",
+      "chapter_slug": "force_and_laws_of_motion",
+      "chapter_title": "Force and Laws of Motion",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 9,
+      "competitor_views": 21781453,
+      "request_comments": 29,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_physics",
+      "chapter_slug": "gravitation",
+      "chapter_title": "Gravitation",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 8,
+      "competitor_views": 21945863,
+      "request_comments": 8,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_physics",
+      "chapter_slug": "work_and_energy",
+      "chapter_title": "Work and Energy",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 5,
+      "competitor_views": 18475496,
+      "request_comments": 27,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_physics",
+      "chapter_slug": "sound",
+      "chapter_title": "Sound",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 11,
+      "competitor_views": 15721206,
+      "request_comments": 64,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_physics",
+      "chapter_slug": "light_reflection_refraction",
+      "chapter_title": "Light - Reflection and Refraction",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 6,
+      "competitor_views": 37647000,
+      "request_comments": 82,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_physics",
+      "chapter_slug": "human_eye_colourful_world",
+      "chapter_title": "The Human Eye and the Colourful World",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 5,
+      "competitor_views": 19177000,
+      "request_comments": 16,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_physics",
+      "chapter_slug": "electricity",
+      "chapter_title": "Electricity",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 10,
+      "competitor_views": 44682100,
+      "request_comments": 27,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_physics",
+      "chapter_slug": "magnetic_effects_electric_current",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "chemical_reactions_equations",
+      "chapter_title": "Chemical Reactions and Equations",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 5,
+      "competitor_views": 28139810,
+      "request_comments": 59,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "acids_bases_salts",
+      "chapter_title": "Acids, Bases and Salts",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 4,
+      "competitor_views": 13999548,
+      "request_comments": 39,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "metals_and_non_metals",
+      "chapter_title": "Metals and Non-metals",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 1034277,
+      "request_comments": 17,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "carbon_and_compounds",
+      "chapter_title": "Carbon and its Compounds",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 4,
+      "competitor_views": 724000,
+      "request_comments": 44,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "life_processes",
+      "chapter_title": "Life Processes",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 8,
+      "competitor_views": 23221300,
+      "request_comments": 69,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "control_and_coordination",
+      "chapter_title": "Control and Coordination",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 3,
+      "competitor_views": 2516872,
+      "request_comments": 26,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "how_do_organisms_reproduce",
+      "chapter_title": "How do Organisms Reproduce?",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 7,
+      "competitor_views": 4327832,
+      "request_comments": 41,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "heredity",
+      "chapter_title": "Heredity",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 4,
+      "competitor_views": 3214154,
+      "request_comments": 44,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "light_reflection_refraction",
+      "chapter_title": "Light - Reflection and Refraction",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 3,
+      "competitor_views": 17001863,
+      "request_comments": 15,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "human_eye_colourful_world",
+      "chapter_title": "The Human Eye and the Colourful World",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 5,
+      "competitor_views": 80863,
+      "request_comments": 15,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "electricity",
+      "chapter_title": "Electricity",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 6,
+      "competitor_views": 15849492,
+      "request_comments": 42,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "magnetic_effects_electric_current",
+      "chapter_title": "Magnetic Effects of Electric Current",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_10_science",
+      "chapter_slug": "our_environment",
+      "chapter_title": "Our Environment",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 2534,
+      "request_comments": 3,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "matter_in_our_surroundings",
+      "chapter_title": "Matter in Our Surroundings",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "is_matter_around_us_pure",
+      "chapter_title": "Is Matter Around Us Pure?",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 3,
+      "competitor_views": 4200216,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "atoms_and_molecules",
+      "chapter_title": "Atoms and Molecules",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 2,
+      "competitor_views": 18910986,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "structure_of_the_atom",
+      "chapter_title": "Structure of the Atom",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 4,
+      "competitor_views": 13421000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "fundamental_unit_of_life",
+      "chapter_title": "The Fundamental Unit of Life",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 2,
+      "competitor_views": 3529542,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "tissues",
+      "chapter_title": "Tissues",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 7,
+      "competitor_views": 6097696,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "motion",
+      "chapter_title": "Motion",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 3,
+      "competitor_views": 1215100,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "force_and_laws_of_motion",
+      "chapter_title": "Force and Laws of Motion",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 9300,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "gravitation",
+      "chapter_title": "Gravitation",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 3181861,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "work_and_energy",
+      "chapter_title": "Work and Energy",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 5,
+      "competitor_views": 12528800,
+      "request_comments": 27,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "sound",
+      "chapter_title": "Sound",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 4,
+      "competitor_views": 8935900,
+      "request_comments": 35,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "improvement_in_food_resources",
+      "chapter_title": "Improvement in Food Resources",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 8400000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "earth_as_a_system",
+      "chapter_title": "Earth as a System",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 3,
+      "competitor_views": 26500,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_9_science",
+      "chapter_slug": "reproduction_how_life_continues",
+      "chapter_title": "Reproduction: How Life Continues",
+      "ncert_chapter_no": 14,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 3,
+      "competitor_views": 1540300,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "crop_production_and_management",
+      "chapter_title": "Crop Production and Management",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "microorganisms_friend_and_foe",
+      "chapter_title": "Microorganisms Friend and Foe",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 3,
+      "competitor_views": 3119926,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "coal_and_petroleum",
+      "chapter_title": "Coal and Petroleum",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "combustion_and_flame",
+      "chapter_title": "Combustion and Flame",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "conservation_of_plants_and_animals",
+      "chapter_title": "Conservation of Plants and Animals",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "reproduction_in_animals",
+      "chapter_title": "Reproduction in Animals",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 186000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "reaching_the_age_of_adolescence",
+      "chapter_title": "Reaching the Age of Adolescence",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 210000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "force_and_pressure",
+      "chapter_title": "Force and Pressure",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 5,
+      "competitor_views": 4556102,
+      "request_comments": 50,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "friction",
+      "chapter_title": "Friction",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 195000,
+      "request_comments": 15,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "sound",
+      "chapter_title": "Sound",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 2,
+      "competitor_views": 2403585,
+      "request_comments": 28,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "chemical_effects_electric_current",
+      "chapter_title": "Chemical Effects of Electric Current",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 2,
+      "competitor_views": 2190057,
+      "request_comments": 17,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "some_natural_phenomena",
+      "chapter_title": "Some Natural Phenomena",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "light",
+      "chapter_title": "Light",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 4,
+      "competitor_views": 2834657,
+      "request_comments": 47,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "nature_of_matter",
+      "chapter_title": "Nature of Matter",
+      "ncert_chapter_no": 14,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 9,
+      "competitor_views": 1748000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "health_ultimate_treasure",
+      "chapter_title": "Health: The Ultimate Treasure",
+      "ncert_chapter_no": 15,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_8_science",
+      "chapter_slug": "electricity_magnetic_heating_effects",
+      "chapter_title": "Electricity: Magnetic and Heating Effects",
+      "ncert_chapter_no": 16,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 2,
+      "competitor_views": 947000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "nutrition_in_plants",
+      "chapter_title": "Nutrition in Plants",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 5,
+      "competitor_views": 5180866,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "nutrition_in_animals",
+      "chapter_title": "Nutrition in Animals",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 6,
+      "competitor_views": 3097393,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "heat",
+      "chapter_title": "Heat",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 4,
+      "competitor_views": 2399993,
+      "request_comments": 66,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "acids_bases_and_salts",
+      "chapter_title": "Acids, Bases and Salts",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 629000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "physical_and_chemical_changes",
+      "chapter_title": "Physical and Chemical Changes",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "respiration_in_organisms",
+      "chapter_title": "Respiration in Organisms",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 1293178,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "transportation_in_animals_and_plants",
+      "chapter_title": "Transportation in Animals and Plants",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 198000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "reproduction_in_plants",
+      "chapter_title": "Reproduction in Plants",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 3,
+      "competitor_views": 1498443,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "motion_and_time",
+      "chapter_title": "Motion and Time",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 4,
+      "competitor_views": 874000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "electric_current_and_effects",
+      "chapter_title": "Electric Current and Its Effects",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 2,
+      "competitor_views": 1989023,
+      "request_comments": 29,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "light",
+      "chapter_title": "Light",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 75000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "forests_our_lifeline",
+      "chapter_title": "Forests Our Lifeline",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 119000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "wastewater_story",
+      "chapter_title": "Wastewater Story",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 0,
+      "competitor_views": 0,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "metals_and_non_metals",
+      "chapter_title": "The World of Metals and Non-metals",
+      "ncert_chapter_no": 14,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 568000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    },
+    {
+      "track_id": "class_7_science",
+      "chapter_slug": "adolescence_growth_and_change",
+      "chapter_title": "Adolescence: A Stage of Growth and Change",
+      "ncert_chapter_no": 15,
+      "status": "missing",
+      "my_total": 0,
+      "formats": {
+        "long_lesson": 0,
+        "one_shot": 0,
+        "practice": 0,
+        "quick_test": 0,
+        "short": 0
+      },
+      "missing_formats": [
+        "long_lesson",
+        "one_shot",
+        "practice",
+        "short"
+      ],
+      "competitor_videos": 1,
+      "competitor_views": 262000,
+      "request_comments": 0,
+      "autocomplete_hits": 0
+    }
+  ],
+  "book_qtype_gaps": [
+    {
+      "track_id": "class_10_physics",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 10,
+      "autocomplete_hits": 5,
+      "gap_score": 35.02
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "question_type",
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "on_channel": false,
+      "supply_videos": 23,
+      "demand_requests": 63,
+      "autocomplete_hits": 0,
+      "gap_score": 34.86
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "book",
+      "slug": "rs_aggarwal",
+      "label": "RS Aggarwal",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 7,
+      "autocomplete_hits": 12,
+      "gap_score": 34.64
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 10,
+      "autocomplete_hits": 1,
+      "gap_score": 34.49
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "book",
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 6,
+      "autocomplete_hits": 12,
+      "gap_score": 32.73
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "question_type",
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "on_channel": false,
+      "supply_videos": 97,
+      "demand_requests": 79,
+      "autocomplete_hits": 10,
+      "gap_score": 32.67
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 17,
+      "demand_requests": 42,
+      "autocomplete_hits": 21,
+      "gap_score": 32.27
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 2,
+      "autocomplete_hits": 20,
+      "gap_score": 31.6
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 2,
+      "autocomplete_hits": 14,
+      "gap_score": 31.44
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 3,
+      "autocomplete_hits": 10,
+      "gap_score": 29.93
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 27,
+      "demand_requests": 40,
+      "autocomplete_hits": 17,
+      "gap_score": 26.17
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "book",
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 3,
+      "autocomplete_hits": 11,
+      "gap_score": 24.2
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 4,
+      "autocomplete_hits": 20,
+      "gap_score": 24.08
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 17,
+      "gap_score": 23.44
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 18,
+      "gap_score": 21.6
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 2,
+      "autocomplete_hits": 18,
+      "gap_score": 21.4
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "book",
+      "slug": "rs_aggarwal",
+      "label": "RS Aggarwal",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 3,
+      "autocomplete_hits": 10,
+      "gap_score": 20.92
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 4,
+      "autocomplete_hits": 15,
+      "gap_score": 19.62
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 8,
+      "autocomplete_hits": 10,
+      "gap_score": 19.52
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 118,
+      "demand_requests": 46,
+      "autocomplete_hits": 4,
+      "gap_score": 19.0
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 186,
+      "demand_requests": 49,
+      "autocomplete_hits": 7,
+      "gap_score": 18.66
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 2,
+      "demand_requests": 5,
+      "autocomplete_hits": 20,
+      "gap_score": 18.63
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 15,
+      "gap_score": 18.0
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 2,
+      "autocomplete_hits": 19,
+      "gap_score": 17.95
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 3,
+      "autocomplete_hits": 10,
+      "gap_score": 17.68
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 13,
+      "demand_requests": 20,
+      "autocomplete_hits": 10,
+      "gap_score": 17.48
+    },
+    {
+      "track_id": "class_7_physics",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 12,
+      "gap_score": 17.44
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 8,
+      "demand_requests": 13,
+      "autocomplete_hits": 18,
+      "gap_score": 17.39
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "question_type",
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 2,
+      "autocomplete_hits": 0,
+      "gap_score": 17.29
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "book",
+      "slug": "rs_aggarwal",
+      "label": "RS Aggarwal",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 11,
+      "gap_score": 16.85
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 20,
+      "demand_requests": 19,
+      "autocomplete_hits": 19,
+      "gap_score": 16.84
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 10,
+      "gap_score": 16.41
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 40,
+      "demand_requests": 21,
+      "autocomplete_hits": 14,
+      "gap_score": 15.19
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "question_type",
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "on_channel": false,
+      "supply_videos": 81,
+      "demand_requests": 32,
+      "autocomplete_hits": 6,
+      "gap_score": 14.95
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 3,
+      "demand_requests": 7,
+      "autocomplete_hits": 10,
+      "gap_score": 14.51
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 2,
+      "autocomplete_hits": 11,
+      "gap_score": 14.39
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 1,
+      "autocomplete_hits": 18,
+      "gap_score": 13.94
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 8,
+      "demand_requests": 14,
+      "autocomplete_hits": 2,
+      "gap_score": 13.81
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 2,
+      "gap_score": 13.72
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 93,
+      "demand_requests": 23,
+      "autocomplete_hits": 17,
+      "gap_score": 13.53
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "question_type",
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "on_channel": false,
+      "supply_videos": 62,
+      "demand_requests": 26,
+      "autocomplete_hits": 4,
+      "gap_score": 13.48
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 193,
+      "demand_requests": 37,
+      "autocomplete_hits": 1,
+      "gap_score": 13.3
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 26,
+      "demand_requests": 12,
+      "autocomplete_hits": 21,
+      "gap_score": 13.17
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 4,
+      "autocomplete_hits": 3,
+      "gap_score": 13.06
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "book",
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "on_channel": false,
+      "supply_videos": 3,
+      "demand_requests": 5,
+      "autocomplete_hits": 0,
+      "gap_score": 12.45
+    },
+    {
+      "track_id": "class_7_physics",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 2,
+      "autocomplete_hits": 13,
+      "gap_score": 12.19
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "question_type",
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "on_channel": false,
+      "supply_videos": 2,
+      "demand_requests": 6,
+      "autocomplete_hits": 0,
+      "gap_score": 12.11
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "question_type",
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 11.32
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "question_type",
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 11.32
+    },
+    {
+      "track_id": "class_7_physics",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 9,
+      "gap_score": 10.8
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 9,
+      "gap_score": 10.8
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "question_type",
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "on_channel": false,
+      "supply_videos": 3,
+      "demand_requests": 7,
+      "autocomplete_hits": 0,
+      "gap_score": 10.75
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 26,
+      "demand_requests": 8,
+      "autocomplete_hits": 18,
+      "gap_score": 10.43
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "question_type",
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "on_channel": false,
+      "supply_videos": 55,
+      "demand_requests": 21,
+      "autocomplete_hits": 1,
+      "gap_score": 10.23
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 9,
+      "demand_requests": 6,
+      "autocomplete_hits": 10,
+      "gap_score": 10.12
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "question_type",
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "on_channel": false,
+      "supply_videos": 27,
+      "demand_requests": 6,
+      "autocomplete_hits": 19,
+      "gap_score": 9.86
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 54,
+      "demand_requests": 17,
+      "autocomplete_hits": 3,
+      "gap_score": 9.79
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "question_type",
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 2,
+      "autocomplete_hits": 4,
+      "gap_score": 9.78
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "question_type",
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "on_channel": false,
+      "supply_videos": 23,
+      "demand_requests": 14,
+      "autocomplete_hits": 0,
+      "gap_score": 9.62
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "book",
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "on_channel": false,
+      "supply_videos": 3,
+      "demand_requests": 2,
+      "autocomplete_hits": 10,
+      "gap_score": 9.45
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "question_type",
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 2,
+      "autocomplete_hits": 0,
+      "gap_score": 9.24
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "question_type",
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 0,
+      "autocomplete_hits": 13,
+      "gap_score": 9.21
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 49,
+      "demand_requests": 11,
+      "autocomplete_hits": 10,
+      "gap_score": 9.17
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 31,
+      "demand_requests": 15,
+      "autocomplete_hits": 0,
+      "gap_score": 8.86
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 17,
+      "demand_requests": 9,
+      "autocomplete_hits": 3,
+      "gap_score": 8.65
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 1,
+      "gap_score": 8.25
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 1,
+      "autocomplete_hits": 5,
+      "gap_score": 8.0
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 6,
+      "gap_score": 7.2
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 7,
+      "demand_requests": 2,
+      "autocomplete_hits": 10,
+      "gap_score": 7.07
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 7.05
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 31,
+      "demand_requests": 6,
+      "autocomplete_hits": 10,
+      "gap_score": 6.94
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 1,
+      "autocomplete_hits": 7,
+      "gap_score": 6.76
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "book",
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "on_channel": false,
+      "supply_videos": 11,
+      "demand_requests": 6,
+      "autocomplete_hits": 0,
+      "gap_score": 6.36
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "book",
+      "slug": "educart",
+      "label": "Educart",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 4,
+      "autocomplete_hits": 0,
+      "gap_score": 6.31
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 6,
+      "demand_requests": 4,
+      "autocomplete_hits": 1,
+      "gap_score": 6.3
+    },
+    {
+      "track_id": "class_10_maths",
+      "kind": "question_type",
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "on_channel": false,
+      "supply_videos": 48,
+      "demand_requests": 8,
+      "autocomplete_hits": 3,
+      "gap_score": 6.24
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "book",
+      "slug": "oswaal",
+      "label": "Oswaal",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 3,
+      "autocomplete_hits": 0,
+      "gap_score": 6.0
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "question_type",
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "on_channel": false,
+      "supply_videos": 4,
+      "demand_requests": 5,
+      "autocomplete_hits": 0,
+      "gap_score": 5.97
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "book",
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "on_channel": false,
+      "supply_videos": 2,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 5.72
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 22,
+      "demand_requests": 3,
+      "autocomplete_hits": 10,
+      "gap_score": 5.67
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 19,
+      "demand_requests": 7,
+      "autocomplete_hits": 0,
+      "gap_score": 5.09
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 13,
+      "demand_requests": 4,
+      "autocomplete_hits": 1,
+      "gap_score": 5.09
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "book",
+      "slug": "arihant",
+      "label": "Arihant / All-in-One",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 1,
+      "autocomplete_hits": 1,
+      "gap_score": 5.06
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "question_type",
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "on_channel": false,
+      "supply_videos": 8,
+      "demand_requests": 5,
+      "autocomplete_hits": 0,
+      "gap_score": 5.02
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 16,
+      "demand_requests": 7,
+      "autocomplete_hits": 0,
+      "gap_score": 4.93
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "book",
+      "slug": "arihant",
+      "label": "Arihant / All-in-One",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 4.92
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "question_type",
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "on_channel": false,
+      "supply_videos": 31,
+      "demand_requests": 6,
+      "autocomplete_hits": 0,
+      "gap_score": 4.63
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "book",
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 2,
+      "autocomplete_hits": 0,
+      "gap_score": 4.2
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 12,
+      "demand_requests": 4,
+      "autocomplete_hits": 1,
+      "gap_score": 3.66
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 11,
+      "demand_requests": 4,
+      "autocomplete_hits": 0,
+      "gap_score": 3.61
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 3.6
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 26,
+      "demand_requests": 1,
+      "autocomplete_hits": 10,
+      "gap_score": 3.29
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 13,
+      "demand_requests": 3,
+      "autocomplete_hits": 1,
+      "gap_score": 3.28
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "book",
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 1,
+      "gap_score": 3.2
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "question_type",
+      "slug": "word_problems",
+      "label": "Word Problems / Applications",
+      "on_channel": false,
+      "supply_videos": 7,
+      "demand_requests": 2,
+      "autocomplete_hits": 0,
+      "gap_score": 3.04
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "book",
+      "slug": "selina_ml_aggarwal",
+      "label": "Selina / ML Aggarwal (ICSE)",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 3.04
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "question_type",
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "on_channel": false,
+      "supply_videos": 25,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 3.0
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 21,
+      "demand_requests": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 2.93
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "book",
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "on_channel": false,
+      "supply_videos": 9,
+      "demand_requests": 2,
+      "autocomplete_hits": 0,
+      "gap_score": 2.58
+    },
+    {
+      "track_id": "class_7_physics",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "track_id": "class_7_physics",
+      "kind": "question_type",
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "track_id": "class_7_physics",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "book",
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "question_type",
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "question_type",
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "question_type",
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 7,
+      "demand_requests": 2,
+      "autocomplete_hits": 0,
+      "gap_score": 2.37
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 13,
+      "demand_requests": 2,
+      "autocomplete_hits": 1,
+      "gap_score": 2.21
+    },
+    {
+      "track_id": "class_8_maths",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 2.13
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 1,
+      "demand_requests": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 2.13
+    },
+    {
+      "track_id": "class_7_physics",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 22,
+      "demand_requests": 3,
+      "autocomplete_hits": 0,
+      "gap_score": 1.7
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": false,
+      "supply_videos": 16,
+      "demand_requests": 2,
+      "autocomplete_hits": 1,
+      "gap_score": 1.63
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "question_type",
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "on_channel": false,
+      "supply_videos": 2,
+      "demand_requests": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 1.45
+    },
+    {
+      "track_id": "class_9_physics",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 5,
+      "demand_requests": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 1.29
+    },
+    {
+      "track_id": "class_7_physics",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_7_physics",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "book",
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_8_physics",
+      "kind": "question_type",
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "question_type",
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_10_physics",
+      "kind": "question_type",
+      "slug": "hots_tricky",
+      "label": "HOTS / Hard / Tricky Questions",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "book",
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "book",
+      "slug": "arihant",
+      "label": "Arihant / All-in-One",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_9_science",
+      "kind": "question_type",
+      "slug": "hots_tricky",
+      "label": "HOTS / Hard / Tricky Questions",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "book",
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "book",
+      "slug": "rs_aggarwal",
+      "label": "RS Aggarwal",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_8_science",
+      "kind": "question_type",
+      "slug": "olympiad_foundation",
+      "label": "Olympiad / JEE / NEET Foundation",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "book",
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "book",
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "book",
+      "slug": "rs_aggarwal",
+      "label": "RS Aggarwal",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 0,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "track_id": "class_10_science",
+      "kind": "question_type",
+      "slug": "hots_tricky",
+      "label": "HOTS / Hard / Tricky Questions",
+      "on_channel": false,
+      "supply_videos": 2,
+      "demand_requests": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 1.14
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "question_type",
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "on_channel": false,
+      "supply_videos": 20,
+      "demand_requests": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 0.94
+    },
+    {
+      "track_id": "class_7_maths",
+      "kind": "question_type",
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "on_channel": false,
+      "supply_videos": 18,
+      "demand_requests": 0,
+      "autocomplete_hits": 3,
+      "gap_score": 0.91
+    },
+    {
+      "track_id": "class_7_science",
+      "kind": "question_type",
+      "slug": "olympiad_foundation",
+      "label": "Olympiad / JEE / NEET Foundation",
+      "on_channel": false,
+      "supply_videos": 3,
+      "demand_requests": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 0.5
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "book",
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "on_channel": true,
+      "supply_videos": 198,
+      "demand_requests": 113,
+      "autocomplete_hits": 11,
+      "gap_score": 39.97
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "question_type",
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "on_channel": true,
+      "supply_videos": 12,
+      "demand_requests": 20,
+      "autocomplete_hits": 3,
+      "gap_score": 14.42
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "question_type",
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "on_channel": true,
+      "supply_videos": 10,
+      "demand_requests": 4,
+      "autocomplete_hits": 0,
+      "gap_score": 3.97
+    }
+  ],
+  "produce_queue": [
+    {
+      "priority_score": 101378.2,
+      "category": "missing_chapter",
+      "track_id": "class_9_maths",
+      "chapter_slug": "triangles",
+      "title": "Triangles",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "32 competitor videos, 50,224,814 views, 438 request comments",
+      "demand_views": 50224814,
+      "request_comments": 438,
+      "active_track": true
+    },
+    {
+      "priority_score": 101026.7,
+      "category": "missing_chapter",
+      "track_id": "class_9_maths",
+      "chapter_slug": "quadrilaterals",
+      "title": "Quadrilaterals",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "26 competitor videos, 34,270,170 views, 342 request comments",
+      "demand_views": 34270170,
+      "request_comments": 342,
+      "active_track": true
+    },
+    {
+      "priority_score": 100859.3,
+      "category": "missing_chapter",
+      "track_id": "class_9_maths",
+      "chapter_slug": "lines_and_angles",
+      "title": "Lines and Angles",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "25 competitor videos, 30,130,174 views, 279 request comments",
+      "demand_views": 30130174,
+      "request_comments": 279,
+      "active_track": true
+    },
+    {
+      "priority_score": 100750.4,
+      "category": "missing_chapter",
+      "track_id": "class_9_maths",
+      "chapter_slug": "surface_areas_volumes",
+      "title": "Surface Areas and Volumes",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "20 competitor videos, 15,037,466 views, 300 request comments",
+      "demand_views": 15037466,
+      "request_comments": 300,
+      "active_track": true
+    },
+    {
+      "priority_score": 100686.9,
+      "category": "missing_chapter",
+      "track_id": "class_9_maths",
+      "chapter_slug": "circles",
+      "title": "Circles",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "21 competitor videos, 24,088,975 views, 223 request comments",
+      "demand_views": 24088975,
+      "request_comments": 223,
+      "active_track": true
+    },
+    {
+      "priority_score": 100681.0,
+      "category": "missing_chapter",
+      "track_id": "class_9_maths",
+      "chapter_slug": "linear_equations_two_variables",
+      "title": "Linear Equations in Two Variables",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "22 competitor videos, 19,502,390 views, 243 request comments",
+      "demand_views": 19502390,
+      "request_comments": 243,
+      "active_track": true
+    },
+    {
+      "priority_score": 100556.6,
+      "category": "missing_chapter",
+      "track_id": "class_9_maths",
+      "chapter_slug": "euclids_geometry",
+      "title": "Introduction to Euclid's Geometry",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "21 competitor videos, 17,064,872 views, 193 request comments",
+      "demand_views": 17064872,
+      "request_comments": 193,
+      "active_track": true
+    },
+    {
+      "priority_score": 100528.9,
+      "category": "missing_chapter",
+      "track_id": "class_9_maths",
+      "chapter_slug": "herons_formula",
+      "title": "Heron's Formula",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "16 competitor videos, 12,492,971 views, 202 request comments",
+      "demand_views": 12492971,
+      "request_comments": 202,
+      "active_track": true
+    },
+    {
+      "priority_score": 100494.8,
+      "category": "missing_chapter",
+      "track_id": "class_9_maths",
+      "chapter_slug": "statistics",
+      "title": "Statistics",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "11 competitor videos, 12,082,418 views, 187 request comments",
+      "demand_views": 12082418,
+      "request_comments": 187,
+      "active_track": true
+    },
+    {
+      "priority_score": 83486.0,
+      "category": "missing_question_type",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "Proofs / Theorems / Derivations (class_9_maths)",
+      "suggested_format": "Dedicated Practice / PYQ Series",
+      "reason": "Gap score 34.9 · 63 requests · 0 autocomplete hits · 0 uploads on channel",
+      "demand_views": 67422181,
+      "request_comments": 63,
+      "active_track": true
+    },
+    {
+      "priority_score": 83464.0,
+      "category": "missing_book",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "RS Aggarwal (class_9_maths)",
+      "suggested_format": "Dedicated Practice / PYQ Series",
+      "reason": "Gap score 34.6 · 7 requests · 12 autocomplete hits · 0 uploads on channel",
+      "demand_views": 0,
+      "request_comments": 7,
+      "active_track": true
+    },
+    {
+      "priority_score": 83273.0,
+      "category": "missing_book",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "RD Sharma (class_9_maths)",
+      "suggested_format": "Dedicated Practice / PYQ Series",
+      "reason": "Gap score 32.7 · 6 requests · 12 autocomplete hits · 0 uploads on channel",
+      "demand_views": 0,
+      "request_comments": 6,
+      "active_track": true
+    },
+    {
+      "priority_score": 83267.0,
+      "category": "missing_question_type",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "NCERT Exercises & Solutions (class_9_maths)",
+      "suggested_format": "Dedicated Practice / PYQ Series",
+      "reason": "Gap score 32.7 · 79 requests · 10 autocomplete hits · 0 uploads on channel",
+      "demand_views": 144858191,
+      "request_comments": 79,
+      "active_track": true
+    },
+    {
+      "priority_score": 83227.0,
+      "category": "missing_question_type",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "Sample Papers / Exam Papers / Mock Tests (class_9_maths)",
+      "suggested_format": "Dedicated Practice / PYQ Series",
+      "reason": "Gap score 32.3 · 42 requests · 21 autocomplete hits · 0 uploads on channel",
+      "demand_views": 14977926,
+      "request_comments": 42,
+      "active_track": true
+    },
+    {
+      "priority_score": 82617.0,
+      "category": "missing_question_type",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "Most Important / Repeated Questions (class_9_maths)",
+      "suggested_format": "Dedicated Practice / PYQ Series",
+      "reason": "Gap score 26.2 · 40 requests · 17 autocomplete hits · 0 uploads on channel",
+      "demand_views": 28551587,
+      "request_comments": 40,
+      "active_track": true
+    },
+    {
+      "priority_score": 81952.0,
+      "category": "missing_book",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "NCERT Exemplar (class_9_maths)",
+      "suggested_format": "Dedicated Practice / PYQ Series",
+      "reason": "Gap score 19.5 · 8 requests · 10 autocomplete hits · 0 uploads on channel",
+      "demand_views": 536799,
+      "request_comments": 8,
+      "active_track": true
+    },
+    {
+      "priority_score": 81748.0,
+      "category": "missing_book",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "Sample Papers / Question Banks (class_9_maths)",
+      "suggested_format": "Dedicated Practice / PYQ Series",
+      "reason": "Gap score 17.5 · 20 requests · 10 autocomplete hits · 0 uploads on channel",
+      "demand_views": 16237504,
+      "request_comments": 20,
+      "active_track": true
+    },
+    {
+      "priority_score": 81012.0,
+      "category": "missing_question_type",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "MCQs / Objective / 1-Markers (class_9_maths)",
+      "suggested_format": "Dedicated Practice / PYQ Series",
+      "reason": "Gap score 10.1 · 6 requests · 10 autocomplete hits · 0 uploads on channel",
+      "demand_views": 14090809,
+      "request_comments": 6,
+      "active_track": true
+    },
+    {
+      "priority_score": 51109.6,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "number_systems",
+      "title": "Number Systems: add one_shot, practice, quick_test",
+      "suggested_format": "one_shot, practice, quick_test",
+      "reason": "Already have 7 uploads; missing one_shot, practice, quick_test (60,409,475 market views)",
+      "demand_views": 60409475,
+      "request_comments": 337,
+      "active_track": true
+    },
+    {
+      "priority_score": 2316.9,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "introduction_to_trigonometry",
+      "title": "Introduction to Trigonometry",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "52 competitor videos, 170,491,709 views, 306 request comments",
+      "demand_views": 170491709,
+      "request_comments": 306,
+      "active_track": false
+    },
+    {
+      "priority_score": 2092.5,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "polynomials",
+      "title": "Polynomials",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "46 competitor videos, 150,452,963 views, 294 request comments",
+      "demand_views": 150452963,
+      "request_comments": 294,
+      "active_track": false
+    },
+    {
+      "priority_score": 2081.9,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "arithmetic_progressions",
+      "title": "Arithmetic Progressions",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "44 competitor videos, 151,789,294 views, 282 request comments",
+      "demand_views": 151789294,
+      "request_comments": 282,
+      "active_track": false
+    },
+    {
+      "priority_score": 2010.5,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "triangles",
+      "title": "Triangles",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "47 competitor videos, 145,253,747 views, 279 request comments",
+      "demand_views": 145253747,
+      "request_comments": 279,
+      "active_track": false
+    },
+    {
+      "priority_score": 1859.7,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "real_numbers",
+      "title": "Real Numbers",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "42 competitor videos, 137,569,699 views, 242 request comments",
+      "demand_views": 137569699,
+      "request_comments": 242,
+      "active_track": false
+    },
+    {
+      "priority_score": 1788.9,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "quadratic_equations",
+      "title": "Quadratic Equations",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "36 competitor videos, 127,886,382 views, 255 request comments",
+      "demand_views": 127886382,
+      "request_comments": 255,
+      "active_track": false
+    },
+    {
+      "priority_score": 1779.9,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "circles",
+      "title": "Circles",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "39 competitor videos, 134,187,314 views, 219 request comments",
+      "demand_views": 134187314,
+      "request_comments": 219,
+      "active_track": false
+    },
+    {
+      "priority_score": 1603.1,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "coordinate_geometry",
+      "title": "Coordinate Geometry",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "36 competitor videos, 115,113,174 views, 226 request comments",
+      "demand_views": 115113174,
+      "request_comments": 226,
+      "active_track": false
+    },
+    {
+      "priority_score": 1589.5,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "pair_linear_equations",
+      "title": "Pair of Linear Equations in Two Variables",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "35 competitor videos, 116,950,639 views, 210 request comments",
+      "demand_views": 116950639,
+      "request_comments": 210,
+      "active_track": false
+    },
+    {
+      "priority_score": 1577.0,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "surface_areas_volumes",
+      "title": "Surface Areas and Volumes",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "28 competitor videos, 113,298,308 views, 222 request comments",
+      "demand_views": 113298308,
+      "request_comments": 222,
+      "active_track": false
+    },
+    {
+      "priority_score": 1547.5,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "statistics",
+      "title": "Statistics",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "29 competitor videos, 114,552,571 views, 201 request comments",
+      "demand_views": 114552571,
+      "request_comments": 201,
+      "active_track": false
+    },
+    {
+      "priority_score": 1535.9,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "areas_related_to_circles",
+      "title": "Areas Related to Circles",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "19 competitor videos, 113,785,073 views, 199 request comments",
+      "demand_views": 113785073,
+      "request_comments": 199,
+      "active_track": false
+    },
+    {
+      "priority_score": 1404.7,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "probability",
+      "title": "Probability",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "23 competitor videos, 103,666,153 views, 184 request comments",
+      "demand_views": 103666153,
+      "request_comments": 184,
+      "active_track": false
+    },
+    {
+      "priority_score": 1404.0,
+      "category": "missing_chapter",
+      "track_id": "class_10_maths",
+      "chapter_slug": "applications_of_trigonometry",
+      "title": "Some Applications of Trigonometry",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "17 competitor videos, 104,199,048 views, 181 request comments",
+      "demand_views": 104199048,
+      "request_comments": 181,
+      "active_track": false
+    },
+    {
+      "priority_score": 1180.9,
+      "category": "missing_chapter",
+      "track_id": "class_9_physics",
+      "chapter_slug": "motion",
+      "title": "Motion",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "28 competitor videos, 71,289,753 views, 234 request comments",
+      "demand_views": 71289753,
+      "request_comments": 234,
+      "active_track": false
+    },
+    {
+      "priority_score": 540.5,
+      "category": "missing_chapter",
+      "track_id": "class_10_physics",
+      "chapter_slug": "light_reflection_refraction",
+      "title": "Light - Reflection and Refraction",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "6 competitor videos, 37,647,000 views, 82 request comments",
+      "demand_views": 37647000,
+      "request_comments": 82,
+      "active_track": false
+    },
+    {
+      "priority_score": 500.8,
+      "category": "missing_chapter",
+      "track_id": "class_10_physics",
+      "chapter_slug": "electricity",
+      "title": "Electricity",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "10 competitor videos, 44,682,100 views, 27 request comments",
+      "demand_views": 44682100,
+      "request_comments": 27,
+      "active_track": false
+    },
+    {
+      "priority_score": 399.4,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "chemical_reactions_equations",
+      "title": "Chemical Reactions and Equations",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "5 competitor videos, 28,139,810 views, 59 request comments",
+      "demand_views": 28139810,
+      "request_comments": 59,
+      "active_track": false
+    },
+    {
+      "priority_score": 370.2,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "life_processes",
+      "title": "Life Processes",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "8 competitor videos, 23,221,300 views, 69 request comments",
+      "demand_views": 23221300,
+      "request_comments": 69,
+      "active_track": false
+    },
+    {
+      "priority_score": 309.6,
+      "category": "missing_chapter",
+      "track_id": "class_7_physics",
+      "chapter_slug": "heat",
+      "title": "Heat",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "18 competitor videos, 5,756,788 views, 126 request comments",
+      "demand_views": 5756788,
+      "request_comments": 126,
+      "active_track": false
+    },
+    {
+      "priority_score": 285.2,
+      "category": "missing_chapter",
+      "track_id": "class_9_physics",
+      "chapter_slug": "sound",
+      "title": "Sound",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "11 competitor videos, 15,721,206 views, 64 request comments",
+      "demand_views": 15721206,
+      "request_comments": 64,
+      "active_track": false
+    },
+    {
+      "priority_score": 275.8,
+      "category": "missing_chapter",
+      "track_id": "class_9_physics",
+      "chapter_slug": "force_and_laws_of_motion",
+      "title": "Force and Laws of Motion",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "9 competitor videos, 21,781,453 views, 29 request comments",
+      "demand_views": 21781453,
+      "request_comments": 29,
+      "active_track": false
+    },
+    {
+      "priority_score": 242.5,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "electricity",
+      "title": "Electricity",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "6 competitor videos, 15,849,492 views, 42 request comments",
+      "demand_views": 15849492,
+      "request_comments": 42,
+      "active_track": false
+    },
+    {
+      "priority_score": 238.8,
+      "category": "missing_chapter",
+      "track_id": "class_9_physics",
+      "chapter_slug": "work_and_energy",
+      "title": "Work and Energy",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "5 competitor videos, 18,475,496 views, 27 request comments",
+      "demand_views": 18475496,
+      "request_comments": 27,
+      "active_track": false
+    },
+    {
+      "priority_score": 235.5,
+      "category": "missing_chapter",
+      "track_id": "class_9_physics",
+      "chapter_slug": "gravitation",
+      "title": "Gravitation",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "8 competitor videos, 21,945,863 views, 8 request comments",
+      "demand_views": 21945863,
+      "request_comments": 8,
+      "active_track": false
+    },
+    {
+      "priority_score": 229.4,
+      "category": "missing_chapter",
+      "track_id": "class_8_physics",
+      "chapter_slug": "force_and_pressure",
+      "title": "Force and Pressure",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "20 competitor videos, 10,738,387 views, 61 request comments",
+      "demand_views": 10738387,
+      "request_comments": 61,
+      "active_track": false
+    },
+    {
+      "priority_score": 223.8,
+      "category": "missing_chapter",
+      "track_id": "class_10_physics",
+      "chapter_slug": "human_eye_colourful_world",
+      "title": "The Human Eye and the Colourful World",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "5 competitor videos, 19,177,000 views, 16 request comments",
+      "demand_views": 19177000,
+      "request_comments": 16,
+      "active_track": false
+    },
+    {
+      "priority_score": 218.0,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "acids_bases_salts",
+      "title": "Acids, Bases and Salts",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "4 competitor videos, 13,999,548 views, 39 request comments",
+      "demand_views": 13999548,
+      "request_comments": 39,
+      "active_track": false
+    },
+    {
+      "priority_score": 200.0,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "light_reflection_refraction",
+      "title": "Light - Reflection and Refraction",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "3 competitor videos, 17,001,863 views, 15 request comments",
+      "demand_views": 17001863,
+      "request_comments": 15,
+      "active_track": false
+    },
+    {
+      "priority_score": 189.1,
+      "category": "missing_chapter",
+      "track_id": "class_9_science",
+      "chapter_slug": "atoms_and_molecules",
+      "title": "Atoms and Molecules",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "2 competitor videos, 18,910,986 views, 0 request comments",
+      "demand_views": 18910986,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 179.3,
+      "category": "missing_chapter",
+      "track_id": "class_9_science",
+      "chapter_slug": "work_and_energy",
+      "title": "Work and Energy",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "5 competitor videos, 12,528,800 views, 27 request comments",
+      "demand_views": 12528800,
+      "request_comments": 27,
+      "active_track": false
+    },
+    {
+      "priority_score": 172.4,
+      "category": "missing_chapter",
+      "track_id": "class_8_physics",
+      "chapter_slug": "light",
+      "title": "Light",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "10 competitor videos, 3,435,860 views, 69 request comments",
+      "demand_views": 3435860,
+      "request_comments": 69,
+      "active_track": false
+    },
+    {
+      "priority_score": 159.4,
+      "category": "missing_chapter",
+      "track_id": "class_9_science",
+      "chapter_slug": "sound",
+      "title": "Sound",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "4 competitor videos, 8,935,900 views, 35 request comments",
+      "demand_views": 8935900,
+      "request_comments": 35,
+      "active_track": false
+    },
+    {
+      "priority_score": 156.0,
+      "category": "missing_chapter",
+      "track_id": "class_7_science",
+      "chapter_slug": "heat",
+      "title": "Heat",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "4 competitor videos, 2,399,993 views, 66 request comments",
+      "demand_views": 2399993,
+      "request_comments": 66,
+      "active_track": false
+    },
+    {
+      "priority_score": 145.6,
+      "category": "missing_chapter",
+      "track_id": "class_8_science",
+      "chapter_slug": "force_and_pressure",
+      "title": "Force and Pressure",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "5 competitor videos, 4,556,102 views, 50 request comments",
+      "demand_views": 4556102,
+      "request_comments": 50,
+      "active_track": false
+    },
+    {
+      "priority_score": 134.2,
+      "category": "missing_chapter",
+      "track_id": "class_9_science",
+      "chapter_slug": "structure_of_the_atom",
+      "title": "Structure of the Atom",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "4 competitor videos, 13,421,000 views, 0 request comments",
+      "demand_views": 13421000,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 133.2,
+      "category": "missing_chapter",
+      "track_id": "class_8_physics",
+      "chapter_slug": "sound",
+      "title": "Sound",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "5 competitor videos, 2,923,498 views, 52 request comments",
+      "demand_views": 2923498,
+      "request_comments": 52,
+      "active_track": false
+    },
+    {
+      "priority_score": 125.3,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "how_do_organisms_reproduce",
+      "title": "How do Organisms Reproduce?",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "7 competitor videos, 4,327,832 views, 41 request comments",
+      "demand_views": 4327832,
+      "request_comments": 41,
+      "active_track": false
+    },
+    {
+      "priority_score": 122.3,
+      "category": "missing_chapter",
+      "track_id": "class_8_science",
+      "chapter_slug": "light",
+      "title": "Light",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "4 competitor videos, 2,834,657 views, 47 request comments",
+      "demand_views": 2834657,
+      "request_comments": 47,
+      "active_track": false
+    },
+    {
+      "priority_score": 120.1,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "heredity",
+      "title": "Heredity",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "4 competitor videos, 3,214,154 views, 44 request comments",
+      "demand_views": 3214154,
+      "request_comments": 44,
+      "active_track": false
+    },
+    {
+      "priority_score": 95.2,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "carbon_and_compounds",
+      "title": "Carbon and its Compounds",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "4 competitor videos, 724,000 views, 44 request comments",
+      "demand_views": 724000,
+      "request_comments": 44,
+      "active_track": false
+    },
+    {
+      "priority_score": 84.0,
+      "category": "missing_chapter",
+      "track_id": "class_9_science",
+      "chapter_slug": "improvement_in_food_resources",
+      "title": "Improvement in Food Resources",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "1 competitor videos, 8,400,000 views, 0 request comments",
+      "demand_views": 8400000,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 80.0,
+      "category": "missing_chapter",
+      "track_id": "class_8_science",
+      "chapter_slug": "sound",
+      "title": "Sound",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "2 competitor videos, 2,403,585 views, 28 request comments",
+      "demand_views": 2403585,
+      "request_comments": 28,
+      "active_track": false
+    },
+    {
+      "priority_score": 77.9,
+      "category": "missing_chapter",
+      "track_id": "class_7_science",
+      "chapter_slug": "electric_current_and_effects",
+      "title": "Electric Current and Its Effects",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "2 competitor videos, 1,989,023 views, 29 request comments",
+      "demand_views": 1989023,
+      "request_comments": 29,
+      "active_track": false
+    },
+    {
+      "priority_score": 77.2,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "control_and_coordination",
+      "title": "Control and Coordination",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "3 competitor videos, 2,516,872 views, 26 request comments",
+      "demand_views": 2516872,
+      "request_comments": 26,
+      "active_track": false
+    },
+    {
+      "priority_score": 71.7,
+      "category": "missing_chapter",
+      "track_id": "class_8_physics",
+      "chapter_slug": "friction",
+      "title": "Friction",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "5 competitor videos, 4,169,798 views, 15 request comments",
+      "demand_views": 4169798,
+      "request_comments": 15,
+      "active_track": false
+    },
+    {
+      "priority_score": 61.0,
+      "category": "missing_chapter",
+      "track_id": "class_9_science",
+      "chapter_slug": "tissues",
+      "title": "Tissues",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "7 competitor videos, 6,097,696 views, 0 request comments",
+      "demand_views": 6097696,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 59.1,
+      "category": "missing_chapter",
+      "track_id": "class_8_physics",
+      "chapter_slug": "chemical_effects_electric_current",
+      "title": "Chemical Effects of Electric Current",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "4 competitor videos, 2,512,991 views, 17 request comments",
+      "demand_views": 2512991,
+      "request_comments": 17,
+      "active_track": false
+    },
+    {
+      "priority_score": 55.9,
+      "category": "missing_chapter",
+      "track_id": "class_8_science",
+      "chapter_slug": "chemical_effects_electric_current",
+      "title": "Chemical Effects of Electric Current",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "2 competitor videos, 2,190,057 views, 17 request comments",
+      "demand_views": 2190057,
+      "request_comments": 17,
+      "active_track": false
+    },
+    {
+      "priority_score": 51.8,
+      "category": "missing_chapter",
+      "track_id": "class_7_science",
+      "chapter_slug": "nutrition_in_plants",
+      "title": "Nutrition in Plants",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "5 competitor videos, 5,180,866 views, 0 request comments",
+      "demand_views": 5180866,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 44.3,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "metals_and_non_metals",
+      "title": "Metals and Non-metals",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "1 competitor videos, 1,034,277 views, 17 request comments",
+      "demand_views": 1034277,
+      "request_comments": 17,
+      "active_track": false
+    },
+    {
+      "priority_score": 42.0,
+      "category": "missing_chapter",
+      "track_id": "class_9_science",
+      "chapter_slug": "is_matter_around_us_pure",
+      "title": "Is Matter Around Us Pure?",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "3 competitor videos, 4,200,216 views, 0 request comments",
+      "demand_views": 4200216,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 35.3,
+      "category": "missing_chapter",
+      "track_id": "class_9_science",
+      "chapter_slug": "fundamental_unit_of_life",
+      "title": "The Fundamental Unit of Life",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "2 competitor videos, 3,529,542 views, 0 request comments",
+      "demand_views": 3529542,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 31.9,
+      "category": "missing_chapter",
+      "track_id": "class_8_science",
+      "chapter_slug": "friction",
+      "title": "Friction",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "1 competitor videos, 195,000 views, 15 request comments",
+      "demand_views": 195000,
+      "request_comments": 15,
+      "active_track": false
+    },
+    {
+      "priority_score": 31.8,
+      "category": "missing_chapter",
+      "track_id": "class_9_science",
+      "chapter_slug": "gravitation",
+      "title": "Gravitation",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "1 competitor videos, 3,181,861 views, 0 request comments",
+      "demand_views": 3181861,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 31.2,
+      "category": "missing_chapter",
+      "track_id": "class_8_science",
+      "chapter_slug": "microorganisms_friend_and_foe",
+      "title": "Microorganisms Friend and Foe",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "3 competitor videos, 3,119,926 views, 0 request comments",
+      "demand_views": 3119926,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 31.0,
+      "category": "missing_chapter",
+      "track_id": "class_7_science",
+      "chapter_slug": "nutrition_in_animals",
+      "title": "Nutrition in Animals",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "6 competitor videos, 3,097,393 views, 0 request comments",
+      "demand_views": 3097393,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 30.8,
+      "category": "missing_chapter",
+      "track_id": "class_10_science",
+      "chapter_slug": "human_eye_colourful_world",
+      "title": "The Human Eye and the Colourful World",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "5 competitor videos, 80,863 views, 15 request comments",
+      "demand_views": 80863,
+      "request_comments": 15,
+      "active_track": false
+    },
+    {
+      "priority_score": 30.4,
+      "category": "missing_chapter",
+      "track_id": "class_7_physics",
+      "chapter_slug": "light",
+      "title": "Light",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "11 competitor videos, 3,043,748 views, 0 request comments",
+      "demand_views": 3043748,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 24.0,
+      "category": "missing_chapter",
+      "track_id": "class_7_physics",
+      "chapter_slug": "motion_and_time",
+      "title": "Motion and Time",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "6 competitor videos, 2,400,700 views, 0 request comments",
+      "demand_views": 2400700,
+      "request_comments": 0,
+      "active_track": false
+    },
+    {
+      "priority_score": 17.5,
+      "category": "missing_chapter",
+      "track_id": "class_8_science",
+      "chapter_slug": "nature_of_matter",
+      "title": "Nature of Matter",
+      "suggested_format": "Concept Series + One-Shot + Shorts",
+      "reason": "9 competitor videos, 1,748,000 views, 0 request comments",
+      "demand_views": 1748000,
+      "request_comments": 0,
+      "active_track": false
+    }
+  ]
+}

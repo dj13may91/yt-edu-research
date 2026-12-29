@@ -1,0 +1,2076 @@
+{
+  "track_id": "class_10_science",
+  "generated_at": "2026-12-29T09:03:16+00:00",
+  "overview": {
+    "channels_with_videos": 10,
+    "videos_scanned": 67,
+    "formats": {
+      "long": 42,
+      "micro": 12,
+      "short": 13
+    },
+    "transcripts_scanned": 0,
+    "comments_scanned": 2227,
+    "video_signal_rows": 59,
+    "comment_signal_rows": 102
+  },
+  "books_summary": [
+    {
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "supply_videos": 19,
+      "supply_explicit_meta": 19,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 15,
+        "micro": 3,
+        "short": 1
+      },
+      "supply_channels": 6,
+      "supply_views": 49717253,
+      "demand_comments": 10,
+      "demand_requests": 7,
+      "demand_request_likes": 67,
+      "autocomplete_hits": 0,
+      "gap_score": 5.09
+    },
+    {
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "supply_videos": 7,
+      "supply_explicit_meta": 7,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 5,
+        "micro": 2,
+        "short": 0
+      },
+      "supply_channels": 2,
+      "supply_views": 6662888,
+      "demand_comments": 2,
+      "demand_requests": 2,
+      "demand_request_likes": 46,
+      "autocomplete_hits": 10,
+      "gap_score": 7.07
+    },
+    {
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "supply_videos": 2,
+      "supply_explicit_meta": 2,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 1,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 2399,
+      "demand_comments": 7,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 4,
+      "autocomplete_hits": 10,
+      "gap_score": 16.41
+    },
+    {
+      "slug": "arihant",
+      "label": "Arihant / All-in-One",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 6,
+      "autocomplete_hits": 0,
+      "gap_score": 4.92
+    },
+    {
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "slug": "s_chand_lakhmir",
+      "label": "S. Chand / Lakhmir Singh",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    }
+  ],
+  "question_types_summary": [
+    {
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "supply_videos": 8,
+      "supply_explicit_meta": 8,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 5,
+        "micro": 3,
+        "short": 0
+      },
+      "supply_channels": 3,
+      "supply_views": 30553759,
+      "demand_comments": 15,
+      "demand_requests": 14,
+      "demand_request_likes": 9573,
+      "autocomplete_hits": 2,
+      "gap_score": 13.81
+    },
+    {
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "supply_videos": 8,
+      "supply_explicit_meta": 8,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 3,
+        "micro": 2,
+        "short": 3
+      },
+      "supply_channels": 2,
+      "supply_views": 4637372,
+      "demand_comments": 14,
+      "demand_requests": 13,
+      "demand_request_likes": 206,
+      "autocomplete_hits": 18,
+      "gap_score": 17.39
+    },
+    {
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "supply_videos": 2,
+      "supply_explicit_meta": 2,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 2
+      },
+      "supply_channels": 2,
+      "supply_views": 1521,
+      "demand_comments": 29,
+      "demand_requests": 6,
+      "demand_request_likes": 7653,
+      "autocomplete_hits": 0,
+      "gap_score": 12.11
+    },
+    {
+      "slug": "hots_tricky",
+      "label": "HOTS / Hard / Tricky Questions",
+      "supply_videos": 2,
+      "supply_explicit_meta": 2,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 2,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 2175,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 1.14
+    },
+    {
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 1,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 1310,
+      "demand_comments": 9,
+      "demand_requests": 4,
+      "demand_request_likes": 122,
+      "autocomplete_hits": 15,
+      "gap_score": 19.62
+    },
+    {
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 1
+      },
+      "supply_channels": 1,
+      "supply_views": 4555,
+      "demand_comments": 5,
+      "demand_requests": 4,
+      "demand_request_likes": 1110,
+      "autocomplete_hits": 3,
+      "gap_score": 13.06
+    },
+    {
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 1534,
+      "demand_comments": 2,
+      "demand_requests": 2,
+      "demand_request_likes": 118,
+      "autocomplete_hits": 11,
+      "gap_score": 14.39
+    },
+    {
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 1534,
+      "demand_comments": 2,
+      "demand_requests": 2,
+      "demand_request_likes": 176,
+      "autocomplete_hits": 4,
+      "gap_score": 9.78
+    },
+    {
+      "slug": "olympiad_foundation",
+      "label": "Olympiad / JEE / NEET Foundation",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 2,
+      "demand_requests": 2,
+      "demand_request_likes": 78,
+      "autocomplete_hits": 0,
+      "gap_score": 10.55
+    },
+    {
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 27,
+      "autocomplete_hits": 0,
+      "gap_score": 7.0
+    },
+    {
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 2200,
+      "autocomplete_hits": 0,
+      "gap_score": 13.55
+    }
+  ],
+  "channel_matrix": [
+    {
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "videos_total": 11,
+      "formats": {
+        "long": 5,
+        "micro": 3,
+        "short": 3
+      },
+      "views_total": 19065,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 8
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 2
+        },
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 5
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 4
+        },
+        {
+          "slug": "hots_tricky",
+          "label": "HOTS / Hard / Tricky Questions",
+          "videos": 2
+        },
+        {
+          "slug": "pyq",
+          "label": "PYQs (Previous Year Questions)",
+          "videos": 1
+        },
+        {
+          "slug": "mcq_objective",
+          "label": "MCQs / Objective / 1-Markers",
+          "videos": 1
+        },
+        {
+          "slug": "case_study",
+          "label": "Case-Study / Competency-Based",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "videos_total": 10,
+      "formats": {
+        "long": 4,
+        "micro": 3,
+        "short": 3
+      },
+      "views_total": 132600,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 2
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "trick_shortcut",
+          "label": "Shortcuts / Tricks / Quick Solve",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "videos_total": 9,
+      "formats": {
+        "long": 5,
+        "micro": 1,
+        "short": 3
+      },
+      "views_total": 85400000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "videos_total": 7,
+      "formats": {
+        "long": 5,
+        "micro": 1,
+        "short": 1
+      },
+      "views_total": 41450510,
+      "top_books": [],
+      "top_question_types": [
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 3
+        }
+      ]
+    },
+    {
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "channel_title": "BYJU'S -  Class 9 & 10",
+      "videos_total": 7,
+      "formats": {
+        "long": 5,
+        "micro": 1,
+        "short": 1
+      },
+      "views_total": 122000,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "videos_total": 6,
+      "formats": {
+        "long": 5,
+        "micro": 1,
+        "short": 0
+      },
+      "views_total": 6661578,
+      "top_books": [
+        {
+          "slug": "question_bank_sample_paper",
+          "label": "Sample Papers / Question Banks",
+          "videos": 6
+        },
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 3
+        },
+        {
+          "slug": "practice_extra_numericals",
+          "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 17179085,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 4432000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 1
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "videos_total": 5,
+      "formats": {
+        "long": 1,
+        "micro": 2,
+        "short": 2
+      },
+      "views_total": 1814000,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "channel_title": "LearnoHub - Class 9,10",
+      "videos_total": 2,
+      "formats": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 127000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 2
+        }
+      ],
+      "top_question_types": []
+    }
+  ],
+  "chapter_matrix": [
+    {
+      "chapter_slug": "acids_bases_salts",
+      "books": {
+        "ncert": 2,
+        "question_bank_sample_paper": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "carbon_and_compounds",
+      "books": {
+        "ncert": 2
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "chemical_reactions_equations",
+      "books": {
+        "question_bank_sample_paper": 2,
+        "ncert": 1
+      },
+      "question_types": {
+        "important_repeated": 2
+      }
+    },
+    {
+      "chapter_slug": "control_and_coordination",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "electricity",
+      "books": {
+        "ncert": 3,
+        "question_bank_sample_paper": 1
+      },
+      "question_types": {
+        "practice_extra_numericals": 2,
+        "important_repeated": 2,
+        "trick_shortcut": 1
+      }
+    },
+    {
+      "chapter_slug": "heredity",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "how_do_organisms_reproduce",
+      "books": {
+        "ncert": 5
+      },
+      "question_types": {
+        "important_repeated": 2,
+        "pyq": 1
+      }
+    },
+    {
+      "chapter_slug": "human_eye_colourful_world",
+      "books": {
+        "ncert": 3,
+        "together_with_full_marks": 1
+      },
+      "question_types": {
+        "practice_extra_numericals": 2,
+        "important_repeated": 1,
+        "hots_tricky": 1
+      }
+    },
+    {
+      "chapter_slug": "life_processes",
+      "books": {
+        "ncert": 3
+      },
+      "question_types": {
+        "trick_shortcut": 1
+      }
+    },
+    {
+      "chapter_slug": "light_reflection_refraction",
+      "books": {
+        "ncert": 2,
+        "together_with_full_marks": 1
+      },
+      "question_types": {
+        "practice_extra_numericals": 2,
+        "important_repeated": 1,
+        "hots_tricky": 1
+      }
+    },
+    {
+      "chapter_slug": "metals_and_non_metals",
+      "books": {
+        "question_bank_sample_paper": 1,
+        "ncert": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "our_environment",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    }
+  ],
+  "autocomplete_demand": {
+    "captured_at": "2026-12-29T09:03:16+00:00",
+    "base_query": "class 10 science",
+    "queries": [
+      {
+        "query": "class 10 science important questions",
+        "suggestions": [
+          "class 10 science important questions",
+          "class 10 science important questions 2026",
+          "class 10 science important questions 2027",
+          "class 10 science important questions for pre board",
+          "class 10 science important questions half yearly",
+          "class 10 science important questions 2026 up board",
+          "class 10 science important questions up board",
+          "class 10 science important questions for half yearly exam 2026",
+          "class 10 science important questions 2027 up board",
+          "class 10 science important questions for half yearly exam"
+        ]
+      },
+      {
+        "query": "class 10 science ncert exemplar",
+        "suggestions": [
+          "class 10 science ncert exemplar",
+          "class 10 science ncert exemplar solutions electricity",
+          "class 10 science ncert exemplar solutions light",
+          "class 10 science ncert exemplar solutions",
+          "class 10 science ncert exemplar solutions magnetic effect of electric current",
+          "class 10 science ncert exemplar solutions ch 1",
+          "class 10th science ncert exemplar",
+          "life processes class 10 science biology ncert exemplar",
+          "ncert exemplar class 10 science electricity",
+          "ncert exemplar class 10 science magnetic effect of electric current"
+        ]
+      },
+      {
+        "query": "class 10 science rd sharma",
+        "suggestions": [
+          "rd sharma class 10 science book",
+          "rd sharma science class 10"
+        ]
+      },
+      {
+        "query": "class 10 science rs aggarwal",
+        "suggestions": []
+      },
+      {
+        "query": "class 10 science mcq",
+        "suggestions": [
+          "class 10 science mcq",
+          "class 10 science mcq questions for board exam 2026",
+          "class 10 science mcq question",
+          "class 10 science mcq questions for board exam 2027",
+          "class 10 science mcqs of all chapters",
+          "class 10 science mcq half yearly exam",
+          "class 10 science mcq questions for board exam 2025",
+          "class 10 science mcq hindi medium",
+          "class 10 science mcq 2026",
+          "class 10 science mcq assamese medium"
+        ]
+      },
+      {
+        "query": "class 10 science case study questions",
+        "suggestions": [
+          "class 10 science case study questions",
+          "class 10 science chapter 1 case study questions",
+          "cbse class 10 science case study based questions",
+          "class 10 science case based questions"
+        ]
+      },
+      {
+        "query": "class 10 science sample paper",
+        "suggestions": [
+          "class 10 science sample paper 2026-27 solutions",
+          "class 10 science sample paper",
+          "class 10 science sample paper 2025-26 solutions",
+          "class 10 science sample paper 2026-27",
+          "class 10 science sample paper 2026-27 solutions cbse",
+          "class 10 science sample paper solution",
+          "class 10 science sample paper 2027 solution",
+          "class 10 science sample paper solution 2026",
+          "class 10 science sample paper 2027",
+          "class 10 science sample paper 2026"
+        ]
+      },
+      {
+        "query": "class 10 science extra questions",
+        "suggestions": [
+          "class 10 science extra questions",
+          "class 10th science extra questions",
+          "class 10 science important questions 2026",
+          "class 10 science important questions",
+          "class 10 science important questions 2027",
+          "class 10 science important questions for pre board",
+          "class 10 science important questions half yearly",
+          "class 10 science important questions 2025",
+          "class 10 science important questions 2026 up board",
+          "class 10 science important questions 2027 up board"
+        ]
+      },
+      {
+        "query": "class 10 science hots questions",
+        "suggestions": [
+          "class 10 science hots questions",
+          "class 10 science chapter 1 hots questions"
+        ]
+      },
+      {
+        "query": "class 10 science previous year questions",
+        "suggestions": [
+          "class 10 science previous year questions",
+          "class 10 science previous year question paper with solution",
+          "class 10 science previous year question papers"
+        ]
+      },
+      {
+        "query": "best book for class 10 science",
+        "suggestions": [
+          "best book for class 10 science",
+          "best book for class 10 science question practice",
+          "best book for class 10 science and maths",
+          "best reference book for class 10 science",
+          "best book for class 10 social science",
+          "best extra book for class 10 science",
+          "best theory book for class 10 science",
+          "best guide book for class 10 science",
+          "best mcq book for class 10 science",
+          "best revision book for class 10 science"
+        ]
+      },
+      {
+        "query": "class 10 science best reference book",
+        "suggestions": [
+          "class 10 science best reference book",
+          "class 10th science best reference book",
+          "class 10 life science best reference book",
+          "best science reference books for class 10 cbse",
+          "class 10 science reference books"
+        ]
+      },
+      {
+        "query": "class 10 science which book is best",
+        "suggestions": [
+          "class 10 science best book"
+        ]
+      }
+    ],
+    "book_suggestion_hits": {
+      "ncert_exemplar": 10,
+      "question_bank_sample_paper": 10,
+      "rd_sharma": 2
+    },
+    "question_type_suggestion_hits": {
+      "important_repeated": 18,
+      "sample_paper_exam": 15,
+      "mcq_objective": 11,
+      "case_study": 4,
+      "pyq": 3,
+      "practice_extra_numericals": 2,
+      "hots_tricky": 2
+    }
+  },
+  "evidence": {
+    "top_book_and_question_requests": [
+      {
+        "comment_id": "UgymhOTJ4G559pWSLl14AaABAg",
+        "video_id": "pwMvl0ZoQiQ",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th BIOLOGY In One Video 🧬🔥 | All Chapters Revision ✅",
+        "like_count": 40,
+        "signal_score": 3.419,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Saare subjects ke aise hii lectures chaiye mam please please please \nAnd mam please sample papers krwaa do mam saare subjects ke"
+      },
+      {
+        "comment_id": "Ugy22Q0xvEOKEiEZW5l4AaABAg",
+        "video_id": "z1I6RuN2wY4",
+        "channel_title": "Magnet Brains",
+        "video_title": "Heredity and Evolution Full Chapter Class 10 | Class 10 CBSE Biology 2022-23",
+        "like_count": 27,
+        "signal_score": 9.671,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Ma'am could you please upload the NCERT Solutions of this chapter because the questions are confusing?"
+      },
+      {
+        "comment_id": "UgxbgHYm06v2No33zSp4AaABAg",
+        "video_id": "ucQ-tLKakTE",
+        "channel_title": "Magnet Brains",
+        "video_title": "Control and Coordination Class 10 Full Chapter | What is Control and Coordination Class 10? 2022-23",
+        "like_count": 26,
+        "signal_score": 7.647,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "DOUBT\nMam In the NCERT text book there is one question given in the exercise in which it asked the name of the gap between two neurons so the answer should be synaptic cleft but options are :-\n1) Dendrites\n2) Synapse\n3) Axon\n4) impulse\nSo Our teacher told that the correct answer is Synapse but you told the gap is calle"
+      },
+      {
+        "comment_id": "UgwXmPSV2ZomHYsTgYx4AaABAg",
+        "video_id": "T8h_8FAk2tY",
+        "channel_title": "Magnet Brains",
+        "video_title": "Life Processes Class 10 Full Chapter (Part 1) | CBSE Class 10 Biology Chapter 6 2022-23",
+        "like_count": 6,
+        "signal_score": 5.768,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "I still didn't understand why every science video is around 5-7 hours??? Is it extra concepts or ncert with extra questions?"
+      },
+      {
+        "comment_id": "UgxS3Libfl2FLzod0hB4AaABAg",
+        "video_id": "HQXmqskiV14",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Science paper was Leaked🤫🔥| Class 10th| Prashant Kirad #shorts",
+        "like_count": 6,
+        "signal_score": 5.668,
+        "books": [
+          "ncert",
+          "arihant",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "sample_paper_exam",
+          "practice_extra_numericals"
+        ],
+        "text": "School teacher ❌ Pranshant bhaiya✅\n\nSchool ke notes❌ Pranshant bhaiya ke notes ✅\n\nNcert❌ Pranshant bhaiya ke notes ✅\n\nAll in one ❌ Pranshant bhaiya ke notes ✅\n\nSample paper❌ Pranshant bhaiya ki maha marathon ✅\n\nPhysics ke(NCERT)numerical,formulae❌ Pranshant bhaiya ka physics ki marathon✅\n\nChemistry ke ncert ke notes re"
+      },
+      {
+        "comment_id": "UgxUWVXtkugqjRLnnXN4AaABAg",
+        "video_id": "RAwXbLxUFvc",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th Chemistry 📖🔥 | All Chapters in One Video! ✅",
+        "like_count": 4,
+        "signal_score": 7.648,
+        "books": [
+          "ncert_exemplar"
+        ],
+        "question_types": [],
+        "text": "Bhaiya please bring ncert exemplar questions also ASAP..."
+      },
+      {
+        "comment_id": "Ugyq0G9Rk-LoT5xBT2p4AaABAg",
+        "video_id": "gL9KRFxF3bA",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Class 10th - Summer Vacation Wasted??😭| Prashant Kirad #class10th #science #shorts",
+        "like_count": 1,
+        "signal_score": 3.052,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Hello sir  mein Kashmir sai huu sir ncert science kai important questions bataye aur sst important question bataye 🎉"
+      },
+      {
+        "comment_id": "UgyzU9KB0AP3bDmH60V4AaABAg",
+        "video_id": "EN5yWAZhlv4",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th PHYSICS In One Video ⚛🔥 | All Chapters Explained ✅",
+        "like_count": 1,
+        "signal_score": 1.452,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir plz reply me Mujhe htet tgt science ke Mujhe 10 ncert krni h to kya apne puri ncert ka content cover kiya h ya nhi plz reply"
+      },
+      {
+        "comment_id": "UgzBebZgOg6zi6EmW3t4AaABAg",
+        "video_id": "5vAlKoC85A4",
+        "channel_title": "Grade booster",
+        "video_title": "Chemicals from Common Salt | Class 10 Science | GradeBooster",
+        "like_count": 0,
+        "signal_score": 2.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "in the new ncert the equation for preparation of bleaching powder has been changed"
+      },
+      {
+        "comment_id": "UgwXcSqJHUIPblj9t9R4AaABAg",
+        "video_id": "J3DvsZfYEfs",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Electricity 🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+        "like_count": 7000,
+        "signal_score": 11.768,
+        "books": [],
+        "question_types": [
+          "trick_shortcut",
+          "practice_extra_numericals"
+        ],
+        "text": "⚡  Electricity---\r\n🔹 1. Electric Current\r\n\r\nThe flow of electric charges (electrons) per unit time.\r\nFormula: I = Q / t\r\nUnit: Ampere (A).\r\n1 Ampere = 1 Coulomb of charge flowing in 1 second.\r\n\r\n🔹 2. Potential Difference (Voltage)\r\n\r\nWork done to move a unit charge from one point to another.\r\nFormula: V = W / Q\r\nUnit: "
+      },
+      {
+        "comment_id": "UgwFGLeo3-QLaFH6Dzt4AaABAg",
+        "video_id": "iwdChb3QZ7I",
+        "channel_title": "Mission JEET",
+        "video_title": "Class 10th Science - Complete Physics in One Shot🔥| Prashant Kirad",
+        "like_count": 2200,
+        "signal_score": 9.514,
+        "books": [],
+        "question_types": [
+          "proof_theorem",
+          "practice_extra_numericals"
+        ],
+        "text": "WHO IS WATCHING PHYSICS ON 23 FEBRUARY AFTER 1 PM? 💀⚡\nEDIT: SAARE LEGENDS AA GAYE, 20 MINUTE MEIN FULL CROWD 🔥\nPROOF THAT HUM SABKO PHYSICS SE DARR LAGTA HAI 🤝😂\nEDIT 2: KISKA KISKA NUMERICAL SAMJH NAHI AAYA?? 😭📐"
+      },
+      {
+        "comment_id": "UgxoG_uu60oQe2NZm4J4AaABAg",
+        "video_id": "pwMvl0ZoQiQ",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th BIOLOGY In One Video 🧬🔥 | All Chapters Revision ✅",
+        "like_count": 1100,
+        "signal_score": 8.663,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "PDF Link: https://drive.google.com/file/d/1FXx9dF9S7y3O__ZPHtvje2tbXwCyJM3d/view?usp=sharing\r\nClass 10th PYQs: https://physicswallah.onelink.me/ZAZB/uazukzn8"
+      },
+      {
+        "comment_id": "UgwfOP2lvtvrlp9niHV4AaABAg",
+        "video_id": "25334wZluB4",
+        "channel_title": "Magnet Brains",
+        "video_title": "Chemical Reactions and Equations - One Shot Revision | Class 10 Chemistry Chapter 1 (2022-23)",
+        "like_count": 506,
+        "signal_score": 7.458,
+        "books": [],
+        "question_types": [
+          "trick_shortcut"
+        ],
+        "text": "I also have a trick to learn reactivity series\n| Please           Potassium\n| Stop              Sodium\n| CALling          CALcium\n| Me                  Magnesium\n| A.                   Aluminium \n| CAReless.        CARbon \n| Zebra.             Zinc\n| Instead.          Iron\n| Try.                 Tin\n| Learning.        "
+      },
+      {
+        "comment_id": "Ugx6UtuZpopul1M3Xz94AaABAg",
+        "video_id": "SJvDo7yd1e4",
+        "channel_title": "Mission JEET",
+        "video_title": "Class 10th Science - Complete Biology in One Shot🔥| Prashant Kirad",
+        "like_count": 165,
+        "signal_score": 10.83,
+        "books": [],
+        "question_types": [
+          "case_study",
+          "practice_extra_numericals"
+        ],
+        "text": "🧬 Class 10 Science – Biology Rapid Revision\n\n🟢 00:00:08 – 00:08:31 | Introduction & Logistics\n- Corrections from previous sessions  \n\n🌱 00:09:00 – 01:41:40 | Chapter 1: How do Organisms Reproduce?\n\n❓ Practice Questions\n00:15:44 – Similarities in Asexual Reproduction  \n00:25:10 – Planaria Regeneration (P, Q, R, S)  \n00:"
+      },
+      {
+        "comment_id": "UgwZOqVrKRpJYWwwSWF4AaABAg",
+        "video_id": "EN5yWAZhlv4",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th PHYSICS In One Video ⚛🔥 | All Chapters Explained ✅",
+        "like_count": 106,
+        "signal_score": 4.044,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Numericals pr video please sir"
+      },
+      {
+        "comment_id": "Ugwvsg9S_cm2nTQ8OgB4AaABAg",
+        "video_id": "pwMvl0ZoQiQ",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th BIOLOGY In One Video 🧬🔥 | All Chapters Revision ✅",
+        "like_count": 87,
+        "signal_score": 5.517,
+        "books": [],
+        "question_types": [
+          "important_repeated",
+          "mcq_objective"
+        ],
+        "text": "Timestamps\n00:05 - Overview of Class 10 Biology including key chapters and marks distribution.\n00:50 - Summary of all Class 10 Biology chapters in one comprehensive video.\n02:21 - Quick coverage of Class 10 Biology syllabus with important question practice.\n03:02 - Understand the structure of the Class 10th Biology exa"
+      },
+      {
+        "comment_id": "Ugx_z-zTW25h-53edTR4AaABAg",
+        "video_id": "SAXatrflKNs",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Class 10th- HE IS BACK with Science Marathon🔥| Prashant Kirad",
+        "like_count": 64,
+        "signal_score": 3.719,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "16 Feb - 6:00 pm complete chemistry revision.\n17 Feb - 6:00 pm complete physics revision.\n18 Feb complete biology revision.\n19 Feb-6:00 pm most important questions. \n\n\nPaper leak 20 Feb- 4:00 am \nLike please ❤"
+      },
+      {
+        "comment_id": "UgzQ_g5xD-eehm3iyLt4AaABAg",
+        "video_id": "eNof6E4MLpI",
+        "channel_title": "Mission JEET",
+        "video_title": "Class 10th Endgame - Final Science Revision🔥| Prashant Kirad",
+        "like_count": 60,
+        "signal_score": 4.178,
+        "books": [],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "\"Anyone else watching this one day before the pre-board exam?\"🤧"
+      },
+      {
+        "comment_id": "UgzHGEFOeWLhclpCymx4AaABAg",
+        "video_id": "T8h_8FAk2tY",
+        "channel_title": "Magnet Brains",
+        "video_title": "Life Processes Class 10 Full Chapter (Part 1) | CBSE Class 10 Biology Chapter 6 2022-23",
+        "like_count": 55,
+        "signal_score": 5.922,
+        "books": [],
+        "question_types": [
+          "olympiad_foundation"
+        ],
+        "text": "My friend :- how did you get that big muscles?\nMe :- Everytime Shipra mam says NTSE i do 1 push up.\nFriend :- Amazing !"
+      },
+      {
+        "comment_id": "UgxYOU2nZjMqEueao3F4AaABAg",
+        "video_id": "25334wZluB4",
+        "channel_title": "Magnet Brains",
+        "video_title": "Chemical Reactions and Equations - One Shot Revision | Class 10 Chemistry Chapter 1 (2022-23)",
+        "like_count": 55,
+        "signal_score": 5.622,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Ma'am I am hrishika Ranjan currently I am studying in class 10 but I have been watching your videos when I was in class 9th ...ma'am to be very honest my physics was not so good but when I started learning with you all my doubts got cleared and also some of my weak points in physics  became strong and I was able to sol"
+      },
+      {
+        "comment_id": "UgwmbxpQVIqiykTto954AaABAg",
+        "video_id": "25334wZluB4",
+        "channel_title": "Magnet Brains",
+        "video_title": "Chemical Reactions and Equations - One Shot Revision | Class 10 Chemistry Chapter 1 (2022-23)",
+        "like_count": 43,
+        "signal_score": 8.265,
+        "books": [],
+        "question_types": [
+          "trick_shortcut"
+        ],
+        "text": "I have a trick to learn reactivity series\nPlease -    Pottasium  K\nStop-        Sodium  Na\nCalling-      calcium  Ca \nMe -           Magnesium  Mg\nA-              Aluminium  Al\nCute -       Carbon. C\nZebra-        Zinc.   Zn\nIn-           Iron   Fe\nThe-          Tin.    Sn\nLibrary-     Lead.   Pb\n[H]-          Hydrogen"
+      },
+      {
+        "comment_id": "Ugx92T3eTf2ETgson8p4AaABAg",
+        "video_id": "SJvDo7yd1e4",
+        "channel_title": "Mission JEET",
+        "video_title": "Class 10th Science - Complete Biology in One Shot🔥| Prashant Kirad",
+        "like_count": 37,
+        "signal_score": 5.77,
+        "books": [],
+        "question_types": [
+          "trick_shortcut"
+        ],
+        "text": "50:29 This trick is very very important for you guys please 🙏 learn this\nThis is for 1ST STEP OF WASHING SODA AND BAKING SODA :-\n{NACL}\nN=NaCl\nA=Ammonia[NH³]\nC=Carbon Dioxide[CO²]\nL=Liquid[WATER:- H²O]\nReaction:-\nNACL+ NH³ + CO² + H²O ————> NAHCO³ + NH⁴CL\nTHIS WILL SURELY HELP U IN YOUR BOARD EXAMS ❤🎉🙏"
+      },
+      {
+        "comment_id": "UgwReSsW-J1aiFxTJH54AaABAg",
+        "video_id": "J3DvsZfYEfs",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Electricity 🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+        "like_count": 36,
+        "signal_score": 7.352,
+        "books": [],
+        "question_types": [
+          "trick_shortcut"
+        ],
+        "text": "Electricity Cheat Sheet Notes:\n\n• Q = ±ne (where Q = Total charge, n = no. of electrons, e = 1.6 × 10⁻¹⁹ C)\n• I = Q / t and Q = It (SI unit of Current I = Ampere A or C/s)\n• V = W / Q (SI unit of potential difference V = Joule/Coulomb or V)\n• R = V / I (SI unit of Resistance R = Ohm Ω)\n• ρ = RA / l (SI unit of Resistiv"
+      },
+      {
+        "comment_id": "UgyAnHnc5wPyrNCF3KZ4AaABAg",
+        "video_id": "HQXmqskiV14",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Science paper was Leaked🤫🔥| Class 10th| Prashant Kirad #shorts",
+        "like_count": 31,
+        "signal_score": 7.458,
+        "books": [],
+        "question_types": [
+          "mcq_objective",
+          "trick_shortcut",
+          "practice_extra_numericals"
+        ],
+        "text": "To prasant bhaiya apko hum baccche jitna thanku kahe utna kam, 🥹apne jo kiya hai humare liye utna koi nehi karsakta bhai, aur app jaise hume koi nehi samajh sakta🥺ek app  aur hum hei jante hai ki hum ne kitna mehnat kiya hai lekinn agr humne mehnat kiya hai, to apne humse 100 guna zyada mehnat kiya hai😌agr app nehi hot"
+      },
+      {
+        "comment_id": "UgwaJ7NFhnXx_-kBEgR4AaABAg",
+        "video_id": "0jCPXCQyev4",
+        "channel_title": "Magnet Brains",
+        "video_title": "How Do Organisms Reproduce Class 10 Full Chapter | CBSE Class 10 Biology Chapter 8 2022-23",
+        "like_count": 26,
+        "signal_score": 5.747,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Ma'am exam will come near so please give important question for getting good marks."
+      },
+      {
+        "comment_id": "UgwdzOmZ9xsexXX4xIp4AaABAg",
+        "video_id": "ucQ-tLKakTE",
+        "channel_title": "Magnet Brains",
+        "video_title": "Control and Coordination Class 10 Full Chapter | What is Control and Coordination Class 10? 2022-23",
+        "like_count": 23,
+        "signal_score": 8.47,
+        "books": [],
+        "question_types": [
+          "olympiad_foundation"
+        ],
+        "text": "Ok now let's take a minute to appreciate how much helpful magnet brains is. Like can you imagine making this long videos? Their videos are really informative not just for school boards but also for people like me who are competing for NTSE.\nI am a regular viewer of magnet brains since 9th standard and they have never d"
+      },
+      {
+        "comment_id": "UgzX7SH3sk6INfD0KTx4AaABAg",
+        "video_id": "z1I6RuN2wY4",
+        "channel_title": "Magnet Brains",
+        "video_title": "Heredity and Evolution Full Chapter Class 10 | Class 10 CBSE Biology 2022-23",
+        "like_count": 16,
+        "signal_score": 7.246,
+        "books": [],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Ur explainations is on next level \n\nAgar iss lessons pr koi question paper hai toh please reply and send pdf 😊\nBtw awesome teaching"
+      },
+      {
+        "comment_id": "Ugz5A1lawR1djsjHvo14AaABAg",
+        "video_id": "EN5yWAZhlv4",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th PHYSICS In One Video ⚛🔥 | All Chapters Explained ✅",
+        "like_count": 11,
+        "signal_score": 5.619,
+        "books": [],
+        "question_types": [
+          "case_study"
+        ],
+        "text": "We competency based questions series please. We need this . please solve cbse offical module/ competency based questions. Please we need this earlier before examsss . I love pw❤❤❤❤❤❤"
+      },
+      {
+        "comment_id": "UgzL6jTBlq-hDFVKR7Z4AaABAg",
+        "video_id": "wE_seURZ4pQ",
+        "channel_title": "Grade booster",
+        "video_title": "Human Eye and Colourful World  Full chapter | CBSE Class 10 Science Chapter 11 | Ncert class 10",
+        "like_count": 8,
+        "signal_score": 4.931,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Here are some important questions based on the lesson:\n\n1.  Describe the function of the iris and pupil in controlling the amount of light entering the human eye. (Video timestamp: 2:18, 2:34)\n2.  Explain the phenomenon of power of accommodation of the eye, and how ciliary muscles help in focusing on both distant and n"
+      },
+      {
+        "comment_id": "UgzzqITn59bC-SL-9-l4AaABAg",
+        "video_id": "-b7TM5f2Xvs",
+        "channel_title": "Science and Fun Education ",
+        "video_title": "Metals and Non Metals One Shot Chemistry | Class 10th Science NCERT with Live Experiment Ashu Sir",
+        "like_count": 8,
+        "signal_score": 4.231,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Class 10 Board 2023 Live Physics & Chemistry Imp Question Series| Online Vs Offline Student Ashu SIr and  208K views  Streamed 7 months ago and 20k likes sir part 2"
+      },
+      {
+        "comment_id": "UgzsPl4aNZXvNHdWa2x4AaABAg",
+        "video_id": "1QNfrqfIREg",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Carbon and its Compounds Class 10th in ONE SHOT | CBSE Class 10 Science Chapter 4 | NCERT",
+        "like_count": 5,
+        "signal_score": 4.767,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Mam sabhi chapter ke chapter wise pyq and cbq le aayea \nPlease"
+      },
+      {
+        "comment_id": "UgwyRZlLxPBYeNZ8PkN4AaABAg",
+        "video_id": "NuLDhaxR3Vw",
+        "channel_title": "Science and Fun Education ",
+        "video_title": "Chemical Reactions and equations Under 10 Minute One Shot | Class 10th Science CBSE By Ashu sir",
+        "like_count": 5,
+        "signal_score": 3.767,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Vote for Science PYQ"
+      },
+      {
+        "comment_id": "UgzDApxCs4h0sAR4lW14AaABAg",
+        "video_id": "X1GCJzF86cY",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Life Processes RAPID REVISION ⚡ | Class 10 Science | Akshay Sir",
+        "like_count": 3,
+        "signal_score": 3.703,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Bhayia important questions pr banao ❤❤❤❤❤"
+      },
+      {
+        "comment_id": "UgwZapQl3rRhXyFwRG14AaABAg",
+        "video_id": "RAwXbLxUFvc",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th Chemistry 📖🔥 | All Chapters in One Video! ✅",
+        "like_count": 3,
+        "signal_score": 3.503,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "sir important question batiya"
+      },
+      {
+        "comment_id": "UgzKoYenXPSzfU4IroZ4AaABAg",
+        "video_id": "qKl4mieovu0",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Acids Bases and Salts 🔥| CLASS 10 Science | Complete Chapter | NCERT Covered | Prashant Kirad",
+        "like_count": 2,
+        "signal_score": 6.116,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Bhaiya rbse 10th class ke liye important question ka video banao"
+      },
+      {
+        "comment_id": "Ugw0sBsU3BZB7lUiDXt4AaABAg",
+        "video_id": "1QNfrqfIREg",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Carbon and its Compounds Class 10th in ONE SHOT | CBSE Class 10 Science Chapter 4 | NCERT",
+        "like_count": 2,
+        "signal_score": 4.716,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Mam please make a 20 to 30 minutes video on nomenclature with a lot of practice questions"
+      },
+      {
+        "comment_id": "Ugzz3bw_6kvvEYorAl54AaABAg",
+        "video_id": "HQXmqskiV14",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Science paper was Leaked🤫🔥| Class 10th| Prashant Kirad #shorts",
+        "like_count": 2,
+        "signal_score": 1.716,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Prashant sir state board ki bhi 11 March se exam hai or 18 ko science ka paper pls hame bhi kuch imp questions bata de Naa please 🥺🥺❤"
+      },
+      {
+        "comment_id": "Ugxk3bmr6iopzHveyY14AaABAg",
+        "video_id": "EN5yWAZhlv4",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th PHYSICS In One Video ⚛🔥 | All Chapters Explained ✅",
+        "like_count": 1,
+        "signal_score": 4.252,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Will study physics daily but my Mark s  in pre board 13.5/25 😢 pata numerical nhi banate hai sir please help"
+      },
+      {
+        "comment_id": "Ugw5mrJsxvkS1S0oNt54AaABAg",
+        "video_id": "HQXmqskiV14",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Science paper was Leaked🤫🔥| Class 10th| Prashant Kirad #shorts",
+        "like_count": 1,
+        "signal_score": 4.052,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Hello prashant bhaiya hamara exam ha 5 march ko physical education ka kya aap important question ki video bana sakta ho please class 10th ka liya"
+      },
+      {
+        "comment_id": "Ugx9ZaUm37SdkgalI0F4AaABAg",
+        "video_id": "_ltjIp73VLY",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Class 10 - Complete Science in 4 Days 🔥 || Score 80/80 in CBSE Boards 2026 || LIVE",
+        "like_count": 1,
+        "signal_score": 3.052,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Important topic with important questions sir😊"
+      },
+      {
+        "comment_id": "Ugz7m6_mVFL20ym6Aix4AaABAg",
+        "video_id": "EN5yWAZhlv4",
+        "channel_title": "PW Class 10 - UDAAN",
+        "video_title": "Complete CLASS 10th PHYSICS In One Video ⚛🔥 | All Chapters Explained ✅",
+        "like_count": 1,
+        "signal_score": 1.452,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Sir ak video only of for numerical of all chapters plz sir 🙏"
+      },
+      {
+        "comment_id": "Ugz-2_NDSYJp1TSTdTh4AaABAg",
+        "video_id": "CWgbSG5cF-A",
+        "channel_title": "BYJU'S -  Class 9 & 10",
+        "video_title": "Electric Current and Potential Difference | Electricity | Class 10 CBSE Boards | Science | BYJU'S",
+        "like_count": 0,
+        "signal_score": 7.0,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "good evening sir\nsession was amazing,,,the topic is crystal clr...thank u so much sir\npls bring more practice session and pls start maganetic effect of current soon sir"
+      },
+      {
+        "comment_id": "Ugz1YOtO6k-9jLOYM1N4AaABAg",
+        "video_id": "wE_seURZ4pQ",
+        "channel_title": "Grade booster",
+        "video_title": "Human Eye and Colourful World  Full chapter | CBSE Class 10 Science Chapter 11 | Ncert class 10",
+        "like_count": 0,
+        "signal_score": 5.0,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Thanks a lot sir this video is what we expect we need a detailed videos like this and also suggest some important questions in between the class sir please or make a new video for it sir..pls and also for 11th please sir also for 11th grades"
+      },
+      {
+        "comment_id": "UgwljpR4CVU566DwwPx4AaABAg",
+        "video_id": "FUhhtkJmrJw",
+        "channel_title": "BYJU'S -  Class 9 & 10",
+        "video_title": "Important Diagrams from Biology for Class 10 | Must watch for Boards 2023-24",
+        "like_count": 0,
+        "signal_score": 4.0,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Plz make one video on full phy syll numerical class 9 before 8"
+      },
+      {
+        "comment_id": "UgxDj-9uNvxfGQ-Uo8d4AaABAg",
+        "video_id": "urUO4hf84IY",
+        "channel_title": "LearnoHub - Class 9,10",
+        "video_title": "How do Organisms reproduce Class 10th CBSE | Part 1 - Asexual Reproduction | NCERT Chapter 7",
+        "like_count": 0,
+        "signal_score": 2.2,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Mam your teaching is to good but next time please come with some extra questions also. Thankyou ❤❤😊"
+      },
+      {
+        "comment_id": "UgzlpXOwAaa9N0m8D794AaABAg",
+        "video_id": "z-XFFjLuGL4",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "WARRIOR 2026 Science Reveal 🔥 - The OG's of Science || Class 10th Boards 2026",
+        "like_count": 0,
+        "signal_score": 1.0,
+        "books": [],
+        "question_types": [
+          "pyq"
+        ],
+        "text": "Guys I'm in class 11th and as a senior a gave a advice to you please study with this series consistently you will definitely get above 90% in your boards this is more than sufficient. Previous year by this I also get 93% ."
+      }
+    ],
+    "top_question_videos": [
+      {
+        "video_id": "2anxgj0TUgQ",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Life Processes Complete Chapter🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 6900,
+        "view_count": 18000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "J3DvsZfYEfs",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Electricity 🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 8566,
+        "view_count": 14000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "qKl4mieovu0",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Acids Bases and Salts 🔥| CLASS 10 Science | Complete Chapter | NCERT Covered | Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 5302,
+        "view_count": 13000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "DVixcZc2I4g",
+        "channel_title": "Mission JEET",
+        "title": "Class 10th Science - Complete Chemistry in One Shot🔥| Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 19929,
+        "view_count": 11686070,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "iwdChb3QZ7I",
+        "channel_title": "Mission JEET",
+        "title": "Class 10th Science - Complete Physics in One Shot🔥| Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 16085,
+        "view_count": 8900639,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "SJvDo7yd1e4",
+        "channel_title": "Mission JEET",
+        "title": "Class 10th Science - Complete Biology in One Shot🔥| Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 18127,
+        "view_count": 8146370,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "3jAz3HyCdTM",
+        "channel_title": "Science and Fun Education ",
+        "title": "Electricity One Shot with Experiment | Class 10 Physics Board Exams With Ashu Sir | Science and Fun",
+        "format_bucket": "long",
+        "duration_sec": 8630,
+        "view_count": 1815973,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "important_repeated",
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "NuLDhaxR3Vw",
+        "channel_title": "Science and Fun Education ",
+        "title": "Chemical Reactions and equations Under 10 Minute One Shot | Class 10th Science CBSE By Ashu sir",
+        "format_bucket": "long",
+        "duration_sec": 618,
+        "view_count": 1410534,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "bBQeBoh5slA",
+        "channel_title": "Science and Fun Education ",
+        "title": "Chemical Reactions and equations One Shot with Live Experiment | Class 10th Science CBSE By Ashu sir",
+        "format_bucket": "long",
+        "duration_sec": 5421,
+        "view_count": 1400310,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "-b7TM5f2Xvs",
+        "channel_title": "Science and Fun Education ",
+        "title": "Metals and Non Metals One Shot Chemistry | Class 10th Science NCERT with Live Experiment Ashu Sir",
+        "format_bucket": "long",
+        "duration_sec": 6860,
+        "view_count": 1034277,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "iZvlnDRjrhk",
+        "channel_title": "Science and Fun Education ",
+        "title": "Acid Bases and Salts One Shot Science | Class 10 Chemistry NCERT | CBSE 2023-24 | By Ashu Sir",
+        "format_bucket": "long",
+        "duration_sec": 8366,
+        "view_count": 994548,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "1QNfrqfIREg",
+        "channel_title": "PW Class 10 - UDAAN",
+        "title": "Carbon and its Compounds Class 10th in ONE SHOT | CBSE Class 10 Science Chapter 4 | NCERT",
+        "format_bucket": "long",
+        "duration_sec": 8669,
+        "view_count": 654000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "fZUFjflo4u4",
+        "channel_title": "LearnoHub - Class 9,10",
+        "title": "How do organisms reproduce Class 10 Science | CBSE Biology NCERT Chapter 8 | Sexual reproduction #2",
+        "format_bucket": "long",
+        "duration_sec": 6860,
+        "view_count": 68000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "urUO4hf84IY",
+        "channel_title": "LearnoHub - Class 9,10",
+        "title": "How do Organisms reproduce Class 10th CBSE | Part 1 - Asexual Reproduction | NCERT Chapter 7",
+        "format_bucket": "long",
+        "duration_sec": 3038,
+        "view_count": 59000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "sGgiwKB6bG8",
+        "channel_title": "Grade booster",
+        "title": "Class 10 Science | Carbon & Its Compounds Full Chapter in Animation | NCERT One Shot @Grade booster",
+        "format_bucket": "long",
+        "duration_sec": 1620,
+        "view_count": 44000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "wE_seURZ4pQ",
+        "channel_title": "Grade booster",
+        "title": "Human Eye and Colourful World  Full chapter | CBSE Class 10 Science Chapter 11 | Ncert class 10",
+        "format_bucket": "long",
+        "duration_sec": 1710,
+        "view_count": 36000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "5dePaDWpfsM",
+        "channel_title": "Science and Fun Education ",
+        "title": "Class 10 English Complete Revision 🔥 | Just 4 Days Strategy | Science and Fun",
+        "format_bucket": "micro",
+        "duration_sec": 293,
+        "view_count": 5936,
+        "books": [
+          "question_bank_sample_paper"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "cZKf4MvkDHI",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "How Do Organisms Reproduce? 🔥 Most Important Diagrams | Class 10 Science #shorts  #biology",
+        "format_bucket": "short",
+        "duration_sec": 32,
+        "view_count": 4555,
+        "books": [],
+        "question_types": [
+          "important_repeated",
+          "pyq"
+        ]
+      },
+      {
+        "video_id": "5UTLR3NhwWQ",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Complete Biology in 7 Mins 🔥 Class 10 All Chapters | Boards 2027 | Gunjan Ma’am",
+        "format_bucket": "long",
+        "duration_sec": 685,
+        "view_count": 2534,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "b-ztYIGgNvc",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "How Do Organisms Reproduce? Most Important Diagrams 🔥 | Class 10 Biology | Boards 2027 #shorts",
+        "format_bucket": "short",
+        "duration_sec": 32,
+        "view_count": 2304,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "0DH5SjOwsYw",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "These 10 Chapters Cover 98% Marks 🔥 Class 10 Science | Gunjan Ma’am",
+        "format_bucket": "long",
+        "duration_sec": 374,
+        "view_count": 1534,
+        "books": [
+          "together_with_full_marks"
+        ],
+        "question_types": [
+          "case_study",
+          "mcq_objective",
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "bT04Agj54N0",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Electricity ⚡ Most Important Concept in 60 Seconds! | Class 10 | Boards 2027  #vedantu",
+        "format_bucket": "short",
+        "duration_sec": 31,
+        "view_count": 1521,
+        "books": [],
+        "question_types": [
+          "important_repeated",
+          "trick_shortcut"
+        ]
+      },
+      {
+        "video_id": "S53rGFJKauU",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Why CBSE? 😢 2 Marks Ke Liye Itna? | Class 10 Science | Gunjan Mam",
+        "format_bucket": "micro",
+        "duration_sec": 152,
+        "view_count": 1310,
+        "books": [
+          "ncert",
+          "question_bank_sample_paper"
+        ],
+        "question_types": [
+          "hots_tricky",
+          "important_repeated",
+          "practice_extra_numericals",
+          "sample_paper_exam"
+        ]
+      },
+      {
+        "video_id": "K6yghucvLr4",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Life Processes One Shot 🔥 Class 10 Science Ch 5 | Gunjan Ma’am",
+        "format_bucket": "long",
+        "duration_sec": 8234,
+        "view_count": 1238,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "I_G6F0-L9zg",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Chemical Reactions and Equations | Rapid Revision | Class 10 Ch 1 | Gunjan Sharma",
+        "format_bucket": "long",
+        "duration_sec": 1025,
+        "view_count": 1130,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "o8PrDLfh9U8",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "How do Organisms Reproduce? | One Shot | Class 10 | Chapter 7 | Gunjan Ma’am",
+        "format_bucket": "long",
+        "duration_sec": 4830,
+        "view_count": 1076,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "xGPqoVyngk8",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Complete Physics in 5 Mins ⚡ Electricity to Magnetic Effects | Class 10 Boards 2027 | Gunjan Ma’am",
+        "format_bucket": "micro",
+        "duration_sec": 277,
+        "view_count": 998,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "Fd1snU-nH-8",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Is the the Hardest Question in CBSE Class 10 Science? (Solved) by Gunjan Mam",
+        "format_bucket": "micro",
+        "duration_sec": 260,
+        "view_count": 865,
+        "books": [
+          "ncert",
+          "together_with_full_marks"
+        ],
+        "question_types": [
+          "hots_tricky",
+          "important_repeated",
+          "practice_extra_numericals"
+        ]
+      },
+      {
+        "video_id": "4W7TEJ2nZHI",
+        "channel_title": "Grade booster",
+        "title": "Digestion in Mouth & Stomach 🍽️ | Class 10 Biology in 60 Seconds #shorts #shorts",
+        "format_bucket": "short",
+        "duration_sec": 45,
+        "view_count": 0,
+        "books": [],
+        "question_types": [
+          "trick_shortcut"
+        ]
+      }
+    ],
+    "untagged_high_demand_requests": [
+      {
+        "comment_id": "UgyQQTG5lN5cO64vYfR4AaABAg",
+        "video_id": "gQ-X9wV8TXQ",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 27000,
+        "signal_score": 9.447,
+        "text": "Next One Shot kis chapter ka chahiye comment krke bata dena🔥"
+      },
+      {
+        "comment_id": "UgxKpvyjAIzw2iJi7mJ4AaABAg",
+        "video_id": "iwdChb3QZ7I",
+        "channel_title": "Mission JEET",
+        "like_count": 21000,
+        "signal_score": 7.983,
+        "text": "Jai shri pk bhaiya\n\nEdit: pk bhaiya ki jai karne par 20k likes?💀😅😂"
+      },
+      {
+        "comment_id": "UgzLM1zIJNY2Z_g8hnl4AaABAg",
+        "video_id": "SAXatrflKNs",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 18000,
+        "signal_score": 7.883,
+        "text": "Are you Ready for it?🔥"
+      },
+      {
+        "comment_id": "UgyJfzv0SovQLjfwlAl4AaABAg",
+        "video_id": "8Rwv2hvdZFo",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 10000,
+        "signal_score": 8.6,
+        "text": "Dear prashant bhiya this is my fellings for u                                                                                                                                                                                                                                           "
+      },
+      {
+        "comment_id": "UgyxDS2EvjWhHLu_2nV4AaABAg",
+        "video_id": "DVixcZc2I4g",
+        "channel_title": "Mission JEET",
+        "like_count": 10000,
+        "signal_score": 7.5,
+        "text": "Anyone here at 7am 25 feb? I hope sabka paper accha jaae aur acche marks aaye 🙏 except those who don't like , dont take risk 😉"
+      },
+      {
+        "comment_id": "UgyojtZ1x0sYnLO63rt4AaABAg",
+        "video_id": "eNof6E4MLpI",
+        "channel_title": "Mission JEET",
+        "like_count": 7500,
+        "signal_score": 9.913,
+        "text": "Pdf Link - https://drive.google.com/file/d/1KHoXXsNOdnzoPmNj56mXyQy92MBo39hc/view?usp=sharing"
+      },
+      {
+        "comment_id": "UgyPc41TQFGw0bndIhd4AaABAg",
+        "video_id": "J3DvsZfYEfs",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 7200,
+        "signal_score": 7.786,
+        "text": "All formulas and si units of electricity\r\n1) I = Q/t\r\n2) Q = ne\r\n3) V = W/Q\r\n4) V = IR\r\n5) R = Rho  x  L/A\r\n6)Resistance in Series: Rs = R1 + R2 + R3\r\n7)Resistance in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 (» Reciprocal of R1+R2+R3)\r\n8)H = V  ×  Q\r\n    i) H = VIt\r\n    ii) H = I²Rt\r\n"
+      },
+      {
+        "comment_id": "UgwH_OxzYqRIZmx6XiF4AaABAg",
+        "video_id": "DVixcZc2I4g",
+        "channel_title": "Mission JEET",
+        "like_count": 6800,
+        "signal_score": 6.749,
+        "text": "Attendance Please!! 23 Feb viewers 😂\n\nMay everyone get 100/100 in science 😊."
+      },
+      {
+        "comment_id": "UgzshsHlpDmkm1zDE7t4AaABAg",
+        "video_id": "DVixcZc2I4g",
+        "channel_title": "Mission JEET",
+        "like_count": 6500,
+        "signal_score": 7.219,
+        "text": "WHO IS WATCHING ON 22 FEBUARY 2026 IN 5 PM\r\n💀💀💀💀☠☠☠☠\r\nEDIT: SAARE LEGENDS AA GAYE, 30 MINUTES KE ANDAR SAARE LOG AA GAYE WAAH, ISSE PATA CHALTA HAI SAB KE SAB SCIENCE KA EXAM FODNA CHAHTE HAI. 🎉🎉🎉🎉\nedit 2:KISKA KISKA KHATAM HOGAYA CHEM??"
+      },
+      {
+        "comment_id": "UgynK0GemtX1bIYIXK94AaABAg",
+        "video_id": "DVixcZc2I4g",
+        "channel_title": "Mission JEET",
+        "like_count": 5100,
+        "signal_score": 7.061,
+        "text": "Anyone else also watching this instead of bio live class? 😭"
+      },
+      {
+        "comment_id": "Ugy7YlqW5S6r7z8b2C54AaABAg",
+        "video_id": "3jAz3HyCdTM",
+        "channel_title": "Science and Fun Education ",
+        "like_count": 4000,
+        "signal_score": 7.403,
+        "text": "All Formulas of Electricity:\r\n1) I = Q/t\r\n2) Q = ne\r\n3) V = W/Q\r\n4) V = IR\r\n5) R = Rho  x  L/A\r\n6)Resistance in Series: Rs = R1 + R2 + R3\r\n7)Resistance in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 (» Reciprocal of R1+R2+R3)\r\n8)H = V  ×  Q\r\n    i) H = VIt\r\n    ii) H = I²Rt\r\n    iii) H ="
+      },
+      {
+        "comment_id": "UgyMXjIMW66xcNg3zGd4AaABAg",
+        "video_id": "DVixcZc2I4g",
+        "channel_title": "Mission JEET",
+        "like_count": 2000,
+        "signal_score": 6.452,
+        "text": "Anyone at 11 AM on 24th Feb LITERALLY THE DAY BEFORE BOARDS???💀\r\n 7K likes  = 99%+\nEdit 1: wow manifesting for those 837 people who liked!!\nEdit 2: TYSM guys hope u all score it!!!"
+      },
+      {
+        "comment_id": "Ugw7wJnQXyOVR1ZvRKF4AaABAg",
+        "video_id": "gQ-X9wV8TXQ",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 2000,
+        "signal_score": 6.452,
+        "text": "Anyone in September 2026?"
+      },
+      {
+        "comment_id": "Ugx3lbAV17SNocJkn-h4AaABAg",
+        "video_id": "gQ-X9wV8TXQ",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1600,
+        "signal_score": 7.607,
+        "text": "*Next chapter Life process \nAnd I am from aarbham batch* ❤❤❤\nVote For Life process 👇👇"
+      },
+      {
+        "comment_id": "Ugwf737IfUcjo3ZfV114AaABAg",
+        "video_id": "SAXatrflKNs",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1600,
+        "signal_score": 6.307,
+        "text": "Chemistry Maha Marathon Live Link👇\"Notification ON krlo\"🔥\nhttps://youtube.com/live/0qNiPVxTtjs?feature=share"
+      },
+      {
+        "comment_id": "UgzpuE4S2NZ7N2a5O6V4AaABAg",
+        "video_id": "iwdChb3QZ7I",
+        "channel_title": "Mission JEET",
+        "like_count": 1500,
+        "signal_score": 6.265,
+        "text": "Anyone at 8:00 a.m??\n🎀🩷🪄🥲"
+      },
+      {
+        "comment_id": "UgzwJR88g8jPQD_qxex4AaABAg",
+        "video_id": "gQ-X9wV8TXQ",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1200,
+        "signal_score": 6.819,
+        "text": "LET SHOW ARAMBH POWER \nMARK ATTENDENCE HERE PLEASE....❤\n\nEdit:this much like I can't believe thanks but don't stop here who all visit please like🙂"
+      },
+      {
+        "comment_id": "UgzNwvrVmpN25I2Xv2R4AaABAg",
+        "video_id": "iwdChb3QZ7I",
+        "channel_title": "Mission JEET",
+        "like_count": 1200,
+        "signal_score": 6.119,
+        "text": "Any one after 9:00 am ?❤"
+      },
+      {
+        "comment_id": "UgwCIQXK3REnkEUfhiJ4AaABAg",
+        "video_id": "2anxgj0TUgQ",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1100,
+        "signal_score": 8.363,
+        "text": "Sir please control coordination kardo😢😢😢\nVote for control and coordination😅"
+      },
+      {
+        "comment_id": "UgxG-dpUvcMOkkasyyN4AaABAg",
+        "video_id": "eNof6E4MLpI",
+        "channel_title": "Mission JEET",
+        "like_count": 1100,
+        "signal_score": 7.163,
+        "text": "10k likes =  very easy set 😅\nJay maa Saraswati \n\nPlease don't take risk."
+      },
+      {
+        "comment_id": "UgzSW3FVUXlsuvF2BK54AaABAg",
+        "video_id": "DVixcZc2I4g",
+        "channel_title": "Mission JEET",
+        "like_count": 1100,
+        "signal_score": 6.063,
+        "text": "Anyone watching on 23rd Feb ?? ....Gudd luckk for sci exammm❤️🧿 Bhole baba bless everyone...Nd sbke 100/100 Aaye... including mee😁"
+      },
+      {
+        "comment_id": "Ugzd2ThI8WIjlezBD9d4AaABAg",
+        "video_id": "qKl4mieovu0",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1100,
+        "signal_score": 6.063,
+        "text": "Anyone in December? I wish all you will get 95+ in your boards exam!!|| 🫶💗🎀"
+      },
+      {
+        "comment_id": "UgyA-MskeDrua7ygF1J4AaABAg",
+        "video_id": "xVeSLEU_Zyc",
+        "channel_title": "Mission JEET",
+        "like_count": 1000,
+        "signal_score": 8.601,
+        "text": "Pdf Link - https://drive.google.com/file/d/19aqmhG12UclNBozaSuFBuY8w_TRApQMn/view?usp=drive_link"
+      },
+      {
+        "comment_id": "UgzCXtJ8l-b2u8LfjJt4AaABAg",
+        "video_id": "0jCPXCQyev4",
+        "channel_title": "Magnet Brains",
+        "like_count": 1000,
+        "signal_score": 7.201,
+        "text": "0:00 Introduction\r\n22:07 Do Organisms Create Exact Copies of Themselves? \r\n40:31 Variation \r\n50: 48 Modes of Reproduction \r\n1:02:48 Asexual Reproduction\r\n1:03:44 Modes of Asexual Reproduction\r\n1:52:47 Vegetative Propagation (Natural)\r\n2:07:50 Vegetative Propagation (Artificial)\r\n"
+      },
+      {
+        "comment_id": "UgxRR6RJLIxlVsE8o-t4AaABAg",
+        "video_id": "DVixcZc2I4g",
+        "channel_title": "Mission JEET",
+        "like_count": 1000,
+        "signal_score": 6.001,
+        "text": "Who is watching chemistry lecture instead of physics lecture? 🥲\n\n\n\nOMG 1k   mmy mai famous ho gai 😅"
+      }
+    ]
+  }
+}

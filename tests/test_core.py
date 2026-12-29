@@ -927,6 +927,34 @@ class ScienceTrackConfigTests(unittest.TestCase):
             self.assertFalse(matches_track(f"Class {c} Political Science Chapter 1", g, s, o, ex))
             self.assertFalse(matches_track(f"Class {c} ICSE Physics Chapter 1", g, s, o, ex))
 
+class ChannelGapsAndReportTests(unittest.TestCase):
+    def test_channel_gaps_maps_ganita_manjari_and_formats(self):
+        from src.channel_gaps import analyze_channel_gaps
+        root = Path(__file__).resolve().parent.parent
+        tracks_cfg = yaml.safe_load((root / "config" / "tracks.yaml").read_text(encoding="utf-8"))["tracks"]
+        chapters_cfg = yaml.safe_load((root / "config" / "chapters.yaml").read_text(encoding="utf-8"))["tracks"]
+        catalog = {
+            "handle": "@motionpadhai",
+            "playlists": [{"id": "PL1", "title": "Class 9 Maths Chapter 1: Orienting Yourself (Coordinate Geometry) | NCERT Ganita Manjari"}],
+            "videos": [
+                {"id": "v1", "title": "Coordinates Quick Practice & Test Intro | Class 9 Maths Ch 1 L08", "duration": 58},
+                {"id": "v2", "title": "Class 9 Maths Ch 2 One-Shot Revision | Linear Polynomials", "duration": 596},
+            ],
+            "shorts": [{"id": "s1", "title": "Distance Between Two Points | Class 9 Maths #shorts"}],
+        }
+        res = analyze_channel_gaps(
+            catalog,
+            tracks_cfg=tracks_cfg,
+            chapters_cfg=chapters_cfg,
+            exports_root=root / "data" / "exports",
+        )
+        self.assertEqual(res["summary"]["chapters_covered"], 2)
+        cg = next(c for c in res["chapters"] if c["track_id"] == "class_9_maths" and c["chapter_slug"] == "coordinate_geometry")
+        self.assertEqual(cg["formats"]["quick_test"], 1)
+        self.assertEqual(cg["formats"]["short"], 1)
+        poly = next(c for c in res["chapters"] if c["track_id"] == "class_9_maths" and c["chapter_slug"] == "polynomials")
+        self.assertEqual(poly["formats"]["one_shot"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()

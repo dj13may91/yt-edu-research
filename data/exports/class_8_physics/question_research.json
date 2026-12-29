@@ -1,0 +1,1171 @@
+{
+  "track_id": "class_8_physics",
+  "generated_at": "2026-12-29T09:04:22+00:00",
+  "overview": {
+    "channels_with_videos": 9,
+    "videos_scanned": 44,
+    "formats": {
+      "long": 42,
+      "micro": 0,
+      "short": 2
+    },
+    "transcripts_scanned": 0,
+    "comments_scanned": 766,
+    "video_signal_rows": 21,
+    "comment_signal_rows": 29
+  },
+  "books_summary": [
+    {
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "supply_videos": 16,
+      "supply_explicit_meta": 16,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 15,
+        "micro": 0,
+        "short": 1
+      },
+      "supply_channels": 5,
+      "supply_views": 7264586,
+      "demand_comments": 10,
+      "demand_requests": 7,
+      "demand_request_likes": 25,
+      "autocomplete_hits": 0,
+      "gap_score": 4.93
+    },
+    {
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 1
+      },
+      "supply_channels": 1,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    }
+  ],
+  "question_types_summary": [
+    {
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "supply_videos": 2,
+      "supply_explicit_meta": 2,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 2,
+      "supply_views": 522406,
+      "demand_comments": 2,
+      "demand_requests": 1,
+      "demand_request_likes": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 1.45
+    },
+    {
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 3,
+      "demand_requests": 2,
+      "demand_request_likes": 10,
+      "autocomplete_hits": 20,
+      "gap_score": 31.6
+    },
+    {
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 7,
+      "demand_requests": 2,
+      "demand_request_likes": 1204,
+      "autocomplete_hits": 14,
+      "gap_score": 31.44
+    },
+    {
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 3,
+      "demand_requests": 1,
+      "demand_request_likes": 28,
+      "autocomplete_hits": 0,
+      "gap_score": 7.05
+    },
+    {
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "slug": "olympiad_foundation",
+      "label": "Olympiad / JEE / NEET Foundation",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 2,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 2,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    }
+  ],
+  "channel_matrix": [
+    {
+      "channel_id": "UC0CrfC0KPA4zWwRBLVVsJcg",
+      "channel_title": "PW Class 8 ",
+      "videos_total": 6,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 1
+      },
+      "views_total": 1725000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 1
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "channel_title": "Next Toppers Juniors",
+      "videos_total": 6,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 1
+      },
+      "views_total": 955973,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 4
+        },
+        {
+          "slug": "together_with_full_marks",
+          "label": "Together With / Full Marks / Evergreen",
+          "videos": 1
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 11437293,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 5821568,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 1114000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 5
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 819000,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
+      "channel_title": "NCERT TUTORIAL 6,7 and 8",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 600000,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 288700,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCUDn71vKyDmdfZY10qBOlcw",
+      "channel_title": "Prashant Kirad Juniors",
+      "videos_total": 2,
+      "formats": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 1019000,
+      "top_books": [],
+      "top_question_types": []
+    }
+  ],
+  "chapter_matrix": [
+    {
+      "chapter_slug": "chemical_effects_electric_current",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "force_and_pressure",
+      "books": {
+        "ncert": 8
+      },
+      "question_types": {
+        "ncert_exercise": 2
+      }
+    },
+    {
+      "chapter_slug": "friction",
+      "books": {
+        "ncert": 2
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "light",
+      "books": {
+        "ncert": 4,
+        "together_with_full_marks": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "sound",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    }
+  ],
+  "autocomplete_demand": {
+    "captured_at": "2026-12-29T09:04:22+00:00",
+    "base_query": "class 8 physics",
+    "queries": [
+      {
+        "query": "class 8 physics important questions",
+        "suggestions": [
+          "class 8 physics important questions",
+          "class 8 physics important questions onam exam",
+          "class 8 physics important questions eduport",
+          "class 8 physics important questions for christmas exam",
+          "class 8 physics important questions chapter 1",
+          "8th class physics important questions",
+          "8th class physics important questions for sa1",
+          "8th class physics important questions 2026",
+          "class 8 physics pressure important questions",
+          "class 8 nmms physics important questions"
+        ]
+      },
+      {
+        "query": "class 8 physics ncert exemplar",
+        "suggestions": [
+          "class 12 physics chapter 8 ncert exemplar solutions"
+        ]
+      },
+      {
+        "query": "class 8 physics rd sharma",
+        "suggestions": []
+      },
+      {
+        "query": "class 8 physics rs aggarwal",
+        "suggestions": []
+      },
+      {
+        "query": "class 8 physics mcq",
+        "suggestions": [
+          "class 8 physics mcq questions",
+          "class 9 chapter 8 physics mcqs",
+          "chapter 8 class 11 physics mcqs",
+          "class 10 physics chapter 8 mcq",
+          "class 12 physics chapter 8 mcq questions",
+          "class 9 physics unit 8 mcqs",
+          "class 11 physics chapter 8 mcq",
+          "class 11 physics unit 8 mcqs",
+          "ch 8 physics class 12 mcq",
+          "class 11 physics chapter 8 mcq solve"
+        ]
+      },
+      {
+        "query": "class 8 physics case study questions",
+        "suggestions": [
+          "class 8 science case based questions"
+        ]
+      },
+      {
+        "query": "class 8 physics sample paper",
+        "suggestions": [
+          "class 8 physics question paper",
+          "class 8 physics question paper answer key",
+          "class 8 physics question paper onam exam",
+          "class 8 physics question paper malayalam medium",
+          "class 8 physics question paper discussion",
+          "class 8 physical science question paper",
+          "8th class physics question paper",
+          "8th class physics model paper",
+          "8th class physics question paper sa1",
+          "8th class physics question paper 2025"
+        ]
+      },
+      {
+        "query": "class 8 physics extra questions",
+        "suggestions": [
+          "class 8 physics important questions",
+          "class 8 physics important questions onam exam",
+          "class 8 physics important questions eduport",
+          "class 8 physics important questions for christmas exam",
+          "class 8 physics important questions chapter 1",
+          "8th class physics important questions",
+          "8th class physics important questions for sa1",
+          "8th class physics important questions 2026",
+          "class 8 physics pressure important questions",
+          "class 8 nmms physics important questions"
+        ]
+      },
+      {
+        "query": "class 8 physics hots questions",
+        "suggestions": [
+          "class 8 physics questions and answers"
+        ]
+      },
+      {
+        "query": "class 8 physics previous year questions",
+        "suggestions": [
+          "class 8 physics previous year question paper",
+          "class 8 physics previous year question paper onam exam",
+          "8th class physics last year question paper",
+          "class 8 physics question paper discussion"
+        ]
+      },
+      {
+        "query": "best book for class 8 physics",
+        "suggestions": [
+          "best physics book for class 8"
+        ]
+      },
+      {
+        "query": "class 8 physics best reference book",
+        "suggestions": [
+          "class 8 best reference book",
+          "best reference book for class 8 science",
+          "class 9th physics best reference book"
+        ]
+      },
+      {
+        "query": "class 8 physics which book is best",
+        "suggestions": [
+          "best physics book for class 8",
+          "class 8 science reference book",
+          "best reference book for class 8 science"
+        ]
+      }
+    ],
+    "book_suggestion_hits": {
+      "ncert_exemplar": 1,
+      "question_bank_sample_paper": 1
+    },
+    "question_type_suggestion_hits": {
+      "important_repeated": 20,
+      "sample_paper_exam": 14,
+      "mcq_objective": 10,
+      "pyq": 2,
+      "case_study": 1
+    }
+  },
+  "evidence": {
+    "top_book_and_question_requests": [
+      {
+        "comment_id": "UgwVlyNbZAxDQWo0SK14AaABAg",
+        "video_id": "EBrTvUcbhGo",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Light Science Class 8 || Complete Chapter In 15 Minutes 🎯",
+        "like_count": 15,
+        "signal_score": 4.606,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Vote for old ncert in adi sir priyanshu sir ankita mam \n👇"
+      },
+      {
+        "comment_id": "UgzSQvi-Ps4zGY_lWB14AaABAg",
+        "video_id": "_1FvyeXCx_Y",
+        "channel_title": "NCERT TUTORIAL 6,7 and 8",
+        "video_title": "Sound - Class 8 Science Chapter 10 [Full Chapter]",
+        "like_count": 4,
+        "signal_score": 2.048,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Sir class 8 ncert books se geography padahiye please"
+      },
+      {
+        "comment_id": "UgwGfQWQ301GZ9KFmbp4AaABAg",
+        "video_id": "fIhjFWk5P1Y",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Exploring Forces Class 8 || NEW NCERT || Science || Complete Chapter",
+        "like_count": 3,
+        "signal_score": 2.903,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "I didn't actually understand what shes trying to say, I mean you're kind of confusing us with your own weird examples. The ncert book has way better explanation, this just leaves me with fog in my mind."
+      },
+      {
+        "comment_id": "UgwbHi7B-BoD6W-sVDx4AaABAg",
+        "video_id": "EBrTvUcbhGo",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Light Science Class 8 || Complete Chapter In 15 Minutes 🎯",
+        "like_count": 2,
+        "signal_score": 4.516,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "mam aase new NCERT bhi karao...plz"
+      },
+      {
+        "comment_id": "UgxqtibpLw2RcyiM8oF4AaABAg",
+        "video_id": "FJdSxykt-58",
+        "channel_title": "Concept Corridor",
+        "video_title": "Class 8 Science Chapter 11 | Light, Mirrors and Lenses | Complete NCERT Q&A | Score 100%",
+        "like_count": 1,
+        "signal_score": 4.452,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ],
+        "text": "Ma'am  pls upload science ncert solution  of ch 7 pressure  winds storms pls pls pls pls pls pls ma'am  my exam is on Monday"
+      },
+      {
+        "comment_id": "UgwVc24_dOFRRYZEW_14AaABAg",
+        "video_id": "EBrTvUcbhGo",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Light Science Class 8 || Complete Chapter In 15 Minutes 🎯",
+        "like_count": 0,
+        "signal_score": 2.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Exam express for old ncert ka time table"
+      },
+      {
+        "comment_id": "UgwD0wpX-tm5XD3XtLp4AaABAg",
+        "video_id": "1BaLB_qhNfk",
+        "channel_title": "Prashant Kirad Juniors",
+        "video_title": "Exploring Forces 🔥 | Chapter 5 | Class 8th Science - One Shot | Prashant Kirad",
+        "like_count": 0,
+        "signal_score": 2.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Bhaiya please chapter 9 the amazing world NCERT grade 8 chapter Le Lo bhaiya Kyunki Tuesday ko science exam hai Kuchh Nahin Aata 17/11/ 2026 exam hai bhaiya please chapter 9th learn other ways in world"
+      },
+      {
+        "comment_id": "UgxigSxzCVNLDPgpBt54AaABAg",
+        "video_id": "gOb0tjuG-rc",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Light in One Shot | Physics - Class 8th | Umang | Physics Wallah",
+        "like_count": 1200,
+        "signal_score": 6.119,
+        "books": [],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Annual exam se phle kon kon dekh rha h??😂"
+      },
+      {
+        "comment_id": "UgwZO4eKBBF0nJBu4A54AaABAg",
+        "video_id": "8xsLE8uJC_g",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Force and Pressure in One Shot | Physics - Class 8th | Umang | Physics Wallah",
+        "like_count": 28,
+        "signal_score": 4.594,
+        "books": [],
+        "question_types": [
+          "practice_extra_numericals"
+        ],
+        "text": "Juniors!!!! Ur senior here!!! I truly recommend this lecture as this lecture helped me get 94% in science! ill tell u all that physics me Examples and numericals bohot imp hote hai to vo acche se krlena!"
+      },
+      {
+        "comment_id": "UgymMivl0w-5uNJ4fjp4AaABAg",
+        "video_id": "EBrTvUcbhGo",
+        "channel_title": "PW Class 8 ",
+        "video_title": "Light Science Class 8 || Complete Chapter In 15 Minutes 🎯",
+        "like_count": 9,
+        "signal_score": 2.5,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Ma'am plz imp questions bta dijye..mere pre boards next week se hein"
+      },
+      {
+        "comment_id": "UgwIE8bQUkYYwLv8D7h4AaABAg",
+        "video_id": "eCTnAyc9m3k",
+        "channel_title": "Physics Wallah Foundation",
+        "video_title": "Sound in One Shot | Physics - Class 8th | Umang | Physics Wallah",
+        "like_count": 4,
+        "signal_score": 3.048,
+        "books": [],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Sir, our final exam will be start from the mid of February because of elections. So sir can you explain the chapter firstly that comes in final term."
+      },
+      {
+        "comment_id": "UgwLC7Q6VKCB9ZxihCV4AaABAg",
+        "video_id": "OEa1UUyVCBA",
+        "channel_title": "Next Toppers Juniors",
+        "video_title": "🚨Ye Topics Kar Lo!! LIGHT Chapter Mein Full Marks Pakke💯#science #class8 #cbse #ncert #clss8science #shorts",
+        "like_count": 1,
+        "signal_score": 3.252,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Vote for Maths part 2 chapter-2 important questions"
+      }
+    ],
+    "top_question_videos": [
+      {
+        "video_id": "g1kMb7DTIuM",
+        "channel_title": "Magnet Brains",
+        "title": "Force and Pressure Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 11",
+        "format_bucket": "long",
+        "duration_sec": 2905,
+        "view_count": 2541756,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "v80neRqgK3o",
+        "channel_title": "Magnet Brains",
+        "title": "Friction Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 12",
+        "format_bucket": "long",
+        "duration_sec": 1871,
+        "view_count": 1817751,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "xDoHlk8vJFs",
+        "channel_title": "Magnet Brains",
+        "title": "Force and Pressure - Full Chapter Explanation & NCERT Solutions | Class 8 Science Chapter 11",
+        "format_bucket": "long",
+        "duration_sec": 41877,
+        "view_count": 503406,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "fIhjFWk5P1Y",
+        "channel_title": "PW Class 8 ",
+        "title": "Exploring Forces Class 8 || NEW NCERT || Science || Complete Chapter",
+        "format_bucket": "long",
+        "duration_sec": 1753,
+        "view_count": 419000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "ViGNcJlE1OI",
+        "channel_title": "Next Toppers Juniors",
+        "title": "Class 8 Science Chapter 6 | Pressure, Winds, Storms, & Cyclones l One Shot | New NCERT l NextToppers",
+        "format_bucket": "long",
+        "duration_sec": 4925,
+        "view_count": 307808,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "abhIqzYjxHs",
+        "channel_title": "Next Toppers Juniors",
+        "title": "Class 8 Science Chapter 5 | Exploring Forces l One Shot | New NCERT l Next Toppers",
+        "format_bucket": "long",
+        "duration_sec": 4948,
+        "view_count": 274589,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "ntADcmklFwE",
+        "channel_title": "Mannu Ka Gyan Science",
+        "title": "Force and Pressure Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 8",
+        "format_bucket": "long",
+        "duration_sec": 1574,
+        "view_count": 269000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "apv30D1Ervc",
+        "channel_title": "Mannu Ka Gyan Science",
+        "title": "Sound Full Chapter Class 8 Science | Class 8 Sound | NCERT Science Class 8 Chapter 10",
+        "format_bucket": "long",
+        "duration_sec": 1412,
+        "view_count": 254000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "oisfZckPX8Q",
+        "channel_title": "Mannu Ka Gyan Science",
+        "title": "Light Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 13",
+        "format_bucket": "long",
+        "duration_sec": 2041,
+        "view_count": 242000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "rSvbuBnSqeo",
+        "channel_title": "Mannu Ka Gyan Science",
+        "title": "Chemical Effects of Electric Current Full Chapter Class 8 Science | NCERT Science Class 8 Chapter 11",
+        "format_bucket": "long",
+        "duration_sec": 1054,
+        "view_count": 213000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "lv00PCHa_HE",
+        "channel_title": "Next Toppers Juniors",
+        "title": "Class 8 Science Chapter 10 | Light – Mirrors and Lenses | One Shot l  CBSE New NCERT",
+        "format_bucket": "long",
+        "duration_sec": 4108,
+        "view_count": 191576,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "wxS_YYJqdOY",
+        "channel_title": "Mannu Ka Gyan Science",
+        "title": "Friction Full Chapter Class 8 Science | Class 8 Friction | NCERT Science Class 8 Chapter 9",
+        "format_bucket": "long",
+        "duration_sec": 1019,
+        "view_count": 136000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "zlkU6COTXCY",
+        "channel_title": "Concept Corridor",
+        "title": "Exploring Forces in One Shot | Chapter 5 | Class 8 science | New NCERT Curiosity",
+        "format_bucket": "long",
+        "duration_sec": 4925,
+        "view_count": 72000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "h0ajV9wgYwU",
+        "channel_title": "Concept Corridor",
+        "title": "Class 8 Science Chapter 5 NCERT Solutions | Exploring Forces | All Questions & Activities | 2026-27",
+        "format_bucket": "long",
+        "duration_sec": 1035,
+        "view_count": 19000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "FJdSxykt-58",
+        "channel_title": "Concept Corridor",
+        "title": "Class 8 Science Chapter 11 | Light, Mirrors and Lenses | Complete NCERT Q&A | Score 100%",
+        "format_bucket": "long",
+        "duration_sec": 1021,
+        "view_count": 3700,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "OEa1UUyVCBA",
+        "channel_title": "Next Toppers Juniors",
+        "title": "🚨Ye Topics Kar Lo!! LIGHT Chapter Mein Full Marks Pakke💯#science #class8 #cbse #ncert #clss8science #shorts",
+        "format_bucket": "short",
+        "duration_sec": 45,
+        "view_count": 0,
+        "books": [
+          "ncert",
+          "together_with_full_marks"
+        ],
+        "question_types": []
+      }
+    ],
+    "untagged_high_demand_requests": [
+      {
+        "comment_id": "UgwNSyVYIbMaGnD1d4h4AaABAg",
+        "video_id": "1BaLB_qhNfk",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 372,
+        "signal_score": 5.358,
+        "text": "Bhaiyaaa thankk you yaar just a day after mera science paper hai 🫠\nThis 8th batch is soo lucky ki PK bhaiya 8th ko padhaa rhe! Who agrees?🎉"
+      },
+      {
+        "comment_id": "UgzsR4VhfIWda4gN7PB4AaABAg",
+        "video_id": "b05uHcyK-Xw",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 312,
+        "signal_score": 8.043,
+        "text": "Here are some key facts about the chemical effects of electric current:\nWhat happens?\n * When an electric current is passed through a conducting solution (called an electrolyte), it causes chemical reactions.\n * These reactions can lead to several observable effects:\n   * Gas bub"
+      },
+      {
+        "comment_id": "UgxZNeR17Kyh44iiItV4AaABAg",
+        "video_id": "8xsLE8uJC_g",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 300,
+        "signal_score": 6.918,
+        "text": "Q. 1-ANS =Pull \nQ. 2 - ANS = Shape \nQ. 3 - ANS = Muscular force\nDone.....  Thank you sir  teaching us 💖"
+      },
+      {
+        "comment_id": "UgwSfPtNhyAfl3DeJe94AaABAg",
+        "video_id": "vuexMdAwCNQ",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 201,
+        "signal_score": 6.258,
+        "text": "Bhaiya please chapter 9 the Amazing World of solutes solvents and solutions \n \nVote for chapter 9 \n👇👇"
+      },
+      {
+        "comment_id": "UgyZ4ucd8KYSl0rttEF4AaABAg",
+        "video_id": "vuexMdAwCNQ",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 144,
+        "signal_score": 9.642,
+        "text": "sir please provide notes of this ch🙏🙏🙏🙏🙏🙏🙏🙏🙏who are agree\n\n👇"
+      },
+      {
+        "comment_id": "UgwZRR4TF0qsyvk3B414AaABAg",
+        "video_id": "vuexMdAwCNQ",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 85,
+        "signal_score": 3.902,
+        "text": "Please sir ch 8 also because tomorrow is my science term 1 exam 😢"
+      },
+      {
+        "comment_id": "UgzjKW-UhFz6_F2C-894AaABAg",
+        "video_id": "8xsLE8uJC_g",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 71,
+        "signal_score": 4.786,
+        "text": "Q 1_Ans_pull\nQ2_Ans_shape\nQ 3 Ans_muscular force❤"
+      },
+      {
+        "comment_id": "UgzFkaPdN2iaHtURwch4AaABAg",
+        "video_id": "vuexMdAwCNQ",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 65,
+        "signal_score": 7.729,
+        "text": "YOU ARE THE GOAT BRO. This took my teacher a month to teach and i still didn't understand but you said it so clearly that i understood everything in an hour"
+      },
+      {
+        "comment_id": "UgxqbaFtczyGHqsOZ4p4AaABAg",
+        "video_id": "vuexMdAwCNQ",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 61,
+        "signal_score": 3.689,
+        "text": "bhaiya maths bhi padau na class 8 aisi channel pa lau Path 2 ki book ka lecture pls kon kon chata hai maths ka bhi lecture lay"
+      },
+      {
+        "comment_id": "UgynZdCROvzMrD0a5sl4AaABAg",
+        "video_id": "8xsLE8uJC_g",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 51,
+        "signal_score": 7.174,
+        "text": "Such an amazing lecture sir \nU clear  all the concept in a different way\nWhen alok sir is here there is no fear \nWaiting for the next lecture \n♥ ♥"
+      },
+      {
+        "comment_id": "Ugxkjq1Kv1f9stL-J-Z4AaABAg",
+        "video_id": "eCTnAyc9m3k",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 46,
+        "signal_score": 4.008,
+        "text": "December 2025 ??"
+      },
+      {
+        "comment_id": "UgzlYskt0FFpZDkhUbl4AaABAg",
+        "video_id": "8xsLE8uJC_g",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 44,
+        "signal_score": 4.48,
+        "text": "in:yt: the award for explain force and pressure this well will goes to :medal-yellow-first-red::medal-yellow-first-red::medal-yellow-first-red::medal-yellow-first-red::medal-yellow-first-red::medal-yellow-first-red::medal-yellow-first-red:ALOK CHOUBEY sir"
+      },
+      {
+        "comment_id": "UgzgCf5r6v-bRWe1B0l4AaABAg",
+        "video_id": "vuexMdAwCNQ",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 41,
+        "signal_score": 5.235,
+        "text": "Bhaiya please The Amazing World of solutes , solvents ,and Solutions\nVote for this Chapter \n👇"
+      },
+      {
+        "comment_id": "Ugx-LOhyJCKjCBwE2Jl4AaABAg",
+        "video_id": "vuexMdAwCNQ",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 40,
+        "signal_score": 4.919,
+        "text": "Sir you are very fast though 😊🎉 Tommorow my exams will start just tomorrow"
+      },
+      {
+        "comment_id": "UgwWxn-ynMYK6bFqyvh4AaABAg",
+        "video_id": "8xsLE8uJC_g",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 38,
+        "signal_score": 4.387,
+        "text": "Q.1 - ANS =Pull\r\nQ.2-ANS=Shape\r\nQ.3-ANS=Muscular ForceQ.1 - ANS =Pull\r\nQ.2-ANS=Shape\r\nQ.3-ANS=Muscular Force"
+      },
+      {
+        "comment_id": "UgxZPAbaGIiRH7fwmE14AaABAg",
+        "video_id": "EBrTvUcbhGo",
+        "channel_title": "PW Class 8 ",
+        "like_count": 33,
+        "signal_score": 3.297,
+        "text": "Mam Mera pre board hai science  ka toh pookie mam important chapter bta do please mam jise questions bante hai ❤❤😢😮"
+      },
+      {
+        "comment_id": "Ugy8rROyZzEK5r91N8Z4AaABAg",
+        "video_id": "-KnxvssmTWo",
+        "channel_title": "BYJU'S - Class 6, 7 & 8",
+        "like_count": 31,
+        "signal_score": 4.258,
+        "text": "14:08 the sound effects 🤌🤌 😂😂 but honestly you explain  very well ❤❤"
+      },
+      {
+        "comment_id": "Ugx7BSEDh0BW6k0TKE94AaABAg",
+        "video_id": "8xsLE8uJC_g",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 28,
+        "signal_score": 5.394,
+        "text": "Q.1) pull\nQ.2) shape\nQ.3) muscular \nDone.. thanks for teaching us 💖"
+      },
+      {
+        "comment_id": "UgzSU2v5rgnL5n_6SjF4AaABAg",
+        "video_id": "8xsLE8uJC_g",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 27,
+        "signal_score": 4.171,
+        "text": "Q 1:- pull\nQ 2:- shape\nQ3:- muscular force"
+      },
+      {
+        "comment_id": "UgxIT39HOjLfuV3jHsh4AaABAg",
+        "video_id": "vuexMdAwCNQ",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 26,
+        "signal_score": 3.647,
+        "text": "What is pressure?\n\nPressure is the force acting per unit area of a surface.\n\nWhat is the unit of pressure?\n\nThe SI unit of pressure is pascal (Pa).\n\nWhy does he feel less pressure by keeping the towel roll on his head?\n\nThe towel roll increases the area of contact, thereby decrea"
+      },
+      {
+        "comment_id": "UgxHTHDb92SQYipLx5V4AaABAg",
+        "video_id": "gOb0tjuG-rc",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 24,
+        "signal_score": 3.597,
+        "text": "Kon kon copy mai likh raha hai😅😅?"
+      },
+      {
+        "comment_id": "UgzQnWP8qqSLsaKFIqx4AaABAg",
+        "video_id": "vuexMdAwCNQ",
+        "channel_title": "Prashant Kirad Juniors",
+        "like_count": 24,
+        "signal_score": 3.097,
+        "text": "7 or 8 chapter please today only Tommorow is my exam ( 28\\09\\2026 exam ) 29:28"
+      },
+      {
+        "comment_id": "Ugz9gGTBHdvlkAVnfRF4AaABAg",
+        "video_id": "gOb0tjuG-rc",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 23,
+        "signal_score": 3.57,
+        "text": "But sir in periscope topic you have told that the light ray passes through the object so the object shot be luminous? If yes so if the object is non luminous so what we have to do ?"
+      },
+      {
+        "comment_id": "UgzF9b7qX7oPNs000Od4AaABAg",
+        "video_id": "gOb0tjuG-rc",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 22,
+        "signal_score": 5.843,
+        "text": "Physics change and chemical change padhe dijiye sir please 🥺"
+      },
+      {
+        "comment_id": "UgzmZA-6fH8f95WeQpd4AaABAg",
+        "video_id": "8xsLE8uJC_g",
+        "channel_title": "Physics Wallah Foundation",
+        "like_count": 22,
+        "signal_score": 4.043,
+        "text": "Q1 ANS= PULL\nQ2 ANS=SHAPE\nQ3 ANS= MUSCULAR FORCE"
+      }
+    ]
+  }
+}

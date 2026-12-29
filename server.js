@@ -156,6 +156,14 @@ app.get('/api/papers', (_req, res) => {
   });
 });
 
+app.get('/api/channel-gaps', (_req, res) => {
+  const data = readJsonSafe(path.join(EXPORTS_DIR, 'channel_gaps.json'));
+  if (!data) {
+    return res.json({ available: false, summary: {}, tracks: [], chapters: [], book_qtype_gaps: [], produce_queue: [], channel: null });
+  }
+  res.json({ available: true, ...data });
+});
+
 app.use(express.static(PUBLIC_DIR));
 app.get('*', (_req, res) => {
   res.sendFile(path.join(PUBLIC_DIR, 'index.html'));

@@ -1,0 +1,1152 @@
+{
+  "track_id": "class_7_physics",
+  "generated_at": "2026-12-29T09:04:28+00:00",
+  "overview": {
+    "channels_with_videos": 10,
+    "videos_scanned": 48,
+    "formats": {
+      "long": 48,
+      "micro": 0,
+      "short": 0
+    },
+    "transcripts_scanned": 0,
+    "comments_scanned": 300,
+    "video_signal_rows": 29,
+    "comment_signal_rows": 9
+  },
+  "books_summary": [
+    {
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "supply_videos": 22,
+      "supply_explicit_meta": 22,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 22,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 8,
+      "supply_views": 4451974,
+      "demand_comments": 3,
+      "demand_requests": 3,
+      "demand_request_likes": 1,
+      "autocomplete_hits": 0,
+      "gap_score": 1.7
+    },
+    {
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 3,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    }
+  ],
+  "question_types_summary": [
+    {
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "supply_videos": 4,
+      "supply_explicit_meta": 4,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 4,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 3,
+      "supply_views": 1172285,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    },
+    {
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 2400,
+      "demand_comments": 2,
+      "demand_requests": 2,
+      "demand_request_likes": 1,
+      "autocomplete_hits": 13,
+      "gap_score": 12.19
+    },
+    {
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 1,
+      "demand_requests": 1,
+      "demand_request_likes": 1,
+      "autocomplete_hits": 12,
+      "gap_score": 17.44
+    },
+    {
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 9,
+      "gap_score": 10.8
+    },
+    {
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "slug": "pyq",
+      "label": "PYQs (Previous Year Questions)",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    }
+  ],
+  "channel_matrix": [
+    {
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 4836491,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 2868476,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 2
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 1211296,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 2
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 1148000,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCgc6BPchRUum7ASV2QPGw2g",
+      "channel_title": "TicTacLearn English",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 920793,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 628719,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 1
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 569565,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 2
+        }
+      ]
+    },
+    {
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 49500,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 4
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "videos_total": 4,
+      "formats": {
+        "long": 4,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 421000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "videos_total": 4,
+      "formats": {
+        "long": 4,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 219000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 4
+        }
+      ],
+      "top_question_types": []
+    }
+  ],
+  "chapter_matrix": [
+    {
+      "chapter_slug": "electric_current_and_effects",
+      "books": {
+        "ncert": 7
+      },
+      "question_types": {
+        "ncert_exercise": 1,
+        "important_repeated": 1
+      }
+    },
+    {
+      "chapter_slug": "heat",
+      "books": {
+        "ncert": 7
+      },
+      "question_types": {
+        "ncert_exercise": 3
+      }
+    },
+    {
+      "chapter_slug": "light",
+      "books": {
+        "ncert": 4
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "motion_and_time",
+      "books": {
+        "ncert": 4
+      },
+      "question_types": {}
+    }
+  ],
+  "autocomplete_demand": {
+    "captured_at": "2026-12-29T09:04:28+00:00",
+    "base_query": "class 7 physics",
+    "queries": [
+      {
+        "query": "class 7 physics important questions",
+        "suggestions": [
+          "class 12 chapter 7 physics important questions",
+          "class 12 ch 7 physics important questions",
+          "class 12th chapter 7 physics important questions",
+          "class 11 physics chapter 7 important questions",
+          "class 9 physics chapter 7 important questions",
+          "class 11 physics ch 7 important questions",
+          "class 10 physics chapter 7 important questions",
+          "class 11 physics unit 7 important questions",
+          "class 12 physics unit 7 important questions 5 marks",
+          "class 12 physics chapter 7 important questions mp board"
+        ]
+      },
+      {
+        "query": "class 7 physics ncert exemplar",
+        "suggestions": [
+          "class 12 physics chapter 7 ncert exemplar solutions"
+        ]
+      },
+      {
+        "query": "class 7 physics rd sharma",
+        "suggestions": []
+      },
+      {
+        "query": "class 7 physics rs aggarwal",
+        "suggestions": []
+      },
+      {
+        "query": "class 7 physics mcq",
+        "suggestions": [
+          "class 9 chapter 7 physics mcq",
+          "chapter 7 class 11 physics mcqs",
+          "class 9 physics unit 7 mcqs",
+          "class 12 physics chapter 7 mcq",
+          "class 9 physics ch 7 mcqs",
+          "class 11 physics unit 7 mcqs",
+          "class 12th physics chapter 7 mcq",
+          "class 9 physics chapter 7 mcqs new book",
+          "class 11 physics chapter 7 mcq solve"
+        ]
+      },
+      {
+        "query": "class 7 physics case study questions",
+        "suggestions": [
+          "class 7 science case study based questions",
+          "class 7 case study questions maths"
+        ]
+      },
+      {
+        "query": "class 7 physics sample paper",
+        "suggestions": [
+          "class 7 physics question paper",
+          "class 7 physical science question paper",
+          "7th class physics sample paper",
+          "7th class physics sample paper 2026",
+          "icse class 7 physics question paper",
+          "class 7 physics model question paper",
+          "icse class 7 physics question paper second term",
+          "10th class physics 7 question paper",
+          "9th class physics 7 question paper",
+          "8th class physics 7 question paper"
+        ]
+      },
+      {
+        "query": "class 7 physics extra questions",
+        "suggestions": [
+          "class 12 chapter 7 physics important questions",
+          "class 12 ch 7 physics important questions",
+          "class 12th chapter 7 physics important questions",
+          "class 7 science extra questions"
+        ]
+      },
+      {
+        "query": "class 7 physics hots questions",
+        "suggestions": []
+      },
+      {
+        "query": "class 7 physics previous year questions",
+        "suggestions": [
+          "icse class 7 physics previous year question paper",
+          "class 12 physics chapter 7 previous year questions"
+        ]
+      },
+      {
+        "query": "best book for class 7 physics",
+        "suggestions": []
+      },
+      {
+        "query": "class 7 physics best reference book",
+        "suggestions": [
+          "class 9th physics best reference book",
+          "best science reference book for class 7",
+          "best reference book for class 7"
+        ]
+      },
+      {
+        "query": "class 7 physics which book is best",
+        "suggestions": [
+          "class 7 science reference book",
+          "best science reference book for class 7",
+          "class 7 physics book"
+        ]
+      }
+    ],
+    "book_suggestion_hits": {
+      "question_bank_sample_paper": 2,
+      "ncert_exemplar": 1
+    },
+    "question_type_suggestion_hits": {
+      "important_repeated": 13,
+      "sample_paper_exam": 12,
+      "mcq_objective": 9,
+      "case_study": 2,
+      "pyq": 2,
+      "practice_extra_numericals": 1
+    }
+  },
+  "evidence": {
+    "top_book_and_question_requests": [
+      {
+        "comment_id": "UgxuVFCEK0mQuvYdBGJ4AaABAg",
+        "video_id": "942QPoDnDfA",
+        "channel_title": "Concept Corridor",
+        "video_title": "Heat Transfer in Nature | Class 7 Science | Chapter 7 | Curiosity NCERT",
+        "like_count": 1,
+        "signal_score": 9.252,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Mam please explain old ncert book science"
+      },
+      {
+        "comment_id": "UgwnP-kS4nTfHrUlVkd4AaABAg",
+        "video_id": "942QPoDnDfA",
+        "channel_title": "Concept Corridor",
+        "video_title": "Heat Transfer in Nature | Class 7 Science | Chapter 7 | Curiosity NCERT",
+        "like_count": 0,
+        "signal_score": 6.8,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "MAM PLEASE TEACH CLASS 8 AS WELL NEW NCERT BUT CHAPTER 4 AND 5 AS IT IS GONNA COME IN HALFYEARLY CHAPTER 123 ARE ALSO COMING BUT 4 AND 5 R THE MOST IMPORTANT ONE CUZZ OUR TEACHER TOLD US THIS"
+      },
+      {
+        "comment_id": "Ugy7tPcje_SxH8cbHBJ4AaABAg",
+        "video_id": "Fj73MzDuseI",
+        "channel_title": "StudySmart with Aishwarya Didi",
+        "video_title": "Class 7 Science Chapter 7 Heat Transfer in Nature Oneshot | Complete Chapter in 40 Minutes",
+        "like_count": 0,
+        "signal_score": 5.4,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Didi class 7 ncert book Sub science ka har ek chapter aache se notes chahiye"
+      },
+      {
+        "comment_id": "UgzDWmf5tQC1gLKbSkZ4AaABAg",
+        "video_id": "Fj73MzDuseI",
+        "channel_title": "StudySmart with Aishwarya Didi",
+        "video_title": "Class 7 Science Chapter 7 Heat Transfer in Nature Oneshot | Complete Chapter in 40 Minutes",
+        "like_count": 1,
+        "signal_score": 4.052,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Didi please chapter 9 class 7 science important question answer exam 🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏🙏"
+      },
+      {
+        "comment_id": "UgwGqid1K9iq9BrwiYl4AaABAg",
+        "video_id": "942QPoDnDfA",
+        "channel_title": "Concept Corridor",
+        "video_title": "Heat Transfer in Nature | Class 7 Science | Chapter 7 | Curiosity NCERT",
+        "like_count": 1,
+        "signal_score": 2.952,
+        "books": [],
+        "question_types": [
+          "sample_paper_exam"
+        ],
+        "text": "Hey , anyone pls tell me that , the topics which mam had been covered , does your final exam questions were related to them💯?????? !!!??????🙃🙃🙃😬🤨🤨🤨🤔🤔🤔🤔🤔🤔🧐🧐🧐🙄🙄🙄🙄🙄🙄🙄😒😏😐😑😐😑😐😑😐😑😐😑😐😑😐😑😑😐😑"
+      },
+      {
+        "comment_id": "UgyZJyPIeE29wcKRxaR4AaABAg",
+        "video_id": "Fj73MzDuseI",
+        "channel_title": "StudySmart with Aishwarya Didi",
+        "video_title": "Class 7 Science Chapter 7 Heat Transfer in Nature Oneshot | Complete Chapter in 40 Minutes",
+        "like_count": 0,
+        "signal_score": 2.6,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Didi class 7th chapter 7 ke most important question bhi Daliya na"
+      }
+    ],
+    "top_question_videos": [
+      {
+        "video_id": "6aBrvrCqbYI",
+        "channel_title": "Magnet Brains",
+        "title": "Heat Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 4",
+        "format_bucket": "long",
+        "duration_sec": 2425,
+        "view_count": 1414002,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "title": "Class 7 Science Chapter 4 | Heat Full Chapter Explanation & NCERT Solutions",
+        "format_bucket": "long",
+        "duration_sec": 13472,
+        "view_count": 877481,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "PNTNWZlY-KA",
+        "channel_title": "TicTacLearn English",
+        "title": "Electric Current And Its Effects | Part 1/2 | English | Class 7",
+        "format_bucket": "long",
+        "duration_sec": 535,
+        "view_count": 347188,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "942QPoDnDfA",
+        "channel_title": "Concept Corridor",
+        "title": "Heat Transfer in Nature | Class 7 Science | Chapter 7 | Curiosity NCERT",
+        "format_bucket": "long",
+        "duration_sec": 4088,
+        "view_count": 341000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "RuwWZYzIT2I",
+        "channel_title": "BYJU'S - Class 6, 7 & 8",
+        "title": "Heat Class 7 Science in One Shot | NCERT Solutions for Class 7 Science Chapter 4 | BYJU'S",
+        "format_bucket": "long",
+        "duration_sec": 3206,
+        "view_count": 247873,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "vZqyLv5uM9o",
+        "channel_title": "BYJU'S - Class 6, 7 & 8",
+        "title": "Motion and Time in One Shot | Class 7 Chapter 9 | Motion and Time | Science | BYJU'S",
+        "format_bucket": "long",
+        "duration_sec": 2672,
+        "view_count": 220651,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "Tx0nvvWG9e8",
+        "channel_title": "TicTacLearn English",
+        "title": "Motion And Time | Part 1/1 | English | Class 7",
+        "format_bucket": "long",
+        "duration_sec": 561,
+        "view_count": 197189,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "7NRjOQuU1e8",
+        "channel_title": "TicTacLearn English",
+        "title": "Light | Part 1/4 | English | Class 7",
+        "format_bucket": "long",
+        "duration_sec": 471,
+        "view_count": 121560,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "pPLWB52m9tc",
+        "channel_title": "Mannu Ka Gyan Science",
+        "title": "Motion and Time Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 9",
+        "format_bucket": "long",
+        "duration_sec": 1424,
+        "view_count": 109000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "MsVrIG7HxVk",
+        "channel_title": "Mannu Ka Gyan Science",
+        "title": "Light Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 11 | Class 7 Science Light",
+        "format_bucket": "long",
+        "duration_sec": 1651,
+        "view_count": 104000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "MVZB1fCK1Rs",
+        "channel_title": "Mannu Ka Gyan Science",
+        "title": "Electric Current and its Effects Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 10",
+        "format_bucket": "long",
+        "duration_sec": 1695,
+        "view_count": 98000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "uI60dE5yr3Y",
+        "channel_title": "Matrix Motion",
+        "title": "Chapter 3: Electricity – Circuits & Components (Part 1) | Class 7 Science NCERT CBSE Animated Video",
+        "format_bucket": "long",
+        "duration_sec": 509,
+        "view_count": 94000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "ZqlqqoioDt0",
+        "channel_title": "Learning Notebook",
+        "title": "Class 7 Science Heat | Class 7 Heat",
+        "format_bucket": "long",
+        "duration_sec": 2077,
+        "view_count": 82599,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "-_223hoWR_w",
+        "channel_title": "Matrix Motion",
+        "title": "Heat Transfer in Nature | Class 7 Science | NCERT Full Animation | Exam 2026 | ",
+        "format_bucket": "long",
+        "duration_sec": 660,
+        "view_count": 62000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "qHvw82gWofk",
+        "channel_title": "Matrix Motion",
+        "title": "Light: Shadows and Reflections | Class 7 Science | NCERT Full Chapter Animation | CBSE 2026 |",
+        "format_bucket": "long",
+        "duration_sec": 720,
+        "view_count": 40000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "HQVQVebHUcw",
+        "channel_title": "Concept Corridor",
+        "title": "Heat Transfer In Nature | Class 7 Curiosity | Chapter 7 NCERT Solutions",
+        "format_bucket": "long",
+        "duration_sec": 1937,
+        "view_count": 29000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "wnQ_F_bp_SI",
+        "channel_title": "Matrix Motion",
+        "title": "Electricity: Circuits and Their Components Part 2 | Class 7 Science | NCERT Animation",
+        "format_bucket": "long",
+        "duration_sec": 812,
+        "view_count": 23000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "vNH0V8vIoJI",
+        "channel_title": "Concept Corridor",
+        "title": "Electricity- Circuits And Their Components | Class 7 Curiosity | Chapter 3 NCERT Solutions",
+        "format_bucket": "long",
+        "duration_sec": 963,
+        "view_count": 17931,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "4PyjQOnbcwg",
+        "channel_title": "StudySmart with Aishwarya Didi",
+        "title": "NCERT Class 7 Science Chapter 3 Oneshot | Electricity: Circuits and Their Components",
+        "format_bucket": "long",
+        "duration_sec": 2002,
+        "view_count": 16000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "LHznAsL-Xfk",
+        "channel_title": "StudySmart with Aishwarya Didi",
+        "title": "Class 7 Science Chapter 9 Motion and Time | NCERT Oneshot Full Chapter Explanation, Questions",
+        "format_bucket": "long",
+        "duration_sec": 1597,
+        "view_count": 5000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "JY9XP0ghatU",
+        "channel_title": "StudySmart with Aishwarya Didi",
+        "title": "NCERT Class 7 Science Chapter 3 Important Questions | Electricity: Circuits and their Components",
+        "format_bucket": "long",
+        "duration_sec": 2297,
+        "view_count": 2400,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "1M6TK8dTRLk",
+        "channel_title": "StudySmart with Aishwarya Didi",
+        "title": "NCERT Class 7 Science Chapter 11 Oneshot | Light: Shadows and Reflections",
+        "format_bucket": "long",
+        "duration_sec": 1941,
+        "view_count": 2100,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      }
+    ],
+    "untagged_high_demand_requests": [
+      {
+        "comment_id": "UgxkS3AADs_voEg6vOJ4AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 188,
+        "signal_score": 6.015,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "UgxBDYwEnONWXU6I4uN4AaABAg",
+        "video_id": "6aBrvrCqbYI",
+        "channel_title": "Magnet Brains",
+        "like_count": 112,
+        "signal_score": 5.68,
+        "text": "✔️📚👉 Grab Notes by Expert Teachers Here: https://www.pabbly.com/out/magnet-brains\n✔️📚👉Get any subject playlist here:- https://www.magnetbrains.com/get-subject-wise-playlist\n✔️📚👉Get any class & subject's topic Video here:- https://www.magnetbrains.com/get-topic-wise-video\n✔️📚👉 Wat"
+      },
+      {
+        "comment_id": "UgwWETtWTHQujWvFJsp4AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 88,
+        "signal_score": 6.124,
+        "text": "I like magnet brain and all teachers teach very well and explain deeply thankyou so much for magnet brain 🙂🙏"
+      },
+      {
+        "comment_id": "UgwHC6Rnj3kdKKftz0B4AaABAg",
+        "video_id": "Mw3lqTsbK80",
+        "channel_title": "PW Class 7",
+        "like_count": 75,
+        "signal_score": 6.021,
+        "text": "Tomorrow is my science paper i am seeing yours because u will explain beautifully and i will learn all by video I have revised all... Thank u for this video and now I am going to See ch-10 because tomorrow is my ch -7 and ch-10 exam beautiful and Intresting video."
+      },
+      {
+        "comment_id": "Ugz8wuHoM6dz-hg2U4B4AaABAg",
+        "video_id": "a4IG2Blp9X8",
+        "channel_title": "Magnet Brains",
+        "like_count": 62,
+        "signal_score": 8.099,
+        "text": "Thank you so much team magnet brains ❤️☺️, magnet brains have covered full syllabus for Kindergarten to class 12th (medical, non-medical, commerce and humanities) with notes all teachers are very nice love this channel and will recommend to all my juniors and seniors thanks team "
+      },
+      {
+        "comment_id": "Ugz4ZY-p2dEhZBJPVxZ4AaABAg",
+        "video_id": "6aBrvrCqbYI",
+        "channel_title": "Magnet Brains",
+        "like_count": 33,
+        "signal_score": 3.797,
+        "text": "Who is watching in 2024 ?????"
+      },
+      {
+        "comment_id": "UgycHyXlPrw2GBBjRyh4AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 28,
+        "signal_score": 3.694,
+        "text": "But mam, anders celsius died in 1744 how did he find in 1772??is his soul doing the work??😂😂😂😂😂😂😂😅😅😅😅😅😅😅😅🎉"
+      },
+      {
+        "comment_id": "UgwlhfVfvf2OK3QvJqp4AaABAg",
+        "video_id": "942QPoDnDfA",
+        "channel_title": "Concept Corridor",
+        "like_count": 25,
+        "signal_score": 8.122,
+        "text": "Mam in summer holidays there is no teacher to explain All of these so, I am studying through video in any of the video I found the best teacher like you. You are the best teacher 💖 thanks for your help 💘💘🎉🎉 please give a reply mam😊😊"
+      },
+      {
+        "comment_id": "Ugz0yOE40fr20FasrEd4AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 22,
+        "signal_score": 5.043,
+        "text": "It is great I study from it what i didn't understand from my classes 🎉🎉🎉🎉🎉🎉🎉😊"
+      },
+      {
+        "comment_id": "UgzK6whabEfzO4MWdR54AaABAg",
+        "video_id": "6aBrvrCqbYI",
+        "channel_title": "Magnet Brains",
+        "like_count": 19,
+        "signal_score": 5.652,
+        "text": "Thanks for clearing my doubt ❤️❤️"
+      },
+      {
+        "comment_id": "UgwaAFbnc65wSSuZd0F4AaABAg",
+        "video_id": "942QPoDnDfA",
+        "channel_title": "Concept Corridor",
+        "like_count": 19,
+        "signal_score": 3.952,
+        "text": "Ma'am you explain all the things in great details that helps me to understand more well❤❤❤❤"
+      },
+      {
+        "comment_id": "UgysUQ32V8X1K6WApq54AaABAg",
+        "video_id": "6aBrvrCqbYI",
+        "channel_title": "Magnet Brains",
+        "like_count": 19,
+        "signal_score": 3.452,
+        "text": "Mam, \nI have a question which consists from this chapter \nQuestion → Why are mercuries light?\nI hope you will give the answer of this question."
+      },
+      {
+        "comment_id": "UgxMqmHnV_JQCeeocvF4AaABAg",
+        "video_id": "6aBrvrCqbYI",
+        "channel_title": "Magnet Brains",
+        "like_count": 19,
+        "signal_score": 3.452,
+        "text": "Ma’am if wood is an insulator, i saw some people cooking food in wooden utensil\nHow is it possible?"
+      },
+      {
+        "comment_id": "UgxzGrldQsCa3R_TlHF4AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 18,
+        "signal_score": 5.618,
+        "text": "I have many doubt in this chapter but after seeing your vidieo my all doudt was clear \nThank you soo much mam\n❤❤❤❤❤❤❤❤❤❤"
+      },
+      {
+        "comment_id": "UgxCj7SpqYm3BUuJm8h4AaABAg",
+        "video_id": "6aBrvrCqbYI",
+        "channel_title": "Magnet Brains",
+        "like_count": 18,
+        "signal_score": 3.918,
+        "text": "you explain very well mam >>>>>>>:hand-pink-waving:"
+      },
+      {
+        "comment_id": "UgxGg-N84cx-GrkNW9t4AaABAg",
+        "video_id": "942QPoDnDfA",
+        "channel_title": "Concept Corridor",
+        "like_count": 18,
+        "signal_score": 3.918,
+        "text": "Mam you are a very nice teacher you explain all the things very nicely I am really getting help from your videos I want you to make the videos for maths English Hindi❤😊😊"
+      },
+      {
+        "comment_id": "Ugy7KViFlocrwclBT0B4AaABAg",
+        "video_id": "942QPoDnDfA",
+        "channel_title": "Concept Corridor",
+        "like_count": 17,
+        "signal_score": 3.883,
+        "text": "“Ma’am, it would be great if you start teaching Math also. You explain SST and Science so well, and I’ll try to request you for Math as well.”"
+      },
+      {
+        "comment_id": "UgyVcgX_vT1xTXKFSvV4AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 13,
+        "signal_score": 5.519,
+        "text": "It's amazing explanation maam. I got my confusion clear about conduction and convection. I am really happy to get you. You are better than tuison teacher & school teacher😊😊🥰"
+      },
+      {
+        "comment_id": "UgyGXMfw8d2i0jbETk54AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 13,
+        "signal_score": 3.719,
+        "text": "Your explain is out standing 😊😊😊😊"
+      },
+      {
+        "comment_id": "UgweJjNQ9LzlTwZMmU94AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 13,
+        "signal_score": 3.719,
+        "text": "You explain concept of  convection very well"
+      },
+      {
+        "comment_id": "UgyQqeOANrYA-wZvsER4AaABAg",
+        "video_id": "a4IG2Blp9X8",
+        "channel_title": "Magnet Brains",
+        "like_count": 12,
+        "signal_score": 5.371,
+        "text": "Thank you so much mam for good teaching and clear my all doubt 😊 💜 ♥ 😊 ...."
+      },
+      {
+        "comment_id": "UgwVdxoZhNCHLeEdioV4AaABAg",
+        "video_id": "Mw3lqTsbK80",
+        "channel_title": "PW Class 7",
+        "like_count": 11,
+        "signal_score": 6.619,
+        "text": "Thanks mam your the best mam in YouTube 😊\nOnly you explain best mam 🔥😊👊"
+      },
+      {
+        "comment_id": "UgxPN3fyf7RpyjMj8YR4AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 11,
+        "signal_score": 5.419,
+        "text": "Mam you are the best teacher than school teacher and tuition teacher  you explain concept properly"
+      },
+      {
+        "comment_id": "Ugze_bn2UA39e33CH6J4AaABAg",
+        "video_id": "aO9Az9rAy18",
+        "channel_title": "Magnet Brains",
+        "like_count": 11,
+        "signal_score": 5.319,
+        "text": "I like magnet brains because it helps me a lot for exams and even i like mam's voice 😊mam thankyou 😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊"
+      },
+      {
+        "comment_id": "UgxABE25mtXIGBbaRFV4AaABAg",
+        "video_id": "a4IG2Blp9X8",
+        "channel_title": "Magnet Brains",
+        "like_count": 11,
+        "signal_score": 5.319,
+        "text": "Thank you mam for good teaching\n🙂😀And my all doubt is clear 😊\nThank you 🙂"
+      }
+    ]
+  }
+}

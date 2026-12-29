@@ -1,0 +1,1178 @@
+{
+  "track_id": "class_9_science",
+  "generated_at": "2026-12-29T09:03:30+00:00",
+  "overview": {
+    "channels_with_videos": 9,
+    "videos_scanned": 44,
+    "formats": {
+      "long": 39,
+      "micro": 0,
+      "short": 5
+    },
+    "transcripts_scanned": 0,
+    "comments_scanned": 122,
+    "video_signal_rows": 15,
+    "comment_signal_rows": 37
+  },
+  "books_summary": [
+    {
+      "slug": "ncert",
+      "label": "NCERT Textbook",
+      "supply_videos": 13,
+      "supply_explicit_meta": 13,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 10,
+        "micro": 0,
+        "short": 3
+      },
+      "supply_channels": 5,
+      "supply_views": 43857183,
+      "demand_comments": 4,
+      "demand_requests": 4,
+      "demand_request_likes": 504,
+      "autocomplete_hits": 1,
+      "gap_score": 5.09
+    },
+    {
+      "slug": "question_bank_sample_paper",
+      "label": "Sample Papers / Question Banks",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 10,
+      "gap_score": 12.0
+    },
+    {
+      "slug": "ncert_exemplar",
+      "label": "NCERT Exemplar",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 9,
+      "gap_score": 10.8
+    },
+    {
+      "slug": "rd_sharma",
+      "label": "RD Sharma",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "slug": "arihant",
+      "label": "Arihant / All-in-One",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "slug": "together_with_full_marks",
+      "label": "Together With / Full Marks / Evergreen",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 2,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    }
+  ],
+  "question_types_summary": [
+    {
+      "slug": "ncert_exercise",
+      "label": "NCERT Exercises & Solutions",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 15000,
+      "demand_comments": 5,
+      "demand_requests": 2,
+      "demand_request_likes": 2350,
+      "autocomplete_hits": 0,
+      "gap_score": 9.24
+    },
+    {
+      "slug": "important_repeated",
+      "label": "Most Important / Repeated Questions",
+      "supply_videos": 1,
+      "supply_explicit_meta": 1,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 1,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 1,
+      "supply_views": 8900,
+      "demand_comments": 2,
+      "demand_requests": 1,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 18,
+      "gap_score": 13.94
+    },
+    {
+      "slug": "mcq_objective",
+      "label": "MCQs / Objective / 1-Markers",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 4,
+      "demand_requests": 3,
+      "demand_request_likes": 2849,
+      "autocomplete_hits": 10,
+      "gap_score": 29.93
+    },
+    {
+      "slug": "practice_extra_numericals",
+      "label": "Extra Questions / Practice Sheets / Numericals / DPP",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 3,
+      "demand_requests": 1,
+      "demand_request_likes": 499,
+      "autocomplete_hits": 2,
+      "gap_score": 13.72
+    },
+    {
+      "slug": "trick_shortcut",
+      "label": "Shortcuts / Tricks / Quick Solve",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 7,
+      "demand_requests": 1,
+      "demand_request_likes": 499,
+      "autocomplete_hits": 0,
+      "gap_score": 11.32
+    },
+    {
+      "slug": "sample_paper_exam",
+      "label": "Sample Papers / Exam Papers / Mock Tests",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 3,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 15,
+      "gap_score": 18.0
+    },
+    {
+      "slug": "case_study",
+      "label": "Case-Study / Competency-Based",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 2,
+      "gap_score": 2.4
+    },
+    {
+      "slug": "hots_tricky",
+      "label": "HOTS / Hard / Tricky Questions",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "slug": "olympiad_foundation",
+      "label": "Olympiad / JEE / NEET Foundation",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 0,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 1,
+      "gap_score": 1.2
+    },
+    {
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "supply_videos": 0,
+      "supply_explicit_meta": 0,
+      "supply_transcript_only": 0,
+      "supply_by_format": {
+        "long": 0,
+        "micro": 0,
+        "short": 0
+      },
+      "supply_channels": 0,
+      "supply_views": 0,
+      "demand_comments": 7,
+      "demand_requests": 0,
+      "demand_request_likes": 0,
+      "autocomplete_hits": 0,
+      "gap_score": 0.0
+    }
+  ],
+  "channel_matrix": [
+    {
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "videos_total": 8,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 3
+      },
+      "views_total": 61000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "videos_total": 6,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 1
+      },
+      "views_total": 52500000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 4
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "videos_total": 6,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 1
+      },
+      "views_total": 153600,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCTql2Ej61edWLjphCf6nbzw",
+      "channel_title": "EduMantra- By Motion",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 17109101,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCUNxrv_v2m2_lMEXgaekgqQ",
+      "channel_title": "Rakshak Sir Science",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 5700000,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "videos_total": 5,
+      "formats": {
+        "long": 5,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 56900,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 1
+        }
+      ],
+      "top_question_types": [
+        {
+          "slug": "ncert_exercise",
+          "label": "NCERT Exercises & Solutions",
+          "videos": 1
+        },
+        {
+          "slug": "important_repeated",
+          "label": "Most Important / Repeated Questions",
+          "videos": 1
+        }
+      ]
+    },
+    {
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "videos_total": 4,
+      "formats": {
+        "long": 4,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 8500000,
+      "top_books": [],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "videos_total": 3,
+      "formats": {
+        "long": 3,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 41183,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 3
+        }
+      ],
+      "top_question_types": []
+    },
+    {
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "channel_title": "LearnoHub - Class 9,10",
+      "videos_total": 2,
+      "formats": {
+        "long": 2,
+        "micro": 0,
+        "short": 0
+      },
+      "views_total": 201000,
+      "top_books": [
+        {
+          "slug": "ncert",
+          "label": "NCERT Textbook",
+          "videos": 2
+        }
+      ],
+      "top_question_types": []
+    }
+  ],
+  "chapter_matrix": [
+    {
+      "chapter_slug": "atoms_and_molecules",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "improvement_in_food_resources",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "reproduction_how_life_continues",
+      "books": {
+        "ncert": 2
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "sound",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {
+        "ncert_exercise": 1,
+        "important_repeated": 1
+      }
+    },
+    {
+      "chapter_slug": "structure_of_the_atom",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "tissues",
+      "books": {
+        "ncert": 5
+      },
+      "question_types": {}
+    },
+    {
+      "chapter_slug": "work_and_energy",
+      "books": {
+        "ncert": 1
+      },
+      "question_types": {}
+    }
+  ],
+  "autocomplete_demand": {
+    "captured_at": "2026-12-29T09:03:30+00:00",
+    "base_query": "class 9 science",
+    "queries": [
+      {
+        "query": "class 9 science important questions",
+        "suggestions": [
+          "class 9 science important questions",
+          "class 9 science important questions for half yearly exam 2026",
+          "class 9 science important questions 2026",
+          "class 9 science important questions half yearly",
+          "class 9 science important questions up board",
+          "class 9 science important questions for annual exam 2026",
+          "class 9 science important questions chapter 1",
+          "class 9 science important questions assamese medium",
+          "class 9 science important questions midterm",
+          "class 9 science important questions for half yearly exam 2026 prashant kirad"
+        ]
+      },
+      {
+        "query": "class 9 science ncert exemplar",
+        "suggestions": [
+          "class 9 science ncert exemplar",
+          "class 9th science ncert exemplar",
+          "ncert exemplar class 9 science by sk jha playlist",
+          "ncert exemplar class 9 science chapter 1 hindi medium",
+          "ncert exemplar class 9 science book review",
+          "ncert exemplar class 9 science motion",
+          "ncert exemplar class 9 science book",
+          "ncert science exemplar class 9 solutions",
+          "arihant ncert exemplar class 9 science"
+        ]
+      },
+      {
+        "query": "class 9 science rd sharma",
+        "suggestions": [
+          "rd sharma class 9 science book"
+        ]
+      },
+      {
+        "query": "class 9 science rs aggarwal",
+        "suggestions": []
+      },
+      {
+        "query": "class 9 science mcq",
+        "suggestions": [
+          "class 9 science mcq",
+          "class 9 science mcq half yearly exam",
+          "class 9 science mcq chapter 1",
+          "class 9 science mcq hindi medium",
+          "class 9 science mcq assamese medium",
+          "class 9 science mcq all chapter",
+          "class 9 science mcq book",
+          "class 9 science mcq marathon",
+          "class 9 science mcq question answer",
+          "class 9 science mcq half yearly"
+        ]
+      },
+      {
+        "query": "class 9 science case study questions",
+        "suggestions": [
+          "class 9 social science case study questions",
+          "class 9 science case based questions"
+        ]
+      },
+      {
+        "query": "class 9 science sample paper",
+        "suggestions": [
+          "class 9 science sample paper",
+          "class 9 science sample paper 2026-27",
+          "class 9 science sample paper 2026",
+          "class 9 science sample paper 2025-26",
+          "class 9 science sample paper 2026-27 half yearly",
+          "class 9 science sample paper pt 1",
+          "class 9 science sample paper kv teachers guild",
+          "class 9 science sample paper pt 2",
+          "class 9 science sample paper half yearly",
+          "class 9 science sample paper solve"
+        ]
+      },
+      {
+        "query": "class 9 science extra questions",
+        "suggestions": [
+          "class 9 science extra questions",
+          "class 9th science extra questions",
+          "class 9 science important questions up board",
+          "class 9 science important questions for annual exam 2026",
+          "class 9 science important questions nepal",
+          "class 9 science important questions chapter 1",
+          "class 9 science important questions assamese medium",
+          "class 9 science important questions hindi medium",
+          "class 9 science important questions in hindi",
+          "class 9 science important questions answers"
+        ]
+      },
+      {
+        "query": "class 9 science hots questions",
+        "suggestions": [
+          "class 9 maths hots questions"
+        ]
+      },
+      {
+        "query": "class 9 science previous year questions",
+        "suggestions": []
+      },
+      {
+        "query": "best book for class 9 science",
+        "suggestions": [
+          "best book for class 9 science",
+          "best extra book for class 9 science",
+          "best book for class 9 social science",
+          "best side book for class 9th science",
+          "best books for class 9 maths and science",
+          "best reference book for class 9 science cbse",
+          "best life science book for class 9 wbbse",
+          "best book for science olympiad class 9",
+          "best physical science book for class 9 wbbse",
+          "best reference books for class 9 cbse social science"
+        ]
+      },
+      {
+        "query": "class 9 science best reference book",
+        "suggestions": [
+          "class 9 science best reference book",
+          "class 9th science best reference book",
+          "class 9 science reference book",
+          "best reference book for class 9 science cbse"
+        ]
+      },
+      {
+        "query": "class 9 science which book is best",
+        "suggestions": [
+          "class 9 science best book"
+        ]
+      }
+    ],
+    "book_suggestion_hits": {
+      "question_bank_sample_paper": 10,
+      "ncert_exemplar": 9,
+      "ncert": 1,
+      "arihant": 1,
+      "rd_sharma": 1
+    },
+    "question_type_suggestion_hits": {
+      "important_repeated": 18,
+      "sample_paper_exam": 15,
+      "mcq_objective": 10,
+      "case_study": 2,
+      "practice_extra_numericals": 2,
+      "hots_tricky": 1,
+      "olympiad_foundation": 1
+    }
+  },
+  "evidence": {
+    "top_book_and_question_requests": [
+      {
+        "comment_id": "UgwDi4RFzaLEe3atX5B4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 369,
+        "signal_score": 8.252,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Vote for work, energy and simple machines by new NCERT"
+      },
+      {
+        "comment_id": "Ugyl_xmq8lHkYK_l4YV4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 133,
+        "signal_score": 4.191,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Bhaiya new syllabus ncert ka la do youtube pe jaldi se plz bhaiya...school me old syllabus ke according pdhai nhi hoti.. h new syllabus ke sath hota h...isliye new syllabus videos are needed bhaiya...support for new syllabus class 9...➡️➡️➡️➡️➡️"
+      },
+      {
+        "comment_id": "UgyErTJ73nPX5DKZ99l4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 2,
+        "signal_score": 5.016,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Bhiya! \nI think that the acceleration due to gravitational for is 9.8 m s^-2 (It can be 10 m s^-2 for some quick estimations) according to new NCERT, Chapter 6: How Force affect motion, page no. 104, 4th paragraph last 2 lines. So, my question is that:\nHow many we have to estimate value of gravitational force?"
+      },
+      {
+        "comment_id": "Ugwg7CNApJ3MB7braj54AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 0,
+        "signal_score": 8.6,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [],
+        "text": "Bhaiya pls iss chapter ko new ncert ke perspective se bhi ek baar one shot me samjha do pls but yeh bhi bahut ache se samajh aa gaya. Wishing best of luck wishing all get 98%+"
+      },
+      {
+        "comment_id": "UgxGRlKlNAkRU5hZcGd4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Sound Waves: Characteristics and Applications Complete Chapter🔥| CLASS 9th Science | Prashant Kirad",
+        "like_count": 2100,
+        "signal_score": 7.184,
+        "books": [],
+        "question_types": [
+          "ncert_exercise",
+          "mcq_objective"
+        ],
+        "text": "SMALL TIMESTAMPS \n\n00:05 - Introduction\n00:54 - Chapter Overview\n02:18 - Sound Energy\n04:36 - Vibrations\n05:12 - Sound Formation\n07:26 - Propagation\n09:31 - Waves\n11:04 - Wave Types\n13:19 - Mechanical Waves\n16:03 - Transverse Waves\n19:39 - Pressure Areas\n23:47 - Medium Requirement\n25:42 - Wave Properties\n32:56 - Amplit"
+      },
+      {
+        "comment_id": "UgxJbXsltiNISRbSx4h4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Sound Waves: Characteristics and Applications Complete Chapter🔥| CLASS 9th Science | Prashant Kirad",
+        "like_count": 499,
+        "signal_score": 8.948,
+        "books": [],
+        "question_types": [
+          "mcq_objective",
+          "trick_shortcut",
+          "practice_extra_numericals"
+        ],
+        "text": "Timestamps \n00:05 - Exploring the magic of sound in daily life.\n00:54 - Chapter on Sound covers key concepts and numerical problems.\n02:18 - Sound is a form of energy that creates hearing sensations.\n03:00 - Sound is a form of energy that follows conservation laws.\n04:36 - Vibration explained through a pendulum example"
+      },
+      {
+        "comment_id": "UgyYZSRFE_lFkQGFdch4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Sound Waves: Characteristics and Applications Complete Chapter🔥| CLASS 9th Science | Prashant Kirad",
+        "like_count": 250,
+        "signal_score": 5.8,
+        "books": [],
+        "question_types": [
+          "ncert_exercise",
+          "mcq_objective"
+        ],
+        "text": "00:05 - Introduction\r\n00:54 - Chapter Overview\r\n02:18 - Sound Energy\r\n04:36 - Vibrations\r\n05:12 - Sound Formation\r\n07:26 - Propagation\r\n09:31 - Waves\r\n11:04 - Wave Types\r\n13:19 - Mechanical Waves\r\n16:03 - Transverse Waves\r\n19:39 - Pressure Areas\r\n23:47 - Medium Requirement\r\n25:42 - Wave Properties\r\n32:56 - Amplitude\r\n3"
+      },
+      {
+        "comment_id": "UgyP2noY_P2FBMj2SJp4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "video_title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "like_count": 0,
+        "signal_score": 4.0,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ],
+        "text": "Sir one doubt i have in top 5 question accertion and reason if we take g =10 our answer is coming different what to do????...."
+      }
+    ],
+    "top_question_videos": [
+      {
+        "video_id": "Jy2bLuZU8ps",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Atoms and Molecules Complete Chapter🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 5583,
+        "view_count": 15000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "0UqHoagKXts",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Journey Inside the Atom Complete Chapter 🔥 | Class 9 Science | New NCERT Covered | Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 5317,
+        "view_count": 11000000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 5526,
+        "view_count": 9200000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "py7rvl_znRs",
+        "channel_title": "Exphub 9th &10th",
+        "title": "Improvement in Food Resources Complete Chapter🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+        "format_bucket": "long",
+        "duration_sec": 5393,
+        "view_count": 8400000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "eKi_J_DbPog",
+        "channel_title": "LearnoHub - Class 9,10",
+        "title": "Tissues Class 9 Chapter 6 NCERT #2 | CBSE Science | Biology | Animal Tissues | One Shot",
+        "format_bucket": "long",
+        "duration_sec": 4425,
+        "view_count": 105000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "suPcg13_myw",
+        "channel_title": "LearnoHub - Class 9,10",
+        "title": "Tissues Class 9 | NCERT Chapter 6  | CBSE Science | Chemistry | Plant Tissues #1",
+        "format_bucket": "long",
+        "duration_sec": 4972,
+        "view_count": 96000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "eg3V5c_wtmU",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Reproduction: How Life Continues | Class 9 Science Ch 11 | New NCERT | Gunjan Ma’am",
+        "format_bucket": "long",
+        "duration_sec": 3788,
+        "view_count": 39000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "37V358VJx1I",
+        "channel_title": "Magnet Brains",
+        "title": "Sound Waves Characteristics & Applications - NCERT Solutions | Class 9 Science | Ch 10 | CBSE",
+        "format_bucket": "long",
+        "duration_sec": 2682,
+        "view_count": 15000,
+        "books": [
+          "ncert"
+        ],
+        "question_types": [
+          "ncert_exercise"
+        ]
+      },
+      {
+        "video_id": "oiGwRUf0Ajk",
+        "channel_title": "Magnet Brains",
+        "title": "Sound Waves Characteristics & Applications - Most Important Questions | Class 9 Science | Ch 10",
+        "format_bucket": "long",
+        "duration_sec": 2531,
+        "view_count": 8900,
+        "books": [],
+        "question_types": [
+          "important_repeated"
+        ]
+      },
+      {
+        "video_id": "OYwJrPrZgUw",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Reproduction: How Life Continues | Rapid Revision | Class 9 Biology | NEW NCERT | Gunjan Ma'am",
+        "format_bucket": "long",
+        "duration_sec": 1791,
+        "view_count": 1300,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "RRWuBgQfj0Q",
+        "channel_title": "Vedantu- CBSE Topper",
+        "title": "Class 9 Biology Complete One Shot 🔥 | Full Biology Syllabus | New NCERT | Gunjan Ma'am",
+        "format_bucket": "long",
+        "duration_sec": 13203,
+        "view_count": 883,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "wuEer39Q8mU",
+        "channel_title": "Grade booster",
+        "title": "#Tissues Class 9 | permanent tissues in plants | cbse 9  Biology | chapter 6| NCERT  |  #shorts #shorts",
+        "format_bucket": "short",
+        "duration_sec": 45,
+        "view_count": 0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "7WLoGiqcyeQ",
+        "channel_title": "Grade booster",
+        "title": "#Tissues Class 9 | permanent tissues in plants | cbse 9  Biology | chapter 6| NCERT  |  #shorts #shorts",
+        "format_bucket": "short",
+        "duration_sec": 45,
+        "view_count": 0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      },
+      {
+        "video_id": "UXPa9pxf8sQ",
+        "channel_title": "Grade booster",
+        "title": "#Tissues Class 9 | permanent tissues in plants | cbse 9  Biology | chapter 6| NCERT  |  #shorts #shorts",
+        "format_bucket": "short",
+        "duration_sec": 45,
+        "view_count": 0,
+        "books": [
+          "ncert"
+        ],
+        "question_types": []
+      }
+    ],
+    "untagged_high_demand_requests": [
+      {
+        "comment_id": "Ugx6BAmkGWFLiDZeO1R4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 19000,
+        "signal_score": 10.018,
+        "text": "Prashant bhaiya, please create a one-shot lecture on class 9 science revision (all chapters from physics, biology, and chemistry) lecture focusing on key questions. Note: For the students reading this, like this comment as a vote so Prashant sir sees"
+      },
+      {
+        "comment_id": "UgyNTyrl9yqS7D8EVcp4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 7300,
+        "signal_score": 10.395,
+        "text": "I wish him every student's achieve 95 % above in class 9th \nVotes for next chapter \n👇👇👇👇👇👇👇❤❤❤\nDo not take rest \nBecause Prashant bhaiya is perfect and best 😂😂😂😂😂❤❤😮😮😅😅"
+      },
+      {
+        "comment_id": "UgxriytI26tCGWYg8KF4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 4200,
+        "signal_score": 6.935,
+        "text": "Anyone watching on 28th FEBRUARY?\n(Ps: omg, 1.3k likes wow)\n(OMGG, 2.3k LIKES!???)\nYes, I change dates everyday btw."
+      },
+      {
+        "comment_id": "UgzDhBhhlLvwV20mc-t4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 3000,
+        "signal_score": 7.216,
+        "text": "All Formulas of Electricity:\r\n1) I = Q/t\r\n2) Q = ne\r\n3) V = W/Q\r\n4) V = IR\r\n5) R = Rho  x  L/A\r\n6)Resistance in Series: Rs = R1 + R2 + R3\r\n7)Resistance in Parallel: 1/Rp = 1/R1 + 1/R2 + 1/R3 (» Reciprocal of R1+R2+R3)\r\n8)H = V  ×  Q\r\n    i) H = VIt\r\n    ii) H = I²Rt\r\n    iii) H ="
+      },
+      {
+        "comment_id": "UgyqXjNkxDqLdtiSNy94AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 2600,
+        "signal_score": 8.323,
+        "text": "1:12:32 full explanation of  answer is:\n\nMass= 10 kg\ninitial velocity= 15m/s\nfinal velocity=0(as when object is thrown vertically upwards the final velocity is considered 0)\nso at height 0 in bottom, the total energy acting in the ball would be kinetic, as the height is 0 and for"
+      },
+      {
+        "comment_id": "UgwMvkzYSOybih5MhUV4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1900,
+        "signal_score": 8.718,
+        "text": "Bhaiya please \"structure of the atom\"✅✅\nvote here\n👇🏻👇🏻👇🏻\n\n\nplease😭😭 2k karwa do\n👇🏻👇🏻👇🏻"
+      },
+      {
+        "comment_id": "UgzUV0t1PXNGMCz8bLl4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 1800,
+        "signal_score": 8.383,
+        "text": "1. Bro face 😎  \r\n2. Bro voice 🎤  \r\n3. Bro content 📝  \r\n4. Bro subscribers 📈  \r\n5. Bro energy ⚡  \r\n6. Bro hustle 💪  \r\n7. Bro squad 👥  \r\n8. Bro flex 💪  \r\n9. Bro vibes 🌊  \r\n10. Bro attitude 😤  \r\n11. Bro style 👔  \r\n12. Bro goals 🎯  \r\n13. Bro skills 🛠  \r\n14. Bro grind 🔨  \r\n15. Bro dre"
+      },
+      {
+        "comment_id": "UgwbXtqiEviBAhuKUEd4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 816,
+        "signal_score": 5.368,
+        "text": "Parshant bhaiya  class 9th ki one shot me full science  revision  bhi kara do please"
+      },
+      {
+        "comment_id": "UgysuO_TAQhXgg3BFxp4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 756,
+        "signal_score": 8.119,
+        "text": "Bhaiya thank you soo much for uploading :face-red-heart-shape:\nP.S.- Bhaiya pls also make a sure shot series of physics, chemistry and biology for class 9, Sure shot means questions that will 101% come in exam so that it is easy to score 95%+ marks..thank you..your efforts are hi"
+      },
+      {
+        "comment_id": "UgyqmWmvyp7X5aEhxJ94AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 746,
+        "signal_score": 8.31,
+        "text": "Please upload all chapters Rapid revisions 😊 of class 9"
+      },
+      {
+        "comment_id": "UgwE_6g1MVo2fEcwoNF4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 567,
+        "signal_score": 5.132,
+        "text": "Sir pls create a sure shot (it means that the question will surely come in exam)so that we can got good marks easily❤ ... students who are seeing this comment like so that sir can see❤"
+      },
+      {
+        "comment_id": "UgzIWkMpgDVzDBDEoC94AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 378,
+        "signal_score": 5.368,
+        "text": "Anyone watching this rn or on 27 dec?!?!? 🧐"
+      },
+      {
+        "comment_id": "Ugx2Tz3_zznc2P52zVl4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 322,
+        "signal_score": 4.764,
+        "text": "Meaning of our National Anthem ...\r\n🎵Jana            = People\r\n🎵Gana            = Group\r\n🎵Mana           = Mind\r\n🎵Adhinayaka= Leader\r\n🎵Jaya He      = Victory \r\n🎵Bharata       = India\r\n🎵Bhagya       = Destiny\r\n🎵Vidhata      = Disposer\r\n🎵Punjaba     = Punjab\r\n🎵Sindhu       = Indus\r"
+      },
+      {
+        "comment_id": "UgwrY0Su3co0l0H6_1x4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 278,
+        "signal_score": 7.268,
+        "text": "Our Dear Prashant Bhaiya... Please create a series of \"Rapid-Revision\" for all chapter of Physics, Chemistry and Biology. all these lecture should be near by 10 to 15 minutes focusing on all the key points and questions in a drive folder like how you provide us notes. I hope you "
+      },
+      {
+        "comment_id": "Ugzm89vmXpIqBSHRl054AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 229,
+        "signal_score": 5.043,
+        "text": "#1:12:32 we know that k.e=1/2m(v^2-u^2) and p.e = mgh\n\nGiven= u=15m/s\nv=0m/s\nh=?\ngravational force=-10m/s^2\naccording to the law of conservation of energy\nk.e=p.e\n1/2*m(0^2-15^2)=m*-g*h ( since gravitational force always act opposite)\n1/2(-15^2)=-10*h\n1/2*225=10h\n1/2*225/10=h\n225"
+      },
+      {
+        "comment_id": "Ugya9Su8QzppZqD3qmd4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 203,
+        "signal_score": 4.464,
+        "text": "prashant bhaiya please create rapid revision series for class 9th \n1 like = 1 vote"
+      },
+      {
+        "comment_id": "UgynQlKDuzZHqUy8U8B4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 171,
+        "signal_score": 4.353,
+        "text": "Class 9 rapid revision series please. Exam are near 😮😮😮😮😮😮😮😮😮😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊😊"
+      },
+      {
+        "comment_id": "Ugw5wCAytNFGG9wFkvt4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 167,
+        "signal_score": 4.338,
+        "text": "Bhaiya next Improvement in food resources padhana please 22 October ko exam hai"
+      },
+      {
+        "comment_id": "Ugz05i860_UA1HbcUHV4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 111,
+        "signal_score": 5.874,
+        "text": "44:05 Bhaiya ans 1000 m/s aana chahiye mere hisab se to"
+      },
+      {
+        "comment_id": "UgxuRpPSHGD37fCfEFB4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 83,
+        "signal_score": 3.886,
+        "text": "Bhaiya ek baar Improvement in food resources padha do please please bhaiya please"
+      },
+      {
+        "comment_id": "Ugz0DdfwcLN8NTIPpHN4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 79,
+        "signal_score": 7.855,
+        "text": "Thankyou BHAIYA 😊 \n\nBhaiya next chapter plz IMPROVEMENT IN FOOD RESOURCES"
+      },
+      {
+        "comment_id": "Ugxz6r7CK_KoOJhI04h4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 76,
+        "signal_score": 6.83,
+        "text": "Everyone is asking for next chapter while no one is thanking him for this class😢😢😢😢\n\nThanks bhaiya for helping us 🎉🎉🎉🎉"
+      },
+      {
+        "comment_id": "UgzHtaxjVN09hZiixJF4AaABAg",
+        "video_id": "bGFE2Z-VVM8",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 71,
+        "signal_score": 10.786,
+        "text": "Sir please teach these chapters:-😢\n1. Improvement in food resources(done)🎉\n2. Structure of the atoms(done)\n3. Sound(needed urgently)\n\nEdited:- Thank u for 30 likes"
+      },
+      {
+        "comment_id": "UgzEIMu-3FZWtXfy_w94AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 71,
+        "signal_score": 5.786,
+        "text": "44:08 there is a mistake it will be 1000m/s"
+      },
+      {
+        "comment_id": "UgypJPnSsMUDv3ERo1V4AaABAg",
+        "video_id": "UpXKKEbCByA",
+        "channel_title": "Exphub 9th &10th",
+        "like_count": 58,
+        "signal_score": 4.156,
+        "text": "Anyone watching on 5th DECEMBER?"
+      }
+    ]
+  }
+}

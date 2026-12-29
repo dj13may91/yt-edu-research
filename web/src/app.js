@@ -43,6 +43,9 @@ const state = {
   authFallbackVisible: false,
   papersData: null,
   paperView: 'blueprints',
+  channelGapsData: null,
+  channelGapsTrackFilter: 'all',
+  channelGapsView: 'queue',
   paperSearch: '',
   paperClassFilter: 'all',
   paperTypeFilter: 'all',
@@ -327,9 +330,19 @@ async function fetchPapers() {
   }
 }
 
+async function fetchChannelGaps() {
+  try {
+    const res = await fetch('/api/channel-gaps');
+    if (res.ok) state.channelGapsData = await res.json();
+  } catch {
+    // keep null
+  }
+}
+
 function renderTabs() {
   const tabs = [
     { id: 'analysis', label: 'Analysis' },
+    { id: 'mychannel', label: 'My Channel' },
     { id: 'papers', label: 'Papers' },
     { id: 'notes', label: 'My Notes' },
     { id: 'channels', label: 'Channels' },
@@ -350,6 +363,9 @@ function renderTabs() {
       if (state.activeTab === 'papers' && !state.papersData) {
         renderMain();
         await fetchPapers();
+      } else if (state.activeTab === 'mychannel' && !state.channelGapsData) {
+        renderMain();
+        await fetchChannelGaps();
       }
       renderMain();
     });
@@ -1509,12 +1525,244 @@ function attachPapersHandlers() {
   }
 }
 
+function renderMyChannelTab() {
+  const data = state.channelGapsData;
+  if (!data) {
+    return '<div class="card"><p class="muted">Loading @motionpadhai coverage &amp; gaps…</p></div>';
+  }
+  if (!data.available) {
+    return `<div class="card"><h3>My Channel Coverage</h3><p class="muted mt-12">No <code>channel_gaps.json</code> found yet. Run <code>uv run --with-requirements requirements.txt python3 -m src.channel_gaps --handle @motionpadhai</code> to generate it.</p></div>`;
+  }
+  const ch = data.channel || {};
+  const sum = data.summary || {};
+  const tracks = data.tracks || [];
+  const tf = state.channelGapsTrackFilter || 'all';
+  const view = state.channelGapsView || 'queue';
+
+  const queue = (data.produce_queue || []).filter((r) => tf === 'all' || r.track_id === tf);
+  const chapters = (data.chapters || []).filter((r) => tf === 'all' || r.track_id === tf);
+  const bq = (data.book_qtype_gaps || []).filter((r) => tf === 'all' || r.track_id === tf);
+  const playlists = (ch.playlists || []).filter((p) => tf === 'all' || p.track_id === tf);
+
+  const trackOptions = [
+    `<option value="all" ${tf === 'all' ? 'selected' : ''}>All Tracks (${tracks.length})</option>`,
+    ...tracks.map((t) => {
+      const tag = t.active_on_channel ? ` (${t.my_videos}v / ${t.my_shorts}s)` : '';
+      return `<option value="${esc(t.track_id)}" ${tf === t.track_id ? 'selected' : ''}>${esc(t.track_id)}${esc(tag)}</option>`;
+    }),
+  ].join('');
+
+  const subtabs = [
+    { id: 'queue', label: `What to Produce (${queue.length})` },
+    { id: 'chapters', label: `Chapter Matrix (${chapters.length})` },
+    { id: 'books', label: `Books & Question Gaps (${bq.length})` },
+    { id: 'playlists', label: `Playlists (${playlists.length})` },
+  ];
+
+  const mark = (n) => (n > 0 ? `<span style="color:#4ade80;font-weight:600">✓ ${n}</span>` : `<span class="muted">—</span>`);
+  const catBadge = (c) => {
+    const colors = {
+      missing_chapter: '#f59e0b',
+      missing_format: '#38bdf8',
+      missing_book: '#a78bfa',
+      missing_question_type: '#f472b6',
+    };
+    const col = colors[c] || '#94a3b8';
+    return `<span style="display:inline-block;padding:2px 6px;border-radius:4px;font-size:11px;border:1px solid ${col};color:${col}">${esc(c.replace(/_/g, ' '))}</span>`;
+  };
+
+  let bodyHtml = '';
+  if (view === 'queue') {
+    bodyHtml = `
+      <div class="table-wrap mt-12">
+        <table class="data-table" style="width:100%;border-collapse:collapse;font-size:13px">
+          <thead>
+            <tr>
+              <th style="text-align:right;padding:6px 8px">#</th>
+              <th style="text-align:left;padding:6px 8px">Type</th>
+              <th style="text-align:left;padding:6px 8px">Track</th>
+              <th style="text-align:left;padding:6px 8px">Produce Next</th>
+              <th style="text-align:left;padding:6px 8px">Suggested Format</th>
+              <th style="text-align:left;padding:6px 8px">Demand Signal</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${queue
+              .slice(0, 60)
+              .map(
+                (r, i) => `
+              <tr>
+                <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${i + 1}</td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b">${catBadge(r.category || '')}</td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><code>${esc(r.track_id)}</code></td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><strong>${esc(r.title)}</strong></td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b">${esc(r.suggested_format || '')}</td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b" class="muted">${esc(r.reason || '')}</td>
+              </tr>`
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>`;
+  } else if (view === 'chapters') {
+    bodyHtml = `
+      <div class="table-wrap mt-12">
+        <table class="data-table" style="width:100%;border-collapse:collapse;font-size:13px">
+          <thead>
+            <tr>
+              <th style="text-align:left;padding:6px 8px">Track</th>
+              <th style="text-align:left;padding:6px 8px">Chapter</th>
+              <th style="text-align:center;padding:6px 8px">Long</th>
+              <th style="text-align:center;padding:6px 8px">1-Shot</th>
+              <th style="text-align:center;padding:6px 8px">Practice</th>
+              <th style="text-align:center;padding:6px 8px">Test</th>
+              <th style="text-align:center;padding:6px 8px">Short</th>
+              <th style="text-align:right;padding:6px 8px">Mkt Views</th>
+              <th style="text-align:right;padding:6px 8px">Requests</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${chapters
+              .map((r) => {
+                const f = r.formats || {};
+                return `
+              <tr>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><code>${esc(r.track_id)}</code></td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b">${esc(r.chapter_title)}</td>
+                <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b">${mark(f.long_lesson || 0)}</td>
+                <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b">${mark(f.one_shot || 0)}</td>
+                <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b">${mark(f.practice || 0)}</td>
+                <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b">${mark(f.quick_test || 0)}</td>
+                <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b">${mark(f.short || 0)}</td>
+                <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${fmtNum(r.competitor_views || 0)}</td>
+                <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${fmtNum(r.request_comments || 0)}</td>
+              </tr>`;
+              })
+              .join('')}
+          </tbody>
+        </table>
+      </div>`;
+  } else if (view === 'books') {
+    bodyHtml = `
+      <div class="table-wrap mt-12">
+        <table class="data-table" style="width:100%;border-collapse:collapse;font-size:13px">
+          <thead>
+            <tr>
+              <th style="text-align:left;padding:6px 8px">Track</th>
+              <th style="text-align:left;padding:6px 8px">Kind</th>
+              <th style="text-align:left;padding:6px 8px">Book / Question Type</th>
+              <th style="text-align:center;padding:6px 8px">On Channel</th>
+              <th style="text-align:right;padding:6px 8px">Supply Vids</th>
+              <th style="text-align:right;padding:6px 8px">Requests</th>
+              <th style="text-align:right;padding:6px 8px">AC Hits</th>
+              <th style="text-align:right;padding:6px 8px">Gap Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${bq
+              .slice(0, 80)
+              .map(
+                (r) => `
+              <tr>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><code>${esc(r.track_id)}</code></td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b">${esc(r.kind.replace(/_/g, ' '))}</td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><strong>${esc(r.label)}</strong></td>
+                <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b">${r.on_channel ? '<span style="color:#4ade80">✓</span>' : '<span style="color:#f59e0b">Missing</span>'}</td>
+                <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${r.supply_videos}</td>
+                <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${r.demand_requests}</td>
+                <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${r.autocomplete_hits}</td>
+                <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b"><strong>${Number(r.gap_score || 0).toFixed(1)}</strong></td>
+              </tr>`
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>`;
+  } else {
+    bodyHtml = `
+      <div class="table-wrap mt-12">
+        <table class="data-table" style="width:100%;border-collapse:collapse;font-size:13px">
+          <thead>
+            <tr>
+              <th style="text-align:left;padding:6px 8px">Playlist Title</th>
+              <th style="text-align:left;padding:6px 8px">Track</th>
+              <th style="text-align:left;padding:6px 8px">Mapped Chapter</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${playlists
+              .map(
+                (p) => `
+              <tr>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><a href="https://www.youtube.com/playlist?list=${encodeURIComponent(p.id || '')}" target="_blank" rel="noopener">${esc(p.title)}</a></td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><code>${esc(p.track_id || '—')}</code></td>
+                <td style="padding:6px 8px;border-bottom:1px solid #1e293b"><code>${esc(p.chapter_slug || '—')}</code></td>
+              </tr>`
+              )
+              .join('')}
+          </tbody>
+        </table>
+      </div>`;
+  }
+
+  return `
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div>
+          <h2 style="margin:0">My Channel Coverage — ${esc(ch.handle || '@motionpadhai')}</h2>
+          <p class="muted" style="margin:4px 0 0">Last synced: ${esc(ch.fetched_at || data.generated_at || '—')} · Refresh with <code>python3 -m src.channel_gaps</code></p>
+        </div>
+        <select id="cg-track-filter" style="padding:6px 10px;border-radius:6px;background:#0f172a;color:#e2e8f0;border:1px solid #334155">
+          ${trackOptions}
+        </select>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:14px">
+        <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Playlists</div><div style="font-size:20px;font-weight:700">${ch.playlist_count || 0}</div></div>
+        <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Long Videos / Shorts</div><div style="font-size:20px;font-weight:700">${ch.video_count || 0} / ${ch.short_count || 0}</div></div>
+        <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Chapters Covered</div><div style="font-size:20px;font-weight:700;color:#4ade80">${sum.chapters_covered || 0}</div></div>
+        <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Chapters Missing</div><div style="font-size:20px;font-weight:700;color:#f59e0b">${sum.chapters_missing || 0}</div></div>
+        <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Production Queue</div><div style="font-size:20px;font-weight:700">${sum.queue_total || 0}</div></div>
+      </div>
+      <div class="subtabs mt-12">
+        ${subtabs
+          .map(
+            (st) =>
+              `<button class="subtab ${view === st.id ? 'active' : ''}" data-cg-view="${st.id}">${esc(st.label)}</button>`
+          )
+          .join('')}
+      </div>
+      ${bodyHtml}
+    </div>
+  `;
+}
+
+function attachMyChannelHandlers() {
+  const sel = document.getElementById('cg-track-filter');
+  if (sel) {
+    sel.addEventListener('change', (e) => {
+      state.channelGapsTrackFilter = e.target.value;
+      renderMain();
+    });
+  }
+  document.querySelectorAll('[data-cg-view]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.channelGapsView = btn.dataset.cgView;
+      renderMain();
+    });
+  });
+}
+
 function renderMain() {
   const el = document.getElementById('main-content');
   if (!el) return;
   if (state.activeTab === 'papers') {
     el.innerHTML = renderPapersTab();
     attachPapersHandlers();
+    return;
+  }
+  if (state.activeTab === 'mychannel') {
+    el.innerHTML = renderMyChannelTab();
+    attachMyChannelHandlers();
     return;
   }
   if (!state.trackDetail) {
