@@ -919,9 +919,13 @@ class ScienceTrackConfigTests(unittest.TestCase):
             g = [re.compile(p, re.I) for p in t["grade_patterns"]]
             s = [re.compile(p, re.I) for p in t["subject_patterns"]]
             o = [re.compile(p, re.I) for p in t["other_grade_patterns"]]
-            self.assertTrue(matches_track(f"Class {c} Science Full Chapter NCERT One Shot", g, s, o))
-            self.assertFalse(matches_track(f"Class {c} Maths by Physics Wallah", g, s, o))
-            self.assertFalse(matches_track(f"Class {c} NCERT History SST One Shot", g, s, o))
+            ex = [re.compile(p, re.I) for p in t.get("exclude_patterns", [])]
+            self.assertTrue(matches_track(f"Class {c} Science Full Chapter NCERT One Shot", g, s, o, ex))
+            self.assertFalse(matches_track(f"Class {c} Maths by Physics Wallah", g, s, o, ex))
+            self.assertFalse(matches_track(f"Class {c} NCERT History SST One Shot", g, s, o, ex))
+            self.assertFalse(matches_track(f"Understanding Social Science Class {c}th One Shot", g, s, o, ex))
+            self.assertFalse(matches_track(f"Class {c} Political Science Chapter 1", g, s, o, ex))
+            self.assertFalse(matches_track(f"Class {c} ICSE Physics Chapter 1", g, s, o, ex))
 
 
 if __name__ == "__main__":

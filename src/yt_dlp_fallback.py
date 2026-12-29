@@ -6,7 +6,7 @@ import logging
 import re
 import urllib.parse
 from datetime import datetime, timezone
-from typing import Any, Dict, List, Set
+from typing import Optional, Any, Dict, List, Set
 
 import yt_dlp
 
@@ -106,6 +106,7 @@ def fetch_channel_video_candidates(
     max_uploads_scan: int = 200,
     min_duration_sec: int = 300,
     target_count: int = 15,
+    exclude_res: Optional[List[re.Pattern[str]]] = None,
 ) -> List[Dict[str, Any]]:
     """Discover track-matching videos from a channel using yt-dlp flat extraction."""
     candidates: Dict[str, Dict[str, Any]] = {}
@@ -120,7 +121,7 @@ def fetch_channel_video_candidates(
         dur = int(entry.get("duration") or 0)
         if dur and dur < min_duration_sec:
             return
-        if not matches_track(title, grade_res, subject_res, other_grade_res):
+        if not matches_track(title, grade_res, subject_res, other_grade_res, exclude_res):
             return
         candidates[vid] = {
             "video_id": vid,
@@ -160,7 +161,7 @@ def fetch_channel_video_candidates(
                 elif (
                     _is_playlist_id(eid)
                     and len(matched_playlists) < 2
-                    and matches_track(etitle, grade_res, subject_res, other_grade_res)
+                    and matches_track(etitle, grade_res, subject_res, other_grade_res, exclude_res)
                 ):
                     matched_playlists.append(eid)
         except Exception as exc:
@@ -200,6 +201,7 @@ def fetch_channel_shorts_and_micro_candidates(
     max_shorts_scan: int = 60,
     shorts_target: int = 5,
     micro_target: int = 5,
+    exclude_res: Optional[List[re.Pattern[str]]] = None,
 ) -> Dict[str, List[Dict[str, Any]]]:
     """Discover track-matching Shorts (<=180s on /shorts) and micro videos (61-300s) via yt-dlp."""
     channel_is_single_grade = (
@@ -208,8 +210,10 @@ def fetch_channel_shorts_and_micro_candidates(
     )
 
     def _matches_item(title: str) -> bool:
-        if matches_track(title, grade_res, subject_res, other_grade_res):
+        if matches_track(title, grade_res, subject_res, other_grade_res, exclude_res):
             return True
+        if exclude_res and any(p.search(title) for p in exclude_res):
+            return False
         if channel_is_single_grade:
             if any(p.search(title) for p in other_grade_res):
                 return False

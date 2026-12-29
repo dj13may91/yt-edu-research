@@ -221,7 +221,7 @@ tracks:
       - slug: control_and_coordination
         title: Control and Coordination
         ncert_chapter_no: 6
-        match_patterns: ["control\\s*and\\s*coordination", "reflex\\s*arc", "neuron", "synapse", "hormone", "auxin", "gibberellin", "endocrine", "thyroid", "insulin", "adrenaline"]
+        match_patterns: ["control\\s*(?:and|&)\\s*coordination", "human\\s*brain", "reflex\\s*arc", "neuron", "synapse", "hormone", "auxin", "gibberellin", "endocrine", "thyroid", "insulin", "adrenaline"]
         queries:
           - "Class 10 Science Control and Coordination one shot"
       - slug: how_do_organisms_reproduce
@@ -278,7 +278,7 @@ tracks:
       - slug: motion_and_time
         title: Motion and Time
         ncert_chapter_no: 9
-        match_patterns: ["motion\\s*and\\s*time", "pendulum", "\\bspeed\\b", "distance[- ]?time\\s*graph"]
+        match_patterns: ["motion\\s*(?:and|&)\\s*time", "time\\s*(?:and|&)\\s*motion", "measurement\\s*of\\s*(?:time|motion)", "pendulum", "\\bspeed\\b", "distance[- ]?time\\s*graph"]
         queries:
           - "Class 7 Science Motion and Time one shot"
       - slug: electric_current_and_effects
@@ -404,7 +404,7 @@ tracks:
       - slug: is_matter_around_us_pure
         title: Is Matter Around Us Pure?
         ncert_chapter_no: 2
-        match_patterns: ["is\\s*matter\\s*around\\s*us\\s*pure", "pure\\s*substance", "colloid", "suspension", "tyndall", "homogeneous", "heterogeneous", "distillation", "chromatography"]
+        match_patterns: ["is\\s*matter\\s*around\\s*us\\s*pure", "exploring\\s*mixtures", "pure\\s*substance", "colloid", "suspension", "tyndall", "homogeneous", "heterogeneous", "distillation", "chromatography"]
         queries:
           - "Class 9 Science Is Matter Around Us Pure one shot"
       - slug: atoms_and_molecules
@@ -416,7 +416,7 @@ tracks:
       - slug: structure_of_the_atom
         title: Structure of the Atom
         ncert_chapter_no: 4
-        match_patterns: ["structure\\s*of\\s*(the\\s*)?atom", "rutherford", "bohr", "isotopes?", "isobars?", "thomson", "electron", "proton", "neutron", "atomic\\s*number"]
+        match_patterns: ["structure\\s*of\\s*(the\\s*)?atom", "journey\\s*inside\\s*the\\s*atom", "atomic\\s*foundations", "rutherford", "bohr", "isotopes?", "isobars?", "thomson", "electron", "proton", "neutron", "atomic\\s*number"]
         queries:
           - "Class 9 Science Structure of the Atom one shot"
       - slug: fundamental_unit_of_life
@@ -467,6 +467,19 @@ tracks:
         match_patterns: ["improvement\\s*in\\s*food", "food\\s*resources", "kharif", "rabi", "cropping\\s*pattern", "poultry", "animal\\s*husbandry", "apiculture", "pisciculture", "manure", "fertilis"]
         queries:
           - "Class 9 Science Improvement in Food Resources one shot"
+
+      - slug: earth_as_a_system
+        title: Earth as a System
+        ncert_chapter_no: 13
+        match_patterns: ["earth\\s*as\\s*a\\s*system"]
+        queries:
+          - "Class 9 Science Earth as a System one shot"
+      - slug: reproduction_how_life_continues
+        title: "Reproduction: How Life Continues"
+        ncert_chapter_no: 14
+        match_patterns: ["reproduction\\W*how\\s*life\\s*continues", "\\breproduction\\b"]
+        queries:
+          - "Class 9 Science Reproduction How Life Continues one shot"
 
   class_8_science:
     chapters:
@@ -549,12 +562,31 @@ tracks:
         queries:
           - "Class 8 Science Light one shot"
 
+      - slug: nature_of_matter
+        title: Nature of Matter
+        ncert_chapter_no: 14
+        match_patterns: ["nature\\s*of\\s*matter", "particulate\\s*nature", "solutes?[, ]+solvents?", "elements?,?\\s*compounds?"]
+        queries:
+          - "Class 8 Science Nature of Matter one shot"
+      - slug: health_ultimate_treasure
+        title: "Health: The Ultimate Treasure"
+        ncert_chapter_no: 15
+        match_patterns: ["health\\W*ultimate\\s*treasure"]
+        queries:
+          - "Class 8 Science Health The Ultimate Treasure one shot"
+      - slug: electricity_magnetic_heating_effects
+        title: "Electricity: Magnetic and Heating Effects"
+        ncert_chapter_no: 16
+        match_patterns: ["electricity\\W*magnetic", "magnetic\\s*and\\s*heating\\s*effects"]
+        queries:
+          - "Class 8 Science Electricity Magnetic and Heating Effects one shot"
+
   class_7_science:
     chapters:
       - slug: nutrition_in_plants
         title: Nutrition in Plants
         ncert_chapter_no: 1
-        match_patterns: ["nutrition\\s*in\\s*plants", "life\\s*processes\\s*in\\s*plants", "photosynthesis", "stomata", "autotroph", "heterotroph", "parasitic", "saprotroph", "symbio", "rhizobium"]
+        match_patterns: ["nutrition\\s*in\\s*plants", "life\\s*process(?:es)?\\s*in\\s*plants", "photosynthesis", "stomata", "autotroph", "heterotroph", "parasitic", "saprotroph", "symbio", "rhizobium"]
         queries:
           - "Class 7 Science Nutrition in Plants one shot"
       - slug: nutrition_in_animals
@@ -572,7 +604,7 @@ tracks:
       - slug: acids_bases_and_salts
         title: Acids, Bases and Salts
         ncert_chapter_no: 4
-        match_patterns: ["\\bacids?\\b", "\\bbases?\\b", "\\bsalts?\\b", "litmus", "turmeric", "china\\s*rose", "neutralisation", "neutralization", "indicator"]
+        match_patterns: ["exploring\\s*substances", "\\bacids?\\b", "\\bbases?\\b", "\\bsalts?\\b", "litmus", "turmeric", "china\\s*rose", "neutralisation", "neutralization", "indicator"]
         queries:
           - "Class 7 Science Acids Bases and Salts one shot"
       - slug: physical_and_chemical_changes
@@ -602,7 +634,7 @@ tracks:
       - slug: motion_and_time
         title: Motion and Time
         ncert_chapter_no: 9
-        match_patterns: ["motion\\s*and\\s*time", "pendulum", "\\bspeed\\b", "distance[- ]?time\\s*graph"]
+        match_patterns: ["motion\\s*(?:and|&)\\s*time", "time\\s*(?:and|&)\\s*motion", "measurement\\s*of\\s*(?:time|motion)", "pendulum", "\\bspeed\\b", "distance[- ]?time\\s*graph"]
         queries:
           - "Class 7 Science Motion and Time one shot"
       - slug: electric_current_and_effects
@@ -620,7 +652,7 @@ tracks:
       - slug: forests_our_lifeline
         title: Forests Our Lifeline
         ncert_chapter_no: 12
-        match_patterns: ["forests?\\s*our\\s*lifeline", "canopy", "understorey", "decomposers?", "humus", "food\\s*chain", "afforestation"]
+        match_patterns: ["forests?\\W*our\\s*lifeline", "canopy", "understorey", "decomposers?", "humus", "food\\s*chain", "afforestation"]
         queries:
           - "Class 7 Science Forests Our Lifeline one shot"
       - slug: wastewater_story
@@ -629,3 +661,15 @@ tracks:
         match_patterns: ["wastewater", "sewage", "sewerage", "wwtp", "sludge", "biogas", "sanitation", "septic\\s*tank"]
         queries:
           - "Class 7 Science Wastewater Story one shot"
+      - slug: metals_and_non_metals
+        title: The World of Metals and Non-metals
+        ncert_chapter_no: 14
+        match_patterns: ["metals?\\s*(?:and|&)\\s*non[- ]?metals?"]
+        queries:
+          - "Class 7 Science Metals and Non-metals one shot"
+      - slug: adolescence_growth_and_change
+        title: "Adolescence: A Stage of Growth and Change"
+        ncert_chapter_no: 15
+        match_patterns: ["adolescence", "puberty"]
+        queries:
+          - "Class 7 Science Adolescence one shot"

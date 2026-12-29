@@ -74,7 +74,10 @@ def matches_track(
     grade_res: List[re.Pattern[str]],
     subject_res: List[re.Pattern[str]],
     other_grade_res: List[re.Pattern[str]],
+    exclude_res: Optional[List[re.Pattern[str]]] = None,
 ) -> bool:
+    if exclude_res and any(r.search(text) for r in exclude_res):
+        return False
     grade_hit = any(r.search(text) for r in grade_res) if grade_res else True
     subject_hit = any(r.search(text) for r in subject_res) if subject_res else True
     if not grade_hit and other_grade_res and any(r.search(text) for r in other_grade_res):
@@ -114,6 +117,7 @@ def _run_discover_yt_dlp(
     grade_res = _compile_patterns(config.get("grade_patterns", []))
     subject_res = _compile_patterns(config.get("subject_patterns", []))
     other_grade_res = _compile_patterns(config.get("other_grade_patterns", []))
+    exclude_res = _compile_patterns(config.get("exclude_patterns", []))
 
     channel_stats: Dict[str, Dict[str, Any]] = {}
     for query in queries:
@@ -137,7 +141,7 @@ def _run_discover_yt_dlp(
             )
             entry["matched_queries"].add(query)
             title = str(e.get("title") or "")
-            if matches_track(title, grade_res, subject_res, other_grade_res):
+            if matches_track(title, grade_res, subject_res, other_grade_res, exclude_res):
                 entry["video_hits"] += 1
                 entry["search_views"] += int(e.get("view_count") or 0)
 
@@ -251,6 +255,7 @@ def run_discover(
     grade_res = _compile_patterns(config.get("grade_patterns", []))
     subject_res = _compile_patterns(config.get("subject_patterns", []))
     other_grade_res = _compile_patterns(config.get("other_grade_patterns", []))
+    exclude_res = _compile_patterns(config.get("exclude_patterns", []))
 
     channel_stats: Dict[str, Dict[str, Any]] = {}
 
@@ -269,7 +274,7 @@ def run_discover(
                 )
                 entry["matched_queries"].add(query)
                 text = f"{snippet.get('title', '')} {snippet.get('description', '')}"
-                if matches_track(text, grade_res, subject_res, other_grade_res):
+                if matches_track(text, grade_res, subject_res, other_grade_res, exclude_res):
                     entry["video_hits"] += 1
 
         # Resolve optional seed channels (IDs or @handles).
