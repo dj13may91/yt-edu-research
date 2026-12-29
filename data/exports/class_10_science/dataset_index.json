@@ -1,0 +1,2631 @@
+{
+  "track_id": "class_10_science",
+  "exported_at": "2026-12-29T07:18:47+00:00",
+  "stats": {
+    "top_channels": 10,
+    "similar_channels": 15,
+    "videos": 78,
+    "duration_buckets": {
+      "under_30m": 43,
+      "30m_to_1h": 5,
+      "1h_to_2h": 14,
+      "over_2h": 16
+    },
+    "comments_total": 2622,
+    "comment_categories": {
+      "missing_or_request": 600,
+      "liked": 1231,
+      "both": 170,
+      "other": 621
+    },
+    "transcripts_ok": 0,
+    "transcripts_no_captions": 0,
+    "transcripts_error": 0,
+    "total_transcript_est_tokens": 0
+  },
+  "subtag_breakdown": {
+    "track_id": "class_10_science",
+    "total_request_comments": 770,
+    "untagged_request_comments": 434,
+    "subtags": {
+      "concept_confusion": 126,
+      "notes_pdf_request": 113,
+      "missing_example_or_pyq": 49,
+      "mistake_or_error": 23,
+      "syllabus_mismatch": 15,
+      "next_part": 12,
+      "quality_issue": 7,
+      "pacing_too_fast": 0,
+      "pacing_too_slow": 0
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_10_science",
+    "total_videos": 78,
+    "mapped_videos": 43,
+    "unmapped_videos": 35,
+    "multi_chapter_videos": 3,
+    "chapters": [
+      {
+        "chapter_slug": "chemical_reactions_equations",
+        "videos": 5,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 28139810,
+        "avg_views_per_day": 831.1,
+        "request_comments": 59,
+        "top_subtags": {
+          "concept_confusion": 11,
+          "syllabus_mismatch": 4,
+          "notes_pdf_request": 3,
+          "missing_example_or_pyq": 2
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "life_processes",
+        "videos": 8,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 23221300,
+        "avg_views_per_day": 36.5,
+        "request_comments": 69,
+        "top_subtags": {
+          "notes_pdf_request": 12,
+          "concept_confusion": 10,
+          "next_part": 5,
+          "syllabus_mismatch": 3
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "light_reflection_refraction",
+        "videos": 3,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 17001863,
+        "avg_views_per_day": 20.0,
+        "request_comments": 15,
+        "top_subtags": {
+          "concept_confusion": 1,
+          "missing_example_or_pyq": 1,
+          "mistake_or_error": 1,
+          "notes_pdf_request": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "electricity",
+        "videos": 6,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 15849492,
+        "avg_views_per_day": 542.0,
+        "request_comments": 42,
+        "top_subtags": {
+          "concept_confusion": 10,
+          "notes_pdf_request": 9,
+          "missing_example_or_pyq": 6,
+          "mistake_or_error": 2
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "acids_bases_salts",
+        "videos": 4,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 13999548,
+        "avg_views_per_day": 817.7,
+        "request_comments": 39,
+        "top_subtags": {
+          "notes_pdf_request": 7,
+          "mistake_or_error": 5,
+          "concept_confusion": 3,
+          "missing_example_or_pyq": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "how_do_organisms_reproduce",
+        "videos": 7,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 4327832,
+        "avg_views_per_day": 161.8,
+        "request_comments": 41,
+        "top_subtags": {
+          "concept_confusion": 16,
+          "notes_pdf_request": 5,
+          "missing_example_or_pyq": 2
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "heredity",
+        "videos": 4,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 3214154,
+        "avg_views_per_day": 55.9,
+        "request_comments": 44,
+        "top_subtags": {
+          "concept_confusion": 10,
+          "notes_pdf_request": 8,
+          "mistake_or_error": 5,
+          "missing_example_or_pyq": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "control_and_coordination",
+        "videos": 2,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 2514272,
+        "avg_views_per_day": 55.9,
+        "request_comments": 25,
+        "top_subtags": {
+          "concept_confusion": 10,
+          "notes_pdf_request": 7,
+          "mistake_or_error": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "metals_and_non_metals",
+        "videos": 1,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 1034277,
+        "avg_views_per_day": 874.8,
+        "request_comments": 17,
+        "top_subtags": {
+          "concept_confusion": 6,
+          "next_part": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "carbon_and_compounds",
+        "videos": 4,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 724000,
+        "avg_views_per_day": null,
+        "request_comments": 44,
+        "top_subtags": {
+          "notes_pdf_request": 21,
+          "concept_confusion": 8,
+          "missing_example_or_pyq": 3,
+          "syllabus_mismatch": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "human_eye_colourful_world",
+        "videos": 5,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 80863,
+        "avg_views_per_day": 20.0,
+        "request_comments": 15,
+        "top_subtags": {
+          "concept_confusion": 4,
+          "notes_pdf_request": 3,
+          "quality_issue": 1,
+          "syllabus_mismatch": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "our_environment",
+        "videos": 1,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 2534,
+        "avg_views_per_day": 55.9,
+        "request_comments": 3,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      }
+    ]
+  },
+  "top_channels": [
+    {
+      "rank": 1,
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "handle": "@Gradebooster",
+      "title": "Grade booster",
+      "subscriber_count": 0,
+      "view_count": 17468889,
+      "video_count": 0,
+      "relevance_score": 317.423
+    },
+    {
+      "rank": 2,
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "handle": "@exphub10th",
+      "title": "Exphub 9th &10th",
+      "subscriber_count": 0,
+      "view_count": 214309297,
+      "video_count": 0,
+      "relevance_score": 310.31
+    },
+    {
+      "rank": 3,
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "handle": "@Class10Udaan",
+      "title": "PW Class 10 - UDAAN",
+      "subscriber_count": 0,
+      "view_count": 7916777,
+      "video_count": 0,
+      "relevance_score": 277.985
+    },
+    {
+      "rank": 4,
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "handle": "@PW-Foundation",
+      "title": "Physics Wallah Foundation",
+      "subscriber_count": 0,
+      "view_count": 15427976,
+      "video_count": 0,
+      "relevance_score": 225.883
+    },
+    {
+      "rank": 5,
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "handle": "@BYJUSClass910",
+      "title": "BYJU'S -  Class 9 & 10",
+      "subscriber_count": 0,
+      "view_count": 2233547,
+      "video_count": 0,
+      "relevance_score": 217.49
+    },
+    {
+      "rank": 6,
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "handle": "@LearnoHubClass910",
+      "title": "LearnoHub - Class 9,10",
+      "subscriber_count": 0,
+      "view_count": 4031498,
+      "video_count": 0,
+      "relevance_score": 214.055
+    },
+    {
+      "rank": 7,
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "handle": "@Mission_JEET",
+      "title": "Mission JEET",
+      "subscriber_count": 0,
+      "view_count": 49319788,
+      "video_count": 0,
+      "relevance_score": 206.93
+    },
+    {
+      "rank": 8,
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "handle": "@MagnetBrainsEducation",
+      "title": "Magnet Brains",
+      "subscriber_count": 0,
+      "view_count": 6853916,
+      "video_count": 0,
+      "relevance_score": 198.359
+    },
+    {
+      "rank": 9,
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "handle": "@scienceandfuneducation",
+      "title": "Science and Fun Education ",
+      "subscriber_count": 0,
+      "view_count": 8138138,
+      "video_count": 0,
+      "relevance_score": 192.105
+    },
+    {
+      "rank": 10,
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "handle": "@Vedantu9_10",
+      "title": "Vedantu- CBSE Topper",
+      "subscriber_count": 0,
+      "view_count": 7925694,
+      "video_count": 0,
+      "relevance_score": 173.99
+    }
+  ],
+  "similar_channels": [
+    {
+      "rank": 11,
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "handle": "@AlakhSir-Class9.10",
+      "title": "Alakh Pandey - Class 9th & 10th",
+      "subscriber_count": 0,
+      "view_count": 38577537,
+      "relevance_score": 168.863
+    },
+    {
+      "rank": 12,
+      "channel_id": "UCUNxrv_v2m2_lMEXgaekgqQ",
+      "handle": "@RakshakSirScience",
+      "title": "Rakshak Sir Science",
+      "subscriber_count": 0,
+      "view_count": 6541834,
+      "relevance_score": 161.157
+    },
+    {
+      "rank": 13,
+      "channel_id": "UCJWgSf3jQoddyejTQNWFQhQ",
+      "handle": "@AshuGhai9th10th",
+      "title": "Ashu Ghai 9th & 10th",
+      "subscriber_count": 0,
+      "view_count": 676365,
+      "relevance_score": 126.302
+    },
+    {
+      "rank": 14,
+      "channel_id": "UC_JqnwzAsPZHPpPeHS8su7Q",
+      "handle": "@LiveDearsir26",
+      "title": " Nexxtopers_Live",
+      "subscriber_count": 0,
+      "view_count": 236623,
+      "relevance_score": 121.741
+    },
+    {
+      "rank": 15,
+      "channel_id": "UCq3AOBEYM_603_3nw7cO-wQ",
+      "handle": "@Sociallyshubham",
+      "title": "Shubham Pathak",
+      "subscriber_count": 0,
+      "view_count": 871131,
+      "relevance_score": 121.401
+    },
+    {
+      "rank": 16,
+      "channel_id": "UC8cEGswq9Oihe96ppLoG9KA",
+      "handle": "@padhleakshay",
+      "title": "Padhle",
+      "subscriber_count": 0,
+      "view_count": 495061,
+      "relevance_score": 118.947
+    },
+    {
+      "rank": 17,
+      "channel_id": "UCS_8l5iDtpDuquodjHj5dYA",
+      "handle": "@ProfessorPhi",
+      "title": "Professor Phi",
+      "subscriber_count": 0,
+      "view_count": 461928,
+      "relevance_score": 118.646
+    },
+    {
+      "rank": 18,
+      "channel_id": "UCjFfOK3CERo0qHBT6B03ZZw",
+      "handle": "@UnendingEducation",
+      "title": "Unending Education",
+      "subscriber_count": 0,
+      "view_count": 307660,
+      "relevance_score": 116.881
+    },
+    {
+      "rank": 19,
+      "channel_id": "UCowRf4DBBxbzaWvWC6PHQYQ",
+      "handle": "@SunlikestudyScience",
+      "title": "Sunlike study Science",
+      "subscriber_count": 0,
+      "view_count": 3746731,
+      "relevance_score": 102.737
+    },
+    {
+      "rank": 20,
+      "channel_id": "UCNTtLazdEyRwrTeMPO1rs6Q",
+      "handle": "@Class10LearnWithMansi",
+      "title": "Class 10 Learn With Mansi",
+      "subscriber_count": 0,
+      "view_count": 827793,
+      "relevance_score": 102.179
+    },
+    {
+      "rank": 21,
+      "channel_id": "UCRvkTlUg_G_eobICv9hE6og",
+      "handle": "@examvita",
+      "title": "Ncert Tutorial (ExamVita)",
+      "subscriber_count": 0,
+      "view_count": 465196,
+      "relevance_score": 93.676
+    },
+    {
+      "rank": 22,
+      "channel_id": "UCRj750cd6FG_fkTxoHnhn_Q",
+      "handle": "@SunilBhaiya-Science",
+      "title": "Sunil Bhaiya Science",
+      "subscriber_count": 0,
+      "view_count": 791893,
+      "relevance_score": 89.987
+    },
+    {
+      "rank": 23,
+      "channel_id": "UCQUW4wEl34_P6OPB8XsgmbQ",
+      "handle": "@10thTitansbyUnacademy",
+      "title": "10th Titans by Unacademy",
+      "subscriber_count": 0,
+      "view_count": 144714,
+      "relevance_score": 88.605
+    },
+    {
+      "rank": 24,
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "handle": "@pwfoundationenglish",
+      "title": "PW Foundation English",
+      "subscriber_count": 0,
+      "view_count": 81708,
+      "relevance_score": 86.123
+    },
+    {
+      "rank": 25,
+      "channel_id": "UCjArpiaXsRnQy_RvffeYDhQ",
+      "handle": "@ParthMomaya",
+      "title": "Parth Momaya",
+      "subscriber_count": 0,
+      "view_count": 200646,
+      "relevance_score": 84.024
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "gQ-X9wV8TXQ",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Chemical Reactions and Equations🔥| CLASS 10 Science | Complete Chapter | Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 5785,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 22000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/gQ-X9wV8TXQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "chemical_reactions_equations"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 15,
+        "missing_or_request": 9,
+        "other": 25
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "2anxgj0TUgQ",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Life Processes Complete Chapter🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 6900,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 18000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2anxgj0TUgQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "life_processes"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 7,
+        "missing_or_request": 12,
+        "other": 30
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8Rwv2hvdZFo",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Light - Reflection & Refraction 🔥| CLASS 10 Science | Complete Chapter | Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 7121,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 17000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8Rwv2hvdZFo/hqdefault.jpg",
+      "chapter_slugs": [
+        "light_reflection_refraction"
+      ],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 26,
+        "missing_or_request": 12,
+        "other": 23
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "J3DvsZfYEfs",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Electricity 🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 8566,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 14000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/J3DvsZfYEfs/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 18,
+        "missing_or_request": 14,
+        "other": 25
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qKl4mieovu0",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Acids Bases and Salts 🔥| CLASS 10 Science | Complete Chapter | NCERT Covered | Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 5302,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 13000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/qKl4mieovu0/hqdefault.jpg",
+      "chapter_slugs": [
+        "acids_bases_salts"
+      ],
+      "comment_buckets": {
+        "liked": 16,
+        "missing_or_request": 9,
+        "other": 25
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "DVixcZc2I4g",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Science - Complete Chemistry in One Shot🔥| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 19929,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 11686070,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/DVixcZc2I4g/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 19,
+        "missing_or_request": 11,
+        "other": 19
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "iwdChb3QZ7I",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Science - Complete Physics in One Shot🔥| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 16085,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 8900639,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iwdChb3QZ7I/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 35,
+        "missing_or_request": 6,
+        "other": 8
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "SJvDo7yd1e4",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Science - Complete Biology in One Shot🔥| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 18127,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 8146370,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/SJvDo7yd1e4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 39,
+        "missing_or_request": 8
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eNof6E4MLpI",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th Endgame - Final Science Revision🔥| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 6828,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 6073140,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eNof6E4MLpI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 41,
+        "missing_or_request": 7
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xVeSLEU_Zyc",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th  - Complete Science Revision🔥| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 12579,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 5688291,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xVeSLEU_Zyc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 39,
+        "missing_or_request": 7
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "T8h_8FAk2tY",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Life Processes Class 10 Full Chapter (Part 1) | CBSE Class 10 Biology Chapter 6 2022-23",
+      "published_at": "",
+      "duration_sec": 28427,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4433528,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/T8h_8FAk2tY/hqdefault.jpg",
+      "chapter_slugs": [
+        "life_processes"
+      ],
+      "comment_buckets": {
+        "both": 7,
+        "liked": 24,
+        "missing_or_request": 19
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0jCPXCQyev4",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "How Do Organisms Reproduce Class 10 Full Chapter | CBSE Class 10 Biology Chapter 8 2022-23",
+      "published_at": "",
+      "duration_sec": 27316,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4190363,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0jCPXCQyev4/hqdefault.jpg",
+      "chapter_slugs": [
+        "how_do_organisms_reproduce"
+      ],
+      "comment_buckets": {
+        "both": 15,
+        "liked": 26,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "25334wZluB4",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Chemical Reactions and Equations - One Shot Revision | Class 10 Chemistry Chapter 1 (2022-23)",
+      "published_at": "",
+      "duration_sec": 6965,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 3327836,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/25334wZluB4/hqdefault.jpg",
+      "chapter_slugs": [
+        "chemical_reactions_equations"
+      ],
+      "comment_buckets": {
+        "both": 9,
+        "liked": 33,
+        "missing_or_request": 8
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "z1I6RuN2wY4",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Heredity and Evolution Full Chapter Class 10 | Class 10 CBSE Biology 2022-23",
+      "published_at": "",
+      "duration_sec": 26895,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2715620,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/z1I6RuN2wY4/hqdefault.jpg",
+      "chapter_slugs": [
+        "heredity"
+      ],
+      "comment_buckets": {
+        "both": 7,
+        "liked": 35,
+        "missing_or_request": 8
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ucQ-tLKakTE",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Control and Coordination Class 10 Full Chapter | What is Control and Coordination Class 10? 2022-23",
+      "published_at": "",
+      "duration_sec": 18988,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2511738,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ucQ-tLKakTE/hqdefault.jpg",
+      "chapter_slugs": [
+        "control_and_coordination"
+      ],
+      "comment_buckets": {
+        "both": 9,
+        "liked": 28,
+        "missing_or_request": 13
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "pwMvl0ZoQiQ",
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "title": "Complete CLASS 10th BIOLOGY In One Video 🧬🔥 | All Chapters Revision ✅",
+      "published_at": "",
+      "duration_sec": 15932,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pwMvl0ZoQiQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 9,
+        "liked": 28,
+        "missing_or_request": 13
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "3jAz3HyCdTM",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Electricity One Shot with Experiment | Class 10 Physics Board Exams With Ashu Sir | Science and Fun",
+      "published_at": "2023-09-09",
+      "duration_sec": 8630,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1815973,
+      "views_per_day": 1504.2,
+      "like_count": 61298,
+      "comment_count": 4000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3jAz3HyCdTM/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 33,
+        "missing_or_request": 12
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "NuLDhaxR3Vw",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Chemical Reactions and equations Under 10 Minute One Shot | Class 10th Science CBSE By Ashu sir",
+      "published_at": "2024-02-05",
+      "duration_sec": 618,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1410534,
+      "views_per_day": 1332.8,
+      "like_count": 34200,
+      "comment_count": 2000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NuLDhaxR3Vw/hqdefault.jpg",
+      "chapter_slugs": [
+        "chemical_reactions_equations"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 26,
+        "missing_or_request": 9,
+        "other": 14
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bBQeBoh5slA",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Chemical Reactions and equations One Shot with Live Experiment | Class 10th Science CBSE By Ashu sir",
+      "published_at": "2023-08-25",
+      "duration_sec": 5421,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1400310,
+      "views_per_day": 1145.6,
+      "like_count": 33175,
+      "comment_count": 2900,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/bBQeBoh5slA/hqdefault.jpg",
+      "chapter_slugs": [
+        "chemical_reactions_equations"
+      ],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 15,
+        "missing_or_request": 17,
+        "other": 13
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "SAXatrflKNs",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Class 10th- HE IS BACK with Science Marathon🔥| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 90,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1400000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/SAXatrflKNs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 33,
+        "missing_or_request": 12,
+        "other": 3
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "9helgrVM93Q",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Power Sharing One Shot: FULL CHAPTER | Warrior 2026 | Class 10 Political Science Chapter 1",
+      "published_at": "",
+      "duration_sec": 3992,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1100000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/9helgrVM93Q/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 7,
+        "liked": 35,
+        "missing_or_request": 8
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-b7TM5f2Xvs",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Metals and Non Metals One Shot Chemistry | Class 10th Science NCERT with Live Experiment Ashu Sir",
+      "published_at": "2023-10-04",
+      "duration_sec": 6860,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1034277,
+      "views_per_day": 874.8,
+      "like_count": 23238,
+      "comment_count": 2300,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-b7TM5f2Xvs/hqdefault.jpg",
+      "chapter_slugs": [
+        "metals_and_non_metals"
+      ],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 32,
+        "missing_or_request": 13,
+        "other": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "CRq6hcxy0RE",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Gender, Religion and Caste One Shot | Warrior 2026 | Class 10 Political Science Chapter 3",
+      "published_at": "",
+      "duration_sec": 3592,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 1000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/CRq6hcxy0RE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 35,
+        "missing_or_request": 13
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "iZvlnDRjrhk",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Acid Bases and Salts One Shot Science | Class 10 Chemistry NCERT | CBSE 2023-24 | By Ashu Sir",
+      "published_at": "2023-08-31",
+      "duration_sec": 8366,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 994548,
+      "views_per_day": 817.7,
+      "like_count": 24499,
+      "comment_count": 2600,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iZvlnDRjrhk/hqdefault.jpg",
+      "chapter_slugs": [
+        "acids_bases_salts"
+      ],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 24,
+        "missing_or_request": 23
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "NnqknAGMuNM",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10 - Science Maha Marathons Are Back 🔥| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 83,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 956000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/NnqknAGMuNM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 23,
+        "missing_or_request": 4,
+        "other": 21
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "B_Gs1wyg6zw",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Federalism One Shot: FULL CHAPTER | Warrior 2026 | Class 10 Political Science Chapter 2",
+      "published_at": "",
+      "duration_sec": 4508,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 924000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/B_Gs1wyg6zw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 40,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "w11-LcGoy5U",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Political Parties One Shot | Warrior 2026 | Class 10 Political Science Chapter 4",
+      "published_at": "",
+      "duration_sec": 3598,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 922000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/w11-LcGoy5U/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 39,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "X1GCJzF86cY",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Life Processes RAPID REVISION ⚡ | Class 10 Science | Akshay Sir",
+      "published_at": "",
+      "duration_sec": 1551,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 784000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/X1GCJzF86cY/hqdefault.jpg",
+      "chapter_slugs": [
+        "life_processes"
+      ],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 24,
+        "missing_or_request": 24
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "EN5yWAZhlv4",
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "title": "Complete CLASS 10th PHYSICS In One Video ⚛🔥 | All Chapters Explained ✅",
+      "published_at": "",
+      "duration_sec": 14415,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 719000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/EN5yWAZhlv4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 22,
+        "missing_or_request": 28
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "_ltjIp73VLY",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Class 10 - Complete Science in 4 Days 🔥 || Score 80/80 in CBSE Boards 2026 || LIVE",
+      "published_at": "",
+      "duration_sec": 129,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 679000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/_ltjIp73VLY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 19,
+        "missing_or_request": 18,
+        "other": 12
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1QNfrqfIREg",
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "title": "Carbon and its Compounds Class 10th in ONE SHOT | CBSE Class 10 Science Chapter 4 | NCERT",
+      "published_at": "",
+      "duration_sec": 8669,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 654000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1QNfrqfIREg/hqdefault.jpg",
+      "chapter_slugs": [
+        "carbon_and_compounds"
+      ],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 19,
+        "missing_or_request": 27
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RAwXbLxUFvc",
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "title": "Complete CLASS 10th Chemistry 📖🔥 | All Chapters in One Video! ✅",
+      "published_at": "",
+      "duration_sec": 18689,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 586000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/RAwXbLxUFvc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 24,
+        "missing_or_request": 17,
+        "other": 5
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "NnA-xiI09fo",
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "title": "Heredity and Evolution Class 10 | Full Chapter in ONE SHOT | CBSE Class 10 Science Chapter 8",
+      "published_at": "",
+      "duration_sec": 3468,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 473000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NnA-xiI09fo/hqdefault.jpg",
+      "chapter_slugs": [
+        "heredity"
+      ],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 24,
+        "missing_or_request": 20
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "z-XFFjLuGL4",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "WARRIOR 2026 Science Reveal 🔥 - The OG's of Science || Class 10th Boards 2026",
+      "published_at": "",
+      "duration_sec": 110,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 351000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/z-XFFjLuGL4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 20,
+        "missing_or_request": 14,
+        "other": 14
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "fZUFjflo4u4",
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "channel_title": "LearnoHub - Class 9,10",
+      "title": "How do organisms reproduce Class 10 Science | CBSE Biology NCERT Chapter 8 | Sexual reproduction #2",
+      "published_at": "",
+      "duration_sec": 6860,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 68000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/fZUFjflo4u4/hqdefault.jpg",
+      "chapter_slugs": [
+        "how_do_organisms_reproduce"
+      ],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 16,
+        "missing_or_request": 6,
+        "other": 22
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "urUO4hf84IY",
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "channel_title": "LearnoHub - Class 9,10",
+      "title": "How do Organisms reproduce Class 10th CBSE | Part 1 - Asexual Reproduction | NCERT Chapter 7",
+      "published_at": "",
+      "duration_sec": 3038,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 59000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/urUO4hf84IY/hqdefault.jpg",
+      "chapter_slugs": [
+        "how_do_organisms_reproduce"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 16,
+        "missing_or_request": 4,
+        "other": 11
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "j3vcxbBTccs",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "The Rise of Nationalism in Europe | Full Chapter Animation | Class 10 Social Science@Grade booster",
+      "published_at": "",
+      "duration_sec": 1703,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 51000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/j3vcxbBTccs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 10,
+        "missing_or_request": 5,
+        "other": 10
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "FUhhtkJmrJw",
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "channel_title": "BYJU'S -  Class 9 & 10",
+      "title": "Important Diagrams from Biology for Class 10 | Must watch for Boards 2023-24",
+      "published_at": "",
+      "duration_sec": 1728,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 44000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/FUhhtkJmrJw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 12,
+        "missing_or_request": 8,
+        "other": 14
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "sGgiwKB6bG8",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Class 10 Science | Carbon & Its Compounds Full Chapter in Animation | NCERT One Shot @Grade booster",
+      "published_at": "",
+      "duration_sec": 1620,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 44000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/sGgiwKB6bG8/hqdefault.jpg",
+      "chapter_slugs": [
+        "carbon_and_compounds"
+      ],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 4,
+        "missing_or_request": 6,
+        "other": 3
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wE_seURZ4pQ",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Human Eye and Colourful World  Full chapter | CBSE Class 10 Science Chapter 11 | Ncert class 10",
+      "published_at": "",
+      "duration_sec": 1710,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 36000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wE_seURZ4pQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "human_eye_colourful_world"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "missing_or_request": 6,
+        "other": 5
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "sps2raB_lSg",
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "channel_title": "BYJU'S -  Class 9 & 10",
+      "title": "Scattering of Light | Human eye and the colourful world | Class 10 | BYJUS",
+      "published_at": "",
+      "duration_sec": 931,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 25000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/sps2raB_lSg/hqdefault.jpg",
+      "chapter_slugs": [
+        "human_eye_colourful_world"
+      ],
+      "comment_buckets": {
+        "liked": 7,
+        "missing_or_request": 4,
+        "other": 17
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "nPMxF67zWck",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Carbon and Its Compounds Class 10 Chemistry | Full Chapter Easy Explanation | GradeBooster",
+      "published_at": "",
+      "duration_sec": 1730,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 25000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nPMxF67zWck/hqdefault.jpg",
+      "chapter_slugs": [
+        "carbon_and_compounds"
+      ],
+      "comment_buckets": {
+        "liked": 9,
+        "missing_or_request": 4,
+        "other": 5
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "NMWL_JAC72c",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Heredity Class 10 Biology | Boards 2026 Revision | Quick & Easy Explanation @Grade booster",
+      "published_at": "",
+      "duration_sec": 1114,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 23000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NMWL_JAC72c/hqdefault.jpg",
+      "chapter_slugs": [
+        "heredity"
+      ],
+      "comment_buckets": {
+        "other": 11
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xFymjSz4S3s",
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "channel_title": "BYJU'S -  Class 9 & 10",
+      "title": "Myopia vs Hypermetropia | human eye and the colourful world | Class 10 | BYJU'S",
+      "published_at": "",
+      "duration_sec": 883,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 18000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/xFymjSz4S3s/hqdefault.jpg",
+      "chapter_slugs": [
+        "human_eye_colourful_world"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 7,
+        "missing_or_request": 3,
+        "other": 8
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "CWgbSG5cF-A",
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "channel_title": "BYJU'S -  Class 9 & 10",
+      "title": "Electric Current and Potential Difference | Electricity | Class 10 CBSE Boards | Science | BYJU'S",
+      "published_at": "",
+      "duration_sec": 2115,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 16000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/CWgbSG5cF-A/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 6,
+        "missing_or_request": 2,
+        "other": 15
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "4RACJDRBW6o",
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "channel_title": "BYJU'S -  Class 9 & 10",
+      "title": "Electricity | Ohm's Law | Class 10 CBSE Boards 2023-24 | Science | BYJU'S",
+      "published_at": "",
+      "duration_sec": 1377,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 15000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/4RACJDRBW6o/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 4,
+        "missing_or_request": 2,
+        "other": 24
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5dePaDWpfsM",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Class 10 English Complete Revision 🔥 | Just 4 Days Strategy | Science and Fun",
+      "published_at": "2026-02-16",
+      "duration_sec": 293,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 5936,
+      "views_per_day": 18.8,
+      "like_count": 169,
+      "comment_count": 48,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5dePaDWpfsM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 2,
+        "missing_or_request": 2,
+        "other": 28
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "cZKf4MvkDHI",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "How Do Organisms Reproduce? 🔥 Most Important Diagrams | Class 10 Science #shorts  #biology",
+      "published_at": "2026-12-18",
+      "duration_sec": 32,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 4555,
+      "views_per_day": 403.1,
+      "like_count": 69,
+      "comment_count": 2,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/cZKf4MvkDHI/hqdefault.jpg",
+      "chapter_slugs": [
+        "how_do_organisms_reproduce"
+      ],
+      "comment_buckets": {
+        "other": 2
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0uYgOAICoRE",
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "channel_title": "BYJU'S -  Class 9 & 10",
+      "title": "Acids, Bases And Salts | Bee Sting vs Wasp Sting | Class 10 CBSE Boards | Science | BYJU'S",
+      "published_at": "",
+      "duration_sec": 232,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 4000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/0uYgOAICoRE/hqdefault.jpg",
+      "chapter_slugs": [
+        "acids_bases_salts"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 1,
+        "missing_or_request": 2,
+        "other": 8
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "XbVactoKY6c",
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "channel_title": "LearnoHub - Class 9,10",
+      "title": "Force Class 10 ICSE Physics Chapter 1 | Moment of Force and Equilibrium  2026-27 | Roshni Mam",
+      "published_at": "",
+      "duration_sec": 6615,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/XbVactoKY6c/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 6,
+        "missing_or_request": 16,
+        "other": 4
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MoYXO6T_i6E",
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "channel_title": "LearnoHub - Class 9,10",
+      "title": "Work Energy and Power Class 10 ICSE Physics Chapter 2 Part-1 | Boards 2026-27 | Roshni Mam",
+      "published_at": "",
+      "duration_sec": 5981,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2900,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/MoYXO6T_i6E/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 2,
+        "missing_or_request": 12,
+        "other": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "nidpnJXmOss",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Human Brain Parts and Functions | Class 10 Biology | Control & Coordination | GradeBooster",
+      "published_at": "",
+      "duration_sec": 275,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 2600,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/nidpnJXmOss/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "missing_or_request": 1,
+        "other": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5UTLR3NhwWQ",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "Complete Biology in 7 Mins 🔥 Class 10 All Chapters | Boards 2027 | Gunjan Ma’am",
+      "published_at": "2026-11-14",
+      "duration_sec": 685,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 2534,
+      "views_per_day": 55.9,
+      "like_count": 50,
+      "comment_count": 17,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5UTLR3NhwWQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "control_and_coordination",
+        "heredity",
+        "how_do_organisms_reproduce",
+        "life_processes",
+        "our_environment"
+      ],
+      "comment_buckets": {
+        "liked": 3,
+        "missing_or_request": 3,
+        "other": 2
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "b-ztYIGgNvc",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "How Do Organisms Reproduce? Most Important Diagrams 🔥 | Class 10 Biology | Boards 2027 #shorts",
+      "published_at": "2026-12-16",
+      "duration_sec": 32,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 2304,
+      "views_per_day": 173.2,
+      "like_count": 43,
+      "comment_count": 3,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/b-ztYIGgNvc/hqdefault.jpg",
+      "chapter_slugs": [
+        "how_do_organisms_reproduce"
+      ],
+      "comment_buckets": {
+        "other": 2
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "FQEmRZ8wxuU",
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "channel_title": "LearnoHub - Class 9,10",
+      "title": "Force Class 10 ICSE Physics Chapter 1 | Centre of Gravity 2026-27 | Roshni Mam",
+      "published_at": "",
+      "duration_sec": 1763,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1900,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/FQEmRZ8wxuU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 4,
+        "missing_or_request": 6,
+        "other": 5
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0DH5SjOwsYw",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "These 10 Chapters Cover 98% Marks 🔥 Class 10 Science | Gunjan Ma’am",
+      "published_at": "2026-10-22",
+      "duration_sec": 374,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1534,
+      "views_per_day": 22.5,
+      "like_count": 9,
+      "comment_count": 2,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/0DH5SjOwsYw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "other": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bT04Agj54N0",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "Electricity ⚡ Most Important Concept in 60 Seconds! | Class 10 | Boards 2027  #vedantu",
+      "published_at": "2026-12-14",
+      "duration_sec": 31,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 1521,
+      "views_per_day": 99.4,
+      "like_count": 20,
+      "comment_count": 2,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/bT04Agj54N0/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "other": 2
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "S53rGFJKauU",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "Why CBSE? 😢 2 Marks Ke Liye Itna? | Class 10 Science | Gunjan Mam",
+      "published_at": "2026-11-11",
+      "duration_sec": 152,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1310,
+      "views_per_day": 27.1,
+      "like_count": 11,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/S53rGFJKauU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "K6yghucvLr4",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "Life Processes One Shot 🔥 Class 10 Science Ch 5 | Gunjan Ma’am",
+      "published_at": "2026-10-18",
+      "duration_sec": 8234,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1238,
+      "views_per_day": 17.1,
+      "like_count": 11,
+      "comment_count": 6,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/K6yghucvLr4/hqdefault.jpg",
+      "chapter_slugs": [
+        "life_processes"
+      ],
+      "comment_buckets": {
+        "other": 3
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "I_G6F0-L9zg",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "Chemical Reactions and Equations | Rapid Revision | Class 10 Ch 1 | Gunjan Sharma",
+      "published_at": "2026-10-14",
+      "duration_sec": 1025,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1130,
+      "views_per_day": 14.8,
+      "like_count": 15,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/I_G6F0-L9zg/hqdefault.jpg",
+      "chapter_slugs": [
+        "chemical_reactions_equations"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "o8PrDLfh9U8",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "How do Organisms Reproduce? | One Shot | Class 10 | Chapter 7 | Gunjan Ma’am",
+      "published_at": "2026-10-19",
+      "duration_sec": 4830,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1076,
+      "views_per_day": 15.1,
+      "like_count": 6,
+      "comment_count": 8,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/o8PrDLfh9U8/hqdefault.jpg",
+      "chapter_slugs": [
+        "how_do_organisms_reproduce"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "other": 3
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "raKWHGnTP8c",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Carbon Compounds and Their Functional Groups | Class 10 Chemistry | GRADEBOOSTER",
+      "published_at": "",
+      "duration_sec": 258,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/raKWHGnTP8c/hqdefault.jpg",
+      "chapter_slugs": [
+        "carbon_and_compounds"
+      ],
+      "comment_buckets": {
+        "liked": 2,
+        "other": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5vAlKoC85A4",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Chemicals from Common Salt | Class 10 Science | GradeBooster",
+      "published_at": "",
+      "duration_sec": 230,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 1000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/5vAlKoC85A4/hqdefault.jpg",
+      "chapter_slugs": [
+        "acids_bases_salts"
+      ],
+      "comment_buckets": {
+        "missing_or_request": 1,
+        "other": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xGPqoVyngk8",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "Complete Physics in 5 Mins ⚡ Electricity to Magnetic Effects | Class 10 Boards 2027 | Gunjan Ma’am",
+      "published_at": "2026-11-15",
+      "duration_sec": 277,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 998,
+      "views_per_day": 22.5,
+      "like_count": 13,
+      "comment_count": 4,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xGPqoVyngk8/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity",
+        "human_eye_colourful_world",
+        "light_reflection_refraction"
+      ],
+      "comment_buckets": {
+        "liked": 1,
+        "other": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Fd1snU-nH-8",
+      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
+      "channel_title": "Vedantu- CBSE Topper",
+      "title": "Is the the Hardest Question in CBSE Class 10 Science? (Solved) by Gunjan Mam",
+      "published_at": "2026-11-10",
+      "duration_sec": 260,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 865,
+      "views_per_day": 17.5,
+      "like_count": 8,
+      "comment_count": 6,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Fd1snU-nH-8/hqdefault.jpg",
+      "chapter_slugs": [
+        "human_eye_colourful_world",
+        "light_reflection_refraction"
+      ],
+      "comment_buckets": {
+        "other": 3
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "tAlGDGg8tGk",
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "channel_title": "Mission JEET",
+      "title": "Class 10th - Complete Science Revision 🔥| Prashant Kirad #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tAlGDGg8tGk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 40,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qKuHi5Eqk3g",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Class 10th - Complete Physics in 4 Hours🔥| Prashant Kirad #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/qKuHi5Eqk3g/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 45,
+        "missing_or_request": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gL9KRFxF3bA",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Class 10th - Summer Vacation Wasted??😭| Prashant Kirad #class10th #science #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/gL9KRFxF3bA/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 24,
+        "missing_or_request": 25
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "HQXmqskiV14",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Science paper was Leaked🤫🔥| Class 10th| Prashant Kirad #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/HQXmqskiV14/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 33,
+        "missing_or_request": 13
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "JgQb1Edkcqs",
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "channel_title": "BYJU'S -  Class 9 & 10",
+      "title": "Science exams and 10th standard students relationship… #ytshorts #byjus #aavesham #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/JgQb1Edkcqs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 25,
+        "missing_or_request": 5,
+        "other": 20
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RGvdynbySo4",
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "title": "Biology First Class of Project 45🔥 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/RGvdynbySo4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 2,
+        "other": 38
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "BDDEPh9c7E4",
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "title": "Project 45 First Chemistry Class💀🔥 #sunilbhaiya #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/BDDEPh9c7E4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 8,
+        "other": 25
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "jDauFJiy7_A",
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "channel_title": "PW Class 10 - UDAAN",
+      "title": "Science OG TRIO 🔥💀 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/jDauFJiy7_A/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 3,
+        "missing_or_request": 2,
+        "other": 20
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "GTw_13M7Qos",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Types of Respiration 🔥 Aerobic vs Anaerobic Explained in Hinglish | Class 10 Science | GradeBooster #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/GTw_13M7Qos/hqdefault.jpg",
+      "chapter_slugs": [
+        "life_processes"
+      ],
+      "comment_buckets": {
+        "missing_or_request": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "SPJcFayeU5A",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Digestion & Absorption in Small Intestine 🧬 | Class 10 Biology Quick Revision #shorts #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/SPJcFayeU5A/hqdefault.jpg",
+      "chapter_slugs": [
+        "life_processes"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "4W7TEJ2nZHI",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Digestion in Mouth & Stomach 🍽️ | Class 10 Biology in 60 Seconds #shorts #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/4W7TEJ2nZHI/hqdefault.jpg",
+      "chapter_slugs": [
+        "life_processes"
+      ],
+      "comment_buckets": {
+        "other": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ikGKCh3gOlw",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "First Physics Class Of Project 45🔥 #rakshaksir #pw #class10 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ikGKCh3gOlw/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 5,
+        "missing_or_request": 1,
+        "other": 43
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8q8GmgUa_zQ",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Science Half Yearly Marathon Class 10th 🔥😎 #class10 #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/8q8GmgUa_zQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "liked": 18,
+        "missing_or_request": 14,
+        "other": 18
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    }
+  ]
+}

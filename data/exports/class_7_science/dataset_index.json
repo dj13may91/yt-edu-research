@@ -1,0 +1,1431 @@
+{
+  "track_id": "class_7_science",
+  "exported_at": "2026-12-29T07:18:48+00:00",
+  "stats": {
+    "top_channels": 10,
+    "similar_channels": 14,
+    "videos": 43,
+    "duration_buckets": {
+      "under_30m": 18,
+      "30m_to_1h": 16,
+      "1h_to_2h": 5,
+      "over_2h": 4
+    },
+    "comments_total": 150,
+    "comment_categories": {
+      "missing_or_request": 40,
+      "liked": 84,
+      "both": 26,
+      "other": 0
+    },
+    "transcripts_ok": 0,
+    "transcripts_no_captions": 0,
+    "transcripts_error": 0,
+    "total_transcript_est_tokens": 0
+  },
+  "subtag_breakdown": {
+    "track_id": "class_7_science",
+    "total_request_comments": 66,
+    "untagged_request_comments": 16,
+    "subtags": {
+      "concept_confusion": 29,
+      "notes_pdf_request": 13,
+      "quality_issue": 6,
+      "syllabus_mismatch": 2,
+      "mistake_or_error": 1,
+      "next_part": 1,
+      "missing_example_or_pyq": 0,
+      "pacing_too_fast": 0,
+      "pacing_too_slow": 0
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_7_science",
+    "total_videos": 43,
+    "mapped_videos": 23,
+    "unmapped_videos": 20,
+    "multi_chapter_videos": 1,
+    "chapters": [
+      {
+        "chapter_slug": "nutrition_in_plants",
+        "videos": 4,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 5038866,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "nutrition_in_animals",
+        "videos": 6,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 3097393,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "heat",
+        "videos": 5,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 2535799,
+        "avg_views_per_day": null,
+        "request_comments": 66,
+        "top_subtags": {
+          "concept_confusion": 29,
+          "notes_pdf_request": 13,
+          "quality_issue": 6,
+          "syllabus_mismatch": 2
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "electric_current_and_effects",
+        "videos": 2,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 1989023,
+        "avg_views_per_day": null,
+        "request_comments": 29,
+        "top_subtags": {
+          "concept_confusion": 12,
+          "notes_pdf_request": 8,
+          "quality_issue": 6
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "reproduction_in_plants",
+        "videos": 3,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 1498443,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "respiration_in_organisms",
+        "videos": 1,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 1293178,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "transportation_in_animals_and_plants",
+        "videos": 1,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 198000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "motion_and_time",
+        "videos": 1,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 78000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "light",
+        "videos": 1,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 75000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      }
+    ]
+  },
+  "top_channels": [
+    {
+      "rank": 1,
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "handle": "@MagnetBrainsEducation",
+      "title": "Magnet Brains",
+      "subscriber_count": 0,
+      "view_count": 24680262,
+      "video_count": 0,
+      "relevance_score": 318.923
+    },
+    {
+      "rank": 2,
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "handle": "@byjus-class-678",
+      "title": "BYJU'S - Class 6, 7 & 8",
+      "subscriber_count": 0,
+      "view_count": 3015698,
+      "video_count": 0,
+      "relevance_score": 236.794
+    },
+    {
+      "rank": 3,
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "handle": "@class_7_pw",
+      "title": "PW Class 7",
+      "subscriber_count": 0,
+      "view_count": 2173457,
+      "video_count": 0,
+      "relevance_score": 205.372
+    },
+    {
+      "rank": 4,
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "handle": "@PWLittleChamps",
+      "title": "PW Little Champs 6th, 7th & 8th",
+      "subscriber_count": 0,
+      "view_count": 3447493,
+      "video_count": 0,
+      "relevance_score": 188.375
+    },
+    {
+      "rank": 5,
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "handle": "@conceptcorridor678",
+      "title": "Concept Corridor",
+      "subscriber_count": 0,
+      "view_count": 1817539,
+      "video_count": 0,
+      "relevance_score": 178.595
+    },
+    {
+      "rank": 6,
+      "channel_id": "UC9ojDGjDozoskCUmD3e5omg",
+      "handle": "@BPSCWallahPW",
+      "title": "BPSC Wallah",
+      "subscriber_count": 0,
+      "view_count": 1838694,
+      "video_count": 0,
+      "relevance_score": 155.645
+    },
+    {
+      "rank": 7,
+      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
+      "handle": "@LearnoHubClass678",
+      "title": "LearnoHub - Class 6,7,8",
+      "subscriber_count": 0,
+      "view_count": 784231,
+      "video_count": 0,
+      "relevance_score": 144.944
+    },
+    {
+      "rank": 8,
+      "channel_id": "UC17PM-3GiJIeIUogU2Y1t1Q",
+      "handle": "@OnlyIASPrarambh",
+      "title": "PW OnlyIAS Prarambh",
+      "subscriber_count": 0,
+      "view_count": 127050,
+      "video_count": 0,
+      "relevance_score": 113.04
+    },
+    {
+      "rank": 9,
+      "channel_id": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "handle": "@StudyIQEducationLtd",
+      "title": "StudyIQ IAS",
+      "subscriber_count": 0,
+      "view_count": 281039,
+      "video_count": 0,
+      "relevance_score": 91.488
+    },
+    {
+      "rank": 10,
+      "channel_id": "UCja2jnO4XXv3WszxNIMwBIQ",
+      "handle": "@Examrace",
+      "title": "Examrace (UPSC, NET, NCERT, ICSE ...)",
+      "subscriber_count": 0,
+      "view_count": 742101,
+      "video_count": 0,
+      "relevance_score": 89.705
+    }
+  ],
+  "similar_channels": [
+    {
+      "rank": 11,
+      "channel_id": "UCLtNodijAngAGPq1wL0KQxw",
+      "handle": "@toppertv6242",
+      "title": "Topper TV",
+      "subscriber_count": 0,
+      "view_count": 330102,
+      "relevance_score": 86.186
+    },
+    {
+      "rank": 12,
+      "channel_id": "UCu25NSQuKiC1kqHp83zc0iw",
+      "handle": "@NCERTGuruji",
+      "title": "NCERT Guruji",
+      "subscriber_count": 0,
+      "view_count": 256395,
+      "relevance_score": 85.089
+    },
+    {
+      "rank": 13,
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "handle": "@Gradebooster",
+      "title": "Grade booster",
+      "subscriber_count": 0,
+      "view_count": 227315,
+      "relevance_score": 84.566
+    },
+    {
+      "rank": 14,
+      "channel_id": "UCi-J9CCaQ8w427GPHmoQGHA",
+      "handle": "@Vedantu_CBSE_Foundation",
+      "title": "Vedantu CBSE Foundation",
+      "subscriber_count": 0,
+      "view_count": 210594,
+      "relevance_score": 84.234
+    },
+    {
+      "rank": 15,
+      "channel_id": "UCEsTW5WJe-wZ2SP_zlwp8yQ",
+      "handle": "@NCERTTUTORIAL2.0",
+      "title": "NCERT TUTORIAL 6,7 and 8",
+      "subscriber_count": 0,
+      "view_count": 135737,
+      "relevance_score": 82.327
+    },
+    {
+      "rank": 16,
+      "channel_id": "UCaEojug2LXylY1dfFVE4xGw",
+      "handle": "@KaliyaanTv",
+      "title": "@ Kaliyaan Tv",
+      "subscriber_count": 0,
+      "view_count": 21738,
+      "relevance_score": 80.372
+    },
+    {
+      "rank": 17,
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "handle": "@NextToppers.Juniors",
+      "title": "Next Toppers Juniors",
+      "subscriber_count": 0,
+      "view_count": 70704,
+      "relevance_score": 79.494
+    },
+    {
+      "rank": 18,
+      "channel_id": "UCTj70U4QbFF-txuk1otZ0zQ",
+      "handle": "@Chapterin10",
+      "title": "Chapterin10",
+      "subscriber_count": 0,
+      "view_count": 41723,
+      "relevance_score": 77.204
+    },
+    {
+      "rank": 19,
+      "channel_id": "UCu4cPDPMoQ2ebXpHzRQ3HPA",
+      "handle": "@englishchatterbox",
+      "title": "English Chatterbox",
+      "subscriber_count": 0,
+      "view_count": 34491,
+      "relevance_score": 76.377
+    },
+    {
+      "rank": 20,
+      "channel_id": "UCgGSzwUArZfnXCReFMx-H1A",
+      "handle": "@Concept_Capsules_01",
+      "title": "Concept Capsules by M&B Classes",
+      "subscriber_count": 0,
+      "view_count": 10606,
+      "relevance_score": 71.256
+    },
+    {
+      "rank": 21,
+      "channel_id": "UC5jqsUmlM1QqTU5cORKtdhw",
+      "handle": "@ProTeensCBSE",
+      "title": "ProTeens CBSE",
+      "subscriber_count": 0,
+      "view_count": 3659,
+      "relevance_score": 66.634
+    },
+    {
+      "rank": 22,
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "handle": "@studysmartaishwarya",
+      "title": "StudySmart with Aishwarya Didi",
+      "subscriber_count": 0,
+      "view_count": 2203,
+      "relevance_score": 64.43
+    },
+    {
+      "rank": 23,
+      "channel_id": "UCex81F_wspvL_XOa5tclidw",
+      "handle": "@CLASSIQACADEMY14",
+      "title": "CLASSIQ ACADEMY",
+      "subscriber_count": 0,
+      "view_count": 54,
+      "relevance_score": 61.0
+    },
+    {
+      "rank": 24,
+      "channel_id": "UCCrxrLCg4hd0Wu7e-6FFv_A",
+      "handle": "@TheEngineerOwl",
+      "title": "The Engineer Owl",
+      "subscriber_count": 0,
+      "view_count": 24,
+      "relevance_score": 61.0
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "oP2sbq9G5PI",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Nutrition in Plants Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 1",
+      "published_at": "",
+      "duration_sec": 1513,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 4005600,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oP2sbq9G5PI/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_plants"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Ho8bmT4dsKE",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Nutrition in Animals Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 2",
+      "published_at": "",
+      "duration_sec": 2115,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 2172735,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Ho8bmT4dsKE/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_animals"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "6aBrvrCqbYI",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Heat Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 4",
+      "published_at": "",
+      "duration_sec": 2425,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 1414023,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/6aBrvrCqbYI/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects",
+        "heat"
+      ],
+      "comment_buckets": {
+        "both": 11,
+        "liked": 21,
+        "missing_or_request": 18
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "tMjhLvZNJ3Q",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Reproduction in Plants Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 12",
+      "published_at": "",
+      "duration_sec": 2871,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 1326443,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/tMjhLvZNJ3Q/hqdefault.jpg",
+      "chapter_slugs": [
+        "reproduction_in_plants"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "2a5JpcwCszs",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Science Chapter 10 | Respiration in Organisms Full Chapter Explanation & NCERT Solutions",
+      "published_at": "",
+      "duration_sec": 8765,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1293178,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2a5JpcwCszs/hqdefault.jpg",
+      "chapter_slugs": [
+        "respiration_in_organisms"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ztpGMvwhxeE",
+      "channel_id": "UCja2jnO4XXv3WszxNIMwBIQ",
+      "channel_title": "Examrace (UPSC, NET, NCERT, ICSE ...)",
+      "title": "NCERT Class 7 Science Chapter 1: Nutrition in Plants (NSO/NSTSE/Olympiad) | English | CBSE",
+      "published_at": "",
+      "duration_sec": 1604,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 742096,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ztpGMvwhxeE/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_plants"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "g_2DgamRWVs",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Exploring Substances: Acidic, Basic, and Neutral Class 7 One Shot || Science || Ankita Ma'am",
+      "published_at": "",
+      "duration_sec": 2468,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 629000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/g_2DgamRWVs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5M1x7eXwQ-k",
+      "channel_id": "UC9ojDGjDozoskCUmD3e5omg",
+      "channel_title": "BPSC Wallah",
+      "title": "Complete NCERT Class 7th Science in One Shot | NCERT for All Competitive Exams | BPSC Wallah",
+      "published_at": "",
+      "duration_sec": 14233,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 612876,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5M1x7eXwQ-k/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Jjcs9SV8GbY",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Electricity: Circuits and their Components Class 7 One Shot || Science || Ankita Ma'am",
+      "published_at": "",
+      "duration_sec": 2776,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 575000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Jjcs9SV8GbY/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eniKI5bwb5o",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "The World of Metals and Non-metals Class 7 One Shot || Science || Ankita Ma'am",
+      "published_at": "",
+      "duration_sec": 1621,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 568000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eniKI5bwb5o/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Mw3lqTsbK80",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Heat Transfer in Nature Science Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "",
+      "duration_sec": 763,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 429000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Mw3lqTsbK80/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 38,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "942QPoDnDfA",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Heat Transfer in Nature | Class 7 Science | Chapter 7 | Curiosity NCERT",
+      "published_at": "",
+      "duration_sec": 4088,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 341000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/942QPoDnDfA/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {
+        "both": 9,
+        "liked": 25,
+        "missing_or_request": 16
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-1JPjXzoPLA",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Life Processes in Animals Science Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "",
+      "duration_sec": 769,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 310000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-1JPjXzoPLA/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_animals"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eBvyOi4ypXo",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Measurement of Motion & Time Science Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "",
+      "duration_sec": 616,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 302000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eBvyOi4ypXo/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "TQUGaqOv1xc",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "The Ever-Evolving World of Science Class 7 One Shot || Science",
+      "published_at": "",
+      "duration_sec": 1282,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 300000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/TQUGaqOv1xc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "pB_M5gEAQbM",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Adolescence: A Stage of Growth and Change | Science | One Shot Revision | Class 7th",
+      "published_at": "",
+      "duration_sec": 2842,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 262000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pB_M5gEAQbM/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "a-F3vHiU464",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Measurement of Time & Motion in One Shot 🔥 | Class 7 Science | Term 2 Revision",
+      "published_at": "",
+      "duration_sec": 2901,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 261000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/a-F3vHiU464/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "s2_uME1wpXE",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Life Processes in Animals | Nutrition | Class 7 Science Chapter 9 | Science Curiosity",
+      "published_at": "",
+      "duration_sec": 3210,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 261000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/s2_uME1wpXE/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_animals"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "gsIR6Q4LR1U",
+      "channel_id": "UCja2jnO4XXv3WszxNIMwBIQ",
+      "channel_title": "Examrace (UPSC, NET, NCERT, ICSE ...)",
+      "title": "NCERT Class 7 Political Science / Polity / Civics Chapter 3: How the State Government Works",
+      "published_at": "",
+      "duration_sec": 626,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 257551,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/gsIR6Q4LR1U/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "a7uwdVpF_NE",
+      "channel_id": "UCja2jnO4XXv3WszxNIMwBIQ",
+      "channel_title": "Examrace (UPSC, NET, NCERT, ICSE ...)",
+      "title": "NCERT Class 7 Political Science / Polity / Civics Chapter 2: Role of the Government in Health",
+      "published_at": "",
+      "duration_sec": 891,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 243514,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/a7uwdVpF_NE/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "mRBkudeneUk",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Measurement of Time and Motion | Chapter 8 One Shot | Class 7 Science Curiosity",
+      "published_at": "",
+      "duration_sec": 4329,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 233000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/mRBkudeneUk/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "BYCyMMSiSmQ",
+      "channel_id": "UCja2jnO4XXv3WszxNIMwBIQ",
+      "channel_title": "Examrace (UPSC, NET, NCERT, ICSE ...)",
+      "title": "NCERT Class 7 Science Chapter 2: Nutrition in Animals (NSO/NSTSE/Olympiad) | English",
+      "published_at": "",
+      "duration_sec": 1007,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 222708,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/BYCyMMSiSmQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_animals"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5f0lS2Ns_Jk",
+      "channel_id": "UCja2jnO4XXv3WszxNIMwBIQ",
+      "channel_title": "Examrace (UPSC, NET, NCERT, ICSE ...)",
+      "title": "NCERT Class 7 Science Chapter 4: Heat (NSO/NSTSE/Olympiad) - Animated | English",
+      "published_at": "",
+      "duration_sec": 2262,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 215970,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/5f0lS2Ns_Jk/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "u5LcL_EjvwQ",
+      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
+      "channel_title": "LearnoHub - Class 6,7,8",
+      "title": "Physical Quantities And Measurements Class 7 ICSE Physics | Selina Chapter 1 | Volume & Area #1",
+      "published_at": "",
+      "duration_sec": 4096,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 215509,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/u5LcL_EjvwQ/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5yqOxFUuSWg",
+      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
+      "channel_title": "LearnoHub - Class 6,7,8",
+      "title": "Plant And Animal Tissues Class 7 ICSE Biology | Selina Chapter 1 | Kinds of  Plant Tissues #1",
+      "published_at": "",
+      "duration_sec": 4023,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 211298,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/5yqOxFUuSWg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "JVSkEgFw_t0",
+      "channel_id": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "channel_title": "StudyIQ IAS",
+      "title": "NCERT Science Series - Class 7 Lecture 1 - Nutrition in Plants | UPSC IAS | StudyIQ IAS",
+      "published_at": "",
+      "duration_sec": 1764,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 200293,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/JVSkEgFw_t0/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_plants"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "BMT2fh8T4fw",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Transportation in Animals and Plants| Full Chapter Revision under 30 mins | Class 7 Science",
+      "published_at": "",
+      "duration_sec": 1529,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 198000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/BMT2fh8T4fw/hqdefault.jpg",
+      "chapter_slugs": [
+        "transportation_in_animals_and_plants"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "64wZAwevcDI",
+      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
+      "channel_title": "LearnoHub - Class 6,7,8",
+      "title": "Atomic Structure Class 7 ICSE Chemistry | Selina Chapter 4 | Atom, Molecule, Atomicity, Questions",
+      "published_at": "",
+      "duration_sec": 1951,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 168380,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/64wZAwevcDI/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "tIqWuS-P3V0",
+      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
+      "channel_title": "LearnoHub - Class 6,7,8",
+      "title": "Language of Chemistry Class 7 Science ICSE | Selina Chapter 5 Evolution of Gas Chemistry",
+      "published_at": "",
+      "duration_sec": 3387,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 154093,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/tIqWuS-P3V0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "7lgOaFJTlO4",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Life Process in Plants In One Shot | Chapter 10 | Class 7 Science Curiosity",
+      "published_at": "",
+      "duration_sec": 2653,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 142000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7lgOaFJTlO4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "W6oVNztFZLc",
+      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
+      "channel_title": "LearnoHub - Class 6,7,8",
+      "title": "Heat Class 7 ICSE Physics | Selina Chapter 5 | Temperature Scales & Effects of Heat #1",
+      "published_at": "",
+      "duration_sec": 3374,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 135806,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/W6oVNztFZLc/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "3LpeMAONgA4",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Forest : Our Lifeline | Full Chapter Revision under 30 mins | Class 7 Science",
+      "published_at": "",
+      "duration_sec": 1012,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 119000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3LpeMAONgA4/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "z2FPq3VrHHs",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "The Rise Of Empire | Chapter 5 Part 1 | Class 7 Social Science | Exploring Society India and Beyond",
+      "published_at": "",
+      "duration_sec": 2640,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 108000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/z2FPq3VrHHs/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Fp5vWk6wPAk",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Reproduction in Plants | Chapter Summary under 30 mins | Class 7 Science",
+      "published_at": "",
+      "duration_sec": 1332,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 93000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Fp5vWk6wPAk/hqdefault.jpg",
+      "chapter_slugs": [
+        "reproduction_in_plants"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "rALCZ111t1A",
+      "channel_id": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "channel_title": "StudyIQ IAS",
+      "title": "NCERT for UPSC & State PCS Exams - NCERT Science Class 7 - Chapter 1 Nutrition In Plants",
+      "published_at": "",
+      "duration_sec": 2273,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 90877,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/rALCZ111t1A/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_plants"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "E-RKCGGeDrU",
+      "channel_id": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "channel_title": "StudyIQ IAS",
+      "title": "Complete Class 7 NCERT Science for UPSC 2026–27 | StudyIQ IAS",
+      "published_at": "",
+      "duration_sec": 27774,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 80749,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/E-RKCGGeDrU/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "U9nSZWdZMQM",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Reproduction in Plants Class 7 Science | Complete Last Minute Revision 🔥",
+      "published_at": "",
+      "duration_sec": 1429,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 79000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/U9nSZWdZMQM/hqdefault.jpg",
+      "chapter_slugs": [
+        "reproduction_in_plants"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "UjYcD7Wt_s8",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Motion and Time | Full Chapter Revision under 30 mins | Class 7 Science",
+      "published_at": "",
+      "duration_sec": 1066,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 78000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UjYcD7Wt_s8/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "u6xJqNT5CPY",
+      "channel_id": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "channel_title": "StudyIQ IAS",
+      "title": "NCERT Science Series - Class 7 Lecture 2 - Nutrition in Animals | UPSC IAS | StudyIQ IAS",
+      "published_at": "",
+      "duration_sec": 1898,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 75931,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/u6xJqNT5CPY/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_animals"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "iviVkpm7VwI",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Light | Full Chapter Revision under 30 mins | Class 7 Science",
+      "published_at": "",
+      "duration_sec": 1335,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 75000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/iviVkpm7VwI/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Hb-uF6pNhb8",
+      "channel_id": "UC17PM-3GiJIeIUogU2Y1t1Q",
+      "channel_title": "PW OnlyIAS Prarambh",
+      "title": "Complete Science in 1 Shot | Class 7th NCERT | Free NCERT Series | UPSC",
+      "published_at": "",
+      "duration_sec": 8008,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 63000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Hb-uF6pNhb8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RQ7wTKZXDI0",
+      "channel_id": "UCrC8mOqJQpoB7NuIMKIS6rQ",
+      "channel_title": "StudyIQ IAS",
+      "title": "NCERT for UPSC & State PCS Exams - NCERT Science Class 7 - Chapter 2 Nutrition In Animals",
+      "published_at": "",
+      "duration_sec": 4078,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 55019,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/RQ7wTKZXDI0/hqdefault.jpg",
+      "chapter_slugs": [
+        "nutrition_in_animals"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oSUbikN4d9Q",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Why Assam Floods Every Monsoon | Causes & Science Explained",
+      "published_at": "",
+      "duration_sec": 101,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 6200,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/oSUbikN4d9Q/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    }
+  ]
+}
