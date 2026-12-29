@@ -1,0 +1,1551 @@
+{
+  "track_id": "class_7_physics",
+  "exported_at": "2026-12-28T20:32:55+00:00",
+  "stats": {
+    "top_channels": 10,
+    "similar_channels": 15,
+    "videos": 48,
+    "duration_buckets": {
+      "under_30m": 26,
+      "30m_to_1h": 15,
+      "1h_to_2h": 6,
+      "over_2h": 1
+    },
+    "comments_total": 300,
+    "comment_categories": {
+      "missing_or_request": 78,
+      "liked": 153,
+      "both": 48,
+      "other": 21
+    },
+    "transcripts_ok": 0,
+    "transcripts_no_captions": 0,
+    "transcripts_error": 0,
+    "total_transcript_est_tokens": 0
+  },
+  "subtag_breakdown": {
+    "track_id": "class_7_physics",
+    "total_request_comments": 126,
+    "untagged_request_comments": 34,
+    "subtags": {
+      "concept_confusion": 60,
+      "notes_pdf_request": 21,
+      "quality_issue": 7,
+      "missing_example_or_pyq": 2,
+      "syllabus_mismatch": 2,
+      "mistake_or_error": 1,
+      "next_part": 1,
+      "pacing_too_fast": 0,
+      "pacing_too_slow": 0
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_7_physics",
+    "total_videos": 48,
+    "mapped_videos": 48,
+    "unmapped_videos": 0,
+    "multi_chapter_videos": 0,
+    "chapters": [
+      {
+        "chapter_slug": "heat",
+        "videos": 18,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 5756788,
+        "avg_views_per_day": null,
+        "request_comments": 126,
+        "top_subtags": {
+          "concept_confusion": 60,
+          "notes_pdf_request": 21,
+          "quality_issue": 7,
+          "missing_example_or_pyq": 2
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "light",
+        "videos": 11,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 3043748,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "motion_and_time",
+        "videos": 6,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 2400700,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "electric_current_and_effects",
+        "videos": 13,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 1671604,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      }
+    ]
+  },
+  "top_channels": [
+    {
+      "rank": 1,
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "handle": "@MagnetBrainsEducation",
+      "title": "Magnet Brains",
+      "subscriber_count": 0,
+      "view_count": 13851640,
+      "video_count": 0,
+      "relevance_score": 316.415
+    },
+    {
+      "rank": 2,
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "handle": "@PWLittleChamps",
+      "title": "PW Little Champs 6th, 7th & 8th",
+      "subscriber_count": 0,
+      "view_count": 6858320,
+      "video_count": 0,
+      "relevance_score": 271.362
+    },
+    {
+      "rank": 3,
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "handle": "@class_7_pw",
+      "title": "PW Class 7",
+      "subscriber_count": 0,
+      "view_count": 2962670,
+      "video_count": 0,
+      "relevance_score": 249.717
+    },
+    {
+      "rank": 4,
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "handle": "@conceptcorridor678",
+      "title": "Concept Corridor",
+      "subscriber_count": 0,
+      "view_count": 935977,
+      "video_count": 0,
+      "relevance_score": 220.713
+    },
+    {
+      "rank": 5,
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "handle": "@byjus-class-678",
+      "title": "BYJU'S - Class 6, 7 & 8",
+      "subscriber_count": 0,
+      "view_count": 1431105,
+      "video_count": 0,
+      "relevance_score": 203.557
+    },
+    {
+      "rank": 6,
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "handle": "@mannukagyanscience",
+      "title": "Mannu Ka Gyan Science",
+      "subscriber_count": 0,
+      "view_count": 318531,
+      "video_count": 0,
+      "relevance_score": 148.032
+    },
+    {
+      "rank": 7,
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "handle": "@MatrixMotion-o1s",
+      "title": "Matrix Motion",
+      "subscriber_count": 0,
+      "view_count": 197919,
+      "video_count": 0,
+      "relevance_score": 145.965
+    },
+    {
+      "rank": 8,
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "handle": "@studysmartaishwarya",
+      "title": "StudySmart with Aishwarya Didi",
+      "subscriber_count": 0,
+      "view_count": 23845,
+      "video_count": 0,
+      "relevance_score": 136.774
+    },
+    {
+      "rank": 9,
+      "channel_id": "UCgc6BPchRUum7ASV2QPGw2g",
+      "handle": "@TicTacLearnEnglish",
+      "title": "TicTacLearn English",
+      "subscriber_count": 0,
+      "view_count": 544374,
+      "video_count": 0,
+      "relevance_score": 119.359
+    },
+    {
+      "rank": 10,
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "handle": "@LearningNotebook",
+      "title": "Learning Notebook",
+      "subscriber_count": 0,
+      "view_count": 380631,
+      "video_count": 0,
+      "relevance_score": 117.805
+    }
+  ],
+  "similar_channels": [
+    {
+      "rank": 11,
+      "channel_id": "UC8gnlsed8PJ1nwURyacjzzA",
+      "handle": "@Learnfatafat",
+      "title": "LearnFatafat",
+      "subscriber_count": 0,
+      "view_count": 355696,
+      "relevance_score": 117.511
+    },
+    {
+      "rank": 12,
+      "channel_id": "UCAQnXWl0XUI3jpUITQYNRuw",
+      "handle": "@AnubhavSir-6th7th8th",
+      "title": "Anubhav Sir - 6th, 7th & 8th",
+      "subscriber_count": 0,
+      "view_count": 197652,
+      "relevance_score": 114.959
+    },
+    {
+      "rank": 13,
+      "channel_id": "UCSq84LLkKkj9PRD0qUoo2tw",
+      "handle": "@qrcodestudy5871",
+      "title": "QR code study",
+      "subscriber_count": 0,
+      "view_count": 123764,
+      "relevance_score": 112.926
+    },
+    {
+      "rank": 14,
+      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
+      "handle": "@NextToppers.Juniors",
+      "title": "Next Toppers Juniors",
+      "subscriber_count": 0,
+      "view_count": 53538,
+      "relevance_score": 103.287
+    },
+    {
+      "rank": 15,
+      "channel_id": "UCMIgfomhGEqdWVMAzU5i13w",
+      "handle": "@MKGacademy",
+      "title": "MKG Academy",
+      "subscriber_count": 0,
+      "view_count": 307537,
+      "relevance_score": 91.879
+    },
+    {
+      "rank": 16,
+      "channel_id": "UCNWa2OGtS7X9NggnHlib33g",
+      "handle": "@pwicse_class6-7-8",
+      "title": "PW ICSE Class 6, 7 & 8",
+      "subscriber_count": 0,
+      "view_count": 74308,
+      "relevance_score": 85.71
+    },
+    {
+      "rank": 17,
+      "channel_id": "UCu25NSQuKiC1kqHp83zc0iw",
+      "handle": "@NCERTGuruji",
+      "title": "NCERT Guruji",
+      "subscriber_count": 0,
+      "view_count": 219886,
+      "relevance_score": 84.422
+    },
+    {
+      "rank": 18,
+      "channel_id": "UCp1IKaxGFEy-TZ0mrW-oqXA",
+      "handle": "@AASOKA_Learning",
+      "title": "Aasoka",
+      "subscriber_count": 0,
+      "view_count": 171542,
+      "relevance_score": 83.344
+    },
+    {
+      "rank": 19,
+      "channel_id": "UCQ60JFypHS_hvZadpnjdGbQ",
+      "handle": "@TeachersGuild",
+      "title": "The Teachers Guild",
+      "subscriber_count": 0,
+      "view_count": 153446,
+      "relevance_score": 82.86
+    },
+    {
+      "rank": 20,
+      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
+      "handle": "@LearnoHubClass678",
+      "title": "LearnoHub - Class 6,7,8",
+      "subscriber_count": 0,
+      "view_count": 135758,
+      "relevance_score": 82.328
+    },
+    {
+      "rank": 21,
+      "channel_id": "UCaEojug2LXylY1dfFVE4xGw",
+      "handle": "@KaliyaanTv",
+      "title": "@ Kaliyaan Tv",
+      "subscriber_count": 0,
+      "view_count": 101087,
+      "relevance_score": 81.047
+    },
+    {
+      "rank": 22,
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "handle": "@MagnetBrainsHindimedium",
+      "title": "Magnet Brains Hindi Medium",
+      "subscriber_count": 0,
+      "view_count": 25749,
+      "relevance_score": 75.108
+    },
+    {
+      "rank": 23,
+      "channel_id": "UCxtNa5byJXnpDXkGIaIr7iA",
+      "handle": "@dachepallipublisherspvtltd1158",
+      "title": "DPL LTD",
+      "subscriber_count": 0,
+      "view_count": 22651,
+      "relevance_score": 74.551
+    },
+    {
+      "rank": 24,
+      "channel_id": "UCTXkMegw7DCbAN7RLT9Qelg",
+      "handle": "@cbsev-xii",
+      "title": "Chandan Institutes - CBSE (III - XII)",
+      "subscriber_count": 0,
+      "view_count": 18559,
+      "relevance_score": 73.686
+    },
+    {
+      "rank": 25,
+      "channel_id": "UCHmh_ysnoOziGjOc3JFoX3Q",
+      "handle": "@SumantaGurujiCBSE1",
+      "title": "Sumanta Guruji CBSE",
+      "subscriber_count": 0,
+      "view_count": 5847,
+      "relevance_score": 68.669
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "6aBrvrCqbYI",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Heat Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 4",
+      "published_at": "",
+      "duration_sec": 2425,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 1414002,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/6aBrvrCqbYI/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {
+        "both": 11,
+        "liked": 21,
+        "missing_or_request": 18
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "kx5919OW2jc",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Light | Cheat Sheet Series For Class 7th",
+      "published_at": "",
+      "duration_sec": 1181,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1042992,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/kx5919OW2jc/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "vk8Oo7bZHIU",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Light || Full Chapter in 1 Video || Class 7th Science || Junoon Batch",
+      "published_at": "",
+      "duration_sec": 3796,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1017891,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vk8Oo7bZHIU/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "3ISV2H8b-Qc",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Motion And Time in One Shot | Cheat Sheet For Class 7th",
+      "published_at": "",
+      "duration_sec": 1444,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 996858,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3ISV2H8b-Qc/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "F_RTdsB0zVI",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Heat || Full Chapter in 1 Video || Class 7th Science || Junoon Batch",
+      "published_at": "",
+      "duration_sec": 3362,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 906748,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/F_RTdsB0zVI/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "aO9Az9rAy18",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Science Chapter 4 | Heat Full Chapter Explanation & NCERT Solutions",
+      "published_at": "",
+      "duration_sec": 13472,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 877481,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/aO9Az9rAy18/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {
+        "both": 11,
+        "liked": 30,
+        "missing_or_request": 9
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ITnLwH9DuHg",
+      "channel_id": "UCF7yooS3ACc57ynnzS1E1GA",
+      "channel_title": "PW Little Champs 6th, 7th & 8th",
+      "title": "Motion and Time || Full Chapter in 1 Video || Class 7th Science || Junoon Batch",
+      "published_at": "",
+      "duration_sec": 4380,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 872002,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ITnLwH9DuHg/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Mw3lqTsbK80",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Heat Transfer in Nature Science Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "",
+      "duration_sec": 763,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 428000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Mw3lqTsbK80/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 38,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "PNTNWZlY-KA",
+      "channel_id": "UCgc6BPchRUum7ASV2QPGw2g",
+      "channel_title": "TicTacLearn English",
+      "title": "Electric Current And Its Effects | Part 1/2 | English | Class 7",
+      "published_at": "",
+      "duration_sec": 535,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 347188,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/PNTNWZlY-KA/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "942QPoDnDfA",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Heat Transfer in Nature | Class 7 Science | Chapter 7 | Curiosity NCERT",
+      "published_at": "",
+      "duration_sec": 4088,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 341000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/942QPoDnDfA/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {
+        "both": 9,
+        "liked": 25,
+        "missing_or_request": 16
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Z2wr255szHY",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Light Chapter Class 7 Science (Chapter 15) in One Shot | BYJU'S - Class 7",
+      "published_at": "",
+      "duration_sec": 3610,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 340705,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Z2wr255szHY/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "vDAI7e3P4Cc",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Electric Current and Its Effects In One Shot - Class 7 Science Physics | BYJU'S - Class 7",
+      "published_at": "",
+      "duration_sec": 3206,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 249337,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vDAI7e3P4Cc/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RuwWZYzIT2I",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Heat Class 7 Science in One Shot | NCERT Solutions for Class 7 Science Chapter 4 | BYJU'S",
+      "published_at": "",
+      "duration_sec": 3206,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 247873,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/RuwWZYzIT2I/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xub_qDunH8Y",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Electricity: Circuits and Their Components | Class 7 Science | One Shot by Dev Agnani Sir",
+      "published_at": "",
+      "duration_sec": 3383,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 228000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/xub_qDunH8Y/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "vZqyLv5uM9o",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Motion and Time in One Shot | Class 7 Chapter 9 | Motion and Time | Science | BYJU'S",
+      "published_at": "",
+      "duration_sec": 2672,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 220651,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vZqyLv5uM9o/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "a4IG2Blp9X8",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Class 7 Science Chapter 4 | Introduction to Heat",
+      "published_at": "",
+      "duration_sec": 1457,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 218067,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/a4IG2Blp9X8/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {
+        "both": 9,
+        "liked": 35,
+        "missing_or_request": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "kWy4HI8waPU",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Heat - One Shot Full Chapter Revision | Class 7 Science Chapter 4",
+      "published_at": "",
+      "duration_sec": 5564,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 216014,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kWy4HI8waPU/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "vfRt9hjgW-A",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Heat Transfer in Nature in One Shot 🔥 | Class 7 Science | Term-2 Revision",
+      "published_at": "",
+      "duration_sec": 4148,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 209000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vfRt9hjgW-A/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Tx0nvvWG9e8",
+      "channel_id": "UCgc6BPchRUum7ASV2QPGw2g",
+      "channel_title": "TicTacLearn English",
+      "title": "Motion And Time | Part 1/1 | English | Class 7",
+      "published_at": "",
+      "duration_sec": 561,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 197189,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Tx0nvvWG9e8/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RtOLozW8ZiY",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 7 Heat Transfer in Nature - Class 7 Science Curiosity Chapter 7",
+      "published_at": "",
+      "duration_sec": 2150,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 193236,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/RtOLozW8ZiY/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "jahngz054L0",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 7 Science Electricity Circuits and their Components - Class 7 science curiosity chapter 3",
+      "published_at": "",
+      "duration_sec": 1443,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 187384,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/jahngz054L0/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "J_-HFffBjMA",
+      "channel_id": "UCgc6BPchRUum7ASV2QPGw2g",
+      "channel_title": "TicTacLearn English",
+      "title": "Heat | Part 1/3 | English | Class 7",
+      "published_at": "",
+      "duration_sec": 394,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 170861,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/J_-HFffBjMA/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "hgcRqe_TN58",
+      "channel_id": "UC-IjO0C_5_PhCYs1n3bpOjQ",
+      "channel_title": "BYJU'S - Class 6, 7 & 8",
+      "title": "Complete Electric Current and Its Effects | Mindmap with Explanation | Class 7 | BYJU'S",
+      "published_at": "",
+      "duration_sec": 1268,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 152730,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hgcRqe_TN58/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "7-leJOG2nuU",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Electricity: Circuits and Their Components in 15 Minutes 🔥 | Class 7 Science Rapid Revision",
+      "published_at": "",
+      "duration_sec": 1227,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 145000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7-leJOG2nuU/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "KTuKf7bdoCI",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "What is Heat?, Temperature | Class 7 Science Chapter 3 | Heat",
+      "published_at": "",
+      "duration_sec": 807,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 142912,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/KTuKf7bdoCI/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "UUicPF18PyM",
+      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
+      "channel_title": "PW Class 7",
+      "title": "Light: Shadows and Reflections Science Class 7 || Complete Chapter In 15 Minutes 🎯",
+      "published_at": "",
+      "duration_sec": 434,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 138000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UUicPF18PyM/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "7NRjOQuU1e8",
+      "channel_id": "UCgc6BPchRUum7ASV2QPGw2g",
+      "channel_title": "TicTacLearn English",
+      "title": "Light | Part 1/4 | English | Class 7",
+      "published_at": "",
+      "duration_sec": 471,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 121560,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/7NRjOQuU1e8/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8ycjD4NiV_A",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Electricity-Circuits And It's Components | One Shot | Class 7 Science Curiosity Chapter 3",
+      "published_at": "",
+      "duration_sec": 3432,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 110634,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8ycjD4NiV_A/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "6tLXyvYhP-Q",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "class 7 science chapter 3 - Heat | class 7 science new book | Class 7 Science Heat in One Shot",
+      "published_at": "",
+      "duration_sec": 880,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 110000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/6tLXyvYhP-Q/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "pPLWB52m9tc",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Motion and Time Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 9",
+      "published_at": "",
+      "duration_sec": 1424,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 109000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pPLWB52m9tc/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oVpX9o8_fpQ",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 7 Science Light | Class 7 science chapter 11 light",
+      "published_at": "",
+      "duration_sec": 1676,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 104500,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/oVpX9o8_fpQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MsVrIG7HxVk",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Light Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 11 | Class 7 Science Light",
+      "published_at": "",
+      "duration_sec": 1651,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 104000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MsVrIG7HxVk/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MVZB1fCK1Rs",
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "channel_title": "Mannu Ka Gyan Science",
+      "title": "Electric Current and its Effects Full Chapter Class 7 Science | NCERT Science Class 7 Chapter 10",
+      "published_at": "",
+      "duration_sec": 1695,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 98000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MVZB1fCK1Rs/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "uI60dE5yr3Y",
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "title": "Chapter 3: Electricity – Circuits & Components (Part 1) | Class 7 Science NCERT CBSE Animated Video",
+      "published_at": "",
+      "duration_sec": 509,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 94000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/uI60dE5yr3Y/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bPf0Q0jon-0",
+      "channel_id": "UCgc6BPchRUum7ASV2QPGw2g",
+      "channel_title": "TicTacLearn English",
+      "title": "Heat | Part 2/3 | English | Class 7",
+      "published_at": "",
+      "duration_sec": 402,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 83995,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/bPf0Q0jon-0/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ZqlqqoioDt0",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 7 Science Heat | Class 7 Heat",
+      "published_at": "",
+      "duration_sec": 2077,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 82599,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZqlqqoioDt0/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-0x5TLk-vEw",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Light: Shadows And Reflections | Chapter 11 One Shot | Class 7 Science Curiosity",
+      "published_at": "",
+      "duration_sec": 3597,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 71000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-0x5TLk-vEw/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-_223hoWR_w",
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "title": "Heat Transfer in Nature | Class 7 Science | NCERT Full Animation | Exam 2026 | ",
+      "published_at": "",
+      "duration_sec": 660,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 62000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/-_223hoWR_w/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oIwC4B8beNA",
+      "channel_id": "UCVaOeic8iI0Tn0hOGTEWv7w",
+      "channel_title": "Learning Notebook",
+      "title": "Class 7 Light Shadows and Reflections - Class 7 Science Curiosity Chapter 11",
+      "published_at": "",
+      "duration_sec": 1310,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 61000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/oIwC4B8beNA/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qHvw82gWofk",
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "title": "Light: Shadows and Reflections | Class 7 Science | NCERT Full Chapter Animation | CBSE 2026 |",
+      "published_at": "",
+      "duration_sec": 720,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 40000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/qHvw82gWofk/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "HQVQVebHUcw",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Heat Transfer In Nature | Class 7 Curiosity | Chapter 7 NCERT Solutions",
+      "published_at": "",
+      "duration_sec": 1937,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 29000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/HQVQVebHUcw/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Fj73MzDuseI",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "Class 7 Science Chapter 7 Heat Transfer in Nature Oneshot | Complete Chapter in 40 Minutes",
+      "published_at": "",
+      "duration_sec": 2407,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 24000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Fj73MzDuseI/hqdefault.jpg",
+      "chapter_slugs": [
+        "heat"
+      ],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 4,
+        "missing_or_request": 23,
+        "other": 21
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wnQ_F_bp_SI",
+      "channel_id": "UCD1xMcNeFoIMC9E6BFIY_oQ",
+      "channel_title": "Matrix Motion",
+      "title": "Electricity: Circuits and Their Components Part 2 | Class 7 Science | NCERT Animation",
+      "published_at": "",
+      "duration_sec": 812,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 23000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/wnQ_F_bp_SI/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "vNH0V8vIoJI",
+      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
+      "channel_title": "Concept Corridor",
+      "title": "Electricity- Circuits And Their Components | Class 7 Curiosity | Chapter 3 NCERT Solutions",
+      "published_at": "",
+      "duration_sec": 963,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 17931,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/vNH0V8vIoJI/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "4PyjQOnbcwg",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "NCERT Class 7 Science Chapter 3 Oneshot | Electricity: Circuits and Their Components",
+      "published_at": "",
+      "duration_sec": 2002,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 16000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/4PyjQOnbcwg/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "LHznAsL-Xfk",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "Class 7 Science Chapter 9 Motion and Time | NCERT Oneshot Full Chapter Explanation, Questions",
+      "published_at": "",
+      "duration_sec": 1597,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 5000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/LHznAsL-Xfk/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "JY9XP0ghatU",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "NCERT Class 7 Science Chapter 3 Important Questions | Electricity: Circuits and their Components",
+      "published_at": "",
+      "duration_sec": 2297,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 2400,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/JY9XP0ghatU/hqdefault.jpg",
+      "chapter_slugs": [
+        "electric_current_and_effects"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1M6TK8dTRLk",
+      "channel_id": "UC9M-u0FzPuIqnbNz-evh-ow",
+      "channel_title": "StudySmart with Aishwarya Didi",
+      "title": "NCERT Class 7 Science Chapter 11 Oneshot | Light: Shadows and Reflections",
+      "published_at": "",
+      "duration_sec": 1941,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 2100,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/1M6TK8dTRLk/hqdefault.jpg",
+      "chapter_slugs": [
+        "light"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    }
+  ]
+}

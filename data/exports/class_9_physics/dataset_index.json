@@ -1,0 +1,1761 @@
+{
+  "track_id": "class_9_physics",
+  "exported_at": "2026-12-28T20:32:56+00:00",
+  "stats": {
+    "top_channels": 10,
+    "similar_channels": 15,
+    "videos": 53,
+    "duration_buckets": {
+      "under_30m": 16,
+      "30m_to_1h": 8,
+      "1h_to_2h": 15,
+      "over_2h": 14
+    },
+    "comments_total": 722,
+    "comment_categories": {
+      "missing_or_request": 259,
+      "liked": 301,
+      "both": 93,
+      "other": 69
+    },
+    "transcripts_ok": 0,
+    "transcripts_no_captions": 0,
+    "transcripts_error": 0,
+    "total_transcript_est_tokens": 0
+  },
+  "subtag_breakdown": {
+    "track_id": "class_9_physics",
+    "total_request_comments": 352,
+    "untagged_request_comments": 195,
+    "subtags": {
+      "concept_confusion": 77,
+      "next_part": 22,
+      "notes_pdf_request": 19,
+      "missing_example_or_pyq": 16,
+      "syllabus_mismatch": 15,
+      "mistake_or_error": 10,
+      "quality_issue": 3,
+      "pacing_too_fast": 0,
+      "pacing_too_slow": 0
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_9_physics",
+    "total_videos": 53,
+    "mapped_videos": 50,
+    "unmapped_videos": 3,
+    "multi_chapter_videos": 11,
+    "chapters": [
+      {
+        "chapter_slug": "motion",
+        "videos": 28,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 71289753,
+        "avg_views_per_day": 8683.5,
+        "request_comments": 234,
+        "top_subtags": {
+          "concept_confusion": 68,
+          "next_part": 16,
+          "notes_pdf_request": 13,
+          "missing_example_or_pyq": 10
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "gravitation",
+        "videos": 8,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 21945863,
+        "avg_views_per_day": 5538.6,
+        "request_comments": 8,
+        "top_subtags": {
+          "missing_example_or_pyq": 1,
+          "notes_pdf_request": 1
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "force_and_laws_of_motion",
+        "videos": 9,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 21781453,
+        "avg_views_per_day": 7790.3,
+        "request_comments": 29,
+        "top_subtags": {
+          "next_part": 9,
+          "concept_confusion": 2,
+          "missing_example_or_pyq": 2,
+          "notes_pdf_request": 2
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "work_and_energy",
+        "videos": 5,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 18475496,
+        "avg_views_per_day": 11521.1,
+        "request_comments": 27,
+        "top_subtags": {
+          "concept_confusion": 6,
+          "next_part": 5,
+          "syllabus_mismatch": 3,
+          "notes_pdf_request": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "sound",
+        "videos": 11,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 15721206,
+        "avg_views_per_day": 5359.1,
+        "request_comments": 64,
+        "top_subtags": {
+          "mistake_or_error": 8,
+          "missing_example_or_pyq": 5,
+          "notes_pdf_request": 3,
+          "quality_issue": 3
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      }
+    ]
+  },
+  "top_channels": [
+    {
+      "rank": 1,
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "handle": "@exphub10th",
+      "title": "Exphub 9th &10th",
+      "subscriber_count": 0,
+      "view_count": 60878784,
+      "video_count": 0,
+      "relevance_score": 274.845
+    },
+    {
+      "rank": 2,
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "handle": "@Class9-NEEV",
+      "title": "PW Class 9 - NEEV",
+      "subscriber_count": 0,
+      "view_count": 8900555,
+      "video_count": 0,
+      "relevance_score": 260.494
+    },
+    {
+      "rank": 3,
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "handle": "@MagnetBrainsEducation",
+      "title": "Magnet Brains",
+      "subscriber_count": 0,
+      "view_count": 9960346,
+      "video_count": 0,
+      "relevance_score": 242.983
+    },
+    {
+      "rank": 4,
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "handle": "@PW-Foundation",
+      "title": "Physics Wallah Foundation",
+      "subscriber_count": 0,
+      "view_count": 25356743,
+      "video_count": 0,
+      "relevance_score": 234.041
+    },
+    {
+      "rank": 5,
+      "channel_id": "UC4nQ8UaXT6ar_CcpDH0Hreg",
+      "handle": "@SamridhiSharmaYT",
+      "title": "Samridhi Sharma - 8th, 9th & 10th",
+      "subscriber_count": 0,
+      "view_count": 6841659,
+      "video_count": 0,
+      "relevance_score": 223.352
+    },
+    {
+      "rank": 6,
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "handle": "@scienceandfuneducation",
+      "title": "Science and Fun Education ",
+      "subscriber_count": 0,
+      "view_count": 2410239,
+      "video_count": 0,
+      "relevance_score": 218.821
+    },
+    {
+      "rank": 7,
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "handle": "@Class9MathsScience",
+      "title": "Class 9 Learn With Mansi",
+      "subscriber_count": 0,
+      "view_count": 909601,
+      "video_count": 0,
+      "relevance_score": 208.589
+    },
+    {
+      "rank": 8,
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "handle": "@AlakhSir-Class9.10",
+      "title": "Alakh Pandey - Class 9th & 10th",
+      "subscriber_count": 0,
+      "view_count": 34002982,
+      "video_count": 0,
+      "relevance_score": 205.315
+    },
+    {
+      "rank": 9,
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "handle": "@MKRClasses",
+      "title": "MKR Class 9th",
+      "subscriber_count": 0,
+      "view_count": 3012011,
+      "video_count": 0,
+      "relevance_score": 188.789
+    },
+    {
+      "rank": 10,
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "handle": "@vedantucbseclass",
+      "title": "Vedantu CBSE 9th",
+      "subscriber_count": 0,
+      "view_count": 714535,
+      "video_count": 0,
+      "relevance_score": 163.54
+    }
+  ],
+  "similar_channels": [
+    {
+      "rank": 11,
+      "channel_id": "UCpq-MrYVThk2L2AHr1TiG2w",
+      "handle": "@asthasuryavanshiofficial",
+      "title": "Astha Suryavanshi | Class 9 & 10",
+      "subscriber_count": 0,
+      "view_count": 651362,
+      "relevance_score": 163.138
+    },
+    {
+      "rank": 12,
+      "channel_id": "UCUNxrv_v2m2_lMEXgaekgqQ",
+      "handle": "@RakshakSirScience",
+      "title": "Rakshak Sir Science",
+      "subscriber_count": 0,
+      "view_count": 2042882,
+      "relevance_score": 150.102
+    },
+    {
+      "rank": 13,
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "handle": "@BYJUSClass910",
+      "title": "BYJU'S -  Class 9 & 10",
+      "subscriber_count": 0,
+      "view_count": 344111,
+      "relevance_score": 148.367
+    },
+    {
+      "rank": 14,
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "handle": "@LearnoHubClass910",
+      "title": "LearnoHub - Class 9,10",
+      "subscriber_count": 0,
+      "view_count": 3607872,
+      "relevance_score": 133.573
+    },
+    {
+      "rank": 15,
+      "channel_id": "UCWZ4DKuRkwXnCDKT8j06xsw",
+      "handle": "@xylemcbse9",
+      "title": " Xylem class 9 CBSE",
+      "subscriber_count": 0,
+      "view_count": 282841,
+      "relevance_score": 128.515
+    },
+    {
+      "rank": 16,
+      "channel_id": "UCu6lSkIHJMwAWklolaYu61Q",
+      "handle": "@examwinnerclass9",
+      "title": "Exam Winner Class 9",
+      "subscriber_count": 0,
+      "view_count": 531137,
+      "relevance_score": 125.252
+    },
+    {
+      "rank": 17,
+      "channel_id": "UCyp46tOP5f_eRfNi7ubdU8w",
+      "handle": "@xylemclass9-2024",
+      "title": "Xylem class 9",
+      "subscriber_count": 0,
+      "view_count": 409223,
+      "relevance_score": 124.12
+    },
+    {
+      "rank": 18,
+      "channel_id": "UCwO6AYOIRYgyP1KJ5aPbDlw",
+      "handle": "@MagnetBrainsHindimedium",
+      "title": "Magnet Brains Hindi Medium",
+      "subscriber_count": 0,
+      "view_count": 262301,
+      "relevance_score": 122.188
+    },
+    {
+      "rank": 19,
+      "channel_id": "UCYTgs1v3TeOMdv4lICRryOA",
+      "handle": "@naliniHomeSchool",
+      "title": "Home School",
+      "subscriber_count": 0,
+      "view_count": 427548,
+      "relevance_score": 118.31
+    },
+    {
+      "rank": 20,
+      "channel_id": "UChzkJNRZxFXE4Mdp7hWVLfQ",
+      "handle": "@Class9byRankplus",
+      "title": "Class 9 by Rankplus",
+      "subscriber_count": 0,
+      "view_count": 285254,
+      "relevance_score": 116.552
+    },
+    {
+      "rank": 21,
+      "channel_id": "UCxgTDMwPuhJ-Iy_1wTTmHKQ",
+      "handle": "@mannukagyanscience",
+      "title": "Mannu Ka Gyan Science",
+      "subscriber_count": 0,
+      "view_count": 178768,
+      "relevance_score": 114.523
+    },
+    {
+      "rank": 22,
+      "channel_id": "UCzY_E8iSMuWINWuF4mn-lSw",
+      "handle": "@digitalguruji3147",
+      "title": "Digital Guruji",
+      "subscriber_count": 0,
+      "view_count": 163324,
+      "relevance_score": 114.131
+    },
+    {
+      "rank": 23,
+      "channel_id": "UCOuIXbFnIIAc7kLfKxOh63Q",
+      "handle": "@eduportclass9",
+      "title": "Eduport Class 9",
+      "subscriber_count": 0,
+      "view_count": 148201,
+      "relevance_score": 113.709
+    },
+    {
+      "rank": 24,
+      "channel_id": "UCJWgSf3jQoddyejTQNWFQhQ",
+      "handle": "@AshuGhai9th10th",
+      "title": "Ashu Ghai 9th & 10th",
+      "subscriber_count": 0,
+      "view_count": 112122,
+      "relevance_score": 112.497
+    },
+    {
+      "rank": 25,
+      "channel_id": "UCWU9q3OdcN1320VeIVTGzGw",
+      "handle": "@AnubhavSir9th10th",
+      "title": "Anubhav Sir - 9th & 10th",
+      "subscriber_count": 0,
+      "view_count": 35538,
+      "relevance_score": 107.507
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "EEwqHBmp7zU",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "Motion Class 9th  Science ||  Complete Chapter || Class 9 || NCERT Covered || Alakh Pandey",
+      "published_at": "",
+      "duration_sec": 8815,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 12000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/EEwqHBmp7zU/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {
+        "both": 8,
+        "liked": 11,
+        "missing_or_request": 31
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "K_gbborBB_A",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "Gravitation Class 9 || Complete CHAPTER IN ONE SHOT || NCERT Covered | Alakh Pandey",
+      "published_at": "",
+      "duration_sec": 7014,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 10000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/K_gbborBB_A/hqdefault.jpg",
+      "chapter_slugs": [
+        "gravitation"
+      ],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 13,
+        "missing_or_request": 6,
+        "other": 29
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "bGFE2Z-VVM8",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Work and Energy 🔥| CLASS 9th Science | NCERT covered | Prashant Kirad",
+      "published_at": "2024-10-13",
+      "duration_sec": 5526,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 9295429,
+      "views_per_day": 11521.1,
+      "like_count": 170121,
+      "comment_count": 34000,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/bGFE2Z-VVM8/hqdefault.jpg",
+      "chapter_slugs": [
+        "work_and_energy"
+      ],
+      "comment_buckets": {
+        "both": 8,
+        "liked": 23,
+        "missing_or_request": 19
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "UpXKKEbCByA",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Sound Waves: Characteristics and Applications Complete Chapter🔥| CLASS 9th Science | Prashant Kirad",
+      "published_at": "2024-12-28",
+      "duration_sec": 5029,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 8897772,
+      "views_per_day": 12175.0,
+      "like_count": 166487,
+      "comment_count": 27000,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UpXKKEbCByA/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 19,
+        "missing_or_request": 23,
+        "other": 3
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "uOz2jyshMO8",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "Force And Laws Of Motion Class 9 | Complete Chapter in ONE SHOT | Class 9 Science | Alakh Pandey",
+      "published_at": "",
+      "duration_sec": 6293,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 8700000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/uOz2jyshMO8/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_laws_of_motion",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "NOu2YoxVyvY",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "Work And Energy Class 9 | Complete CHAPTER IN ONE SHOT | NCERT Covered | Alakh Pandey",
+      "published_at": "",
+      "duration_sec": 6920,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 7000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NOu2YoxVyvY/hqdefault.jpg",
+      "chapter_slugs": [
+        "work_and_energy"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "owksHjcLkT4",
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "title": "Motion Class 9 Science Chapter 8 Physics CBSE NCERT KVS",
+      "published_at": "",
+      "duration_sec": 3537,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 6898308,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/owksHjcLkT4/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "2JpCoOi2cDY",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Motion - 1 | Basics of Motion | Distance & Displacement | Class 9 | NCERT | Sprint",
+      "published_at": "2021-01-05",
+      "duration_sec": 2928,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 4896901,
+      "views_per_day": 2242.4,
+      "like_count": 123708,
+      "comment_count": 9500,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/2JpCoOi2cDY/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "g3xdb3ZG_4w",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "MOTION in One Shot - From Zero to Hero || Class 9th",
+      "published_at": "2022-12-07",
+      "duration_sec": 10737,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4770027,
+      "views_per_day": 3216.9,
+      "like_count": 86199,
+      "comment_count": 10000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/g3xdb3ZG_4w/hqdefault.jpg",
+      "chapter_slugs": [
+        "gravitation",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MKycFW1uAzU",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Describing Motion Around Us in 25 Minutes🔥| Class 9th | Rapid Revision | Prashant Kirad",
+      "published_at": "2025-07-31",
+      "duration_sec": 1492,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 4270943,
+      "views_per_day": 8279.9,
+      "like_count": 74969,
+      "comment_count": 10000,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MKycFW1uAzU/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "5PUxDlHiqdg",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Describing Motion Around Us🔥| CLASS 9th Science One Shot | New NCERT | Prashant Kirad",
+      "published_at": "2026-07-12",
+      "duration_sec": 7605,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 3201196,
+      "views_per_day": 18850.4,
+      "like_count": 58584,
+      "comment_count": 11000,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/5PUxDlHiqdg/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "3BJ9nOgOIh0",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "Describing Motion Around Us Full Chapter ONE SHOT | Class 9 New Syllabus 2026-27 | Akshay Sir PW",
+      "published_at": "2026-05-21",
+      "duration_sec": 9592,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 3178937,
+      "views_per_day": 14331.1,
+      "like_count": 29272,
+      "comment_count": 12000,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/3BJ9nOgOIh0/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 27,
+        "missing_or_request": 17,
+        "other": 1
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "nJ0-wICdyYw",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "GRAVITATION in One Shot - From Zero to Hero || Class 9th",
+      "published_at": "",
+      "duration_sec": 8654,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 3136696,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/nJ0-wICdyYw/hqdefault.jpg",
+      "chapter_slugs": [
+        "gravitation"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "yhyMVW8vhlw",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "FORCE AND LAWS OF MOTION in One Shot - From Zero to Hero || Class 9th",
+      "published_at": "",
+      "duration_sec": 6841,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2990363,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/yhyMVW8vhlw/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_laws_of_motion",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "lKt93tG0eik",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "How Forces Affect Motion in 20 Minutes🔥| Class 9th New NCERT | Rapid Revision | Prashant Kirad",
+      "published_at": "2025-09-07",
+      "duration_sec": 1041,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 2935161,
+      "views_per_day": 6142.8,
+      "like_count": 62773,
+      "comment_count": 11000,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/lKt93tG0eik/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_laws_of_motion",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "-sWDY2jc9nM",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "SOUND Class 9 || Complete CHAPTER IN ONE SHOT 🔥 || NCERT Covered || Alakh Pandey",
+      "published_at": "",
+      "duration_sec": 8545,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2900000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/-sWDY2jc9nM/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "qjjUgYhIHKQ",
+      "channel_id": "UC4nQ8UaXT6ar_CcpDH0Hreg",
+      "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+      "title": "MOTION IN ONE SHOT  ✅ | Class 9 Science Chapter 7 | NCERT + PYQs | Samridhi Sharma",
+      "published_at": "",
+      "duration_sec": 11483,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2700000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/qjjUgYhIHKQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 17,
+        "missing_or_request": 27
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "YbxhRu19rls",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Sound in 1 Shot | Class 9 | NCERT | Sprint",
+      "published_at": "",
+      "duration_sec": 6903,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2679456,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/YbxhRu19rls/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "1KqhvSpzma8",
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "title": "Force and Laws Of Motion Class 9 By Mkr. CBSE NCERT KVS",
+      "published_at": "",
+      "duration_sec": 3786,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 2644777,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/1KqhvSpzma8/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_laws_of_motion",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "eMEzTPOYygM",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "How Force Affects Motion Full Chapter ONE SHOT | Class 9 | 2026-27 | Akshay Sir Pw",
+      "published_at": "2026-06-27",
+      "duration_sec": 7316,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1941849,
+      "views_per_day": 10506.7,
+      "like_count": 15652,
+      "comment_count": 5700,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/eMEzTPOYygM/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_laws_of_motion",
+        "motion"
+      ],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 21,
+        "missing_or_request": 23
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RcCtBc-Lgsc",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Class 9 Science | Chapter 8 | Equation Of Motion Derivation | Motion | NCERT",
+      "published_at": "",
+      "duration_sec": 676,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 1334289,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/RcCtBc-Lgsc/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {
+        "both": 14,
+        "liked": 31,
+        "missing_or_request": 5
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8sKai_lRK7g",
+      "channel_id": "UC4nQ8UaXT6ar_CcpDH0Hreg",
+      "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+      "title": "Force and Laws of Motion ONE SHOT 🔥 | Class 9 Science Chapter 8 | NCERT + PYQs | Samridhi Sharma",
+      "published_at": "",
+      "duration_sec": 7478,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1300000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8sKai_lRK7g/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_laws_of_motion",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "zDPlrFpRQVo",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "Describing Motion Around Us RAPID REVISION🔥 | Class 9th | Akshay Sir",
+      "published_at": "2026-08-13",
+      "duration_sec": 1546,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1083304,
+      "views_per_day": 7860.2,
+      "like_count": 8322,
+      "comment_count": 2900,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/zDPlrFpRQVo/hqdefault.jpg",
+      "chapter_slugs": [
+        "gravitation",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "IlJfXGwijoY",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "WORK AND ENERGY ONE SHOT LECTURE WITH ASHU SIR FOR CLASS 9TH | SCIENCE AND FUN 9TH 10TH",
+      "published_at": "",
+      "duration_sec": 5162,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1020470,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IlJfXGwijoY/hqdefault.jpg",
+      "chapter_slugs": [
+        "work_and_energy"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "NVGOshBQU7A",
+      "channel_id": "UC4nQ8UaXT6ar_CcpDH0Hreg",
+      "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+      "title": "Gravitation ONE SHOT | Class 9 Science Chapter 9 | NCERT + PYQs | Samridhi Sharma",
+      "published_at": "",
+      "duration_sec": 11641,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NVGOshBQU7A/hqdefault.jpg",
+      "chapter_slugs": [
+        "gravitation"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MsdTp6XYVEE",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Back Exercise Q1 & Q2 | Motion | Class 9 Science |  NCERT",
+      "published_at": "",
+      "duration_sec": 944,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 991587,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MsdTp6XYVEE/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {
+        "both": 6,
+        "liked": 31,
+        "missing_or_request": 13
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0w3FjQPy8Vk",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Gravitation in One Shot Class 9th Science with Ashu Sir | Science and Fun",
+      "published_at": "",
+      "duration_sec": 5222,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 976326,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0w3FjQPy8Vk/hqdefault.jpg",
+      "chapter_slugs": [
+        "gravitation"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "wvzzCzDUrmA",
+      "channel_id": "UC4nQ8UaXT6ar_CcpDH0Hreg",
+      "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+      "title": "Sound ONE SHOT | Class 9 Science Chapter 11 | NCERT + PYQs | Samridhi Sharma",
+      "published_at": "",
+      "duration_sec": 9366,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 960000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/wvzzCzDUrmA/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Lv8XY6KCuHA",
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "title": "Science, Class 9th, Live Class 2, Chapter - 8 (Motion Numericals)",
+      "published_at": "",
+      "duration_sec": 4500,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 865481,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/Lv8XY6KCuHA/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8Fb2jRi2pAk",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Equation Derivation By Graph | Chapter 8 | Motion | Class 9 Science | NCERT",
+      "published_at": "",
+      "duration_sec": 1038,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 810576,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/8Fb2jRi2pAk/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {
+        "both": 12,
+        "liked": 34,
+        "missing_or_request": 4
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Hu4aP4m00ks",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Motion One Shot with Live Experiment 2024-25 | Class 9th Science Physics NCERT | with Ashu Sir",
+      "published_at": "",
+      "duration_sec": 7342,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 770051,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Hu4aP4m00ks/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "YEZ54V6DyoI",
+      "channel_id": "UC4nQ8UaXT6ar_CcpDH0Hreg",
+      "channel_title": "Samridhi Sharma - 8th, 9th & 10th",
+      "title": "Work and Energy ONE SHOT | Class 9 Science Chapter 10 | NCERT + PYQs | Samridhi Sharma",
+      "published_at": "",
+      "duration_sec": 9696,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 740000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/YEZ54V6DyoI/hqdefault.jpg",
+      "chapter_slugs": [
+        "work_and_energy"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "PiNIYhgd0g0",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Force and Laws of Motion Class 9th Physics One Shot with Experiment By Ashu Sir Science and Fun",
+      "published_at": "",
+      "duration_sec": 5683,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 702922,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/PiNIYhgd0g0/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_laws_of_motion",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "odAKsGtK2Yk",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Back Exercise Q3 & Q4 | Motion | Class 9 Science |  NCERT",
+      "published_at": "",
+      "duration_sec": 416,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 508446,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/odAKsGtK2Yk/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {
+        "both": 5,
+        "liked": 31,
+        "missing_or_request": 14
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "MwDnfa3puhA",
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "channel_title": "Science and Fun Education ",
+      "title": "Gravitation One Shot with Live Experiment Physics | Class 9th Science by  Ashu Sir | Science and Fun",
+      "published_at": "",
+      "duration_sec": 6738,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 505179,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/MwDnfa3puhA/hqdefault.jpg",
+      "chapter_slugs": [
+        "gravitation"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0u7xQ8XaGAc",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "How Force Affects Motion in 22 Minutes 🔥 | Class 9 Science | Rapid Revision",
+      "published_at": "2026-10-16",
+      "duration_sec": 1352,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 496186,
+      "views_per_day": 6721.5,
+      "like_count": 2135,
+      "comment_count": 665,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/0u7xQ8XaGAc/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_laws_of_motion",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "E5k8e7MEBcw",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "Gravitation Class 9 One Shot Revision in 20 Minutes | NCERT Class 9 Science (Physics) Ch-8 #CBSE2024",
+      "published_at": "",
+      "duration_sec": 1592,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 474331,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/E5k8e7MEBcw/hqdefault.jpg",
+      "chapter_slugs": [
+        "gravitation"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "b-arl_AZzL8",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Choose your Physics Faculty🔥😎 || Class 11th - Arjuna 2027 ‪@AlakhSir-Class9.10 || Official Trailer",
+      "published_at": "",
+      "duration_sec": 88,
+      "duration_bucket": "<5m",
+      "format_bucket": "micro",
+      "view_count": 470000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/b-arl_AZzL8/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 12,
+        "missing_or_request": 16,
+        "other": 19
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "vgLt00nUuD4",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Class 9 Science | Chapter 8 | In between Examples | Motion | NCERT",
+      "published_at": "",
+      "duration_sec": 759,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 467425,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/vgLt00nUuD4/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {
+        "both": 12,
+        "liked": 12,
+        "missing_or_request": 26
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Rbb0roTvUtw",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "Work, Energy & Power One Shot I CBSE Class 9 Science Physics I Abhishek Sir I @VedantuClass9",
+      "published_at": "",
+      "duration_sec": 1518,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 419597,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Rbb0roTvUtw/hqdefault.jpg",
+      "chapter_slugs": [
+        "work_and_energy"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "RJmFqjIQ52Y",
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "title": "गति (Motion) Class 9, Science in hindi",
+      "published_at": "",
+      "duration_sec": 2623,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 326196,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/RJmFqjIQ52Y/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "xJ-yxCfbi1k",
+      "channel_id": "UCpbFFea0I4rU_0TkXMfVDrQ",
+      "channel_title": "MKR Class 9th",
+      "title": "Science, Class 9th, Live Class 3, Chapter - 8 (Motion Numericals)",
+      "published_at": "",
+      "duration_sec": 4680,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 319056,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/xJ-yxCfbi1k/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "z3Q5KQcX9Wo",
+      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
+      "channel_title": "PW Class 9 - NEEV",
+      "title": "Sound Waves: Characteristics and Applications Full Chapter ONE SHOT | Class 9 Science | Akshay Sir",
+      "published_at": "2026-12-19",
+      "duration_sec": 5017,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 232368,
+      "views_per_day": 23660.4,
+      "like_count": 2674,
+      "comment_count": 886,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/z3Q5KQcX9Wo/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "GwaFEPUissc",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "All Formulas of Class 9 Science Physics in One Shot | 9th Physics Important Formula Revision #Cbse",
+      "published_at": "",
+      "duration_sec": 1596,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 202230,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/GwaFEPUissc/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "QDjaSIjt5Qg",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "CBSE Class 9 Students MUST Master These 100 Numericals in Motion",
+      "published_at": "",
+      "duration_sec": 3449,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 115577,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/QDjaSIjt5Qg/hqdefault.jpg",
+      "chapter_slugs": [
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "NB7F7YGVD1A",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "💊 How Force Affects Motion|One Shot|9th|Chapter 06|Science Exploration|CBSE 2026-27|Pranav Pandey",
+      "published_at": "",
+      "duration_sec": 2168,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 70195,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/NB7F7YGVD1A/hqdefault.jpg",
+      "chapter_slugs": [
+        "force_and_laws_of_motion",
+        "motion"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "37V358VJx1I",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Sound Waves Characteristics & Applications - NCERT Solutions | Class 9 Science | Ch 10 | CBSE",
+      "published_at": "2026-11-27",
+      "duration_sec": 2681,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 15852,
+      "views_per_day": 498.2,
+      "like_count": 106,
+      "comment_count": 16,
+      "title_patterns": [
+        "ncert_solutions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/37V358VJx1I/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {
+        "missing_or_request": 5,
+        "other": 5
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "hJTrXrOMiFE",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Sound Waves Characteristics & Applications - One Shot Revision | Class 9 Science | Ch 10 | CBSE",
+      "published_at": "2026-11-30",
+      "duration_sec": 7855,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 12068,
+      "views_per_day": 418.7,
+      "like_count": 35,
+      "comment_count": 9,
+      "title_patterns": [
+        "one_shot",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hJTrXrOMiFE/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {
+        "missing_or_request": 1,
+        "other": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "oiGwRUf0Ajk",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Sound Waves Characteristics & Applications - Most Important Questions | Class 9 Science | Ch 10",
+      "published_at": "2026-11-29",
+      "duration_sec": 2530,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 8925,
+      "views_per_day": 299.3,
+      "like_count": 31,
+      "comment_count": 5,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/oiGwRUf0Ajk/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {
+        "liked": 1,
+        "missing_or_request": 1,
+        "other": 3
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "HQyf-gaZgWY",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Sound Waves: Characteristics & Applications - Pause and Ponder | Class 9 Science | Ch 10 | CBSE",
+      "published_at": "2026-11-26",
+      "duration_sec": 2005,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 8400,
+      "views_per_day": 255.9,
+      "like_count": 44,
+      "comment_count": 5,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/HQyf-gaZgWY/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "WZHasenyTLo",
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "channel_title": "Magnet Brains",
+      "title": "Sound Waves Characteristics & Applications - Multiple Choice Questions | Class 9 Science | Ch 10",
+      "published_at": "2026-11-28",
+      "duration_sec": 770,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 6365,
+      "views_per_day": 206.5,
+      "like_count": 15,
+      "comment_count": 4,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/WZHasenyTLo/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "sBn-fT6T7Bk",
+      "channel_id": "UCPBvHOVl_ml3CY7cE7aAXnw",
+      "channel_title": "Class 9 Learn With Mansi",
+      "title": "Behind the scenes 😬 #class9sound #sound #BTS #learnwithmansi #class9science #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/sBn-fT6T7Bk/hqdefault.jpg",
+      "chapter_slugs": [
+        "sound"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 18,
+        "missing_or_request": 28,
+        "other": 3
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "0-jsBO-FDkg",
+      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
+      "channel_title": "Vedantu CBSE 9th",
+      "title": "🤪Pranav Master = Sheru Bhai Mode: ACTIVATED 🔥#shorts  #physics #shorts",
+      "published_at": "",
+      "duration_sec": 45,
+      "duration_bucket": "<5m",
+      "format_bucket": "short",
+      "view_count": 0,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/0-jsBO-FDkg/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    }
+  ]
+}

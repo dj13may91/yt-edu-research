@@ -1,0 +1,1024 @@
+{
+  "track_id": "class_10_physics",
+  "exported_at": "2026-12-28T20:33:41+00:00",
+  "stats": {
+    "top_channels": 5,
+    "similar_channels": 20,
+    "videos": 25,
+    "duration_buckets": {
+      "under_30m": 13,
+      "30m_to_1h": 3,
+      "1h_to_2h": 3,
+      "over_2h": 6
+    },
+    "comments_total": 605,
+    "comment_categories": {
+      "missing_or_request": 160,
+      "liked": 294,
+      "both": 28,
+      "other": 123
+    },
+    "transcripts_ok": 0,
+    "transcripts_no_captions": 0,
+    "transcripts_error": 0,
+    "total_transcript_est_tokens": 0
+  },
+  "subtag_breakdown": {
+    "track_id": "class_10_physics",
+    "total_request_comments": 188,
+    "untagged_request_comments": 115,
+    "subtags": {
+      "notes_pdf_request": 26,
+      "missing_example_or_pyq": 24,
+      "concept_confusion": 11,
+      "mistake_or_error": 7,
+      "quality_issue": 6,
+      "next_part": 2,
+      "syllabus_mismatch": 2,
+      "pacing_too_fast": 0,
+      "pacing_too_slow": 0
+    }
+  },
+  "chapter_coverage": {
+    "track_id": "class_10_physics",
+    "total_videos": 25,
+    "mapped_videos": 21,
+    "unmapped_videos": 4,
+    "multi_chapter_videos": 0,
+    "chapters": [
+      {
+        "chapter_slug": "electricity",
+        "videos": 10,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 44682100,
+        "avg_views_per_day": null,
+        "request_comments": 27,
+        "top_subtags": {
+          "notes_pdf_request": 7,
+          "missing_example_or_pyq": 5,
+          "syllabus_mismatch": 2,
+          "concept_confusion": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "light_reflection_refraction",
+        "videos": 6,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 37647000,
+        "avg_views_per_day": null,
+        "request_comments": 82,
+        "top_subtags": {
+          "notes_pdf_request": 15,
+          "concept_confusion": 6,
+          "missing_example_or_pyq": 5,
+          "mistake_or_error": 5
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "human_eye_colourful_world",
+        "videos": 5,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 19177000,
+        "avg_views_per_day": null,
+        "request_comments": 16,
+        "top_subtags": {
+          "concept_confusion": 2,
+          "missing_example_or_pyq": 2,
+          "quality_issue": 2
+        },
+        "editions": [
+          "unknown"
+        ]
+      }
+    ]
+  },
+  "top_channels": [
+    {
+      "rank": 1,
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "handle": "@exphub10th",
+      "title": "Exphub 9th &10th",
+      "subscriber_count": 0,
+      "view_count": 111596622,
+      "video_count": 0,
+      "relevance_score": 271.477
+    },
+    {
+      "rank": 2,
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "handle": "@AlakhSir-Class9.10",
+      "title": "Alakh Pandey - Class 9th & 10th",
+      "subscriber_count": 0,
+      "view_count": 78820549,
+      "video_count": 0,
+      "relevance_score": 256.966
+    },
+    {
+      "rank": 3,
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "handle": "@Gradebooster",
+      "title": "Grade booster",
+      "subscriber_count": 0,
+      "view_count": 7767155,
+      "video_count": 0,
+      "relevance_score": 252.903
+    },
+    {
+      "rank": 4,
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "handle": "@PW-Foundation",
+      "title": "Physics Wallah Foundation",
+      "subscriber_count": 0,
+      "view_count": 12939305,
+      "video_count": 0,
+      "relevance_score": 231.119
+    },
+    {
+      "rank": 5,
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "handle": "@xylemcbseclass10",
+      "title": "Xylem Class 10 CBSE",
+      "subscriber_count": 0,
+      "view_count": 1007705,
+      "video_count": 0,
+      "relevance_score": 213.033
+    }
+  ],
+  "similar_channels": [
+    {
+      "rank": 6,
+      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
+      "handle": "@Class10Udaan",
+      "title": "PW Class 10 - UDAAN",
+      "subscriber_count": 0,
+      "view_count": 2594756,
+      "relevance_score": 206.141
+    },
+    {
+      "rank": 7,
+      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
+      "handle": "@MagnetBrainsEducation",
+      "title": "Magnet Brains",
+      "subscriber_count": 0,
+      "view_count": 14417467,
+      "relevance_score": 182.589
+    },
+    {
+      "rank": 8,
+      "channel_id": "UCowRf4DBBxbzaWvWC6PHQYQ",
+      "handle": "@SunlikestudyScience",
+      "title": "Sunlike study Science",
+      "subscriber_count": 0,
+      "view_count": 9473563,
+      "relevance_score": 168.765
+    },
+    {
+      "rank": 9,
+      "channel_id": "UCYTgs1v3TeOMdv4lICRryOA",
+      "handle": "@naliniHomeSchool",
+      "title": "Home School",
+      "subscriber_count": 0,
+      "view_count": 1993197,
+      "relevance_score": 167.996
+    },
+    {
+      "rank": 10,
+      "channel_id": "UCUNxrv_v2m2_lMEXgaekgqQ",
+      "handle": "@RakshakSirScience",
+      "title": "Rakshak Sir Science",
+      "subscriber_count": 0,
+      "view_count": 6316786,
+      "relevance_score": 161.005
+    },
+    {
+      "rank": 11,
+      "channel_id": "UCo7S5qgzt1H66Qlepl90c1g",
+      "handle": "@Master_tamil",
+      "title": "Vedantu Master Tamil",
+      "subscriber_count": 0,
+      "view_count": 652818,
+      "relevance_score": 157.148
+    },
+    {
+      "rank": 12,
+      "channel_id": "UCiNxAFkm3-5hhyJQfeZ6GNA",
+      "handle": "@pwfoundationenglish",
+      "title": "PW Foundation English",
+      "subscriber_count": 0,
+      "view_count": 70998,
+      "relevance_score": 141.512
+    },
+    {
+      "rank": 13,
+      "channel_id": "UCeAnrUKcxFGrMXfHgj0eMjg",
+      "handle": "@ManochaAcademy",
+      "title": "Manocha Academy",
+      "subscriber_count": 0,
+      "view_count": 48254,
+      "relevance_score": 133.835
+    },
+    {
+      "rank": 14,
+      "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
+      "handle": "@scienceandfuneducation",
+      "title": "Science and Fun Education ",
+      "subscriber_count": 0,
+      "view_count": 3090085,
+      "relevance_score": 132.9
+    },
+    {
+      "rank": 15,
+      "channel_id": "UCBZJajRBYBiT3qDNiOHhr8A",
+      "handle": "@GREENBoard",
+      "title": "GREEN Board",
+      "subscriber_count": 0,
+      "view_count": 5889565,
+      "relevance_score": 129.701
+    },
+    {
+      "rank": 16,
+      "channel_id": "UCTVCaa2OQtQGulPBr92hJPg",
+      "handle": "@NEXTOPPERX12",
+      "title": "NEXTOPPER",
+      "subscriber_count": 0,
+      "view_count": 826111,
+      "relevance_score": 127.17
+    },
+    {
+      "rank": 17,
+      "channel_id": "UCxcXCGx09Wl55UDWaj2ieSw",
+      "handle": "@Single_BB",
+      "title": "BaBa Bangali Ka Gyan",
+      "subscriber_count": 0,
+      "view_count": 2533728,
+      "relevance_score": 126.038
+    },
+    {
+      "rank": 18,
+      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
+      "handle": "@LearnoHubClass910",
+      "title": "LearnoHub - Class 9,10",
+      "subscriber_count": 0,
+      "view_count": 1909276,
+      "relevance_score": 124.809
+    },
+    {
+      "rank": 19,
+      "channel_id": "UCAY2VCHPwyYNELtn41yEmKw",
+      "handle": "@examwinnercbseclass10",
+      "title": "Exam Winner: CBSE Class 10",
+      "subscriber_count": 0,
+      "view_count": 324905,
+      "relevance_score": 123.118
+    },
+    {
+      "rank": 20,
+      "channel_id": "UCPqeXfZxstA5RzIP4OjuAKw",
+      "handle": "@pwicse",
+      "title": "ICSE Wallah 9 & 10",
+      "subscriber_count": 0,
+      "view_count": 656437,
+      "relevance_score": 120.172
+    },
+    {
+      "rank": 21,
+      "channel_id": "UCtP_42-6Gxk3GFRRn4pXXlg",
+      "handle": "@PW-Creations1",
+      "title": "PW Creations",
+      "subscriber_count": 0,
+      "view_count": 518499,
+      "relevance_score": 119.147
+    },
+    {
+      "rank": 22,
+      "channel_id": "UC7fHpimWYCMLV21ntby8AZQ",
+      "handle": "@Class10OGs-l9f",
+      "title": "Class 10 OGs",
+      "subscriber_count": 0,
+      "view_count": 363148,
+      "relevance_score": 117.601
+    },
+    {
+      "rank": 23,
+      "channel_id": "UCSIRmKsrk-tYW8p736ZYhfg",
+      "handle": "@BYJUSClass910",
+      "title": "BYJU'S -  Class 9 & 10",
+      "subscriber_count": 0,
+      "view_count": 223459,
+      "relevance_score": 115.492
+    },
+    {
+      "rank": 24,
+      "channel_id": "UCQ3aVUkcKzdcuI_XbIl5Afw",
+      "handle": "@Eduport_Class10CBSE",
+      "title": "(Old) Eduport Class 10 CBSE",
+      "subscriber_count": 0,
+      "view_count": 81153,
+      "relevance_score": 111.093
+    },
+    {
+      "rank": 25,
+      "channel_id": "UC-0IVeBhFeI2K-x11TF-qhQ",
+      "handle": "@Mission_JEET",
+      "title": "Mission JEET",
+      "subscriber_count": 0,
+      "view_count": 8896697,
+      "relevance_score": 100.492
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "8Rwv2hvdZFo",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Light - Reflection & Refraction 🔥| CLASS 10 Science | Complete Chapter | Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 7121,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 17000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/8Rwv2hvdZFo/hqdefault.jpg",
+      "chapter_slugs": [
+        "light_reflection_refraction"
+      ],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 23,
+        "missing_or_request": 8,
+        "other": 16
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "J3DvsZfYEfs",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Electricity 🔥| CLASS 10 Science | NCERT Covered| Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 8566,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 14000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/J3DvsZfYEfs/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 12,
+        "missing_or_request": 9,
+        "other": 25
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "IfWAhHZl1FY",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Light in 25 Minutes🔥| Class 10th | Rapid Revision | Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 1633,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 13000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/IfWAhHZl1FY/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 33,
+        "missing_or_request": 15
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "kHVAk96r05Y",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "LIGHT - Reflection & Refraction Class 10 || Complete Chapter in ONE SHOT || Class 10 || Alakh Pandey",
+      "published_at": "",
+      "duration_sec": 9838,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 13000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/kHVAk96r05Y/hqdefault.jpg",
+      "chapter_slugs": [
+        "light_reflection_refraction"
+      ],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 13,
+        "missing_or_request": 14,
+        "other": 20
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "EJcnBv691cY",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "Electricity Class 10 || Complete CHAPTER IN ONE SHOT || NCERT Covered || Alakh Pandey",
+      "published_at": "",
+      "duration_sec": 10044,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 11000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/EJcnBv691cY/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 21,
+        "missing_or_request": 11,
+        "other": 16
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "G7zDZwrP6O4",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "Human Eye and the Colourful World Class 10 | Complete CHAPTER One Shot | NCERT Covered |Alakh Pandey",
+      "published_at": "",
+      "duration_sec": 6403,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 10000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/G7zDZwrP6O4/hqdefault.jpg",
+      "chapter_slugs": [
+        "human_eye_colourful_world"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "UI8nM-dSfh4",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Electricity in 20 Minutes🔥| Class 10th | Rapid Revision | Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 1242,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 9900000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/UI8nM-dSfh4/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ntvqlm2ZXqk",
+      "channel_id": "UC4rZpoEdeFLF4x9walsyoSw",
+      "channel_title": "Exphub 9th &10th",
+      "title": "Human Eye and the Colourful World in 20 Minutes🔥| Class 10th | Rapid Revision | Prashant Kirad",
+      "published_at": "",
+      "duration_sec": 1307,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 8200000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ntvqlm2ZXqk/hqdefault.jpg",
+      "chapter_slugs": [
+        "human_eye_colourful_world"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "lYGBsKJ0LYs",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "Magnetic Effects Of Electric Current Class 10 || Complete CHAPTER IN ONE SHOT || NCERT Covered",
+      "published_at": "",
+      "duration_sec": 7100,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 7900000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/lYGBsKJ0LYs/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "rL7G1vzELsc",
+      "channel_id": "UCFLdnJ7lV_s64MKTXNGp-EQ",
+      "channel_title": "Alakh Pandey - Class 9th & 10th",
+      "title": "Light - Reflection and Refraction Class 10 || Complete Chapter in ONE SHOT || Alakh Pandey",
+      "published_at": "",
+      "duration_sec": 9914,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 4100000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/rL7G1vzELsc/hqdefault.jpg",
+      "chapter_slugs": [
+        "light_reflection_refraction"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "ZnwBLQkqgvw",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Light - Reflection and Refraction 💡 | Complete Chapter in ONE SHOT | Class 10 Science | Rakshak Sir",
+      "published_at": "",
+      "duration_sec": 9483,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 1500000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/ZnwBLQkqgvw/hqdefault.jpg",
+      "chapter_slugs": [
+        "light_reflection_refraction"
+      ],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 29,
+        "missing_or_request": 15,
+        "other": 4
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "--tPQ4iui1c",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Light - Reflection & Refraction FULL CHAPTER in Animation |  NCERT Science | CBSE Class 10 Chapter 1",
+      "published_at": "",
+      "duration_sec": 1478,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1300000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/--tPQ4iui1c/hqdefault.jpg",
+      "chapter_slugs": [
+        "light_reflection_refraction"
+      ],
+      "comment_buckets": {
+        "both": 4,
+        "liked": 31,
+        "missing_or_request": 15
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "8huTbuCgbk0",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "All PHYSICS FORMULA in One Video | Simplest Form🔥 | Class 10th🎯",
+      "published_at": "",
+      "duration_sec": 915,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 1000000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [],
+      "thumbnail_url": "https://i.ytimg.com/vi/8huTbuCgbk0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 16,
+        "missing_or_request": 32
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "H_XJuPOdL1E",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Complete PHYSICS in 55 MINUTES🔥|| SCORE 80/80 || Class 10th || PW",
+      "published_at": "",
+      "duration_sec": 3324,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 795000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter",
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/H_XJuPOdL1E/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "both": 2,
+        "liked": 38,
+        "missing_or_request": 10
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "A_SRDAZregE",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Human Eye and Colourful World  Full chapter  (Animation) | Class 10 Science Chapter 11 | CBSE",
+      "published_at": "",
+      "duration_sec": 993,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 792000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/A_SRDAZregE/hqdefault.jpg",
+      "chapter_slugs": [
+        "human_eye_colourful_world"
+      ],
+      "comment_buckets": {
+        "both": 3,
+        "liked": 35,
+        "missing_or_request": 12
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "7PoF7KMAdOU",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Light Reflection & Refraction RAPID REVISION ⚡ | Class 10 Science | Akshay Sir",
+      "published_at": "",
+      "duration_sec": 945,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 747000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/7PoF7KMAdOU/hqdefault.jpg",
+      "chapter_slugs": [
+        "light_reflection_refraction"
+      ],
+      "comment_buckets": {
+        "both": 1,
+        "liked": 32,
+        "missing_or_request": 17
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "2BxS3lzp8P0",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Electricity class 10 Full chapter in animation | NCERT Science chapter 12",
+      "published_at": "",
+      "duration_sec": 1334,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 709000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2BxS3lzp8P0/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "hUIw4H_kt50",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Magnetic effect of electric current in one shot (Animation) | CLASS 10 CBSE  boards | NCERT Science",
+      "published_at": "",
+      "duration_sec": 869,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 571000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/hUIw4H_kt50/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Gdu2MsTDhsA",
+      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
+      "channel_title": "Physics Wallah Foundation",
+      "title": "Electricity ⚡️ | Complete Chapter in ONE SHOT | Class 10 Science | Rakshak Sir",
+      "published_at": "",
+      "duration_sec": 9183,
+      "duration_bucket": "1h+",
+      "format_bucket": "long",
+      "view_count": 555000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "one_shot",
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Gdu2MsTDhsA/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "SS5Qux08fVc",
+      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
+      "channel_title": "Grade booster",
+      "title": "Human Eye and Colourful World  Full chapter  (Animation) | Class 10 Science Chapter 11 | CBSE",
+      "published_at": "",
+      "duration_sec": 1716,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 180000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/SS5Qux08fVc/hqdefault.jpg",
+      "chapter_slugs": [
+        "human_eye_colourful_world"
+      ],
+      "comment_buckets": {},
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "OWJZjlW9uto",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Physics | Magnetic Effects of Electric Current  | Full Chapter With Questions",
+      "published_at": "",
+      "duration_sec": 2998,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 25000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/OWJZjlW9uto/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "liked": 4,
+        "other": 14
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "2bUSHKYvcRQ",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Physics: Concept Revision | Electricity | In 55 Minutes | Xylem Class 10 CBSE",
+      "published_at": "",
+      "duration_sec": 3368,
+      "duration_bucket": "30-60m",
+      "format_bucket": "long",
+      "view_count": 20000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/2bUSHKYvcRQ/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "liked": 7,
+        "missing_or_request": 1,
+        "other": 14
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "Q8pLv0G_oj0",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Biology, Chemistry & Physics Sample Paper | Complete Analysis | Xylem Class 10 CBSE",
+      "published_at": "",
+      "duration_sec": 566,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 6900,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "full_chapter"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/Q8pLv0G_oj0/hqdefault.jpg",
+      "chapter_slugs": [],
+      "comment_buckets": {
+        "other": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "6KPfKpiLK4c",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Physics | Chapter: Human Eye and Colourful World | Full Concept in 15 Minute",
+      "published_at": "",
+      "duration_sec": 1334,
+      "duration_bucket": "15-30m",
+      "format_bucket": "long",
+      "view_count": 5000,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "revision"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/6KPfKpiLK4c/hqdefault.jpg",
+      "chapter_slugs": [
+        "human_eye_colourful_world"
+      ],
+      "comment_buckets": {
+        "missing_or_request": 1,
+        "other": 2
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    },
+    {
+      "video_id": "pSbF5OW0mrA",
+      "channel_id": "UCYM6QJQ2889iUrBy8D3_aUA",
+      "channel_title": "Xylem Class 10 CBSE",
+      "title": "Class 10 CBSE Physics | Graphs in Electricity | Most Important Questions | Xylem Class 10 CBSE",
+      "published_at": "",
+      "duration_sec": 459,
+      "duration_bucket": "5-15m",
+      "format_bucket": "long",
+      "view_count": 2100,
+      "views_per_day": null,
+      "like_count": 0,
+      "comment_count": 0,
+      "title_patterns": [
+        "important_questions"
+      ],
+      "thumbnail_url": "https://i.ytimg.com/vi/pSbF5OW0mrA/hqdefault.jpg",
+      "chapter_slugs": [
+        "electricity"
+      ],
+      "comment_buckets": {
+        "other": 6
+      },
+      "transcript": {
+        "status": "missing"
+      }
+    }
+  ]
+}
