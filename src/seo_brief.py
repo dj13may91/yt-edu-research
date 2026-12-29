@@ -110,7 +110,7 @@ def _build_dynamic_competitor_re(dataset_index: Dict[str, Any]) -> Optional[re.P
                 val = re.sub(r"\s+", " ", str(field or "")).strip()
                 if len(val) < 4 or val.lower() in generic:
                     continue
-                if "frame sutra" in val.lower() or "motionpadhai" in val.lower():
+                if "frame sutra" in val.lower() or "motionpadhai" in val.lower() or "framesutrastudy" in val.lower():
                     continue
                 terms.append(re.escape(val))
     if not terms:
@@ -234,7 +234,7 @@ def _fetch_playlist_videos(pid: str, timeout_sec: int) -> Tuple[List[Dict[str, A
 
 
 def sync_channel_playlists(
-    channel_handle: str = "@motionpadhai",
+    channel_handle: str = "@framesutrastudy",
     output_path: str | Path = "data/channel_playlists.json",
     timeout_sec: int = 60,
     max_workers: int = 4,
@@ -542,6 +542,8 @@ def build_seo_brief(
         slug = ch["slug"]
         title = str(ch.get("title") or slug.replace("_", " ").title())
         ch_no = ch.get("ncert_chapter_no")
+        legacy_no = ch.get("legacy_ncert_chapter_no")
+        legacy_only = ch_no is None and legacy_no is not None
         if ch_no is not None:
             chapters_by_no[str(ch_no)] = slug
 
@@ -553,6 +555,19 @@ def build_seo_brief(
         ]
         # Deduplicate preserving order.
         clean_queries = list(dict.fromkeys(clean_queries))[:12]
+
+        # Separate queries that explicitly reference a mismatched legacy NCERT chapter number
+        # so they do not leak into current-syllabus primary_keywords or tag_seeds.
+        legacy_queries: List[str] = []
+        active_queries: List[str] = clean_queries
+        if ch_no is not None and legacy_no is not None and legacy_no != ch_no:
+            legacy_no_re = re.compile(rf"\b(?:ch(?:apter)?\.?\s*0*{int(legacy_no)})\b", re.I)
+            active_queries = []
+            for q in clean_queries:
+                if legacy_no_re.search(q):
+                    legacy_queries.append(q)
+                else:
+                    active_queries.append(q)
 
         qr = qr_by_slug.get(slug) or {}
         q_types_dict: Dict[str, int] = qr.get("question_types") or {}
@@ -608,12 +623,15 @@ def build_seo_brief(
             status = "covered"
         else:
             status = "partial"
-        status_counts[status] += 1
+        if not legacy_only:
+            status_counts[status] += 1
 
         # Build prioritized actionable recommendations (what is NOT added yet & can/should be added).
         recommended: List[Dict[str, str]] = []
         cls_num, _ = parse_track_id(track_id)
-        if fetch_incomplete:
+        if legacy_only:
+            pass
+        elif fetch_incomplete:
             recommended.append(
                 {
                     "priority": "medium",
@@ -699,7 +717,7 @@ def build_seo_brief(
         lower_blob = all_fs_titles_blob.lower()
         uncovered_queries: List[str] = []
         if not fetch_incomplete:
-            for q in clean_queries:
+            for q in active_queries:
                 tokens = [
                     tok
                     for tok in re.findall(r"[a-z0-9]+", q.lower())
@@ -729,7 +747,7 @@ def build_seo_brief(
             track_id,
             title,
             ch_no,
-            clean_queries,
+            active_queries,
             top_q_types,
             extra_competitor_re=dynamic_competitor_re,
         )
@@ -737,13 +755,21 @@ def build_seo_brief(
             f"10-sec visual check on {QUESTION_TYPE_LABELS.get(qt, qt.replace('_', ' '))} ({title})"
             for qt in top_q_types[:3]
         ]
+        research_status = (
+            "not_researched"
+            if (comp_video_count == 0 and not clean_queries and not q_types_dict and not exam)
+            else "researched"
+        )
 
         chapters_out[slug] = {
             "slug": slug,
             "title": title,
             "ncert_chapter_no": ch_no,
+            "legacy_ncert_chapter_no": legacy_no,
+            "legacy_only": legacy_only,
+            "research_status": research_status,
             "status": status,
-            "priority_score": priority_score,
+            "priority_score": 0 if legacy_only else priority_score,
             "fs_coverage": {
                 "playlist_count": len(fs_pls),
                 "video_count": None if (fetch_incomplete and not dedup_vids) else len(dedup_vids),
@@ -773,7 +799,8 @@ def build_seo_brief(
             },
             "recommended_additions": recommended,
             "uncovered_queries": uncovered_queries,
-            "autocomplete_queries": clean_queries,
+            "autocomplete_queries": active_queries,
+            "legacy_queries": legacy_queries,
             "top_question_types": [
                 {"type": qt, "label": QUESTION_TYPE_LABELS.get(qt, qt.replace("_", " ").title()), "count": q_types_dict[qt]}
                 for qt in top_q_types
@@ -788,14 +815,16 @@ def build_seo_brief(
                 "request_comments": int(cov.get("request_comments") or 0),
             },
             "seo_packaging_hints": {
-                "primary_keywords": clean_queries[:5] or ([f"Class {cls_num} {title}"] if cls_num else [title]),
+                "primary_keywords": active_queries[:5] or ([f"Class {cls_num} {title}"] if cls_num else [title]),
                 "tag_seeds": tag_seeds,
                 "tag_seeds_safe_len": _safe_tag_total_len(tag_seeds),
                 "quiz_or_short_ideas": quiz_ideas,
             },
         }
 
-    # Build top priority gaps list sorted by priority_score desc.
+    active_chapters = [ch for ch in chapters_out.values() if not ch.get("legacy_only")]
+
+    # Build top priority gaps list sorted by priority_score desc (active syllabus chapters only).
     top_gaps = sorted(
         [
             {
@@ -806,7 +835,7 @@ def build_seo_brief(
                 "priority_score": ch["priority_score"],
                 "top_action": ch["recommended_additions"][0]["label"] if ch["recommended_additions"] else "Expand depth",
             }
-            for ch in chapters_out.values()
+            for ch in active_chapters
             if ch["status"] != "covered" or ch["recommended_additions"]
         ],
         key=lambda x: (-x["priority_score"], x["ncert_chapter_no"] or 999),
@@ -817,7 +846,7 @@ def build_seo_brief(
         "track_id": track_id,
         "generated_at": utc_now(),
         "channel_snapshot": {
-            "channel_handle": playlists_data.get("channel_handle") or "@motionpadhai",
+            "channel_handle": playlists_data.get("channel_handle") or "@framesutrastudy",
             "channel_title": playlists_data.get("channel_title") or "Frame Sutra",
             "visibility_scope": visibility_scope,
             "synced_at": playlists_data.get("synced_at"),
@@ -827,12 +856,12 @@ def build_seo_brief(
             "playlists": track_playlists,
         },
         "summary": {
-            "total_chapters": len(chapters_out),
+            "total_chapters": len(active_chapters),
             "covered_chapters": status_counts["covered"],
             "partial_chapters": status_counts["partial"],
             "missing_chapters": status_counts["missing"],
             "unknown_chapters": status_counts["unknown"],
-            "total_recommended_additions": sum(len(c["recommended_additions"]) for c in chapters_out.values()),
+            "total_recommended_additions": sum(len(c["recommended_additions"]) for c in active_chapters),
             "top_priority_gaps": top_gaps,
         },
         "chapters_by_no": chapters_by_no,
@@ -852,8 +881,8 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build 0-token SEO briefs & Frame Sutra playlist gap reports.")
     parser.add_argument("--track", default=None, help="Single track ID (e.g. class_9_maths)")
     parser.add_argument("--all-tracks", action="store_true", help="Build seo_brief.json for all configured tracks")
-    parser.add_argument("--sync-playlists", action="store_true", help="Sync live @motionpadhai playlists via yt-dlp first")
-    parser.add_argument("--channel-handle", default="@motionpadhai", help="YouTube channel handle to sync")
+    parser.add_argument("--sync-playlists", action="store_true", help="Sync live @framesutrastudy playlists via yt-dlp first")
+    parser.add_argument("--channel-handle", default="@framesutrastudy", help="YouTube channel handle to sync")
     parser.add_argument("--config", default="config/tracks.yaml", help="Path to tracks.yaml")
     parser.add_argument("--exports-root", default="data/exports", help="Exports root directory")
     parser.add_argument("--playlists-path", default="data/channel_playlists.json", help="Playlist snapshot JSON path")
