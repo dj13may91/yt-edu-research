@@ -1566,6 +1566,7 @@ function renderMyChannelTab() {
       missing_format: '#38bdf8',
       missing_book: '#a78bfa',
       missing_question_type: '#f472b6',
+      empty_playlist: '#fb7185',
     };
     const col = colors[c] || '#94a3b8';
     return `<span style="display:inline-block;padding:2px 6px;border-radius:4px;font-size:11px;border:1px solid ${col};color:${col}">${esc(c.replace(/_/g, ' '))}</span>`;
@@ -1617,6 +1618,7 @@ function renderMyChannelTab() {
               <th style="text-align:center;padding:6px 8px">Practice</th>
               <th style="text-align:center;padding:6px 8px">Test</th>
               <th style="text-align:center;padding:6px 8px">Short</th>
+              <th style="text-align:center;padding:6px 8px">Pub/Sched/Priv</th>
               <th style="text-align:right;padding:6px 8px">Mkt Views</th>
               <th style="text-align:right;padding:6px 8px">Requests</th>
             </tr>
@@ -1634,6 +1636,7 @@ function renderMyChannelTab() {
                 <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b">${mark(f.practice || 0)}</td>
                 <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b">${mark(f.quick_test || 0)}</td>
                 <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b">${mark(f.short || 0)}</td>
+                <td style="text-align:center;padding:6px 8px;border-bottom:1px solid #1e293b;font-size:12px">${r.visibility ? `${r.visibility.public || 0}/${r.visibility.scheduled || 0}/${r.visibility.private || 0}` : "—"}</td>
                 <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${fmtNum(r.competitor_views || 0)}</td>
                 <td style="text-align:right;padding:6px 8px;border-bottom:1px solid #1e293b">${fmtNum(r.request_comments || 0)}</td>
               </tr>`;
@@ -1718,7 +1721,7 @@ function renderMyChannelTab() {
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:14px">
         <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Playlists</div><div style="font-size:20px;font-weight:700">${ch.playlist_count || 0}</div></div>
-        <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Long Videos / Shorts</div><div style="font-size:20px;font-weight:700">${ch.video_count || 0} / ${ch.short_count || 0}</div></div>
+        <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Pub / Sched / Priv</div><div style="font-size:18px;font-weight:700">${sum.public_items || 0} / <span style="color:#38bdf8">${sum.scheduled_items || 0}</span> / <span style="color:#f59e0b">${sum.private_items || 0}</span></div></div>
         <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Chapters Covered</div><div style="font-size:20px;font-weight:700;color:#4ade80">${sum.chapters_covered || 0}</div></div>
         <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Chapters Missing</div><div style="font-size:20px;font-weight:700;color:#f59e0b">${sum.chapters_missing || 0}</div></div>
         <div style="padding:10px;border:1px solid #1e293b;border-radius:8px"><div class="muted" style="font-size:12px">Production Queue</div><div style="font-size:20px;font-weight:700">${sum.queue_total || 0}</div></div>

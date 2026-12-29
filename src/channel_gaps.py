@@ -26,17 +26,35 @@ logger = logging.getLogger(__name__)
 # that map cleanly onto canonical chapter slugs in config/chapters.yaml.
 CHANNEL_CHAPTER_ALIASES: Dict[str, List[Tuple[str, str]]] = {
     "class_9_maths": [
-        (r"orienting\s*yourself|coordinates?\s*practice|quadrants?|axes,\s*origin|distance\s*(?:formula|between\s*(?:two\s*)?points)|reflection\s*keeps\s*lengths|exact\s*address|ch\s*1\b", "coordinate_geometry"),
-        (r"linear\s*polynomials?|from\s*expressions\s*to\s*polynomials?|linear\s*patterns|linear\s*growth|slope\s*signs|plotting\s*a\s*line|find\s*a\s*&\s*b|ch\s*2\b", "polynomials"),
-        (r"world\s*of\s*numbers|birth\s*of\s*zero|brahmagupta|rational\s*numbers|number\s*line\s*&\s*absolute|density|irrational\s*numbers|ch\s*3\b", "number_systems"),
+        (r"orienting\s*yourself|coordinates?\s*practice|quadrants?|axes,\s*origin|distance\s*(?:formula|between\s*(?:two\s*)?points)|reflection\s*keeps\s*lengths|exact\s*address|\bch\s*0?1\b", "coordinate_geometry"),
+        (r"linear\s*polynomials?|from\s*expressions\s*to\s*polynomials?|linear\s*patterns|linear\s*growth|slope\s*signs|plotting\s*a\s*line|find\s*a\s*&\s*b|algebraic\s*identities|splitting\s*the\s*middle|\bch\s*0?[24]\b", "polynomials"),
+        (r"world\s*of\s*numbers|birth\s*of\s*zero|brahmagupta|rational\s*numbers|number\s*line\s*&\s*absolute|density|irrational\s*numbers|repeating\s*decimals|\bch\s*0?3\b", "number_systems"),
+        (r"what\s*is\s*a\s*circle|equal\s*chords|perpendicular\s*to\s*a\s*chord|circumcircle|circles\s*through\s*two\s*points|circles\s*worksheet|\bch\s*0?5\b", "circles"),
+        (r"perimeter\s*&\s*area|heron'?s\s*formula|brahmagupta'?s\s*formula|median\s*halves\s*the\s*area|squaring\s*a\s*rectangle|sectors?\s*&\s*segments|chasing\s*[πpi]|race\s*track\s*stagger|\bch\s*0?6\b", "herons_formula"),
+        (r"propositions?\s*and\s*(?:their\s*)?converses?|if[- ]then\s*and\s*the\s*converse|counterexamples?|proving\s*both\s*directions|\bch\s*0?9\b", "euclids_geometry"),
+        (r"how\s*quantities\s*combine|understanding\s*data|average\s*of\s*averages|\bch\s*10\b", "statistics"),
+        (r"\bquadrilaterals?\b|\bch\s*12\b", "quadrilaterals"),
+        (r"two\s*variables,\s*one\s*line|\bch\s*13\b", "linear_equations_two_variables"),
+        (r"math\s*of\s*space|surface\s*area\s*and\s*volume|\bch\s*14\b", "surface_areas_volumes"),
     ],
 }
 
 FORMAT_PATTERNS: List[Tuple[str, re.Pattern[str]]] = [
-    ("one_shot", re.compile(r"one[- ]?shot|full\s*chapter|complete\s*chapter|all\s*chapters", re.I)),
-    ("quick_test", re.compile(r"quick\s*test|quiz|mock\s*test|test\s*intro", re.I)),
+    ("one_shot", re.compile(r"one[- ]?shot|chapter\s*revision|full\s*chapter|complete\s*chapter|all\s*chapters", re.I)),
+    ("quick_test", re.compile(r"quick\s*test|quiz|mock\s*test|test\s*intro|practice\s*and\s*test|worksheet\s*&\s*(?:chapter\s*)?test", re.I)),
     ("practice", re.compile(r"practice|solutions?|questions?|pyq|exemplar|rd\s*sharma|rs\s*aggarwal|exercise", re.I)),
 ]
+
+
+def _item_visibility(item: Dict[str, Any]) -> str:
+    st = str(item.get("privacy_status") or "public").lower()
+    if item.get("publish_at"):
+        return "scheduled"
+    if st == "private":
+        return "private"
+    if st == "unlisted":
+        return "unlisted"
+    return "public"
 
 
 def utc_now() -> str:
@@ -160,6 +178,7 @@ def analyze_channel_gaps(
     classified_items: List[Dict[str, Any]] = []
     chapter_formats: Dict[Tuple[str, str], Dict[str, int]] = {}
     chapter_items: Dict[Tuple[str, str], List[Dict[str, Any]]] = {}
+    chapter_vis: Dict[Tuple[str, str], Dict[str, int]] = {}
     track_item_counts: Dict[str, Dict[str, int]] = {}
     covered_book_slugs: Dict[str, set[str]] = {}
     covered_qtype_slugs: Dict[str, set[str]] = {}
@@ -170,11 +189,14 @@ def analyze_channel_gaps(
             tid = _detect_track_id(title, tracks_cfg)
             slug = _detect_chapter_slug(title, tid, chapters_cfg) if tid else None
             fmt = _detect_format(item, tab_key)
+            vis = _item_visibility(item)
             rec = {
                 "id": item.get("id", ""),
                 "title": title,
                 "tab": tab_key,
                 "format": fmt,
+                "visibility": vis,
+                "publish_at": item.get("publish_at"),
                 "track_id": tid,
                 "chapter_slug": slug,
                 "duration": item.get("duration"),
@@ -197,6 +219,8 @@ def analyze_channel_gaps(
                         {"long_lesson": 0, "one_shot": 0, "practice": 0, "quick_test": 0, "short": 0},
                     )
                     fmts[fmt] = fmts.get(fmt, 0) + 1
+                    cv = chapter_vis.setdefault((tid, slug), {"public": 0, "scheduled": 0, "private": 0, "unlisted": 0})
+                    cv[vis] = cv.get(vis, 0) + 1
                     chapter_items.setdefault((tid, slug), []).append(rec)
 
     classified_playlists: List[Dict[str, Any]] = []
@@ -210,6 +234,8 @@ def analyze_channel_gaps(
                 "title": title,
                 "track_id": tid,
                 "chapter_slug": slug,
+                "privacy_status": pl.get("privacy_status", "public"),
+                "item_count": pl.get("item_count"),
             }
         )
 
@@ -253,6 +279,7 @@ def analyze_channel_gaps(
                 {"long_lesson": 0, "one_shot": 0, "practice": 0, "quick_test": 0, "short": 0},
             )
             total_my = sum(fmts.values())
+            vis_counts = chapter_vis.get((tid, slug), {"public": 0, "scheduled": 0, "private": 0, "unlisted": 0})
             if total_my > 0:
                 covered_ch += 1
             else:
@@ -286,6 +313,7 @@ def analyze_channel_gaps(
                     "ncert_chapter_no": ch_no,
                     "status": "covered" if total_my > 0 else "missing",
                     "my_total": total_my,
+                    "visibility": vis_counts,
                     "formats": fmts,
                     "missing_formats": missing_formats,
                     "competitor_videos": comp_videos,
@@ -384,6 +412,23 @@ def analyze_channel_gaps(
             }
         )
 
+    for pl in classified_playlists:
+        if pl.get("item_count") == 0:
+            produce_queue.append(
+                {
+                    "priority_score": 90000.0,
+                    "category": "empty_playlist",
+                    "track_id": pl.get("track_id") or "class_9_maths",
+                    "chapter_slug": pl.get("chapter_slug"),
+                    "title": f"Fill empty playlist: {pl['title']}",
+                    "suggested_format": "Shorts",
+                    "reason": "Playlist exists on @motionpadhai with 0 items",
+                    "demand_views": 0,
+                    "request_comments": 0,
+                    "active_track": True,
+                }
+            )
+
     produce_queue.sort(key=lambda r: -r["priority_score"])
     book_qtype_gaps.sort(key=lambda r: (r["on_channel"], -r["gap_score"]))
 
@@ -404,6 +449,9 @@ def analyze_channel_gaps(
             "chapters_covered": sum(t["covered_chapters"] for t in track_summaries),
             "chapters_missing": sum(t["missing_chapters"] for t in track_summaries),
             "queue_total": len(produce_queue),
+            "public_items": sum(1 for r in classified_items if r.get("visibility") == "public"),
+            "scheduled_items": sum(1 for r in classified_items if r.get("visibility") == "scheduled"),
+            "private_items": sum(1 for r in classified_items if r.get("visibility") == "private"),
         },
         "tracks": track_summaries,
         "chapters": chapter_rows,

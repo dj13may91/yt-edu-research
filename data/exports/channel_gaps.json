@@ -1,35 +1,235 @@
 {
-  "generated_at": "2026-12-29T09:05:32+00:00",
+  "generated_at": "2026-12-29T09:09:23+00:00",
   "channel": {
     "handle": "@motionpadhai",
-    "fetched_at": "2026-12-29T09:04:43+00:00",
-    "playlist_count": 4,
-    "video_count": 24,
-    "short_count": 6,
+    "fetched_at": null,
+    "playlist_count": 28,
+    "video_count": 134,
+    "short_count": 122,
     "playlists": [
+      {
+        "id": "PLVi9nio75lTc",
+        "title": "class 9 chapter 14 - shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "unlisted",
+        "item_count": 0
+      },
+      {
+        "id": "PLYPTlTrRiuD8",
+        "title": "class 9 chapter 13 - shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "unlisted",
+        "item_count": 0
+      },
+      {
+        "id": "PLV1IxLtAYOXM",
+        "title": "class 9 chapter 12 - shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "unlisted",
+        "item_count": 6
+      },
+      {
+        "id": "PLDseZMMteCRU",
+        "title": "class 9 chapter 11 - shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "unlisted",
+        "item_count": 6
+      },
+      {
+        "id": "PLI6gQeTe_sQU",
+        "title": "class 9 chapter 10 - shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "unlisted",
+        "item_count": 8
+      },
+      {
+        "id": "PLBApr9Qy-bME",
+        "title": "class 9 chapter 09 - shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "unlisted",
+        "item_count": 5
+      },
+      {
+        "id": "PLXsjfNLjvZrg",
+        "title": "class 9 chapter 08 - shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "unlisted",
+        "item_count": 10
+      },
+      {
+        "id": "PLXNouc_Y7kSg",
+        "title": "class 9 chapter 07 - shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "unlisted",
+        "item_count": 8
+      },
+      {
+        "id": "PLf6bYgTJiF4g",
+        "title": "class 9 chapter 06 - shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "unlisted",
+        "item_count": 12
+      },
+      {
+        "id": "PLMC5ZCMlmbrE",
+        "title": "class 9 ch05 shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "public",
+        "item_count": 12
+      },
+      {
+        "id": "PLPEHUF9n4jjE",
+        "title": "class 9 ch04 shorts",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "public",
+        "item_count": 12
+      },
+      {
+        "id": "PLVB6Ubx8-KOA",
+        "title": "class 9 ch 3 shorts The World of Numbers",
+        "track_id": null,
+        "chapter_slug": null,
+        "privacy_status": "public",
+        "item_count": 12
+      },
+      {
+        "id": "PLXhnRflpN5bU",
+        "title": "CH14 - Class 9 Maths - Math of Space - Surface Area and Volume - Full chapter",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "privacy_status": "public",
+        "item_count": 11
+      },
+      {
+        "id": "PLDDm6GW7jOZM",
+        "title": "CH13 - Class 9 Maths - Two Variables, One Line - Full chapter",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "privacy_status": "public",
+        "item_count": 13
+      },
+      {
+        "id": "PLbEm1BZwbE9g",
+        "title": "CH12 - Class 9 Maths - Quadrilaterals - Full chapter",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "privacy_status": "public",
+        "item_count": 13
+      },
+      {
+        "id": "PLBcAuWKiLjao",
+        "title": "CH11 - Class 9 Maths - The World of Algorithms - Full chapter",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "privacy_status": "public",
+        "item_count": 7
+      },
+      {
+        "id": "PLL5zorq-R3dY",
+        "title": "CH10 - Class 9 Maths - How Quantities Combine - Understanding Data - Full chapter",
+        "track_id": "class_9_maths",
+        "chapter_slug": "statistics",
+        "privacy_status": "public",
+        "item_count": 9
+      },
+      {
+        "id": "PLQsDnuN0QF2M",
+        "title": "CH09 - Class 9 Maths - Propositions and their Converses - Full chapter",
+        "track_id": "class_9_maths",
+        "chapter_slug": "euclids_geometry",
+        "privacy_status": "public",
+        "item_count": 6
+      },
+      {
+        "id": "PLI90K0-ZsRys",
+        "title": "CH08 - Class 9 Maths - Predicting What Comes Next: Exploring Sequences and Progressions",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "privacy_status": "public",
+        "item_count": 11
+      },
+      {
+        "id": "PLZsOpr2ADU6I",
+        "title": "CH07 - Class 9 Maths - The Mathematics of Maybe - Introduction to Probability - Full chapter",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "privacy_status": "public",
+        "item_count": 9
+      },
+      {
+        "id": "PLLTnlKdPCXEM",
+        "title": "Class 9 Maths Ch 6: Perimeter & Area | Ganita Manjari",
+        "track_id": "class_9_maths",
+        "chapter_slug": "herons_formula",
+        "privacy_status": "public",
+        "item_count": 13
+      },
+      {
+        "id": "PLcZX31fGVtn4",
+        "title": "Class 9 Maths Ch 5: Circles | Ganita Manjari",
+        "track_id": "class_9_maths",
+        "chapter_slug": "circles",
+        "privacy_status": "public",
+        "item_count": 14
+      },
       {
         "id": "PLJd_013yZ21U",
         "title": "Class 9 Maths Ch 1 Shorts | Coordinates | Ganita Manjari",
         "track_id": "class_9_maths",
-        "chapter_slug": "coordinate_geometry"
+        "chapter_slug": "coordinate_geometry",
+        "privacy_status": "public",
+        "item_count": 2
+      },
+      {
+        "id": "PLfryhd4_VTUk",
+        "title": "Class 9 Maths Ch 2 Shorts | Linear Polynomials | Ganita Manjari",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "privacy_status": "public",
+        "item_count": 9
+      },
+      {
+        "id": "PLMOya07f-KmM",
+        "title": "Class 9 Maths Ch 4: Algebraic Identities | Ganita Manjari",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "privacy_status": "public",
+        "item_count": 13
       },
       {
         "id": "PLXF4oZN5GAkc",
         "title": "Class 9 Maths Chapter 1: Orienting Yourself (Coordinate Geometry) | NCERT Ganita Manjari",
         "track_id": "class_9_maths",
-        "chapter_slug": "coordinate_geometry"
+        "chapter_slug": "coordinate_geometry",
+        "privacy_status": "public",
+        "item_count": 8
       },
       {
         "id": "PLOQxFWpNQeM0",
         "title": "Class 9 Maths Chapter 3: The World of Numbers | Ganita Manjari",
         "track_id": "class_9_maths",
-        "chapter_slug": "number_systems"
+        "chapter_slug": "number_systems",
+        "privacy_status": "public",
+        "item_count": 13
       },
       {
         "id": "PLU3ueREOTC1g",
         "title": "Class 9 Maths Chapter 2: Introduction to Linear Polynomials | Ganita Manjari",
         "track_id": "class_9_maths",
-        "chapter_slug": "polynomials"
+        "chapter_slug": "polynomials",
+        "privacy_status": "public",
+        "item_count": 10
       }
     ],
     "items": [
@@ -38,6 +238,8 @@
         "title": "Find Rational Numbers Between Two (Density) | Class 9 Maths Ch 3 L06",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "number_systems",
         "duration": 577,
@@ -48,16 +250,860 @@
         "title": "Number Line & Absolute Value | Class 9 Maths Ch 3 L05",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "number_systems",
         "duration": 688,
         "view_count": 3
       },
       {
+        "id": "drWzCFkNfJs",
+        "title": "L10 - CH14 - Class 9 Maths - Practice - surface area and volume",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-26T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 1121,
+        "view_count": 0
+      },
+      {
+        "id": "8M8l9frCfWA",
+        "title": "L09 - CH14 - Class 9 Maths - Chapter revision - surface area and volume",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-26T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 641,
+        "view_count": 0
+      },
+      {
+        "id": "RIDAi02mikw",
+        "title": "L08 - CH14 - Class 9 Maths - Guesstimates - volumes around us",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-25T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 916,
+        "view_count": 0
+      },
+      {
+        "id": "lIQVqF_rcok",
+        "title": "L07 - CH14 - Class 9 Maths - Hemisphere",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-25T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 554,
+        "view_count": 0
+      },
+      {
+        "id": "hcihokrHw0s",
+        "title": "L06 - CH14 - Class 9 Maths - Sphere - surface area and volume",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-24T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 795,
+        "view_count": 0
+      },
+      {
+        "id": "bQgauBCDaW8",
+        "title": "L05 - CH14 - Class 9 Maths - Volume of a cone and of a pyramid",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-24T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 811,
+        "view_count": 0
+      },
+      {
+        "id": "U3jVswGdUpI",
+        "title": "L04 - CH14 - Class 9 Maths - Cone - slant height and surface area",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-23T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 752,
+        "view_count": 0
+      },
+      {
+        "id": "BsU5Us92zwA",
+        "title": "L03 - CH14 - Class 9 Maths - Right circular cylinder - surface and volume",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-23T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 929,
+        "view_count": 0
+      },
+      {
+        "id": "B7GRFkSeqfU",
+        "title": "L02 - CH14 - Class 9 Maths - Cube, and same volume with different surface area",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-22T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 721,
+        "view_count": 0
+      },
+      {
+        "id": "cShxwziOpQU",
+        "title": "L01 - CH14 - Class 9 Maths - Cuboid - its surface and the space inside",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-22T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 827,
+        "view_count": 0
+      },
+      {
+        "id": "YMzhPo8XiFE",
+        "title": "L12 - CH13 - Class 9 Maths - Practice - two variables, one line",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-20T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 1193,
+        "view_count": 0
+      },
+      {
+        "id": "YzWLc064Vw4",
+        "title": "L11 - CH13 - Class 9 Maths - Chapter revision - two variables, one line",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-20T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 619,
+        "view_count": 0
+      },
+      {
+        "id": "5mUhlfEzfXc",
+        "title": "L10 - CH13 - Class 9 Maths - Solving a pair by drawing two lines",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-19T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 943,
+        "view_count": 0
+      },
+      {
+        "id": "px4uaR-B5s8",
+        "title": "L09 - CH13 - Class 9 Maths - One solution, none, or infinitely many",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-19T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 798,
+        "view_count": 0
+      },
+      {
+        "id": "sE5RVwndTwA",
+        "title": "L08 - CH13 - Class 9 Maths - Elimination method",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-18T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 791,
+        "view_count": 0
+      },
+      {
+        "id": "6CBHNFgWA4M",
+        "title": "L07 - CH13 - Class 9 Maths - Substitution method",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-18T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 693,
+        "view_count": 0
+      },
+      {
+        "id": "ZBBc74fCvG8",
+        "title": "L06 - CH13 - Class 9 Maths - Two equations, two unknowns",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-17T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 651,
+        "view_count": 0
+      },
+      {
+        "id": "Z58WtDl3nTo",
+        "title": "L05 - CH13 - Class 9 Maths - Slope-intercept form y = mx + d",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-17T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 829,
+        "view_count": 0
+      },
+      {
+        "id": "sEpU4-85ppc",
+        "title": "L04 - CH13 - Class 9 Maths - Slope - how steep is a line",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-16T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 737,
+        "view_count": 0
+      },
+      {
+        "id": "t_-ACbYz3co",
+        "title": "L03 - CH13 - Class 9 Maths - The graph of a linear equation is a straight line",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-16T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 971,
+        "view_count": 0
+      },
+      {
+        "id": "NfxuptDzeoo",
+        "title": "L02 - CH13 - Class 9 Maths - Solutions come in pairs, and there are infinitely many",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-15T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 792,
+        "view_count": 0
+      },
+      {
+        "id": "qk89cSMW_UQ",
+        "title": "L01 - CH13 - Class 9 Maths - One equation, two unknowns",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-15T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 722,
+        "view_count": 0
+      },
+      {
+        "id": "7I-vZsYbFCQ",
+        "title": "L12 - CH12 - Class 9 Maths - Practice - solving problems step by step",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-13T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 840,
+        "view_count": 0
+      },
+      {
+        "id": "5u807gCbMjw",
+        "title": "L11 - CH12 - Class 9 Maths - Chapter revision - quadrilaterals in one map",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-13T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 662,
+        "view_count": 0
+      },
+      {
+        "id": "OnVdxpcTSRE",
+        "title": "L10 - CH12 - Class 9 Maths - Tiling the plane with any 4-gon",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-12T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 773,
+        "view_count": 0
+      },
+      {
+        "id": "wS3AzRxuDRE",
+        "title": "L09 - CH12 - Class 9 Maths - The Varignon parallelogram",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-12T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 436,
+        "view_count": 0
+      },
+      {
+        "id": "emofK8Fh5sI",
+        "title": "L08 - CH12 - Class 9 Maths - Medians and the centroid",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-11T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 733,
+        "view_count": 0
+      },
+      {
+        "id": "g8SHMe4sxz0",
+        "title": "L07 - CH12 - Class 9 Maths - The converse of the Midpoint Theorem",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-11T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 650,
+        "view_count": 0
+      },
+      {
+        "id": "mIQtYC7icTk",
+        "title": "L06 - CH12 - Class 9 Maths - The Midpoint Theorem",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-10T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 624,
+        "view_count": 0
+      },
+      {
+        "id": "XEKwzildYmc",
+        "title": "L05 - CH12 - Class 9 Maths - Two more tests - diagonals, and equal parallel sides",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-10T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 628,
+        "view_count": 0
+      },
+      {
+        "id": "DBYvzzYhgiM",
+        "title": "L04 - CH12 - Class 9 Maths - Converses - equal opposite sides or angles",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-09T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 671,
+        "view_count": 0
+      },
+      {
+        "id": "xLafdnwtzNo",
+        "title": "L03 - CH12 - Class 9 Maths - Parallelograms and their three properties",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-09T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 661,
+        "view_count": 0
+      },
+      {
+        "id": "2fwirxd2uxI",
+        "title": "L02 - CH12 - Class 9 Maths - Convex and non-convex quadrilaterals",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-08T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 498,
+        "view_count": 0
+      },
+      {
+        "id": "8HW2jQP--5k",
+        "title": "L01 - CH12 - Class 9 Maths - What exactly is a quadrilateral?",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-08T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 692,
+        "view_count": 0
+      },
+      {
+        "id": "S79vLt_lXX0",
+        "title": "L06 - CH11 - Class 9 Maths - Practice - the world of algorithms",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-06T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 1037,
+        "view_count": 0
+      },
+      {
+        "id": "oOyqtnn1aJM",
+        "title": "L05 - CH11 - Class 9 Maths - Chapter revision - the world of algorithms",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-06T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 583,
+        "view_count": 0
+      },
+      {
+        "id": "EgOiQoIzVVE",
+        "title": "L04 - CH11 - Class 9 Maths - Euclid and Āryabhaṭa - gcd in a few steps",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-05T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "euclids_geometry",
+        "duration": 913,
+        "view_count": 0
+      },
+      {
+        "id": "EaoprQ2IM3s",
+        "title": "L03 - CH11 - Class 9 Maths - Improving the algorithm and counting its work",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-05T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 579,
+        "view_count": 0
+      },
+      {
+        "id": "-RnPvgHIGIA",
+        "title": "L02 - CH11 - Class 9 Maths - Divisors and the first algorithm for gcd",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-04T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 860,
+        "view_count": 0
+      },
+      {
+        "id": "m4P4yN0FEn4",
+        "title": "L01 - CH11 - Class 9 Maths - What is an algorithm? Adding digit by digit",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-04T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 760,
+        "view_count": 0
+      },
+      {
+        "id": "Fzl352EzLj0",
+        "title": "L08 - CH10 - Class 9 Maths - Practice - how quantities combine",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-03T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "statistics",
+        "duration": 896,
+        "view_count": 0
+      },
+      {
+        "id": "EKeTOUzYp7c",
+        "title": "L07 - CH10 - Class 9 Maths - Chapter revision - how quantities combine",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-02T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "statistics",
+        "duration": 634,
+        "view_count": 0
+      },
+      {
+        "id": "8Orq7ZIjLp4",
+        "title": "Find Rational Numbers Between Two (Density) | Class 9 Maths Ch 3 L06",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 577,
+        "view_count": 0
+      },
+      {
+        "id": "cFxITVGU29I",
+        "title": "Number Line & Absolute Value | Class 9 Maths Ch 3 L05",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 688,
+        "view_count": 3
+      },
+      {
+        "id": "gP6dlzlwpHs",
+        "title": "L03 - CH10 - Class 9 Maths - The weighted mean and custom weights",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-02T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "statistics",
+        "duration": 662,
+        "view_count": 0
+      },
+      {
+        "id": "alm7h6_8TGw",
+        "title": "L02 - CH10 - Class 9 Maths - Mixtures and concentration",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-01T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "statistics",
+        "duration": 877,
+        "view_count": 0
+      },
+      {
+        "id": "-D-AOzjnVpU",
+        "title": "L01 - CH10 - Class 9 Maths - Average of averages",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-01T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "statistics",
+        "duration": 670,
+        "view_count": 0
+      },
+      {
+        "id": "ZXyK7Bgrup0",
+        "title": "L05 - CH09 - Class 9 Maths - Practice - propositions and converses",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-31T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "euclids_geometry",
+        "duration": 672,
+        "view_count": 0
+      },
+      {
+        "id": "39pDCGl7nH0",
+        "title": "L04 - CH09 - Class 9 Maths - Chapter revision - propositions and converses",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-30T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "euclids_geometry",
+        "duration": 525,
+        "view_count": 0
+      },
+      {
+        "id": "AAGEQfxFAnw",
+        "title": "L03 - CH09 - Class 9 Maths - Proving both directions - perfect squares and Pythagoras",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-30T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "euclids_geometry",
+        "duration": 768,
+        "view_count": 0
+      },
+      {
+        "id": "4W4J2954I2w",
+        "title": "L02 - CH09 - Class 9 Maths - Is the converse true? Counterexamples",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-29T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "euclids_geometry",
+        "duration": 663,
+        "view_count": 0
+      },
+      {
+        "id": "LhZKg3t2MNw",
+        "title": "L01 - CH09 - Class 9 Maths - Propositions, if-then and the converse",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-29T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "euclids_geometry",
+        "duration": 472,
+        "view_count": 0
+      },
+      {
+        "id": "i4op8GSrgY4",
+        "title": "L10 - CH08 - Class 9 Maths - Practice - sequences and progressions",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-27T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 885,
+        "view_count": 0
+      },
+      {
+        "id": "oh1LMq4X1OE",
+        "title": "L09 - CH08 - Class 9 Maths - Chapter revision - sequences and progressions",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-27T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 626,
+        "view_count": 0
+      },
+      {
+        "id": "T4zVLfsq7to",
+        "title": "L08 - CH08 - Class 9 Maths - GPs around us - fractals, curved graphs and a bouncing ball",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-26T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 879,
+        "view_count": 0
+      },
+      {
+        "id": "N0Woybr-dKo",
+        "title": "L07 - CH08 - Class 9 Maths - Geometric progressions - multiply by the same number",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-26T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 803,
+        "view_count": 0
+      },
+      {
+        "id": "GM9b49uAIgQ",
+        "title": "L06 - CH08 - Class 9 Maths - Add 1 to 100 in seconds - the sum of the first n natural numbers",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-25T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 770,
+        "view_count": 0
+      },
+      {
+        "id": "XYi6sql3KYc",
+        "title": "L05 - CH08 - Class 9 Maths - AP step by step - recursive rule and the taxi fare",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-25T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 683,
+        "view_count": 0
+      },
+      {
+        "id": "r8DIz031qHY",
+        "title": "L04 - CH08 - Class 9 Maths - Arithmetic progressions - add the same number every time",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-24T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 737,
+        "view_count": 0
+      },
+      {
+        "id": "ScYYUuKmhWU",
+        "title": "L03 - CH08 - Class 9 Maths - One step at a time - recursive rules and Virahanka's sequence",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-24T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 738,
+        "view_count": 0
+      },
+      {
+        "id": "fBnhok7Z2VI",
+        "title": "L02 - CH08 - Class 9 Maths - Is this number in the sequence?",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-23T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 696,
+        "view_count": 0
+      },
+      {
+        "id": "JFRLp7cfQgg",
+        "title": "L01 - CH08 - Class 9 Maths - Patterns that predict - sequences and the nth term",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-23T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 792,
+        "view_count": 0
+      },
+      {
+        "id": "2lmepncUz0g",
+        "title": "L08 - CH07 - Class 9 Maths - Practice - probability",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-21T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 748,
+        "view_count": 0
+      },
+      {
+        "id": "ske-Agj90HU",
+        "title": "L07 - CH07 - Class 9 Maths - Chapter revision - the mathematics of maybe",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-21T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 523,
+        "view_count": 0
+      },
+      {
+        "id": "rSOS3BnnIcg",
+        "title": "L06 - CH07 - Class 9 Maths - Tree diagrams for multi-step experiments",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-20T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 522,
+        "view_count": 0
+      },
+      {
+        "id": "AI5NCtxUu3E",
+        "title": "L05 - CH07 - Class 9 Maths - Sample space S, sample size n(S) and events",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-20T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 589,
+        "view_count": 0
+      },
+      {
+        "id": "o8-kLPqbRiQ",
+        "title": "L04 - CH07 - Class 9 Maths - Data, sampling, the long run and the Gambler's Fallacy",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-19T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 729,
+        "view_count": 0
+      },
+      {
+        "id": "9B1OAXOZWHI",
+        "title": "L03 - CH07 - Class 9 Maths - Theoretical probability - favourable over possible",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-19T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 576,
+        "view_count": 0
+      },
+      {
+        "id": "lW4dOcLYsak",
+        "title": "L02 - CH07 - Class 9 Maths - Outcomes, sample space and experimental probability",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-18T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 621,
+        "view_count": 0
+      },
+      {
+        "id": "HiLej8MDjbw",
+        "title": "L01 - CH07 - Class 9 Maths - What is probability? Randomness and the 0 to 1 scale",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-18T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 676,
+        "view_count": 0
+      },
+      {
         "id": "g7SymcmJinU",
         "title": "Arithmetic with Rational Numbers & Laws | Class 9 Maths Ch 3 L04",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "number_systems",
         "duration": 754,
@@ -68,6 +1114,212 @@
         "title": "Rational Numbers & Equivalent Forms | Class 9 Maths Ch 3 L03",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 629,
+        "view_count": 0
+      },
+      {
+        "id": "AbnWqBKuQ38",
+        "title": "Perimeter & Area Practice | Class 9 Maths Ch 6 L12",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-16T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "herons_formula",
+        "duration": 1139,
+        "view_count": 0
+      },
+      {
+        "id": "ByM5bTH0h4Y",
+        "title": "Class 9 Maths Ch 6 One-Shot | Perimeter & Area",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-16T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "herons_formula",
+        "duration": 632,
+        "view_count": 0
+      },
+      {
+        "id": "Dzm7imzG1LI",
+        "title": "Sectors & Segments of a Circle | Class 9 Ch 6 L10",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-15T14:00:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 630,
+        "view_count": 0
+      },
+      {
+        "id": "yQYMNUl-AJY",
+        "title": "Area of a Circle Is πr² | Class 9 Maths Ch 6 L09",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-15T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "herons_formula",
+        "duration": 807,
+        "view_count": 0
+      },
+      {
+        "id": "O91D3RWZy0Y",
+        "title": "Squaring a Rectangle: Baudhāyana | Class 9 Ch 6 L08",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-14T14:00:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 560,
+        "view_count": 0
+      },
+      {
+        "id": "EwCy0EFTqbE",
+        "title": "Brahmagupta's Formula & Heron Case | Ch 6 L07",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-14T10:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 915,
+        "view_count": 0
+      },
+      {
+        "id": "7iVtYdq3DLU",
+        "title": "Heron's Formula: Area from 3 Sides | Ch 6 L06",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-13T14:00:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 754,
+        "view_count": 0
+      },
+      {
+        "id": "AsPHq4rrmxU",
+        "title": "A Median Halves the Area | Class 9 Maths Ch 6 L05",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-13T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "herons_formula",
+        "duration": 592,
+        "view_count": 0
+      },
+      {
+        "id": "14B_IvdHnrw",
+        "title": "Area of Rectangle, Parallelogram & Triangle | Ch 6 L04",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-12T14:00:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 755,
+        "view_count": 0
+      },
+      {
+        "id": "TW7liKi5tKc",
+        "title": "Arc Length & Race Track Stagger | Class 9 Ch 6 L03",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-12T10:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 920,
+        "view_count": 0
+      },
+      {
+        "id": "NPtpz0HtF54",
+        "title": "Chasing π: Polygons & Mādhava | Class 9 Ch 6 L02",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-11T14:00:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 952,
+        "view_count": 0
+      },
+      {
+        "id": "i1GCG-8tcJU",
+        "title": "Perimeter & C/D Ratio of a Circle | Class 9 Ch 6 L01",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-11T10:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 577,
+        "view_count": 0
+      },
+      {
+        "id": "X4yLjgvD54I",
+        "title": "Integers & Brahmagupta's Rules | Class 9 Maths Ch 3 L02",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 737,
+        "view_count": 0
+      },
+      {
+        "id": "8Orq7ZIjLp4",
+        "title": "Find Rational Numbers Between Two (Density) | Class 9 Maths Ch 3 L06",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 577,
+        "view_count": 0
+      },
+      {
+        "id": "cFxITVGU29I",
+        "title": "Number Line & Absolute Value | Class 9 Maths Ch 3 L05",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 688,
+        "view_count": 3
+      },
+      {
+        "id": "g7SymcmJinU",
+        "title": "Arithmetic with Rational Numbers & Laws | Class 9 Maths Ch 3 L04",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 754,
+        "view_count": 2
+      },
+      {
+        "id": "aCC8Cy0hFYw",
+        "title": "Rational Numbers & Equivalent Forms | Class 9 Maths Ch 3 L03",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "number_systems",
         "duration": 629,
@@ -78,9 +1330,83 @@
         "title": "Integers & Brahmagupta's Rules | Class 9 Maths Ch 3 L02",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "number_systems",
         "duration": 737,
+        "view_count": 0
+      },
+      {
+        "id": "9I7RjZsoe7o",
+        "title": "Equal Chords, Equal Distance | Class 9 Ch 5 L06",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-08T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 650,
+        "view_count": 0
+      },
+      {
+        "id": "nZCL1C2uiq8",
+        "title": "Perpendicular to a Chord | Class 9 Maths Ch 5 L05",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-07T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "circles",
+        "duration": 615,
+        "view_count": 0
+      },
+      {
+        "id": "LLm0r5CbxFs",
+        "title": "Equal Chords & Central Angles | Class 9 Ch 5 L04",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-07T11:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 671,
+        "view_count": 0
+      },
+      {
+        "id": "RtRRh3x8n40",
+        "title": "Three Points, One Circumcircle | Class 9 Ch 5 L03",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-07T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 626,
+        "view_count": 0
+      },
+      {
+        "id": "7ITyT_lE2JA",
+        "title": "Circles Through Two Points | Class 9 Maths Ch 5 L02",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-06T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "circles",
+        "duration": 578,
+        "view_count": 0
+      },
+      {
+        "id": "ySsGn6T9C3w",
+        "title": "What Is a Circle? Chord & Symmetry | Class 9 Ch 5 L01",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-06T11:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 538,
         "view_count": 0
       },
       {
@@ -88,6 +1414,8 @@
         "title": "Counting, Place Value & Birth of Zero | Class 9 Maths Ch 3 L01",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "number_systems",
         "duration": 660,
@@ -98,6 +1426,8 @@
         "title": "Linear Polynomials Practice & Solutions | Class 9 Maths Ch 2 L09",
         "tab": "videos",
         "format": "practice",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
         "duration": 1126,
@@ -108,19 +1438,227 @@
         "title": "Slope Signs, y-Intercept & Parallel Lines | Class 9 Maths Ch 2 L07",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
         "duration": 854,
         "view_count": 0
       },
       {
-        "id": "dfilqQSp5VY",
-        "title": "Linear Polynomials Quick Test Intro | Class 9 Maths Ch 2 L10",
+        "id": "aLGLpIFMLW8",
+        "title": "Algebraic Identities Practice | Class 9 Maths Ch 4 L12",
         "tab": "videos",
-        "format": "quick_test",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-05T14:30:00Z",
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
-        "duration": 56,
+        "duration": 1276,
+        "view_count": 0
+      },
+      {
+        "id": "yQkN0qtxaDc",
+        "title": "Class 9 Maths Ch 4 One-Shot | Algebraic Identities",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-05T11:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 728,
+        "view_count": 0
+      },
+      {
+        "id": "uA6s_2LNMCE",
+        "title": "Rational Expressions & Areas | Class 9 Maths Ch 4 L10",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-05T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 703,
+        "view_count": 0
+      },
+      {
+        "id": "254n_UWeyC4",
+        "title": "x³±y³ & x³+y³+z³−3xyz | Class 9 Maths Ch 4 L09",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-04T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 706,
+        "view_count": 0
+      },
+      {
+        "id": "6wl3azsS2qQ",
+        "title": "Cubes: (a+b)³ and (a−b)³ | Class 9 Maths Ch 4 L08",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-04T11:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 743,
+        "view_count": 0
+      },
+      {
+        "id": "ZbiV-4STEtw",
+        "title": "Splitting the Middle Term | Class 9 Maths Ch 4 L07",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-04T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 670,
+        "view_count": 0
+      },
+      {
+        "id": "Qhkwok5XASs",
+        "title": "Algebra Tiles & (x+a)(x+b) | Class 9 Maths Ch 4 L06",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-03T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 673,
+        "view_count": 0
+      },
+      {
+        "id": "hqbqvvI_mLI",
+        "title": "Three Terms Squared & a² − b² | Class 9 Maths Ch 4 L05",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-03T11:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 882,
+        "view_count": 0
+      },
+      {
+        "id": "aiYXyYS_Bnw",
+        "title": "Square of a Difference (a−b)² | Class 9 Maths Ch 4 L04",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-03T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 700,
+        "view_count": 0
+      },
+      {
+        "id": "V1kgVWF6rb4",
+        "title": "Factoring with (a + b)² | Class 9 Maths Ch 4 L03",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-02T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 583,
+        "view_count": 0
+      },
+      {
+        "id": "04FN91rwzoA",
+        "title": "Identities & Squaring (a+b)² | Class 9 Maths Ch 4 L02",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-02T11:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 676,
+        "view_count": 0
+      },
+      {
+        "id": "P2rnidFzLlc",
+        "title": "Square of a Sum & Area Model | Class 9 Maths Ch 4 L01",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-02T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 598,
+        "view_count": 0
+      },
+      {
+        "id": "plPwo187qs0",
+        "title": "The World of Numbers Practice & Solutions | Class 9 Maths Ch 3 L12",
+        "tab": "videos",
+        "format": "practice",
+        "visibility": "scheduled",
+        "publish_at": "2026-12-31T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 1209,
+        "view_count": 0
+      },
+      {
+        "id": "wACkdnmIz6g",
+        "title": "Class 9 Maths Ch 3 One-Shot Revision | The World of Numbers",
+        "tab": "videos",
+        "format": "one_shot",
+        "visibility": "scheduled",
+        "publish_at": "2026-12-31T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 734,
+        "view_count": 0
+      },
+      {
+        "id": "FD3LDS4z9ow",
+        "title": "Convert Repeating Decimals to p/q (0.999…=1) | Class 9 Maths Ch 3 L10",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2026-12-30T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 920,
+        "view_count": 0
+      },
+      {
+        "id": "H-cbYaf04To",
+        "title": "Terminating & Repeating Decimals | Class 9 Maths Ch 3 L09",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2026-12-30T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 784,
+        "view_count": 0
+      },
+      {
+        "id": "qW_jc3m40Tw",
+        "title": "√2 on Number Line, π & Real Numbers | Class 9 Maths Ch 3 L08",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2026-12-29T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 640,
+        "view_count": 0
+      },
+      {
+        "id": "plr95G-hmaY",
+        "title": "Irrational Numbers: Proof √2 ≠ Fraction | Class 9 Maths Ch 3 L07",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "scheduled",
+        "publish_at": "2026-12-29T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 715,
         "view_count": 0
       },
       {
@@ -128,6 +1666,8 @@
         "title": "Plotting a Line & Slope (y = ax + b) | Class 9 Maths Ch 2 L06",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
         "duration": 820,
@@ -138,6 +1678,8 @@
         "title": "How to Find a & b in y = ax + b | Class 9 Maths Ch 2 L05",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
         "duration": 659,
@@ -148,6 +1690,8 @@
         "title": "Linear Growth & Linear Decay | Class 9 Maths Ch 2 L04",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
         "duration": 680,
@@ -158,6 +1702,8 @@
         "title": "Class 9 Maths Ch 2 One-Shot Revision | Linear Polynomials",
         "tab": "videos",
         "format": "one_shot",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
         "duration": 596,
@@ -168,6 +1714,8 @@
         "title": "Linear Patterns & the nth Term | Class 9 Maths Ch 2 L03",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
         "duration": 771,
@@ -178,6 +1726,8 @@
         "title": "From Expressions to Polynomials | Class 9 Maths Ch 2 L01",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
         "duration": 776,
@@ -188,6 +1738,8 @@
         "title": "Coordinates Practice Questions & Solutions | Class 9 Maths Ch 1 L07",
         "tab": "videos",
         "format": "practice",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
         "duration": 936,
@@ -198,6 +1750,8 @@
         "title": "Reflection Keeps Lengths the Same | Class 9 Maths Ch 1 L05",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
         "duration": 574,
@@ -208,6 +1762,8 @@
         "title": "Class 9 Maths Ch 1 One-Shot Revision | Coordinate Geometry",
         "tab": "videos",
         "format": "one_shot",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
         "duration": 620,
@@ -218,26 +1774,44 @@
         "title": "Quadrants & Coordinates of Any Point | Class 9 Maths Ch 1 L03",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
         "duration": 781,
         "view_count": 6
       },
       {
-        "id": "l-UTLp-JBAM",
-        "title": "Coordinates Quick Practice & Test Intro | Class 9 Maths Ch 1 L08",
+        "id": "HX0rbuoIcaE",
+        "title": "Reflection Keeps Lengths the Same | Class 9 Maths Ch 1 L05",
         "tab": "videos",
-        "format": "quick_test",
+        "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
-        "duration": 58,
-        "view_count": 4
+        "duration": 574,
+        "view_count": 6
+      },
+      {
+        "id": "M2t3YBKdkiQ",
+        "title": "Quadrants & Coordinates of Any Point | Class 9 Maths Ch 1 L03",
+        "tab": "videos",
+        "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 781,
+        "view_count": 6
       },
       {
         "id": "BBMECeCzVq4",
         "title": "Distance Formula Between Two Points | Class 9 Maths Ch 1 L04",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
         "duration": 725,
@@ -248,6 +1822,8 @@
         "title": "Axes, Origin & Points on the Axes | Class 9 Maths Ch 1 L02",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
         "duration": 729,
@@ -258,89 +1834,1488 @@
         "title": "Why Do We Need Coordinates? Grid Basics | Class 9 Maths Ch 1 L01",
         "tab": "videos",
         "format": "long_lesson",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
         "duration": 589,
         "view_count": 6
       },
       {
-        "id": "zi_UlbfP0Nc",
-        "title": "Linear Polynomials: Machine & Equation | Class 9 Maths Ch 2 L02",
-        "tab": "videos",
-        "format": "long_lesson",
+        "id": "w-114nkcB4E",
+        "title": "ch12 - l06 - Cut a triangle: four equal pieces? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-10T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
+      },
+      {
+        "id": "Fcy7CMMfp3Q",
+        "title": "ch12 - l05 - Cross two sticks: which shape appears? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-09T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 22,
+        "view_count": 0
+      },
+      {
+        "id": "hT9hQV5T-Z8",
+        "title": "ch12 - l04 - Can equal angles make sides parallel? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-09T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "wqbeYn_Y5BU",
+        "title": "ch12 - l02 - Do diagonals always cross? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-08T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "RrtPoSbS_Ms",
+        "title": "ch12 - l01 - Four sides, so a quadrilateral? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-08T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "biS58eSi1Qo",
+        "title": "Can any quadrilateral tile the floor? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-10T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 50,
+        "view_count": 0
+      },
+      {
+        "id": "wuEFJdKVDbU",
+        "title": "What is the biggest square tile? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-06T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
+      },
+      {
+        "id": "VSlih2Rr7UU",
+        "title": "First algorithm for gcd: list, common, rightmost | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-06T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 46,
+        "view_count": 0
+      },
+      {
+        "id": "RB6zrXv1DpU",
+        "title": "ch11 - l04 - One piece that measures both sticks? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-05T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 30,
+        "view_count": 0
+      },
+      {
+        "id": "lgl6a8jY4zk",
+        "title": "ch11 - l03 - Can you find gcd without any list? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-04T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "znAgZE2NGek",
+        "title": "ch11 - l01 - Would you add by counting dots? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-04T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 29,
+        "view_count": 0
+      },
+      {
+        "id": "A4wZM3skv_0",
+        "title": "Can you find gcd in two steps? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-05T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 57,
+        "view_count": 0
+      },
+      {
+        "id": "tsbIM_sxjXY",
+        "title": "The plain average of averages can be wrong | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-04T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "statistics",
+        "duration": 51,
+        "view_count": 0
+      },
+      {
+        "id": "meYK_M3mxRk",
+        "title": "Is the average of averages always right? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-04T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "statistics",
+        "duration": 50,
+        "view_count": 0
+      },
+      {
+        "id": "yj8EKW59aoc",
+        "title": "ch10 - l06 - Is your day an average day? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-03T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "k8C5MmbdQjg",
+        "title": "ch10 - l05 - 50% or 40%: who has more flowers? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-02T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "1CpGWrufE_k",
+        "title": "ch10 - l04 - Can a chart do the adding? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-02T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "zgyyvS6i5Jk",
+        "title": "ch10 - l03 - Same marks, but a higher score? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-01T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "zf4qOzJeeiI",
+        "title": "ch10 - l02 - Mix 10% and 20%: is it 15%? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-01T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "_CUR2b58WQ4",
+        "title": "10% and 40% mixed. Is it 25%? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-03T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "L1tAMpG3zfY",
+        "title": "Wet road, so it rained? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-31T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 51,
+        "view_count": 0
+      },
+      {
+        "id": "9u7YLGlJf10",
+        "title": "Is this pole exactly upright? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-30T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "R5B92LIriIg",
+        "title": "Converse: are equal angles enough? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-30T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 52,
+        "view_count": 0
+      },
+      {
+        "id": "6NSbn3_eXsk",
+        "title": "ch09 - l03 - Find a right angle without a protractor? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-29T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "Il9Pl9U6hnA",
+        "title": "ch09 - l02 - Same area, so the same triangle? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-29T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "4qIqD1cRIMM",
+        "title": "Explicit rule for the nth term: 53rd odd? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-27T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 44,
+        "view_count": 0
+      },
+      {
+        "id": "BOeJzFCE-PI",
+        "title": "ch08 - l08 - How long until the ball stays below 4? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-26T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "ClE4jiZulD0",
+        "title": "ch08 - l07 - A joke that doubles every day #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-25T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 28,
+        "view_count": 0
+      },
+      {
+        "id": "1tSvT1I9lxI",
+        "title": "ch08 - l06 - Save coins for 100 days: how many? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-25T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "Yt4POnfK7oY",
+        "title": "ch08 - l05 - 10 km taxi: ten times the fare? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-24T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "bHSCj-nTHy8",
+        "title": "ch08 - l04 - How many marbles at stage 20? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-24T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "__3zgFiPpMU",
+        "title": "ch08 - l03 - Guess the next step of this staircase #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-23T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "Ev9Fn0APzBE",
+        "title": "ch08 - l02 - Your ticket says seat 94.6 #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-23T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 28,
+        "view_count": 0
+      },
+      {
+        "id": "zm6Ku_ZWhUg",
+        "title": "Can you add 1 to 100 in seconds? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-27T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 50,
+        "view_count": 0
+      },
+      {
+        "id": "CR4qXFOhzd8",
+        "title": "Add 1 to 8 with one flip | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-26T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "i7QvndzLBgc",
+        "title": "What does a 75% chance of rain mean? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-21T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 52,
+        "view_count": 0
+      },
+      {
+        "id": "ZJduUhh-8Yk",
+        "title": "Two coins. Why is 1/3 wrong? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-21T07:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 21,
+        "view_count": 0
+      },
+      {
+        "id": "Dz7ECMJ7n1c",
+        "title": "The probability scale from 0 to 1 | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-20T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 47,
+        "view_count": 0
+      },
+      {
+        "id": "QToGpgfdC28",
+        "title": "ch07 - l06 - Three splits: how many roads? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-20T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
+      },
+      {
+        "id": "EmIBV-eVzjY",
+        "title": "ch07 - l05 - Two coins: only three outcomes? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-19T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "sLKYEeiRGR0",
+        "title": "ch07 - l04 - Six heads in a row. Tails next? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-19T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 22,
+        "view_count": 0
+      },
+      {
+        "id": "_I_iDXBcoq8",
+        "title": "ch07 - l03 - Two outcomes: always half and half? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-18T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
+      },
+      {
+        "id": "WEfJyGST8as",
+        "title": "ch07 - l02 - Same count, same probability? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-18T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "sFZHGVGJoJc",
+        "title": "Why do outer lanes start ahead? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 51,
+        "view_count": 0
+      },
+      {
+        "id": "zMBtEj4UrvE",
+        "title": "What is the area of this slice? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "wq9pMyxuZhI",
+        "title": "Lane stagger on a 400 m track: fair? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 46,
+        "view_count": 0
+      },
+      {
+        "id": "-4moiZg9gcE",
+        "title": "ch06 - l10 - Cut the edge off a pizza: its area? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "hsrTZGwwDrY",
+        "title": "ch06 - l09 - Rearrange a pizza: what shape is it? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "UlofkM_iqo4",
+        "title": "ch06 - l08 - Turn a rectangle into an equal square #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 29,
+        "view_count": 0
+      },
+      {
+        "id": "gnBaym7MZSo",
+        "title": "ch06 - l07 - Shrink one side to zero: what is left? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 22,
+        "view_count": 0
+      },
+      {
+        "id": "XhCdmMhbghg",
+        "title": "ch06 - l06 - Area with no height and no angle #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "EBBMPtYeLxc",
+        "title": "ch06 - l05 - Thin piece or wide piece: which is bigger? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "2stHSVYko7k",
+        "title": "ch06 - l04 - Same four sides: is the area the same? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "QGNetAtE_Ws",
+        "title": "ch06 - l02 - Catch pi with no measuring at all #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "-qQ7Bl_Z2_A",
+        "title": "ch06 - l01 - How many diameters fit around a circle? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
+      },
+      {
+        "id": "T-wcyEmsCXc",
+        "title": "Short   Why is the answer always 2 Class 9 Maths in Hinglish",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 50,
+        "view_count": 0
+      },
+      {
+        "id": "G2CVbcHYM0E",
+        "title": "ch05 - l10 - Four points, one circle, no compass #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "5ipOD0mIGjg",
+        "title": "ch05 - l09 - Slide the corner: does the angle change? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
+      },
+      {
+        "id": "C1qU3WML2Mc",
+        "title": "ch05 - l08 - Same arc, two angles: are they equal? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "vWWrHaNYd2U",
+        "title": "ch05 - l07 - Push a chord away: guess its length #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "YCYVX6PbE-4",
+        "title": "ch05 - l06 - Which chord is closer to the centre? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "LrT9SG5ZIXw",
+        "title": "ch05 - l05 - Find the lost centre of a circle #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "ngtG5jU8ARY",
+        "title": "ch05 - l04 - Spin with your arms open: what changes? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 28,
+        "view_count": 0
+      },
+      {
+        "id": "brDoLIKueXw",
+        "title": "ch05 - l03 - Is the centre always inside the triangle? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "_QRdWkjXydo",
+        "title": "ch05 - l02 - How many circles through two points? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 29,
+        "view_count": 0
+      },
+      {
+        "id": "kIUfy9wKCsM",
+        "title": "Short   14² − 6² without squaring anything Class 9 Maths in Hinglish",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "I4tdPiEVtpU",
+        "title": "Short   a + b² = a² + 2ab + b² and its area model Class 9 Maths in Hinglish",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 50,
+        "view_count": 0
+      },
+      {
+        "id": "xPgoTBTyRz4",
+        "title": "Why is the answer always 2? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 50,
+        "view_count": 0
+      },
+      {
+        "id": "nWoJwR6s28M",
+        "title": "ch04 - l10 - Can a pool be −8 metres long? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "82v296IxDhg",
+        "title": "ch04 - l09 - 18 terms go in. How many come out? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
+      },
+      {
+        "id": "51-f1BhDV-4",
+        "title": "ch04 - l08 - Three cuts in a cube: how many pieces? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "ah44vbhQ9Yo",
+        "title": "ch04 - l07 - Two dice: sum 7, product 12 #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "EnCpRX69Uv0",
+        "title": "ch04 - l06 - Will all 12 tiles fit? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "NoOiqN1pWR4",
+        "title": "ch04 - l05 - 65² without a calculator? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "kav-mYaBHr8",
+        "title": "ch04 - l04 - From 30² to 29²: only 1 less? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 28,
+        "view_count": 0
+      },
+      {
+        "id": "-hxyGbd3rXM",
+        "title": "ch04 - l03 - What is this expression hiding? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "XIYxSWjgi_8",
+        "title": "ch04 - l02 - Is 43² just 1600 plus 9? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 29,
+        "view_count": 0
+      },
+      {
+        "id": "uSIwu4QY18Y",
+        "title": "14² − 6² without squaring anything? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "pxFMaQGhgeQ",
+        "title": "(a + b)² = a² + 2ab + b² and its area model | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 50,
+        "view_count": 0
+      },
+      {
+        "id": "l96Q_1fLazg",
+        "title": "One wrong line. Can you find it? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "YFLMOjwdiUo",
+        "title": "Equivalent rational numbers and lowest form: one test | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 41,
+        "view_count": 0
+      },
+      {
+        "id": "8ACFWZ-66wo",
+        "title": "ch03 - l10 - Can your phone find this number? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "hBMZLRAJRN8",
+        "title": "ch03 - l09 - Multiply 142857 by 2. New digits? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "86S0M5LiNuQ",
+        "title": "ch03 - l08 - Is there an exact fraction for π? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "42h7T3gWwII",
+        "title": "ch03 - l07 - Can √2 be written as a fraction? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
+      },
+      {
+        "id": "iqqo0ldz-ZU",
+        "title": "ch03 - l06 - When does this ladder run out? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
+      },
+      {
+        "id": "SGJCKfRpi0Q",
+        "title": "ch03 - l05 - From −4 to 3: how far is it? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "kf962nbzGuo",
+        "title": "ch03 - l04 - Is 2/5 + 3/10 equal to 5/15? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "_X4WKLQyqjk",
+        "title": "ch03 - l02 - Debt times debt: a bigger debt? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "IFa9UIiAhEY",
+        "title": "ch03 - l01 - Is nothing a number? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 25,
+        "view_count": 0
+      },
+      {
+        "id": "sUw332qbKd8",
+        "title": "Can every length be a fraction? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 44,
+        "view_count": 0
+      },
+      {
+        "id": "WBuSK_4_Gi0",
+        "title": "Paid 750 rupees: how many matches? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 50,
+        "view_count": 0
+      },
+      {
+        "id": "DbCyjjLrrwE",
+        "title": "Short   Linear equation from a linear polynomial  750 rupees Class 9 Maths in Hinglish",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
-        "duration": 779,
-        "view_count": 1
+        "duration": 45,
+        "view_count": 0
+      },
+      {
+        "id": "B4hc2OGSVlg",
+        "title": "ch02 - l07 - What does one minus sign do? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "GEOBPiS42mI",
+        "title": "ch02 - l06 - Which line is y = 2x? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 24,
+        "view_count": 0
+      },
+      {
+        "id": "TO0ODdUzV5E",
+        "title": "ch02 - l05 - Double the data, double the bill? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 26,
+        "view_count": 0
+      },
+      {
+        "id": "YiRlAZP2FL8",
+        "title": "ch02 - l04 - Growing means linear growth, right? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "Foe7WPPgHQg",
+        "title": "ch02 - l03 - What is the 10 km auto fare? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 27,
+        "view_count": 0
+      },
+      {
+        "id": "8LHRFirtuqo",
+        "title": "ch02 - l01 - Is a plain 8 a polynomial? #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "private",
+        "publish_at": null,
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 22,
+        "view_count": 0
+      },
+      {
+        "id": "Y2O8tOStr34",
+        "title": "Add 12 times, or one line? | Class 9 Maths in Hinglish #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2026-12-29T14:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 23,
+        "view_count": 0
       },
       {
         "id": "Fu_BPdEjxpU",
         "title": "Distance Between Two Points | Class 9 Maths #shorts",
         "tab": "shorts",
         "format": "short",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
-        "duration": null,
-        "view_count": null
+        "duration": 23,
+        "view_count": 54
+      },
+      {
+        "id": "kYfQu1an0J8",
+        "title": "L11 - CH14 - Class 9 Maths - Practice and test",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-27T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "surface_areas_volumes",
+        "duration": 57,
+        "view_count": 0
+      },
+      {
+        "id": "yocHESeParY",
+        "title": "L13 - CH13 - Class 9 Maths - Practice and test",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-21T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "linear_equations_two_variables",
+        "duration": 59,
+        "view_count": 0
+      },
+      {
+        "id": "wOFkWQzI_sU",
+        "title": "L13 - CH12 - Class 9 Maths - Practice and test",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-14T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "quadrilaterals",
+        "duration": 58,
+        "view_count": 0
+      },
+      {
+        "id": "CWkA96ZOnpE",
+        "title": "L07 - CH11 - Class 9 Maths - Practice and test",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-07T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 57,
+        "view_count": 0
+      },
+      {
+        "id": "Npzv5laR8BI",
+        "title": "L09 - CH10 - Class 9 Maths - Practice and test",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-02-03T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "statistics",
+        "duration": 58,
+        "view_count": 0
+      },
+      {
+        "id": "Fu_BPdEjxpU",
+        "title": "Distance Between Two Points | Class 9 Maths #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 23,
+        "view_count": 54
+      },
+      {
+        "id": "odfX8WVFwRA",
+        "title": "L06 - CH09 - Class 9 Maths - Practice and test",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-31T14:00:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "euclids_geometry",
+        "duration": 57,
+        "view_count": 0
+      },
+      {
+        "id": "KCBISFOde_I",
+        "title": "L11 - CH08 - Class 9 Maths - Practice and test",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-28T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 56,
+        "view_count": 0
+      },
+      {
+        "id": "dbiAGtNs570",
+        "title": "L09 - CH07 - Class 9 Maths - Practice and test",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-22T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": null,
+        "duration": 57,
+        "view_count": 0
       },
       {
         "id": "_pGisrRJkBo",
         "title": "4 Quadrants & Point Signs Trick | Class 9 Maths #shorts",
         "tab": "shorts",
         "format": "short",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
-        "duration": null,
-        "view_count": null
+        "duration": 23,
+        "view_count": 64
+      },
+      {
+        "id": "9eWzge7RRA8",
+        "title": "Perimeter & Area Worksheet & Test | Ch 6 L13",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-17T10:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 57,
+        "view_count": 0
+      },
+      {
+        "id": "dO2cu2tvaj4",
+        "title": "Circles Worksheet & Chapter Test | Class 9 Ch 5 L14",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-10T14:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 57,
+        "view_count": 0
+      },
+      {
+        "id": "Fu_BPdEjxpU",
+        "title": "Distance Between Two Points | Class 9 Maths #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 23,
+        "view_count": 54
+      },
+      {
+        "id": "_pGisrRJkBo",
+        "title": "4 Quadrants & Point Signs Trick | Class 9 Maths #shorts",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "coordinate_geometry",
+        "duration": 23,
+        "view_count": 64
       },
       {
         "id": "JyK3jSVITJE",
         "title": "Can Every Length Be a Fraction? Irrational Numbers | Class 9 Maths #shorts",
         "tab": "shorts",
         "format": "short",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "number_systems",
-        "duration": null,
-        "view_count": null
+        "duration": 44,
+        "view_count": 59
+      },
+      {
+        "id": "dfilqQSp5VY",
+        "title": "Linear Polynomials Quick Test Intro | Class 9 Maths Ch 2 L10",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "public",
+        "publish_at": null,
+        "track_id": "class_9_maths",
+        "chapter_slug": "polynomials",
+        "duration": 56,
+        "view_count": 0
+      },
+      {
+        "id": "osI4H1AGxCU",
+        "title": "Algebraic Identities Worksheet & Test | Ch 4 L13",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-06T07:30:00Z",
+        "track_id": null,
+        "chapter_slug": null,
+        "duration": 58,
+        "view_count": 0
+      },
+      {
+        "id": "-jVpwUtnsw4",
+        "title": "The World of Numbers Worksheet & Test Intro | Class 9 Maths Ch 3 L13",
+        "tab": "shorts",
+        "format": "short",
+        "visibility": "scheduled",
+        "publish_at": "2027-01-01T10:30:00Z",
+        "track_id": "class_9_maths",
+        "chapter_slug": "number_systems",
+        "duration": 57,
+        "view_count": 0
       },
       {
         "id": "EDg6AfRjoYk",
         "title": "Solve This ₹750 Linear Equation in Seconds | Class 9 Maths Chapter 2 - Polynomials in Hinglish",
         "tab": "shorts",
         "format": "short",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "polynomials",
-        "duration": null,
-        "view_count": null
+        "duration": 50,
+        "view_count": 71
       },
       {
-        "id": "0TPX-yPHr24",
-        "title": "How do you give an exact address? Class 9 Maths in Hinglish #class9 #maths #coordinategeometry",
+        "id": "l-UTLp-JBAM",
+        "title": "Coordinates Quick Practice & Test Intro | Class 9 Maths Ch 1 L08",
         "tab": "shorts",
         "format": "short",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": "coordinate_geometry",
-        "duration": null,
-        "view_count": null
+        "duration": 58,
+        "view_count": 4
       },
       {
         "id": "G4KTxps0MxY",
         "title": "Ganita Manjari Part 1 | Class 9 Maths in Hinglish #shorts #ncert #ganitamanjariclass9",
         "tab": "shorts",
         "format": "short",
+        "visibility": "public",
+        "publish_at": null,
         "track_id": "class_9_maths",
         "chapter_slug": null,
-        "duration": null,
-        "view_count": null
+        "duration": 38,
+        "view_count": 280
       }
     ]
   },
   "summary": {
     "tracks_total": 12,
     "tracks_active": 1,
-    "chapters_covered": 3,
-    "chapters_missing": 100,
-    "queue_total": 98
+    "chapters_covered": 10,
+    "chapters_missing": 93,
+    "queue_total": 101,
+    "public_items": 40,
+    "scheduled_items": 160,
+    "private_items": 56
   },
   "tracks": [
     {
@@ -368,11 +3343,11 @@
     {
       "track_id": "class_9_maths",
       "active_on_channel": true,
-      "my_videos": 24,
-      "my_shorts": 6,
+      "my_videos": 122,
+      "my_shorts": 50,
       "total_chapters": 12,
-      "covered_chapters": 3,
-      "missing_chapters": 9,
+      "covered_chapters": 10,
+      "missing_chapters": 2,
       "has_question_research": true,
       "has_autocomplete": true
     },
@@ -483,17 +3458,21 @@
       "chapter_title": "Number Systems",
       "ncert_chapter_no": 1,
       "status": "covered",
-      "my_total": 7,
+      "my_total": 22,
+      "visibility": {
+        "public": 14,
+        "scheduled": 7,
+        "private": 1,
+        "unlisted": 0
+      },
       "formats": {
-        "long_lesson": 6,
-        "one_shot": 0,
-        "practice": 0,
+        "long_lesson": 17,
+        "one_shot": 1,
+        "practice": 1,
         "quick_test": 0,
-        "short": 1
+        "short": 3
       },
       "missing_formats": [
-        "one_shot",
-        "practice",
         "quick_test"
       ],
       "competitor_videos": 35,
@@ -507,15 +3486,23 @@
       "chapter_title": "Polynomials",
       "ncert_chapter_no": 2,
       "status": "covered",
-      "my_total": 11,
-      "formats": {
-        "long_lesson": 7,
-        "one_shot": 1,
-        "practice": 1,
-        "quick_test": 1,
-        "short": 1
+      "my_total": 23,
+      "visibility": {
+        "public": 10,
+        "scheduled": 12,
+        "private": 1,
+        "unlisted": 0
       },
-      "missing_formats": [],
+      "formats": {
+        "long_lesson": 16,
+        "one_shot": 2,
+        "practice": 2,
+        "quick_test": 0,
+        "short": 3
+      },
+      "missing_formats": [
+        "quick_test"
+      ],
       "competitor_videos": 33,
       "competitor_views": 42004759,
       "request_comments": 376,
@@ -527,15 +3514,23 @@
       "chapter_title": "Coordinate Geometry",
       "ncert_chapter_no": 3,
       "status": "covered",
-      "my_total": 11,
+      "my_total": 15,
+      "visibility": {
+        "public": 15,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
-        "long_lesson": 5,
+        "long_lesson": 7,
         "one_shot": 1,
         "practice": 1,
-        "quick_test": 1,
-        "short": 3
+        "quick_test": 0,
+        "short": 6
       },
-      "missing_formats": [],
+      "missing_formats": [
+        "quick_test"
+      ],
       "competitor_videos": 31,
       "competitor_views": 28391811,
       "request_comments": 445,
@@ -546,20 +3541,23 @@
       "chapter_slug": "linear_equations_two_variables",
       "chapter_title": "Linear Equations in Two Variables",
       "ncert_chapter_no": 4,
-      "status": "missing",
-      "my_total": 0,
+      "status": "covered",
+      "my_total": 13,
+      "visibility": {
+        "public": 0,
+        "scheduled": 13,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
-        "long_lesson": 0,
-        "one_shot": 0,
-        "practice": 0,
+        "long_lesson": 8,
+        "one_shot": 1,
+        "practice": 3,
         "quick_test": 0,
-        "short": 0
+        "short": 1
       },
       "missing_formats": [
-        "long_lesson",
-        "one_shot",
-        "practice",
-        "short"
+        "quick_test"
       ],
       "competitor_videos": 22,
       "competitor_views": 19502390,
@@ -571,20 +3569,23 @@
       "chapter_slug": "euclids_geometry",
       "chapter_title": "Introduction to Euclid's Geometry",
       "ncert_chapter_no": 5,
-      "status": "missing",
-      "my_total": 0,
+      "status": "covered",
+      "my_total": 7,
+      "visibility": {
+        "public": 0,
+        "scheduled": 7,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
-        "long_lesson": 0,
-        "one_shot": 0,
-        "practice": 0,
+        "long_lesson": 4,
+        "one_shot": 1,
+        "practice": 1,
         "quick_test": 0,
-        "short": 0
+        "short": 1
       },
       "missing_formats": [
-        "long_lesson",
-        "one_shot",
-        "practice",
-        "short"
+        "quick_test"
       ],
       "competitor_videos": 21,
       "competitor_views": 17064872,
@@ -598,6 +3599,12 @@
       "ncert_chapter_no": 6,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -623,6 +3630,12 @@
       "ncert_chapter_no": 7,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -646,20 +3659,23 @@
       "chapter_slug": "quadrilaterals",
       "chapter_title": "Quadrilaterals",
       "ncert_chapter_no": 8,
-      "status": "missing",
-      "my_total": 0,
+      "status": "covered",
+      "my_total": 14,
+      "visibility": {
+        "public": 0,
+        "scheduled": 14,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
-        "long_lesson": 0,
-        "one_shot": 0,
-        "practice": 0,
+        "long_lesson": 10,
+        "one_shot": 1,
+        "practice": 1,
         "quick_test": 0,
-        "short": 0
+        "short": 2
       },
       "missing_formats": [
-        "long_lesson",
-        "one_shot",
-        "practice",
-        "short"
+        "quick_test"
       ],
       "competitor_videos": 26,
       "competitor_views": 34270170,
@@ -671,19 +3687,25 @@
       "chapter_slug": "circles",
       "chapter_title": "Circles",
       "ncert_chapter_no": 9,
-      "status": "missing",
-      "my_total": 0,
+      "status": "covered",
+      "my_total": 2,
+      "visibility": {
+        "public": 0,
+        "scheduled": 2,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
-        "long_lesson": 0,
+        "long_lesson": 2,
         "one_shot": 0,
         "practice": 0,
         "quick_test": 0,
         "short": 0
       },
       "missing_formats": [
-        "long_lesson",
         "one_shot",
         "practice",
+        "quick_test",
         "short"
       ],
       "competitor_videos": 21,
@@ -696,19 +3718,23 @@
       "chapter_slug": "herons_formula",
       "chapter_title": "Heron's Formula",
       "ncert_chapter_no": 10,
-      "status": "missing",
-      "my_total": 0,
+      "status": "covered",
+      "my_total": 4,
+      "visibility": {
+        "public": 0,
+        "scheduled": 4,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
-        "long_lesson": 0,
-        "one_shot": 0,
-        "practice": 0,
+        "long_lesson": 2,
+        "one_shot": 1,
+        "practice": 1,
         "quick_test": 0,
         "short": 0
       },
       "missing_formats": [
-        "long_lesson",
-        "one_shot",
-        "practice",
+        "quick_test",
         "short"
       ],
       "competitor_videos": 16,
@@ -721,20 +3747,23 @@
       "chapter_slug": "surface_areas_volumes",
       "chapter_title": "Surface Areas and Volumes",
       "ncert_chapter_no": 11,
-      "status": "missing",
-      "my_total": 0,
+      "status": "covered",
+      "my_total": 11,
+      "visibility": {
+        "public": 0,
+        "scheduled": 11,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
-        "long_lesson": 0,
-        "one_shot": 0,
-        "practice": 0,
+        "long_lesson": 8,
+        "one_shot": 1,
+        "practice": 1,
         "quick_test": 0,
-        "short": 0
+        "short": 1
       },
       "missing_formats": [
-        "long_lesson",
-        "one_shot",
-        "practice",
-        "short"
+        "quick_test"
       ],
       "competitor_videos": 20,
       "competitor_views": 15037466,
@@ -746,20 +3775,23 @@
       "chapter_slug": "statistics",
       "chapter_title": "Statistics",
       "ncert_chapter_no": 12,
-      "status": "missing",
-      "my_total": 0,
+      "status": "covered",
+      "my_total": 8,
+      "visibility": {
+        "public": 0,
+        "scheduled": 8,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
-        "long_lesson": 0,
-        "one_shot": 0,
-        "practice": 0,
+        "long_lesson": 3,
+        "one_shot": 1,
+        "practice": 1,
         "quick_test": 0,
-        "short": 0
+        "short": 3
       },
       "missing_formats": [
-        "long_lesson",
-        "one_shot",
-        "practice",
-        "short"
+        "quick_test"
       ],
       "competitor_videos": 11,
       "competitor_views": 12082418,
@@ -773,6 +3805,12 @@
       "ncert_chapter_no": 1,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -798,6 +3836,12 @@
       "ncert_chapter_no": 2,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -823,6 +3867,12 @@
       "ncert_chapter_no": 3,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -848,6 +3898,12 @@
       "ncert_chapter_no": 4,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -873,6 +3929,12 @@
       "ncert_chapter_no": 5,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -898,6 +3960,12 @@
       "ncert_chapter_no": 6,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -923,6 +3991,12 @@
       "ncert_chapter_no": 7,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -948,6 +4022,12 @@
       "ncert_chapter_no": 8,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -973,6 +4053,12 @@
       "ncert_chapter_no": 9,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -998,6 +4084,12 @@
       "ncert_chapter_no": 10,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1023,6 +4115,12 @@
       "ncert_chapter_no": 11,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1048,6 +4146,12 @@
       "ncert_chapter_no": 12,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1073,6 +4177,12 @@
       "ncert_chapter_no": 13,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1098,6 +4208,12 @@
       "ncert_chapter_no": 14,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1123,6 +4239,12 @@
       "ncert_chapter_no": 3,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1148,6 +4270,12 @@
       "ncert_chapter_no": 9,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1173,6 +4301,12 @@
       "ncert_chapter_no": 10,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1198,6 +4332,12 @@
       "ncert_chapter_no": 11,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1223,6 +4363,12 @@
       "ncert_chapter_no": 8,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1248,6 +4394,12 @@
       "ncert_chapter_no": 9,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1273,6 +4425,12 @@
       "ncert_chapter_no": 10,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1298,6 +4456,12 @@
       "ncert_chapter_no": 11,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1323,6 +4487,12 @@
       "ncert_chapter_no": 12,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1348,6 +4518,12 @@
       "ncert_chapter_no": 13,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1373,6 +4549,12 @@
       "ncert_chapter_no": 7,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1398,6 +4580,12 @@
       "ncert_chapter_no": 8,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1423,6 +4611,12 @@
       "ncert_chapter_no": 9,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1448,6 +4642,12 @@
       "ncert_chapter_no": 10,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1473,6 +4673,12 @@
       "ncert_chapter_no": 11,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1498,6 +4704,12 @@
       "ncert_chapter_no": 9,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1523,6 +4735,12 @@
       "ncert_chapter_no": 10,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1548,6 +4766,12 @@
       "ncert_chapter_no": 11,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1573,6 +4797,12 @@
       "ncert_chapter_no": 12,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1598,6 +4828,12 @@
       "ncert_chapter_no": 1,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1623,6 +4859,12 @@
       "ncert_chapter_no": 2,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1648,6 +4890,12 @@
       "ncert_chapter_no": 3,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1673,6 +4921,12 @@
       "ncert_chapter_no": 4,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1698,6 +4952,12 @@
       "ncert_chapter_no": 5,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1723,6 +4983,12 @@
       "ncert_chapter_no": 6,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1748,6 +5014,12 @@
       "ncert_chapter_no": 7,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1773,6 +5045,12 @@
       "ncert_chapter_no": 8,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1798,6 +5076,12 @@
       "ncert_chapter_no": 9,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1823,6 +5107,12 @@
       "ncert_chapter_no": 10,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1848,6 +5138,12 @@
       "ncert_chapter_no": 11,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1873,6 +5169,12 @@
       "ncert_chapter_no": 12,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1898,6 +5200,12 @@
       "ncert_chapter_no": 13,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1923,6 +5231,12 @@
       "ncert_chapter_no": 1,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1948,6 +5262,12 @@
       "ncert_chapter_no": 2,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1973,6 +5293,12 @@
       "ncert_chapter_no": 3,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -1998,6 +5324,12 @@
       "ncert_chapter_no": 4,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2023,6 +5355,12 @@
       "ncert_chapter_no": 5,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2048,6 +5386,12 @@
       "ncert_chapter_no": 6,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2073,6 +5417,12 @@
       "ncert_chapter_no": 7,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2098,6 +5448,12 @@
       "ncert_chapter_no": 8,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2123,6 +5479,12 @@
       "ncert_chapter_no": 9,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2148,6 +5510,12 @@
       "ncert_chapter_no": 10,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2173,6 +5541,12 @@
       "ncert_chapter_no": 11,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2198,6 +5572,12 @@
       "ncert_chapter_no": 12,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2223,6 +5603,12 @@
       "ncert_chapter_no": 13,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2248,6 +5634,12 @@
       "ncert_chapter_no": 14,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2273,6 +5665,12 @@
       "ncert_chapter_no": 1,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2298,6 +5696,12 @@
       "ncert_chapter_no": 2,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2323,6 +5727,12 @@
       "ncert_chapter_no": 3,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2348,6 +5758,12 @@
       "ncert_chapter_no": 4,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2373,6 +5789,12 @@
       "ncert_chapter_no": 5,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2398,6 +5820,12 @@
       "ncert_chapter_no": 6,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2423,6 +5851,12 @@
       "ncert_chapter_no": 7,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2448,6 +5882,12 @@
       "ncert_chapter_no": 8,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2473,6 +5913,12 @@
       "ncert_chapter_no": 9,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2498,6 +5944,12 @@
       "ncert_chapter_no": 10,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2523,6 +5975,12 @@
       "ncert_chapter_no": 11,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2548,6 +6006,12 @@
       "ncert_chapter_no": 12,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2573,6 +6037,12 @@
       "ncert_chapter_no": 13,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2598,6 +6068,12 @@
       "ncert_chapter_no": 14,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2623,6 +6099,12 @@
       "ncert_chapter_no": 15,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2648,6 +6130,12 @@
       "ncert_chapter_no": 16,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2673,6 +6161,12 @@
       "ncert_chapter_no": 1,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2698,6 +6192,12 @@
       "ncert_chapter_no": 2,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2723,6 +6223,12 @@
       "ncert_chapter_no": 3,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2748,6 +6254,12 @@
       "ncert_chapter_no": 4,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2773,6 +6285,12 @@
       "ncert_chapter_no": 5,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2798,6 +6316,12 @@
       "ncert_chapter_no": 6,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2823,6 +6347,12 @@
       "ncert_chapter_no": 7,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2848,6 +6378,12 @@
       "ncert_chapter_no": 8,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2873,6 +6409,12 @@
       "ncert_chapter_no": 9,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2898,6 +6440,12 @@
       "ncert_chapter_no": 10,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2923,6 +6471,12 @@
       "ncert_chapter_no": 11,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2948,6 +6502,12 @@
       "ncert_chapter_no": 12,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2973,6 +6533,12 @@
       "ncert_chapter_no": 13,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -2998,6 +6564,12 @@
       "ncert_chapter_no": 14,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -3023,6 +6595,12 @@
       "ncert_chapter_no": 15,
       "status": "missing",
       "my_total": 0,
+      "visibility": {
+        "public": 0,
+        "scheduled": 0,
+        "private": 0,
+        "unlisted": 0
+      },
       "formats": {
         "long_lesson": 0,
         "one_shot": 0,
@@ -3053,17 +6631,6 @@
       "demand_requests": 10,
       "autocomplete_hits": 5,
       "gap_score": 35.02
-    },
-    {
-      "track_id": "class_9_maths",
-      "kind": "question_type",
-      "slug": "proof_theorem",
-      "label": "Proofs / Theorems / Derivations",
-      "on_channel": false,
-      "supply_videos": 23,
-      "demand_requests": 63,
-      "autocomplete_hits": 0,
-      "gap_score": 34.86
     },
     {
       "track_id": "class_9_maths",
@@ -4663,6 +8230,17 @@
     {
       "track_id": "class_9_maths",
       "kind": "question_type",
+      "slug": "proof_theorem",
+      "label": "Proofs / Theorems / Derivations",
+      "on_channel": true,
+      "supply_videos": 23,
+      "demand_requests": 63,
+      "autocomplete_hits": 0,
+      "gap_score": 34.86
+    },
+    {
+      "track_id": "class_9_maths",
+      "kind": "question_type",
       "slug": "practice_extra_numericals",
       "label": "Extra Questions / Practice Sheets / Numericals / DPP",
       "on_channel": true,
@@ -4697,18 +8275,6 @@
       "active_track": true
     },
     {
-      "priority_score": 101026.7,
-      "category": "missing_chapter",
-      "track_id": "class_9_maths",
-      "chapter_slug": "quadrilaterals",
-      "title": "Quadrilaterals",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "26 competitor videos, 34,270,170 views, 342 request comments",
-      "demand_views": 34270170,
-      "request_comments": 342,
-      "active_track": true
-    },
-    {
       "priority_score": 100859.3,
       "category": "missing_chapter",
       "track_id": "class_9_maths",
@@ -4721,87 +8287,27 @@
       "active_track": true
     },
     {
-      "priority_score": 100750.4,
-      "category": "missing_chapter",
-      "track_id": "class_9_maths",
-      "chapter_slug": "surface_areas_volumes",
-      "title": "Surface Areas and Volumes",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "20 competitor videos, 15,037,466 views, 300 request comments",
-      "demand_views": 15037466,
-      "request_comments": 300,
-      "active_track": true
-    },
-    {
-      "priority_score": 100686.9,
-      "category": "missing_chapter",
-      "track_id": "class_9_maths",
-      "chapter_slug": "circles",
-      "title": "Circles",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "21 competitor videos, 24,088,975 views, 223 request comments",
-      "demand_views": 24088975,
-      "request_comments": 223,
-      "active_track": true
-    },
-    {
-      "priority_score": 100681.0,
-      "category": "missing_chapter",
-      "track_id": "class_9_maths",
-      "chapter_slug": "linear_equations_two_variables",
-      "title": "Linear Equations in Two Variables",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "22 competitor videos, 19,502,390 views, 243 request comments",
-      "demand_views": 19502390,
-      "request_comments": 243,
-      "active_track": true
-    },
-    {
-      "priority_score": 100556.6,
-      "category": "missing_chapter",
-      "track_id": "class_9_maths",
-      "chapter_slug": "euclids_geometry",
-      "title": "Introduction to Euclid's Geometry",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "21 competitor videos, 17,064,872 views, 193 request comments",
-      "demand_views": 17064872,
-      "request_comments": 193,
-      "active_track": true
-    },
-    {
-      "priority_score": 100528.9,
-      "category": "missing_chapter",
-      "track_id": "class_9_maths",
-      "chapter_slug": "herons_formula",
-      "title": "Heron's Formula",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "16 competitor videos, 12,492,971 views, 202 request comments",
-      "demand_views": 12492971,
-      "request_comments": 202,
-      "active_track": true
-    },
-    {
-      "priority_score": 100494.8,
-      "category": "missing_chapter",
-      "track_id": "class_9_maths",
-      "chapter_slug": "statistics",
-      "title": "Statistics",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "11 competitor videos, 12,082,418 views, 187 request comments",
-      "demand_views": 12082418,
-      "request_comments": 187,
-      "active_track": true
-    },
-    {
-      "priority_score": 83486.0,
-      "category": "missing_question_type",
+      "priority_score": 90000.0,
+      "category": "empty_playlist",
       "track_id": "class_9_maths",
       "chapter_slug": null,
-      "title": "Proofs / Theorems / Derivations (class_9_maths)",
-      "suggested_format": "Dedicated Practice / PYQ Series",
-      "reason": "Gap score 34.9 · 63 requests · 0 autocomplete hits · 0 uploads on channel",
-      "demand_views": 67422181,
-      "request_comments": 63,
+      "title": "Fill empty playlist: class 9 chapter 14 - shorts",
+      "suggested_format": "Shorts",
+      "reason": "Playlist exists on @motionpadhai with 0 items",
+      "demand_views": 0,
+      "request_comments": 0,
+      "active_track": true
+    },
+    {
+      "priority_score": 90000.0,
+      "category": "empty_playlist",
+      "track_id": "class_9_maths",
+      "chapter_slug": null,
+      "title": "Fill empty playlist: class 9 chapter 13 - shorts",
+      "suggested_format": "Shorts",
+      "reason": "Playlist exists on @motionpadhai with 0 items",
+      "demand_views": 0,
+      "request_comments": 0,
       "active_track": true
     },
     {
@@ -4905,11 +8411,119 @@
       "category": "missing_format",
       "track_id": "class_9_maths",
       "chapter_slug": "number_systems",
-      "title": "Number Systems: add one_shot, practice, quick_test",
-      "suggested_format": "one_shot, practice, quick_test",
-      "reason": "Already have 7 uploads; missing one_shot, practice, quick_test (60,409,475 market views)",
+      "title": "Number Systems: add quick_test",
+      "suggested_format": "quick_test",
+      "reason": "Already have 22 uploads; missing quick_test (60,409,475 market views)",
       "demand_views": 60409475,
       "request_comments": 337,
+      "active_track": true
+    },
+    {
+      "priority_score": 50984.0,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "polynomials",
+      "title": "Polynomials: add quick_test",
+      "suggested_format": "quick_test",
+      "reason": "Already have 23 uploads; missing quick_test (42,004,759 market views)",
+      "demand_views": 42004759,
+      "request_comments": 376,
+      "active_track": true
+    },
+    {
+      "priority_score": 50951.4,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "coordinate_geometry",
+      "title": "Coordinate Geometry: add quick_test",
+      "suggested_format": "quick_test",
+      "reason": "Already have 15 uploads; missing quick_test (28,391,811 market views)",
+      "demand_views": 28391811,
+      "request_comments": 445,
+      "active_track": true
+    },
+    {
+      "priority_score": 50855.7,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "quadrilaterals",
+      "title": "Quadrilaterals: add quick_test",
+      "suggested_format": "quick_test",
+      "reason": "Already have 14 uploads; missing quick_test (34,270,170 market views)",
+      "demand_views": 34270170,
+      "request_comments": 342,
+      "active_track": true
+    },
+    {
+      "priority_score": 50600.4,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "surface_areas_volumes",
+      "title": "Surface Areas and Volumes: add quick_test",
+      "suggested_format": "quick_test",
+      "reason": "Already have 11 uploads; missing quick_test (15,037,466 market views)",
+      "demand_views": 15037466,
+      "request_comments": 300,
+      "active_track": true
+    },
+    {
+      "priority_score": 50575.4,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "circles",
+      "title": "Circles: add one_shot, practice, quick_test, short",
+      "suggested_format": "one_shot, practice, quick_test, short",
+      "reason": "Already have 2 uploads; missing one_shot, practice, quick_test, short (24,088,975 market views)",
+      "demand_views": 24088975,
+      "request_comments": 223,
+      "active_track": true
+    },
+    {
+      "priority_score": 50559.5,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "linear_equations_two_variables",
+      "title": "Linear Equations in Two Variables: add quick_test",
+      "suggested_format": "quick_test",
+      "reason": "Already have 13 uploads; missing quick_test (19,502,390 market views)",
+      "demand_views": 19502390,
+      "request_comments": 243,
+      "active_track": true
+    },
+    {
+      "priority_score": 50460.1,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "euclids_geometry",
+      "title": "Introduction to Euclid's Geometry: add quick_test",
+      "suggested_format": "quick_test",
+      "reason": "Already have 7 uploads; missing quick_test (17,064,872 market views)",
+      "demand_views": 17064872,
+      "request_comments": 193,
+      "active_track": true
+    },
+    {
+      "priority_score": 50427.9,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "herons_formula",
+      "title": "Heron's Formula: add quick_test, short",
+      "suggested_format": "quick_test, short",
+      "reason": "Already have 4 uploads; missing quick_test, short (12,492,971 market views)",
+      "demand_views": 12492971,
+      "request_comments": 202,
+      "active_track": true
+    },
+    {
+      "priority_score": 50401.3,
+      "category": "missing_format",
+      "track_id": "class_9_maths",
+      "chapter_slug": "statistics",
+      "title": "Statistics: add quick_test",
+      "suggested_format": "quick_test",
+      "reason": "Already have 8 uploads; missing quick_test (12,082,418 market views)",
+      "demand_views": 12082418,
+      "request_comments": 187,
       "active_track": true
     },
     {
@@ -5606,42 +9220,6 @@
       "reason": "5 competitor videos, 80,863 views, 15 request comments",
       "demand_views": 80863,
       "request_comments": 15,
-      "active_track": false
-    },
-    {
-      "priority_score": 30.4,
-      "category": "missing_chapter",
-      "track_id": "class_7_physics",
-      "chapter_slug": "light",
-      "title": "Light",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "11 competitor videos, 3,043,748 views, 0 request comments",
-      "demand_views": 3043748,
-      "request_comments": 0,
-      "active_track": false
-    },
-    {
-      "priority_score": 24.0,
-      "category": "missing_chapter",
-      "track_id": "class_7_physics",
-      "chapter_slug": "motion_and_time",
-      "title": "Motion and Time",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "6 competitor videos, 2,400,700 views, 0 request comments",
-      "demand_views": 2400700,
-      "request_comments": 0,
-      "active_track": false
-    },
-    {
-      "priority_score": 17.5,
-      "category": "missing_chapter",
-      "track_id": "class_8_science",
-      "chapter_slug": "nature_of_matter",
-      "title": "Nature of Matter",
-      "suggested_format": "Concept Series + One-Shot + Shorts",
-      "reason": "9 competitor videos, 1,748,000 views, 0 request comments",
-      "demand_views": 1748000,
-      "request_comments": 0,
       "active_track": false
     }
   ]
