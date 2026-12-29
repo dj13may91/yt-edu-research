@@ -1,14 +1,14 @@
 {
   "track_id": "class_7_science",
-  "exported_at": "2026-12-29T07:34:07+00:00",
+  "exported_at": "2026-12-29T07:34:25+00:00",
   "stats": {
     "top_channels": 10,
     "similar_channels": 14,
-    "videos": 43,
+    "videos": 34,
     "duration_buckets": {
-      "under_30m": 18,
-      "30m_to_1h": 16,
-      "1h_to_2h": 5,
+      "under_30m": 15,
+      "30m_to_1h": 12,
+      "1h_to_2h": 3,
       "over_2h": 4
     },
     "comments_total": 150,
@@ -21,7 +21,7 @@
     "transcripts_ok": 0,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
-    "transcripts_missing": 43,
+    "transcripts_missing": 34,
     "total_transcript_est_tokens": 0
   },
   "subtag_breakdown": {
@@ -42,9 +42,9 @@
   },
   "chapter_coverage": {
     "track_id": "class_7_science",
-    "total_videos": 43,
-    "mapped_videos": 31,
-    "unmapped_videos": 12,
+    "total_videos": 34,
+    "mapped_videos": 30,
+    "unmapped_videos": 4,
     "multi_chapter_videos": 1,
     "chapters": [
       {
@@ -75,10 +75,10 @@
       },
       {
         "chapter_slug": "heat",
-        "videos": 5,
+        "videos": 4,
         "captions_ok": 0,
         "no_captions": 0,
-        "total_views": 2535799,
+        "total_views": 2399993,
         "avg_views_per_day": null,
         "request_comments": 66,
         "top_subtags": {
@@ -919,48 +919,6 @@
       }
     },
     {
-      "video_id": "gsIR6Q4LR1U",
-      "channel_id": "UCja2jnO4XXv3WszxNIMwBIQ",
-      "channel_title": "Examrace (UPSC, NET, NCERT, ICSE ...)",
-      "title": "NCERT Class 7 Political Science / Polity / Civics Chapter 3: How the State Government Works",
-      "published_at": "",
-      "duration_sec": 626,
-      "duration_bucket": "5-15m",
-      "format_bucket": "long",
-      "view_count": 257551,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/gsIR6Q4LR1U/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "a7uwdVpF_NE",
-      "channel_id": "UCja2jnO4XXv3WszxNIMwBIQ",
-      "channel_title": "Examrace (UPSC, NET, NCERT, ICSE ...)",
-      "title": "NCERT Class 7 Political Science / Polity / Civics Chapter 2: Role of the Government in Health",
-      "published_at": "",
-      "duration_sec": 891,
-      "duration_bucket": "5-15m",
-      "format_bucket": "long",
-      "view_count": 243514,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/a7uwdVpF_NE/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "mRBkudeneUk",
       "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
       "channel_title": "Concept Corridor",
@@ -1032,48 +990,6 @@
       }
     },
     {
-      "video_id": "u5LcL_EjvwQ",
-      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
-      "channel_title": "LearnoHub - Class 6,7,8",
-      "title": "Physical Quantities And Measurements Class 7 ICSE Physics | Selina Chapter 1 | Volume & Area #1",
-      "published_at": "",
-      "duration_sec": 4096,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 215509,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/u5LcL_EjvwQ/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "5yqOxFUuSWg",
-      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
-      "channel_title": "LearnoHub - Class 6,7,8",
-      "title": "Plant And Animal Tissues Class 7 ICSE Biology | Selina Chapter 1 | Kinds of  Plant Tissues #1",
-      "published_at": "",
-      "duration_sec": 4023,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 211298,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/5yqOxFUuSWg/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "JVSkEgFw_t0",
       "channel_id": "UCrC8mOqJQpoB7NuIMKIS6rQ",
       "channel_title": "StudyIQ IAS",
@@ -1123,48 +1039,6 @@
       }
     },
     {
-      "video_id": "64wZAwevcDI",
-      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
-      "channel_title": "LearnoHub - Class 6,7,8",
-      "title": "Atomic Structure Class 7 ICSE Chemistry | Selina Chapter 4 | Atom, Molecule, Atomicity, Questions",
-      "published_at": "",
-      "duration_sec": 1951,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 168380,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/64wZAwevcDI/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "tIqWuS-P3V0",
-      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
-      "channel_title": "LearnoHub - Class 6,7,8",
-      "title": "Language of Chemistry Class 7 Science ICSE | Selina Chapter 5 Evolution of Gas Chemistry",
-      "published_at": "",
-      "duration_sec": 3387,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 154093,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/tIqWuS-P3V0/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "7lgOaFJTlO4",
       "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
       "channel_title": "Concept Corridor",
@@ -1183,29 +1057,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/7lgOaFJTlO4/hqdefault.jpg",
       "chapter_slugs": [
         "nutrition_in_plants"
-      ],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "W6oVNztFZLc",
-      "channel_id": "UCkkZW3tGpBxsNAT5VAXWEYw",
-      "channel_title": "LearnoHub - Class 6,7,8",
-      "title": "Heat Class 7 ICSE Physics | Selina Chapter 5 | Temperature Scales & Effects of Heat #1",
-      "published_at": "",
-      "duration_sec": 3374,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 135806,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/W6oVNztFZLc/hqdefault.jpg",
-      "chapter_slugs": [
-        "heat"
       ],
       "comment_buckets": {},
       "transcript": {
@@ -1233,27 +1084,6 @@
       "chapter_slugs": [
         "forests_our_lifeline"
       ],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "z2FPq3VrHHs",
-      "channel_id": "UCxap7dQAoEdOT2HjpGsGWoQ",
-      "channel_title": "Concept Corridor",
-      "title": "The Rise Of Empire | Chapter 5 Part 1 | Class 7 Social Science | Exploring Society India and Beyond",
-      "published_at": "",
-      "duration_sec": 2640,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 108000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/z2FPq3VrHHs/hqdefault.jpg",
-      "chapter_slugs": [],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1470,27 +1300,6 @@
       "chapter_slugs": [
         "nutrition_in_animals"
       ],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "oSUbikN4d9Q",
-      "channel_id": "UCmgagjlXOka3jbkMbMfcR7w",
-      "channel_title": "PW Class 7",
-      "title": "Why Assam Floods Every Monsoon | Causes & Science Explained",
-      "published_at": "",
-      "duration_sec": 101,
-      "duration_bucket": "<5m",
-      "format_bucket": "micro",
-      "view_count": 6200,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/oSUbikN4d9Q/hqdefault.jpg",
-      "chapter_slugs": [],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"

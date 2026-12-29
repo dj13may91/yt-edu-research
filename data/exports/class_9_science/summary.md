@@ -1,13 +1,13 @@
 # Track Summary: `class_9_science`
 
-Exported at: 2026-12-29T07:34:05+00:00
+Exported at: 2026-12-29T07:34:23+00:00
 
 ## Overview
 - **Top channels:** 10
 - **Similar channels:** 15
-- **Videos:** 61 (`<30m`: 17, `30m-1h`: 15, `1h-2h`: 17, `>2h`: 12)
+- **Videos:** 44 (`<30m`: 9, `30m-1h`: 9, `1h-2h`: 15, `>2h`: 11)
 - **Comments stored:** 122 (`missing_or_request`: 49, `liked`: 43, `both`: 13, `other`: 17)
-- **Transcripts:** 0 ok, 0 no captions, 0 errors, 61 not fetched (~0 est. tokens total across full transcripts)
+- **Transcripts:** 0 ok, 0 no captions, 0 errors, 44 not fetched (~0 est. tokens total across full transcripts)
 
 ## Top Channels
 | Rank | Channel | Handle | Subscribers | Views | Score |
@@ -56,7 +56,7 @@ Exported at: 2026-12-29T07:34:05+00:00
 | `dRIKuLVW3-s` | EduMantra- By Motion | Is Matter Around Us Pure Class 9 Science / Full Chemistry Ch | 1h08m | 3,195,316 | missing | 0 |
 | `mEd1ebIR_34` | EduMantra- By Motion | GRAVITATION FULL CHAPTER // CLASS 9 CBSE SCIENCE // TARGET 9 | 58m33s | 3,181,861 | missing | 0 |
 | `HaFSKlgHBNo` | PW Class 9 - NEEV | Tissues In Action Full Chapter ONE SHOT / Class 9 / 2026-27  | 2h20m | 2,600,000 | missing | 0 |
-| `KP92aCpZyDM` | PW Class 9 - NEEV | Understanding Social Science Class 9th One Shot 🔥 / New SST  | 34m07s | 2,300,000 | missing | 0 |
 | `UW6PAdz5Ot8` | PW Class 9 - NEEV | Work, Energy & Simple Machines Full Chapter ONE SHOT / Class | 2h26m | 2,200,000 | missing | 0 |
 | `I88HoNMLPFA` | PW Class 9 - NEEV | Atomic Foundation of Matter Full Chapter ONE SHOT / Class 9  | 1h33m | 2,200,000 | missing | 0 |
 | `9EqMpY8wOxQ` | PW Class 9 - NEEV | Reproduction : How Life Continues Full Chapter ONE SHOT / Cl | 1h38m | 1,500,000 | missing | 0 |
+| `ggKG2nB2vEI` | Rakshak Sir Science | JOURNEY INSIDE THE ATOM / Full Chapter in ONE SHOT / Class 9 | 2h39m | 1,300,000 | missing | 0 |

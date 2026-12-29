@@ -1,13 +1,13 @@
 # Track Summary: `class_8_science`
 
-Exported at: 2026-12-29T07:34:06+00:00
+Exported at: 2026-12-29T07:34:24+00:00
 
 ## Overview
 - **Top channels:** 10
 - **Similar channels:** 15
-- **Videos:** 50 (`<30m`: 22, `30m-1h`: 10, `1h-2h`: 15, `>2h`: 3)
+- **Videos:** 39 (`<30m`: 17, `30m-1h`: 7, `1h-2h`: 13, `>2h`: 2)
 - **Comments stored:** 541 (`missing_or_request`: 126, `liked`: 258, `both`: 31, `other`: 126)
-- **Transcripts:** 0 ok, 0 no captions, 0 errors, 50 not fetched (~0 est. tokens total across full transcripts)
+- **Transcripts:** 0 ok, 0 no captions, 0 errors, 39 not fetched (~0 est. tokens total across full transcripts)
 
 ## Top Channels
 | Rank | Channel | Handle | Subscribers | Views | Score |

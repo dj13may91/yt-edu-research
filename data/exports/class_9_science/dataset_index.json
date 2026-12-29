@@ -1,15 +1,15 @@
 {
   "track_id": "class_9_science",
-  "exported_at": "2026-12-29T07:34:05+00:00",
+  "exported_at": "2026-12-29T07:34:23+00:00",
   "stats": {
     "top_channels": 10,
     "similar_channels": 15,
-    "videos": 61,
+    "videos": 44,
     "duration_buckets": {
-      "under_30m": 17,
-      "30m_to_1h": 15,
-      "1h_to_2h": 17,
-      "over_2h": 12
+      "under_30m": 9,
+      "30m_to_1h": 9,
+      "1h_to_2h": 15,
+      "over_2h": 11
     },
     "comments_total": 122,
     "comment_categories": {
@@ -21,7 +21,7 @@
     "transcripts_ok": 0,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
-    "transcripts_missing": 61,
+    "transcripts_missing": 44,
     "total_transcript_est_tokens": 0
   },
   "subtag_breakdown": {
@@ -42,9 +42,9 @@
   },
   "chapter_coverage": {
     "track_id": "class_9_science",
-    "total_videos": 61,
-    "mapped_videos": 40,
-    "unmapped_videos": 21,
+    "total_videos": 44,
+    "mapped_videos": 38,
+    "unmapped_videos": 6,
     "multi_chapter_videos": 1,
     "chapters": [
       {
@@ -193,10 +193,10 @@
       },
       {
         "chapter_slug": "motion",
-        "videos": 5,
+        "videos": 3,
         "captions_ok": 0,
         "no_captions": 0,
-        "total_views": 1223600,
+        "total_views": 1215100,
         "avg_views_per_day": null,
         "request_comments": 0,
         "top_subtags": {},
@@ -757,29 +757,6 @@
       }
     },
     {
-      "video_id": "KP92aCpZyDM",
-      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
-      "channel_title": "PW Class 9 - NEEV",
-      "title": "Understanding Social Science Class 9th One Shot 🔥 | New SST Book | New Syllabus 2026-27",
-      "published_at": "",
-      "duration_sec": 2047,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 2300000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/KP92aCpZyDM/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "UW6PAdz5Ot8",
       "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
       "channel_title": "PW Class 9 - NEEV",
@@ -986,78 +963,6 @@
       }
     },
     {
-      "video_id": "TjelIlE04dg",
-      "channel_id": "UCPqeXfZxstA5RzIP4OjuAKw",
-      "channel_title": "ICSE Wallah 9 & 10",
-      "title": "CURRENT ELECTRICITY - Full Chapter in 45 Min | ICSE Class 9 Physics | Mind Map Revision",
-      "published_at": "",
-      "duration_sec": 2638,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 142000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "full_chapter",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/TjelIlE04dg/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "uUEryElSqt4",
-      "channel_id": "UCPqeXfZxstA5RzIP4OjuAKw",
-      "channel_title": "ICSE Wallah 9 & 10",
-      "title": "SKELETON MOVEMENT AND LOCOMOTION Full Chapter in 60 Min | ICSE Class 9 Biology",
-      "published_at": "",
-      "duration_sec": 3004,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 136000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "full_chapter",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/uUEryElSqt4/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "x5XGlgKE5qg",
-      "channel_id": "UCPqeXfZxstA5RzIP4OjuAKw",
-      "channel_title": "ICSE Wallah 9 & 10",
-      "title": "NUTRITION - Full Chapter in 30 Min | ICSE Class 9 Biology",
-      "published_at": "",
-      "duration_sec": 1736,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 120000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "full_chapter",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/x5XGlgKE5qg/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "EtH5ZHRKCNE",
       "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
       "channel_title": "Vedantu CBSE 9th",
@@ -1104,30 +1009,6 @@
       }
     },
     {
-      "video_id": "QL0S01k9l8E",
-      "channel_id": "UCPqeXfZxstA5RzIP4OjuAKw",
-      "channel_title": "ICSE Wallah 9 & 10",
-      "title": "MAGNETISM - Full Chapter in 45 Min | ICSE Class 9 Physics | Mind Map Revision",
-      "published_at": "",
-      "duration_sec": 1774,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 102000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "full_chapter",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/QL0S01k9l8E/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "suPcg13_myw",
       "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
       "channel_title": "LearnoHub - Class 9,10",
@@ -1145,30 +1026,6 @@
       "chapter_slugs": [
         "tissues"
       ],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "ANeKqm44jro",
-      "channel_id": "UCPqeXfZxstA5RzIP4OjuAKw",
-      "channel_title": "ICSE Wallah 9 & 10",
-      "title": "ECONOMIC IMPORTANCE OF BACTERIA Full Chapter in 60 Min | ICSE Class 9 Biology",
-      "published_at": "",
-      "duration_sec": 3488,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 87000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "full_chapter",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/ANeKqm44jro/hqdefault.jpg",
-      "chapter_slugs": [],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1242,30 +1099,6 @@
       "chapter_slugs": [
         "structure_of_the_atom"
       ],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "jrowITIq8So",
-      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
-      "channel_title": "Vedantu- CBSE Topper",
-      "title": "From Ideas to Startups Complete Chapter in One Shot | Class 9 Social Science |NEW NCERT| Gunjan Mam ",
-      "published_at": "",
-      "duration_sec": 2961,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 19000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot",
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/jrowITIq8So/hqdefault.jpg",
-      "chapter_slugs": [],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1573,118 +1406,6 @@
       }
     },
     {
-      "video_id": "P6sKwG_Don4",
-      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
-      "channel_title": "LearnoHub - Class 9,10",
-      "title": "Motion in One Dimension ICSE Class 9 Physics Chapter 2 #1  | Some Terms Related to Motion| 2026-27",
-      "published_at": "",
-      "duration_sec": 6957,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 4600,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/P6sKwG_Don4/hqdefault.jpg",
-      "chapter_slugs": [
-        "motion"
-      ],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "NcOhY8XRgWM",
-      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
-      "channel_title": "LearnoHub - Class 9,10",
-      "title": "Measurements & Experimentation ICSE Class 9 Physics Chap 1| Measurement of Time & Simple Pendulum #4",
-      "published_at": "",
-      "duration_sec": 2131,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 4400,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/NcOhY8XRgWM/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "14wGUjmYWNc",
-      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
-      "channel_title": "LearnoHub - Class 9,10",
-      "title": "Motion in One Dimension ICSE Class 9 Physics Chapter 2 | Graphical Representation of Motion #2",
-      "published_at": "",
-      "duration_sec": 6457,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 3900,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/14wGUjmYWNc/hqdefault.jpg",
-      "chapter_slugs": [
-        "motion"
-      ],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "Sl1z-WW9_R4",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "Understanding Society: India & Beyond Book - Book Overview | Class 9 Social Science (Part 2) | CBSE",
-      "published_at": "",
-      "duration_sec": 297,
-      "duration_bucket": "<5m",
-      "format_bucket": "micro",
-      "view_count": 2700,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/Sl1z-WW9_R4/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "A-qnW5gDH_0",
-      "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
-      "channel_title": "Vedantu- CBSE Topper",
-      "title": "Complete Class 9 Social Science | New NCERT One Shot | Gunjan Ma'am",
-      "published_at": "",
-      "duration_sec": 13526,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 1300,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot",
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/A-qnW5gDH_0/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "OYwJrPrZgUw",
       "channel_id": "UCMY7ZvLB6-DnuSis_2s37_A",
       "channel_title": "Vedantu- CBSE Topper",
@@ -1755,48 +1476,6 @@
       }
     },
     {
-      "video_id": "0-jsBO-FDkg",
-      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
-      "channel_title": "Vedantu CBSE 9th",
-      "title": "🤪Pranav Master = Sheru Bhai Mode: ACTIVATED 🔥#shorts  #physics #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/0-jsBO-FDkg/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "J0xXiCSHZZM",
-      "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
-      "channel_title": "Vedantu CBSE 9th",
-      "title": "🔥Class 9th|Life On Earth|Social Science-02||Chapter-02|Pranav Pandey #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/J0xXiCSHZZM/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "5Zt6X9KV3BY",
       "channel_id": "UCTE39PG9dD_qkfjQ_Q18CAw",
       "channel_title": "Vedantu CBSE 9th",
@@ -1811,69 +1490,6 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/5Zt6X9KV3BY/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "CT01ElPl9wQ",
-      "channel_id": "UCVs9oKvZbUe0Mq9zBL62ZSw",
-      "channel_title": "PW Class 9 - NEEV",
-      "title": "First Science Class Of Project 45🔥 #project45 #akshaytyagi #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/CT01ElPl9wQ/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "IthJXH3le1I",
-      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
-      "channel_title": "LearnoHub - Class 9,10",
-      "title": "Why are bubbles spherical in shape? #science #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/IthJXH3le1I/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "aFqVy2d_jiA",
-      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
-      "channel_title": "LearnoHub - Class 9,10",
-      "title": "THE SCIENCE OF COOLING HOT TEA! #scienceshorts #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/aFqVy2d_jiA/hqdefault.jpg",
       "chapter_slugs": [],
       "comment_buckets": {},
       "transcript": {

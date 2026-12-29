@@ -1,15 +1,15 @@
 {
   "track_id": "class_8_science",
-  "exported_at": "2026-12-29T07:34:06+00:00",
+  "exported_at": "2026-12-29T07:34:24+00:00",
   "stats": {
     "top_channels": 10,
     "similar_channels": 15,
-    "videos": 50,
+    "videos": 39,
     "duration_buckets": {
-      "under_30m": 22,
-      "30m_to_1h": 10,
-      "1h_to_2h": 15,
-      "over_2h": 3
+      "under_30m": 17,
+      "30m_to_1h": 7,
+      "1h_to_2h": 13,
+      "over_2h": 2
     },
     "comments_total": 541,
     "comment_categories": {
@@ -21,7 +21,7 @@
     "transcripts_ok": 0,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
-    "transcripts_missing": 50,
+    "transcripts_missing": 39,
     "total_transcript_est_tokens": 0
   },
   "subtag_breakdown": {
@@ -42,9 +42,9 @@
   },
   "chapter_coverage": {
     "track_id": "class_8_science",
-    "total_videos": 50,
-    "mapped_videos": 31,
-    "unmapped_videos": 19,
+    "total_videos": 39,
+    "mapped_videos": 30,
+    "unmapped_videos": 9,
     "multi_chapter_videos": 0,
     "chapters": [
       {
@@ -81,7 +81,7 @@
       },
       {
         "chapter_slug": "light",
-        "videos": 5,
+        "videos": 4,
         "captions_ok": 0,
         "no_captions": 0,
         "total_views": 2834657,
@@ -1209,29 +1209,6 @@
       }
     },
     {
-      "video_id": "mTIu705zqds",
-      "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
-      "channel_title": "Next Toppers Juniors",
-      "title": "Class 8 Term II: Target 80/80🎯| Complete Chapterwise Analysis | Maths, Science, SST & English #cbse",
-      "published_at": "",
-      "duration_sec": 2499,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 108000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/mTIu705zqds/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "XQQf6S__vzg",
       "channel_id": "UCjr9QnTsglimmjCRkYP0n6Q",
       "channel_title": "Next Toppers Juniors",
@@ -1303,30 +1280,6 @@
       }
     },
     {
-      "video_id": "K0Qts6fN-Mo",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "World Geography: Some Glimpses - One Shot Revision | Class 8 Social Science (Part 2) | Ch 1 | CBSE",
-      "published_at": "",
-      "duration_sec": 5078,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 11000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/K0Qts6fN-Mo/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "Ed_WQtciIdI",
       "channel_id": "UCBLb17Bx4TI7AUYq1g0wqcQ",
       "channel_title": "EduRev Class 6 - 10",
@@ -1371,97 +1324,6 @@
       }
     },
     {
-      "video_id": "8s85UdX-U2I",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "India's Long Road to Independence - One Shot Revision | Class 8 Social Science (Part 2) | Chapter 2",
-      "published_at": "",
-      "duration_sec": 6210,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 5400,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/8s85UdX-U2I/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "yaDLyreUONA",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "World Geography: Some Glimpses - Multiple Choice Questions | Class 8 Social Science (Part 2) | Ch 1",
-      "published_at": "",
-      "duration_sec": 1388,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 5400,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/yaDLyreUONA/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "QtD-A7Vlrfo",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "World Geography: Some Glimpses - Most Important Questions | Class 8 Social Science (Part 2) | Ch 1 |",
-      "published_at": "",
-      "duration_sec": 2003,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 3700,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "important_questions"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/QtD-A7Vlrfo/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "Oc4Ihw1hxuw",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "World Geography: Some Glimpses - NCERT Solutions | Class 8 Social Science (Part 2) | Ch 1 | CBSE",
-      "published_at": "",
-      "duration_sec": 1988,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 3700,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "ncert_solutions"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/Oc4Ihw1hxuw/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "RDHXZ4HBdO4",
       "channel_id": "UCBLb17Bx4TI7AUYq1g0wqcQ",
       "channel_title": "EduRev Class 6 - 10",
@@ -1486,72 +1348,6 @@
       }
     },
     {
-      "video_id": "mDqt5X7GzYM",
-      "channel_id": "UCBLb17Bx4TI7AUYq1g0wqcQ",
-      "channel_title": "EduRev Class 6 - 10",
-      "title": "Class 8 Social Science Maha Marathon 🚀 | All Chapters in One Shot | NCERT Revision 2026-27",
-      "published_at": "",
-      "duration_sec": 8804,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 284,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot",
-        "revision"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/mDqt5X7GzYM/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "ID92Cx0blzw",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "Class 8 Social Science: World Geography Quick Summary | Oceans, Continents & Maps #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/ID92Cx0blzw/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "ReEdSbiEq-E",
-      "channel_id": "UC3HS6gQ79jjn4xHxogw0HiA",
-      "channel_title": "Magnet Brains",
-      "title": "Class 8 & 9 Social Science Strategy: Score Higher Marks | Magnet Brains #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/ReEdSbiEq-E/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "x_e4lhLO_bs",
       "channel_id": "UCBLb17Bx4TI7AUYq1g0wqcQ",
       "channel_title": "EduRev Class 6 - 10",
@@ -1567,50 +1363,6 @@
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/x_e4lhLO_bs/hqdefault.jpg",
       "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "meyDyODdMec",
-      "channel_id": "UCBLb17Bx4TI7AUYq1g0wqcQ",
-      "channel_title": "EduRev Class 6 - 10",
-      "title": "Dynamics of Population 🌍 | Class 8 Social Science | New NCERT #shorts #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/meyDyODdMec/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {},
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "gLVZggbO35g",
-      "channel_id": "UCBLb17Bx4TI7AUYq1g0wqcQ",
-      "channel_title": "EduRev Class 6 - 10",
-      "title": "Light Energy | Reflection, Refraction & More | Class 8 ICSE Physics #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/gLVZggbO35g/hqdefault.jpg",
-      "chapter_slugs": [
-        "light"
-      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"

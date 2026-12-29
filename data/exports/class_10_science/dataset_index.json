@@ -1,40 +1,40 @@
 {
   "track_id": "class_10_science",
-  "exported_at": "2026-12-29T07:34:04+00:00",
+  "exported_at": "2026-12-29T07:34:22+00:00",
   "stats": {
     "top_channels": 10,
     "similar_channels": 15,
-    "videos": 78,
+    "videos": 67,
     "duration_buckets": {
-      "under_30m": 43,
-      "30m_to_1h": 5,
-      "1h_to_2h": 14,
+      "under_30m": 38,
+      "30m_to_1h": 3,
+      "1h_to_2h": 10,
       "over_2h": 16
     },
-    "comments_total": 2622,
+    "comments_total": 2227,
     "comment_categories": {
-      "missing_or_request": 600,
-      "liked": 1231,
-      "both": 170,
-      "other": 621
+      "missing_or_request": 523,
+      "liked": 1047,
+      "both": 144,
+      "other": 513
     },
     "transcripts_ok": 0,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
-    "transcripts_missing": 78,
+    "transcripts_missing": 67,
     "total_transcript_est_tokens": 0
   },
   "subtag_breakdown": {
     "track_id": "class_10_science",
-    "total_request_comments": 770,
-    "untagged_request_comments": 434,
+    "total_request_comments": 667,
+    "untagged_request_comments": 382,
     "subtags": {
-      "concept_confusion": 126,
-      "notes_pdf_request": 113,
-      "missing_example_or_pyq": 49,
+      "concept_confusion": 102,
+      "notes_pdf_request": 98,
+      "missing_example_or_pyq": 41,
       "mistake_or_error": 23,
-      "syllabus_mismatch": 15,
-      "next_part": 12,
+      "syllabus_mismatch": 14,
+      "next_part": 7,
       "quality_issue": 7,
       "pacing_too_fast": 0,
       "pacing_too_slow": 0
@@ -42,9 +42,9 @@
   },
   "chapter_coverage": {
     "track_id": "class_10_science",
-    "total_videos": 78,
+    "total_videos": 67,
     "mapped_videos": 44,
-    "unmapped_videos": 34,
+    "unmapped_videos": 23,
     "multi_chapter_videos": 3,
     "chapters": [
       {
@@ -1074,34 +1074,6 @@
       }
     },
     {
-      "video_id": "9helgrVM93Q",
-      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
-      "channel_title": "Physics Wallah Foundation",
-      "title": "Power Sharing One Shot: FULL CHAPTER | Warrior 2026 | Class 10 Political Science Chapter 1",
-      "published_at": "",
-      "duration_sec": 3992,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 1100000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot",
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/9helgrVM93Q/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 7,
-        "liked": 35,
-        "missing_or_request": 8
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "-b7TM5f2Xvs",
       "channel_id": "UCGi2Q4YyKiJFiBOx4cGXsgw",
       "channel_title": "Science and Fun Education ",
@@ -1126,33 +1098,6 @@
         "liked": 32,
         "missing_or_request": 13,
         "other": 1
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "CRq6hcxy0RE",
-      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
-      "channel_title": "Physics Wallah Foundation",
-      "title": "Gender, Religion and Caste One Shot | Warrior 2026 | Class 10 Political Science Chapter 3",
-      "published_at": "",
-      "duration_sec": 3592,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 1000000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/CRq6hcxy0RE/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 2,
-        "liked": 35,
-        "missing_or_request": 13
       },
       "transcript": {
         "status": "missing"
@@ -1208,61 +1153,6 @@
         "liked": 23,
         "missing_or_request": 4,
         "other": 21
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "B_Gs1wyg6zw",
-      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
-      "channel_title": "Physics Wallah Foundation",
-      "title": "Federalism One Shot: FULL CHAPTER | Warrior 2026 | Class 10 Political Science Chapter 2",
-      "published_at": "",
-      "duration_sec": 4508,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 924000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot",
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/B_Gs1wyg6zw/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 4,
-        "liked": 40,
-        "missing_or_request": 6
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "w11-LcGoy5U",
-      "channel_id": "UCphU2bAGmw304CFAzy0Enuw",
-      "channel_title": "Physics Wallah Foundation",
-      "title": "Political Parties One Shot | Warrior 2026 | Class 10 Political Science Chapter 4",
-      "published_at": "",
-      "duration_sec": 3598,
-      "duration_bucket": "30-60m",
-      "format_bucket": "long",
-      "view_count": 922000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "one_shot"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/w11-LcGoy5U/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 2,
-        "liked": 39,
-        "missing_or_request": 9
       },
       "transcript": {
         "status": "missing"
@@ -1515,33 +1405,6 @@
         "liked": 16,
         "missing_or_request": 4,
         "other": 11
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "j3vcxbBTccs",
-      "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
-      "channel_title": "Grade booster",
-      "title": "The Rise of Nationalism in Europe | Full Chapter Animation | Class 10 Social Science@Grade booster",
-      "published_at": "",
-      "duration_sec": 1703,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 51000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [
-        "full_chapter"
-      ],
-      "thumbnail_url": "https://i.ytimg.com/vi/j3vcxbBTccs/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 10,
-        "missing_or_request": 5,
-        "other": 10
       },
       "transcript": {
         "status": "missing"
@@ -1881,58 +1744,6 @@
       }
     },
     {
-      "video_id": "XbVactoKY6c",
-      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
-      "channel_title": "LearnoHub - Class 9,10",
-      "title": "Force Class 10 ICSE Physics Chapter 1 | Moment of Force and Equilibrium  2026-27 | Roshni Mam",
-      "published_at": "",
-      "duration_sec": 6615,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 4000,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/XbVactoKY6c/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 5,
-        "liked": 6,
-        "missing_or_request": 16,
-        "other": 4
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "MoYXO6T_i6E",
-      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
-      "channel_title": "LearnoHub - Class 9,10",
-      "title": "Work Energy and Power Class 10 ICSE Physics Chapter 2 Part-1 | Boards 2026-27 | Roshni Mam",
-      "published_at": "",
-      "duration_sec": 5981,
-      "duration_bucket": "1h+",
-      "format_bucket": "long",
-      "view_count": 2900,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/MoYXO6T_i6E/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 1,
-        "liked": 2,
-        "missing_or_request": 12,
-        "other": 6
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
       "video_id": "nidpnJXmOss",
       "channel_id": "UCj1KaZtIXFBdc35sAVZzbLQ",
       "channel_title": "Grade booster",
@@ -2012,32 +1823,6 @@
       ],
       "comment_buckets": {
         "other": 2
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "FQEmRZ8wxuU",
-      "channel_id": "UCWtKeCH3qnbq6GZpDiqgsKg",
-      "channel_title": "LearnoHub - Class 9,10",
-      "title": "Force Class 10 ICSE Physics Chapter 1 | Centre of Gravity 2026-27 | Roshni Mam",
-      "published_at": "",
-      "duration_sec": 1763,
-      "duration_bucket": "15-30m",
-      "format_bucket": "long",
-      "view_count": 1900,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/FQEmRZ8wxuU/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "both": 5,
-        "liked": 4,
-        "missing_or_request": 6,
-        "other": 5
       },
       "transcript": {
         "status": "missing"
@@ -2425,79 +2210,6 @@
       "comment_buckets": {
         "liked": 25,
         "missing_or_request": 5,
-        "other": 20
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "RGvdynbySo4",
-      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
-      "channel_title": "PW Class 10 - UDAAN",
-      "title": "Biology First Class of Project 45🔥 #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/RGvdynbySo4/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 2,
-        "other": 38
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "BDDEPh9c7E4",
-      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
-      "channel_title": "PW Class 10 - UDAAN",
-      "title": "Project 45 First Chemistry Class💀🔥 #sunilbhaiya #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/BDDEPh9c7E4/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 8,
-        "other": 25
-      },
-      "transcript": {
-        "status": "missing"
-      }
-    },
-    {
-      "video_id": "jDauFJiy7_A",
-      "channel_id": "UCYlQPz_ONrXppNXZ89P3zyQ",
-      "channel_title": "PW Class 10 - UDAAN",
-      "title": "Science OG TRIO 🔥💀 #shorts",
-      "published_at": "",
-      "duration_sec": 45,
-      "duration_bucket": "<5m",
-      "format_bucket": "short",
-      "view_count": 0,
-      "views_per_day": null,
-      "like_count": 0,
-      "comment_count": 0,
-      "title_patterns": [],
-      "thumbnail_url": "https://i.ytimg.com/vi/jDauFJiy7_A/hqdefault.jpg",
-      "chapter_slugs": [],
-      "comment_buckets": {
-        "liked": 3,
-        "missing_or_request": 2,
         "other": 20
       },
       "transcript": {
