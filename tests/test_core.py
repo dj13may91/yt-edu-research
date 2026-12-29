@@ -903,6 +903,26 @@ class PhysicsTrackConfigTests(unittest.TestCase):
         self.assertFalse(matches_track("Class 10 Life Processes NCERT Biology", g10, s10, o10))
         self.assertFalse(matches_track("Score 80/80 CRISP BIOLOGY One Shot Class 10th PhysicsWallah", g10, s10, o10))
 
+class ScienceTrackConfigTests(unittest.TestCase):
+    def test_science_tracks_and_filters(self):
+        import re
+        from src.discover import matches_track
+        cfg_path = Path(__file__).resolve().parent.parent / "config" / "tracks.yaml"
+        chap_path = Path(__file__).resolve().parent.parent / "config" / "chapters.yaml"
+        cfg = yaml.safe_load(cfg_path.read_text(encoding="utf-8"))["tracks"]
+        chap_cfg = yaml.safe_load(chap_path.read_text(encoding="utf-8"))["tracks"]
+        for c in (10, 9, 8, 7):
+            tid = f"class_{c}_science"
+            self.assertIn(tid, cfg)
+            self.assertIn(tid, chap_cfg)
+            t = cfg[tid]
+            g = [re.compile(p, re.I) for p in t["grade_patterns"]]
+            s = [re.compile(p, re.I) for p in t["subject_patterns"]]
+            o = [re.compile(p, re.I) for p in t["other_grade_patterns"]]
+            self.assertTrue(matches_track(f"Class {c} Science Full Chapter NCERT One Shot", g, s, o))
+            self.assertFalse(matches_track(f"Class {c} Maths by Physics Wallah", g, s, o))
+            self.assertFalse(matches_track(f"Class {c} NCERT History SST One Shot", g, s, o))
+
 
 if __name__ == "__main__":
     unittest.main()

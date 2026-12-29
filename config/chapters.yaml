@@ -393,4 +393,239 @@ tracks:
         queries:
           - "Class 10 Physics Magnetic Effects of Electric Current one shot"
 
+  class_9_science:
+    chapters:
+      - slug: matter_in_our_surroundings
+        title: Matter in Our Surroundings
+        ncert_chapter_no: 1
+        match_patterns: ["matter\\s*in\\s*our\\s*surroundings", "states\\s*of\\s*matter", "evaporation", "latent\\s*heat", "sublimation", "kelvin", "celsius"]
+        queries:
+          - "Class 9 Science Matter in Our Surroundings one shot"
+      - slug: is_matter_around_us_pure
+        title: Is Matter Around Us Pure?
+        ncert_chapter_no: 2
+        match_patterns: ["is\\s*matter\\s*around\\s*us\\s*pure", "pure\\s*substance", "colloid", "suspension", "tyndall", "homogeneous", "heterogeneous", "distillation", "chromatography"]
+        queries:
+          - "Class 9 Science Is Matter Around Us Pure one shot"
+      - slug: atoms_and_molecules
+        title: Atoms and Molecules
+        ncert_chapter_no: 3
+        match_patterns: ["atoms?\\s*and\\s*molecules?", "mole\\s*concept", "avogadro", "valency", "atomic\\s*mass", "molecular\\s*mass", "law\\s*of\\s*conservation\\s*of\\s*mass", "constant\\s*proportions"]
+        queries:
+          - "Class 9 Science Atoms and Molecules one shot"
+      - slug: structure_of_the_atom
+        title: Structure of the Atom
+        ncert_chapter_no: 4
+        match_patterns: ["structure\\s*of\\s*(the\\s*)?atom", "rutherford", "bohr", "isotopes?", "isobars?", "thomson", "electron", "proton", "neutron", "atomic\\s*number"]
+        queries:
+          - "Class 9 Science Structure of the Atom one shot"
+      - slug: fundamental_unit_of_life
+        title: The Fundamental Unit of Life
+        ncert_chapter_no: 5
+        match_patterns: ["fundamental\\s*unit\\s*of\\s*life", "\\bcell\\b", "mitochondria", "lysosome", "golgi", "nucleus", "osmosis", "endoplasmic", "plastid", "vacuole", "mitosis", "meiosis"]
+        queries:
+          - "Class 9 Science Fundamental Unit of Life one shot"
+      - slug: tissues
+        title: Tissues
+        ncert_chapter_no: 6
+        match_patterns: ["\\btissues?\\b", "meristematic", "parenchyma", "collenchyma", "sclerenchyma", "xylem", "phloem", "epithelial", "connective", "muscular", "nervous\\s*tissue"]
+        queries:
+          - "Class 9 Science Tissues one shot"
+      - slug: motion
+        title: Motion
+        ncert_chapter_no: 7
+        match_patterns: ["describing\\s*motion", "\\bmotion\\b", "displacement", "velocity", "acceleration", "equations\\s*of\\s*motion", "distance[- ]?time", "velocity[- ]?time", "uniform\\s*circular"]
+        queries:
+          - "Class 9 Science Motion one shot"
+      - slug: force_and_laws_of_motion
+        title: Force and Laws of Motion
+        ncert_chapter_no: 8
+        match_patterns: ["how\\s*force\\s*affects\\s*motion", "laws\\s*of\\s*motion", "newton", "inertia", "momentum", "impulse", "conservation\\s*of\\s*momentum"]
+        queries:
+          - "Class 9 Science Force and Laws of Motion one shot"
+      - slug: gravitation
+        title: Gravitation
+        ncert_chapter_no: 9
+        match_patterns: ["gravitation", "gravity", "free\\s*fall", "mass\\s*and\\s*weight", "thrust", "buoyancy", "archimedes", "relative\\s*density"]
+        queries:
+          - "Class 9 Science Gravitation one shot"
+      - slug: work_and_energy
+        title: Work and Energy
+        ncert_chapter_no: 10
+        match_patterns: ["simple\\s*machines", "work\\s*and\\s*energy", "kinetic\\s*energy", "potential\\s*energy", "conservation\\s*of\\s*energy", "\\bpower\\b", "joule", "watt"]
+        queries:
+          - "Class 9 Science Work and Energy one shot"
+      - slug: sound
+        title: Sound
+        ncert_chapter_no: 11
+        match_patterns: ["\\bsound\\b", "wavelength", "amplitude", "frequency", "echo", "reverberation", "ultrasound", "sonar", "longitudinal"]
+        queries:
+          - "Class 9 Science Sound one shot"
+      - slug: improvement_in_food_resources
+        title: Improvement in Food Resources
+        ncert_chapter_no: 12
+        match_patterns: ["improvement\\s*in\\s*food", "food\\s*resources", "kharif", "rabi", "cropping\\s*pattern", "poultry", "animal\\s*husbandry", "apiculture", "pisciculture", "manure", "fertilis"]
+        queries:
+          - "Class 9 Science Improvement in Food Resources one shot"
 
+  class_8_science:
+    chapters:
+      - slug: crop_production_and_management
+        title: Crop Production and Management
+        ncert_chapter_no: 1
+        match_patterns: ["crop\\s*production", "kharif", "rabi", "irrigation", "harvesting", "manure", "fertilis", "sowing", "weeding"]
+        queries:
+          - "Class 8 Science Crop Production and Management one shot"
+      - slug: microorganisms_friend_and_foe
+        title: Microorganisms Friend and Foe
+        ncert_chapter_no: 2
+        match_patterns: ["microorganisms?", "microbes?", "invisible\\s*living\\s*world", "bacteria", "fungi", "protozoa", "vaccine", "antibiotic", "pasteuri", "fermentation", "nitrogen\\s*fixation"]
+        queries:
+          - "Class 8 Science Microorganisms Friend and Foe one shot"
+      - slug: coal_and_petroleum
+        title: Coal and Petroleum
+        ncert_chapter_no: 3
+        match_patterns: ["coal\\s*and\\s*petroleum", "fossil\\s*fuel", "natural\\s*gas", "cng", "coke", "coal\\s*tar", "exhaustible", "petroleum"]
+        queries:
+          - "Class 8 Science Coal and Petroleum one shot"
+      - slug: combustion_and_flame
+        title: Combustion and Flame
+        ncert_chapter_no: 4
+        match_patterns: ["combustion\\s*and\\s*flame", "ignition\\s*temperature", "calorific\\s*value", "fire\\s*extinguisher", "inflammable", "zones\\s*of\\s*(a\\s*)?flame"]
+        queries:
+          - "Class 8 Science Combustion and Flame one shot"
+      - slug: conservation_of_plants_and_animals
+        title: Conservation of Plants and Animals
+        ncert_chapter_no: 5
+        match_patterns: ["conservation\\s*of\\s*plants", "deforestation", "biodiversity", "biosphere\\s*reserve", "wildlife\\s*sanctuary", "national\\s*park", "red\\s*data\\s*book", "endemic", "migration"]
+        queries:
+          - "Class 8 Science Conservation of Plants and Animals one shot"
+      - slug: reproduction_in_animals
+        title: Reproduction in Animals
+        ncert_chapter_no: 6
+        match_patterns: ["reproduction\\s*in\\s*animals", "oviparous", "viviparous", "metamorphosis", "asexual", "binary\\s*fission", "budding", "zygote", "embryo", "ivf"]
+        queries:
+          - "Class 8 Science Reproduction in Animals one shot"
+      - slug: reaching_the_age_of_adolescence
+        title: Reaching the Age of Adolescence
+        ncert_chapter_no: 7
+        match_patterns: ["adolescence", "puberty", "endocrine", "hormones?", "thyroid", "insulin", "adrenaline", "pituitary", "menstrua", "adam'?s\\s*apple"]
+        queries:
+          - "Class 8 Science Reaching the Age of Adolescence one shot"
+      - slug: force_and_pressure
+        title: Force and Pressure
+        ncert_chapter_no: 8
+        match_patterns: ["exploring\\s*forces", "pressure,?\\s*winds", "cyclone", "force\\s*and\\s*pressure", "atmospheric\\s*pressure", "electrostatic\\s*force", "muscular\\s*force", "contact\\s*force"]
+        queries:
+          - "Class 8 Science Force and Pressure one shot"
+      - slug: friction
+        title: Friction
+        ncert_chapter_no: 9
+        match_patterns: ["friction", "static\\s*friction", "sliding\\s*friction", "rolling\\s*friction", "fluid\\s*friction", "drag", "lubricant"]
+        queries:
+          - "Class 8 Science Friction one shot"
+      - slug: sound
+        title: Sound
+        ncert_chapter_no: 10
+        match_patterns: ["\\bsound\\b", "vibration", "amplitude", "frequency", "hertz", "pitch", "loudness", "noise\\s*pollution", "larynx", "eardrum"]
+        queries:
+          - "Class 8 Science Sound one shot"
+      - slug: chemical_effects_electric_current
+        title: Chemical Effects of Electric Current
+        ncert_chapter_no: 11
+        match_patterns: ["chemical\\s*effects", "electroplat", "electroly", "conductor", "insulator", "(?-i:\\bLEDs?\\b)", "light\\s*emitting\\s*diode"]
+        queries:
+          - "Class 8 Science Chemical Effects of Electric Current one shot"
+      - slug: some_natural_phenomena
+        title: Some Natural Phenomena
+        ncert_chapter_no: 12
+        match_patterns: ["natural\\s*phenomena", "lightning", "earthquake", "seismograph", "richter", "earthing", "electroscope", "electric\\s*charge"]
+        queries:
+          - "Class 8 Science Some Natural Phenomena one shot"
+      - slug: light
+        title: Light
+        ncert_chapter_no: 13
+        match_patterns: ["\\blight\\b", "laws\\s*of\\s*reflection", "kaleidoscope", "multiple\\s*reflection", "human\\s*eye", "braille"]
+        queries:
+          - "Class 8 Science Light one shot"
+
+  class_7_science:
+    chapters:
+      - slug: nutrition_in_plants
+        title: Nutrition in Plants
+        ncert_chapter_no: 1
+        match_patterns: ["nutrition\\s*in\\s*plants", "life\\s*processes\\s*in\\s*plants", "photosynthesis", "stomata", "autotroph", "heterotroph", "parasitic", "saprotroph", "symbio", "rhizobium"]
+        queries:
+          - "Class 7 Science Nutrition in Plants one shot"
+      - slug: nutrition_in_animals
+        title: Nutrition in Animals
+        ncert_chapter_no: 2
+        match_patterns: ["nutrition\\s*in\\s*animals", "life\\s*processes\\s*in\\s*animals", "digestion", "alimentary\\s*canal", "ruminant", "amoeba", "villi", "bile", "oesophagus"]
+        queries:
+          - "Class 7 Science Nutrition in Animals one shot"
+      - slug: heat
+        title: Heat
+        ncert_chapter_no: 3
+        match_patterns: ["heat\\s*transfer", "\\bheat\\b", "thermometer", "conduction", "convection", "radiation", "sea\\s*breeze", "land\\s*breeze", "conductor", "insulator"]
+        queries:
+          - "Class 7 Science Heat one shot"
+      - slug: acids_bases_and_salts
+        title: Acids, Bases and Salts
+        ncert_chapter_no: 4
+        match_patterns: ["\\bacids?\\b", "\\bbases?\\b", "\\bsalts?\\b", "litmus", "turmeric", "china\\s*rose", "neutralisation", "neutralization", "indicator"]
+        queries:
+          - "Class 7 Science Acids Bases and Salts one shot"
+      - slug: physical_and_chemical_changes
+        title: Physical and Chemical Changes
+        ncert_chapter_no: 5
+        match_patterns: ["physical\\s*and\\s*chemical", "changes\\s*around\\s*us", "rusting", "galvani", "crystallis", "chemical\\s*change", "physical\\s*change"]
+        queries:
+          - "Class 7 Science Physical and Chemical Changes one shot"
+      - slug: respiration_in_organisms
+        title: Respiration in Organisms
+        ncert_chapter_no: 6
+        match_patterns: ["respiration\\s*in\\s*organisms", "aerobic", "anaerobic", "breathing", "diaphragm", "spiracle", "trachea", "gills", "lactic\\s*acid"]
+        queries:
+          - "Class 7 Science Respiration in Organisms one shot"
+      - slug: transportation_in_animals_and_plants
+        title: Transportation in Animals and Plants
+        ncert_chapter_no: 7
+        match_patterns: ["transportation\\s*in\\s*animals", "circulatory", "haemoglobin", "arteries", "veins", "capillaries", "nephron", "excretion", "xylem", "phloem", "transpiration"]
+        queries:
+          - "Class 7 Science Transportation in Animals and Plants one shot"
+      - slug: reproduction_in_plants
+        title: Reproduction in Plants
+        ncert_chapter_no: 8
+        match_patterns: ["reproduction\\s*in\\s*plants", "vegetative\\s*propagation", "budding", "fragmentation", "spore\\s*formation", "pollination", "seed\\s*dispersal", "fertilis"]
+        queries:
+          - "Class 7 Science Reproduction in Plants one shot"
+      - slug: motion_and_time
+        title: Motion and Time
+        ncert_chapter_no: 9
+        match_patterns: ["motion\\s*and\\s*time", "pendulum", "\\bspeed\\b", "distance[- ]?time\\s*graph"]
+        queries:
+          - "Class 7 Science Motion and Time one shot"
+      - slug: electric_current_and_effects
+        title: Electric Current and Its Effects
+        ncert_chapter_no: 10
+        match_patterns: ["electric\\s*current", "circuit", "electromagnet", "electric\\s*bell", "heating\\s*effect", "\\bfuse\\b", "mcb"]
+        queries:
+          - "Class 7 Science Electric Current and its Effects one shot"
+      - slug: light
+        title: Light
+        ncert_chapter_no: 11
+        match_patterns: ["\\blight\\b", "concave\\s*mirror", "convex\\s*mirror", "concave\\s*lens", "convex\\s*lens", "virtual\\s*image", "real\\s*image", "newton'?s\\s*disc"]
+        queries:
+          - "Class 7 Science Light one shot"
+      - slug: forests_our_lifeline
+        title: Forests Our Lifeline
+        ncert_chapter_no: 12
+        match_patterns: ["forests?\\s*our\\s*lifeline", "canopy", "understorey", "decomposers?", "humus", "food\\s*chain", "afforestation"]
+        queries:
+          - "Class 7 Science Forests Our Lifeline one shot"
+      - slug: wastewater_story
+        title: Wastewater Story
+        ncert_chapter_no: 13
+        match_patterns: ["wastewater", "sewage", "sewerage", "wwtp", "sludge", "biogas", "sanitation", "septic\\s*tank"]
+        queries:
+          - "Class 7 Science Wastewater Story one shot"

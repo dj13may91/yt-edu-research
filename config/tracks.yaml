@@ -336,3 +336,174 @@ tracks:
     comments_fetch_pool: 150
     transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
     chunk_minutes: 10
+
+  class_10_science:
+    queries:
+      - "Class 10 Science NCERT full chapter"
+      - "Class 10 Science CBSE one shot"
+      - "Class 10 Science Chemistry one shot"
+      - "Class 10 Science Biology one shot"
+      - "Class 10 Science Physics one shot"
+    grade_patterns:
+      - "class\\s*[-]?\\s*10\\b"
+      - "\\b10th\\b"
+      - "\\bclass\\s*x\\b"
+    subject_patterns:
+      - "\\bscience\\b"
+      - "physics(?!\\s*wallah)"
+      - "\\bchemistry\\b"
+      - "\\bbiology\\b"
+      - "chemical\\s*reaction"
+      - "acids?[, ]+bases?"
+      - "metals?\\s*and\\s*non[- ]?metals?"
+      - "carbon\\s*and\\s*its\\s*compounds?"
+      - "life\\s*process"
+      - "control\\s*and\\s*coordination"
+      - "organisms?\\s*reproduce"
+      - "heredity"
+      - "electricity"
+      - "magnetic\\s*effects?"
+      - "human\\s*eye"
+      - "our\\s*environment"
+    other_grade_patterns:
+      - "class\\s*[-]?\\s*(6|7|8|9|11|12)\\b"
+      - "\\b(6|7|8|9|11|12)th\\b"
+    seed_channels: []
+    top_channels: 10
+    similar_channels_limit: 15
+    videos_per_channel: 10
+    shorts_per_channel: 3
+    micro_per_channel: 3
+    max_uploads_scan: 120
+    min_duration_sec: 300
+    top_comments: 50
+    comments_fetch_pool: 150
+    transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
+    chunk_minutes: 10
+
+  class_9_science:
+    queries:
+      - "Class 9 Science NCERT full chapter"
+      - "Class 9 Science CBSE one shot"
+      - "Class 9 Science Chemistry one shot"
+      - "Class 9 Science Biology one shot"
+      - "Class 9 Science Physics one shot"
+    grade_patterns:
+      - "class\\s*[-]?\\s*9\\b"
+      - "\\b9th\\b"
+      - "\\bclass\\s*ix\\b"
+    subject_patterns:
+      - "\\bscience\\b"
+      - "physics(?!\\s*wallah)"
+      - "\\bchemistry\\b"
+      - "\\bbiology\\b"
+      - "matter\\s*in\\s*our\\s*surroundings"
+      - "atoms?\\s*and\\s*molecules?"
+      - "structure\\s*of\\s*(the\\s*)?atom"
+      - "fundamental\\s*unit\\s*of\\s*life"
+      - "\\btissues?\\b"
+      - "gravitation"
+      - "laws?\\s*of\\s*motion"
+      - "work\\s*and\\s*energy"
+      - "improvement\\s*in\\s*food"
+    other_grade_patterns:
+      - "class\\s*[-]?\\s*(5|6|7|8|10|11|12)\\b"
+      - "\\b(5|6|7|8|10|11|12)th\\b"
+    seed_channels: []
+    top_channels: 10
+    similar_channels_limit: 15
+    videos_per_channel: 10
+    shorts_per_channel: 3
+    micro_per_channel: 3
+    max_uploads_scan: 120
+    min_duration_sec: 300
+    top_comments: 50
+    comments_fetch_pool: 150
+    transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
+    chunk_minutes: 10
+
+  class_8_science:
+    queries:
+      - "Class 8 Science NCERT full chapter"
+      - "Class 8 Science CBSE one shot"
+      - "Class 8 Science Curiosity one shot"
+      - "Class 8 Science Biology Chemistry"
+      - "Class 8 Science Physics one shot"
+    grade_patterns:
+      - "class\\s*[-]?\\s*8\\b"
+      - "\\b8th\\b"
+      - "\\bclass\\s*viii\\b"
+    subject_patterns:
+      - "\\bscience\\b"
+      - "physics(?!\\s*wallah)"
+      - "\\bchemistry\\b"
+      - "\\bbiology\\b"
+      - "crop\\s*production"
+      - "microorganisms?"
+      - "coal\\s*and\\s*petroleum"
+      - "combustion\\s*and\\s*flame"
+      - "conservation\\s*of\\s*plants"
+      - "reproduction\\s*in\\s*animals"
+      - "adolescence"
+      - "force\\s*and\\s*pressure"
+      - "friction"
+      - "chemical\\s*effects"
+      - "natural\\s*phenomena"
+    other_grade_patterns:
+      - "class\\s*[-]?\\s*(5|6|7|9|10|11|12)\\b"
+      - "\\b(5|6|7|9|10|11|12)th\\b"
+    seed_channels: []
+    top_channels: 10
+    similar_channels_limit: 15
+    videos_per_channel: 10
+    shorts_per_channel: 3
+    micro_per_channel: 3
+    max_uploads_scan: 120
+    min_duration_sec: 300
+    top_comments: 50
+    comments_fetch_pool: 150
+    transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
+    chunk_minutes: 10
+
+  class_7_science:
+    queries:
+      - "Class 7 Science NCERT full chapter"
+      - "Class 7 Science CBSE one shot"
+      - "Class 7 Science Curiosity one shot"
+      - "Class 7 Science Biology Chemistry"
+      - "Class 7 Science Physics one shot"
+    grade_patterns:
+      - "class\\s*[-]?\\s*7\\b"
+      - "\\b7th\\b"
+      - "\\bclass\\s*vii\\b"
+    subject_patterns:
+      - "\\bscience\\b"
+      - "physics(?!\\s*wallah)"
+      - "\\bchemistry\\b"
+      - "\\bbiology\\b"
+      - "nutrition\\s*in\\s*plants"
+      - "nutrition\\s*in\\s*animals"
+      - "acids?[, ]+bases?"
+      - "physical\\s*and\\s*chemical"
+      - "respiration\\s*in\\s*organisms"
+      - "transportation\\s*in\\s*animals"
+      - "reproduction\\s*in\\s*plants"
+      - "motion\\s*and\\s*time"
+      - "electric\\s*current"
+      - "forests?\\s*our\\s*lifeline"
+      - "wastewater"
+    other_grade_patterns:
+      - "class\\s*[-]?\\s*(5|6|8|9|10|11|12)\\b"
+      - "\\b(5|6|8|9|10|11|12)th\\b"
+    seed_channels: []
+    top_channels: 10
+    similar_channels_limit: 15
+    videos_per_channel: 10
+    shorts_per_channel: 3
+    micro_per_channel: 3
+    max_uploads_scan: 120
+    min_duration_sec: 300
+    top_comments: 50
+    comments_fetch_pool: 150
+    transcript_langs: ["en", "en-IN", "hi", "hi-IN"]
+    chunk_minutes: 10
