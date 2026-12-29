@@ -15,6 +15,7 @@ Outputs:
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import json
 import logging
 import re
@@ -172,10 +173,46 @@ def match_chapter_slugs(text: str, compiled_patterns: List[Tuple[str, List[re.Pa
     return matched
 
 
+def _fetch_playlist_videos(pid: str, timeout_sec: int) -> List[Dict[str, Any]]:
+    pl_url = f"https://www.youtube.com/playlist?list={pid}"
+    videos: List[Dict[str, Any]] = []
+    try:
+        vproc = subprocess.run(
+            ["yt-dlp", "--flat-playlist", "--dump-single-json", pl_url],
+            capture_output=True,
+            text=True,
+            timeout=timeout_sec,
+            check=False,
+        )
+    except subprocess.TimeoutExpired:
+        logger.warning("Timed out fetching playlist %s after %ss", pid, timeout_sec)
+        return videos
+    if vproc.returncode == 0 and vproc.stdout.strip():
+        try:
+            pl_data = json.loads(vproc.stdout)
+            for ve in pl_data.get("entries") or []:
+                vid = str(ve.get("id") or "").strip()
+                vtitle = str(ve.get("title") or "").strip()
+                if not vid or not vtitle or vtitle in {"[Deleted video]", "[Private video]"}:
+                    continue
+                dur = ve.get("duration")
+                videos.append(
+                    {
+                        "video_id": vid,
+                        "title": vtitle,
+                        "duration_sec": int(dur) if isinstance(dur, (int, float)) else None,
+                    }
+                )
+        except json.JSONDecodeError:
+            logger.warning("Could not parse yt-dlp JSON for playlist %s", pid)
+    return videos
+
+
 def sync_channel_playlists(
     channel_handle: str = "@motionpadhai",
     output_path: str | Path = "data/channel_playlists.json",
     timeout_sec: int = 60,
+    max_workers: int = 4,
 ) -> Dict[str, Any]:
     """Fetch public playlists and their video titles for a YouTube handle with 0 API quota via yt-dlp."""
     handle = channel_handle.strip()
@@ -202,48 +239,43 @@ def sync_channel_playlists(
     channel_title = root.get("channel") or root.get("uploader") or handle
     channel_id = root.get("channel_id") or root.get("uploader_id") or ""
 
-    playlists_out: List[Dict[str, Any]] = []
-    total_videos = 0
-
+    valid_entries: List[Tuple[str, str]] = []
     for entry in entries:
         pid = str(entry.get("id") or "").strip()
         ptitle = str(entry.get("title") or "").strip()
-        if not pid or not ptitle or not re.match(r"^[A-Za-z0-9_-]+$", pid):
-            continue
-        pl_url = f"https://www.youtube.com/playlist?list={pid}"
-        videos: List[Dict[str, Any]] = []
-        vproc = subprocess.run(
-            ["yt-dlp", "--flat-playlist", "--dump-single-json", pl_url],
-            capture_output=True,
-            text=True,
-            timeout=timeout_sec,
-            check=False,
-        )
-        if vproc.returncode == 0 and vproc.stdout.strip():
-            try:
-                pl_data = json.loads(vproc.stdout)
-                for ve in pl_data.get("entries") or []:
-                    vid = str(ve.get("id") or "").strip()
-                    vtitle = str(ve.get("title") or "").strip()
-                    if not vid or not vtitle or vtitle in {"[Deleted video]", "[Private video]"}:
-                        continue
-                    dur = ve.get("duration")
-                    videos.append(
-                        {
-                            "video_id": vid,
-                            "title": vtitle,
-                            "duration_sec": int(dur) if isinstance(dur, (int, float)) else None,
-                        }
-                    )
-            except json.JSONDecodeError:
-                logger.warning("Could not parse yt-dlp JSON for playlist %s", pid)
+        if pid and ptitle and re.match(r"^[A-Za-z0-9_-]+$", pid):
+            valid_entries.append((pid, ptitle))
 
+    videos_by_pid: Dict[str, List[Dict[str, Any]]] = {}
+    if valid_entries:
+        workers = max(1, min(int(max_workers or 1), len(valid_entries)))
+        if workers == 1:
+            for pid, _ in valid_entries:
+                videos_by_pid[pid] = _fetch_playlist_videos(pid, timeout_sec)
+        else:
+            with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+                future_map = {
+                    pool.submit(_fetch_playlist_videos, pid, timeout_sec): pid
+                    for pid, _ in valid_entries
+                }
+                for fut in concurrent.futures.as_completed(future_map):
+                    pid = future_map[fut]
+                    try:
+                        videos_by_pid[pid] = fut.result()
+                    except Exception as exc:
+                        logger.warning("Playlist fetch failed for %s: %s", pid, exc)
+                        videos_by_pid[pid] = []
+
+    playlists_out: List[Dict[str, Any]] = []
+    total_videos = 0
+    for pid, ptitle in valid_entries:
+        videos = videos_by_pid.get(pid, [])
         total_videos += len(videos)
         playlists_out.append(
             {
                 "playlist_id": pid,
                 "title": ptitle,
-                "url": pl_url,
+                "url": f"https://www.youtube.com/playlist?list={pid}",
                 "is_shorts_playlist": bool(FORMAT_PATTERNS["shorts"].search(ptitle)),
                 "video_count": len(videos),
                 "videos": videos,
