@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import logging
 import re
-from typing import Any, Dict, List, Set
+from typing import Optional, Any, Dict, List, Set
 
 from src import yt_dlp_fallback
 from src.db import ResearchDB
@@ -106,6 +106,7 @@ def _fetch_channel_videos_yt_dlp(
     max_uploads_scan: int,
     min_duration_sec: int,
     per_channel: int,
+    exclude_res: Optional[List[re.Pattern[str]]] = None,
 ) -> tuple[int, int]:
     cands = yt_dlp_fallback.fetch_channel_video_candidates(
         channel_id=cid,
@@ -113,6 +114,7 @@ def _fetch_channel_videos_yt_dlp(
         grade_res=grade_res,
         subject_res=subject_res,
         other_grade_res=other_grade_res,
+        exclude_res=exclude_res,
         max_uploads_scan=max_uploads_scan,
         min_duration_sec=min_duration_sec,
         target_count=per_channel,
@@ -162,6 +164,7 @@ def _fetch_channel_shorts_and_micro(
     shorts_target: int,
     micro_target: int,
     use_yt_dlp: bool,
+    exclude_res: Optional[List[re.Pattern[str]]] = None,
 ) -> tuple[int, int]:
     """Fetch Shorts (<=180s on /shorts) and micro videos (61-300s) for a channel."""
     if shorts_target <= 0 and micro_target <= 0:
@@ -173,6 +176,7 @@ def _fetch_channel_shorts_and_micro(
         grade_res=grade_res,
         subject_res=subject_res,
         other_grade_res=other_grade_res,
+        exclude_res=exclude_res,
         max_uploads_scan=max_uploads_scan,
         shorts_target=shorts_target,
         micro_target=micro_target,
@@ -248,6 +252,7 @@ def run_videos(
     grade_res = _compile_patterns(config.get("grade_patterns", []))
     subject_res = _compile_patterns(config.get("subject_patterns", []))
     other_grade_res = _compile_patterns(config.get("other_grade_patterns", []))
+    exclude_res = _compile_patterns(config.get("exclude_patterns", []))
 
     top_channels = db.get_track_channels(track_id, role="top")
     if not top_channels:
@@ -296,7 +301,7 @@ def run_videos(
                             if not vid or vid in seen_ids:
                                 continue
                             text = f"{snippet.get('title', '')} {snippet.get('description', '')}"
-                            if matches_track(text, grade_res, subject_res, other_grade_res):
+                            if matches_track(text, grade_res, subject_res, other_grade_res, exclude_res):
                                 seen_ids.add(vid)
                                 candidate_ids.append(vid)
 
@@ -321,7 +326,7 @@ def run_videos(
                             if not vid or vid in seen_ids:
                                 continue
                             text = f"{snippet.get('title', '')} {snippet.get('description', '')}"
-                            if matches_track(text, grade_res, subject_res, other_grade_res):
+                            if matches_track(text, grade_res, subject_res, other_grade_res, exclude_res):
                                 seen_ids.add(vid)
                                 candidate_ids.append(vid)
 
@@ -332,7 +337,7 @@ def run_videos(
                             v
                             for v in normalized
                             if v["duration_sec"] >= min_duration_sec
-                            and matches_track(f"{v['title']} {v['description']}", grade_res, subject_res, other_grade_res)
+                            and matches_track(f"{v['title']} {v['description']}", grade_res, subject_res, other_grade_res, exclude_res)
                         ]
                         # Fall back to duration-filtered candidates if strict description match removed too many.
                         if len(eligible) < min(3, len(normalized)):
@@ -369,6 +374,7 @@ def run_videos(
                     grade_res=grade_res,
                     subject_res=subject_res,
                     other_grade_res=other_grade_res,
+                    exclude_res=exclude_res,
                     max_uploads_scan=max_uploads_scan,
                     min_duration_sec=min_duration_sec,
                     per_channel=per_channel,
@@ -387,6 +393,7 @@ def run_videos(
                 grade_res=grade_res,
                 subject_res=subject_res,
                 other_grade_res=other_grade_res,
+                exclude_res=exclude_res,
                 max_uploads_scan=min(max_uploads_scan, 120),
                 shorts_target=shorts_per_channel if need_shorts else 0,
                 micro_target=micro_per_channel if need_micro else 0,
