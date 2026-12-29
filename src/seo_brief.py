@@ -110,7 +110,7 @@ def _build_dynamic_competitor_re(dataset_index: Dict[str, Any]) -> Optional[re.P
                 val = re.sub(r"\s+", " ", str(field or "")).strip()
                 if len(val) < 4 or val.lower() in generic:
                     continue
-                if "frame sutra" in val.lower() or "motionpadhai" in val.lower():
+                if "frame sutra" in val.lower() or "motionpadhai" in val.lower() or "framesutrastudy" in val.lower():
                     continue
                 terms.append(re.escape(val))
     if not terms:
@@ -234,7 +234,7 @@ def _fetch_playlist_videos(pid: str, timeout_sec: int) -> Tuple[List[Dict[str, A
 
 
 def sync_channel_playlists(
-    channel_handle: str = "@motionpadhai",
+    channel_handle: str = "@framesutrastudy",
     output_path: str | Path = "data/channel_playlists.json",
     timeout_sec: int = 60,
     max_workers: int = 4,
@@ -742,6 +742,7 @@ def build_seo_brief(
             "slug": slug,
             "title": title,
             "ncert_chapter_no": ch_no,
+            "legacy_ncert_chapter_no": ch.get("legacy_ncert_chapter_no"),
             "status": status,
             "priority_score": priority_score,
             "fs_coverage": {
@@ -817,7 +818,7 @@ def build_seo_brief(
         "track_id": track_id,
         "generated_at": utc_now(),
         "channel_snapshot": {
-            "channel_handle": playlists_data.get("channel_handle") or "@motionpadhai",
+            "channel_handle": playlists_data.get("channel_handle") or "@framesutrastudy",
             "channel_title": playlists_data.get("channel_title") or "Frame Sutra",
             "visibility_scope": visibility_scope,
             "synced_at": playlists_data.get("synced_at"),
@@ -852,8 +853,8 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build 0-token SEO briefs & Frame Sutra playlist gap reports.")
     parser.add_argument("--track", default=None, help="Single track ID (e.g. class_9_maths)")
     parser.add_argument("--all-tracks", action="store_true", help="Build seo_brief.json for all configured tracks")
-    parser.add_argument("--sync-playlists", action="store_true", help="Sync live @motionpadhai playlists via yt-dlp first")
-    parser.add_argument("--channel-handle", default="@motionpadhai", help="YouTube channel handle to sync")
+    parser.add_argument("--sync-playlists", action="store_true", help="Sync live @framesutrastudy playlists via yt-dlp first")
+    parser.add_argument("--channel-handle", default="@framesutrastudy", help="YouTube channel handle to sync")
     parser.add_argument("--config", default="config/tracks.yaml", help="Path to tracks.yaml")
     parser.add_argument("--exports-root", default="data/exports", help="Exports root directory")
     parser.add_argument("--playlists-path", default="data/channel_playlists.json", help="Playlist snapshot JSON path")

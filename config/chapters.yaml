@@ -5,7 +5,8 @@
 edition_patterns:
   ganita_prakash:
     - "ganita\\s*prakash"
-    - "new\\s*ncert\\s*202[56]"
+    - "ganita\\s*manjari"
+    - "new\\s*ncert\\s*202[567]"
     - "orienting\\s*yourself"
   ncert_old:
     - "old\\s*ncert"
@@ -15,88 +16,148 @@ edition_patterns:
     - "rationali[sz]ed"
     - "new\\s*ncert"
     - "latest\\s*syllabus"
-    - "cbse\\s*202[456]"
+    - "cbse\\s*202[4567]"
 
 tracks:
   class_9_maths:
+    # 2026-27 New NCERT (Ganita Manjari) Chapters 1-14, preserving canonical slugs
+    # and legacy_ncert_chapter_no for historical datasets.
     chapters:
-      - slug: number_systems
-        title: Number Systems
-        ncert_chapter_no: 1
-        match_patterns: ["number\\s*system", "world\\s*of\\s*numbers", "irrational\\s*number", "rationali[sz]ing", "real\\s*numbers?"]
-        queries:
-          - "Class 9 Maths Number System one shot"
-          - "Class 9 Maths Number System important questions"
-      - slug: polynomials
-        title: Polynomials
-        ncert_chapter_no: 2
-        match_patterns: ["polynomial", "factor\\s*theorem", "remainder\\s*theorem", "zeroes\\s*of"]
-        queries:
-          - "Class 9 Maths Polynomials one shot"
-          - "Class 9 Maths Polynomials important questions"
       - slug: coordinate_geometry
-        title: Coordinate Geometry
-        ncert_chapter_no: 3
-        match_patterns: ["coordinate\\s*geometry", "cartesian\\s*plane", "orienting\\s*yourself", "use\\s*of\\s*coordinates"]
+        title: "Orienting Yourself: The Use of Coordinates"
+        ncert_chapter_no: 1
+        legacy_ncert_chapter_no: 3
+        match_patterns: ["coordinate\\s*geometry", "cartesian\\s*plane", "orienting\\s*yourself", "use\\s*of\\s*coordinates", "\\bcoordinates?\\b"]
         queries:
           - "Class 9 Maths Coordinate Geometry one shot"
           - "Class 9 Maths Orienting Yourself coordinates"
-      - slug: linear_equations_two_variables
-        title: Linear Equations in Two Variables
+      - slug: polynomials
+        title: Introduction to Linear Polynomials
+        ncert_chapter_no: 2
+        legacy_ncert_chapter_no: 2
+        match_patterns: ["linear\\s*polynomial", "polynomial", "factor\\s*theorem", "remainder\\s*theorem", "zeroes\\s*of"]
+        queries:
+          - "Class 9 Maths Polynomials one shot"
+          - "Class 9 Maths Linear Polynomials Ganita Manjari"
+      - slug: number_systems
+        title: The World of Numbers
+        ncert_chapter_no: 3
+        legacy_ncert_chapter_no: 1
+        match_patterns: ["number\\s*system", "world\\s*of\\s*numbers", "irrational\\s*number", "rationali[sz]ing", "real\\s*numbers?"]
+        queries:
+          - "Class 9 Maths Number System one shot"
+          - "Class 9 Maths World of Numbers Ganita Manjari"
+      - slug: algebraic_identities
+        title: Exploring Algebraic Identities
         ncert_chapter_no: 4
-        match_patterns: ["linear\\s*equation"]
+        match_patterns: ["algebraic\\s*identit", "exploring\\s*algebraic\\s*identit", "factori[sz]ation\\s*identit"]
+        queries:
+          - "Class 9 Maths Algebraic Identities one shot"
+          - "Class 9 Maths Exploring Algebraic Identities Ganita Manjari"
+      - slug: circles
+        title: "I'm Up and Down, and Round and Round"
+        ncert_chapter_no: 5
+        legacy_ncert_chapter_no: 9
+        match_patterns: ["\\bcircles?\\b", "\\bchords?\\b", "cyclic\\s*quadrilateral", "up\\s*and\\s*down", "round\\s*and\\s*round", "periodic\\s*motion"]
+        queries:
+          - "Class 9 Maths Circles one shot"
+          - "Class 9 Maths Circles important questions"
+      - slug: perimeter_and_area
+        title: "Measuring Space: Perimeter and Area"
+        ncert_chapter_no: 6
+        match_patterns: ["measuring\\s*space", "perimeter\\s*and\\s*area", "area\\s*of\\s*parallelogram", "area\\s*of\\s*triangle"]
+        queries:
+          - "Class 9 Maths Perimeter and Area one shot"
+          - "Class 9 Maths Measuring Space Ganita Manjari"
+      - slug: probability
+        title: "The Mathematics of Maybe: Introduction to Probability"
+        ncert_chapter_no: 7
+        match_patterns: ["\\bprobabilit(y|ies)\\b", "mathematics\\s*of\\s*maybe", "empirical\\s*probability"]
+        queries:
+          - "Class 9 Maths Probability one shot"
+          - "Class 9 Maths Mathematics of Maybe Ganita Manjari"
+      - slug: sequences_and_progressions
+        title: "Predicting What Comes Next: Exploring Sequences and Progressions"
+        ncert_chapter_no: 8
+        match_patterns: ["sequences?\\s*and\\s*progressions?", "predicting\\s*what\\s*comes\\s*next", "arithmetic\\s*progression", "geometric\\s*progression"]
+        queries:
+          - "Class 9 Maths Sequences and Progressions one shot"
+          - "Class 9 Maths Predicting What Comes Next Ganita Manjari"
+      - slug: propositions_and_converses
+        title: Propositions and their Converses
+        ncert_chapter_no: 9
+        match_patterns: ["propositions?\\s*and\\s*(their\\s*)?converses?", "\\bconverse\\b", "mathematical\\s*proof", "counterexample"]
+        queries:
+          - "Class 9 Maths Propositions and Converses one shot"
+          - "Class 9 Maths Propositions and their Converses Ganita Manjari"
+      - slug: statistics
+        title: "How Quantities Combine: Understanding Data"
+        ncert_chapter_no: 10
+        legacy_ncert_chapter_no: 12
+        match_patterns: ["\\bstatistics?\\b", "understanding\\s*data", "how\\s*quantities\\s*combine", "histogram", "frequency\\s*polygon", "bar\\s*graph"]
+        queries:
+          - "Class 9 Maths Statistics one shot"
+          - "Class 9 Maths Understanding Data Ganita Manjari"
+      - slug: world_of_algorithms
+        title: The World of Algorithms
+        ncert_chapter_no: 11
+        match_patterns: ["world\\s*of\\s*algorithms?", "\\balgorithms?\\b", "flowchart", "pseudocode"]
+        queries:
+          - "Class 9 Maths World of Algorithms one shot"
+          - "Class 9 Maths The World of Algorithms Ganita Manjari"
+      - slug: quadrilaterals
+        title: Quadrilaterals
+        ncert_chapter_no: 12
+        legacy_ncert_chapter_no: 8
+        match_patterns: ["quadrilateral", "parallelogram", "mid[- ]?point\\s*theorem"]
+        queries:
+          - "Class 9 Maths Quadrilaterals one shot"
+      - slug: linear_equations_two_variables
+        title: "Two Variables, One Line"
+        ncert_chapter_no: 13
+        legacy_ncert_chapter_no: 4
+        match_patterns: ["linear\\s*equation", "two\\s*variables.*one\\s*line"]
         queries:
           - "Class 9 Maths Linear Equations in Two Variables one shot"
+          - "Class 9 Maths Two Variables One Line Ganita Manjari"
+      - slug: surface_areas_volumes
+        title: "Math of Space: Surface Area and Volume"
+        ncert_chapter_no: 14
+        legacy_ncert_chapter_no: 11
+        match_patterns: ["surface\\s*areas?", "\\bvolumes?\\b", "\\bcones?\\b", "\\bspheres?\\b", "math\\s*of\\s*space"]
+        queries:
+          - "Class 9 Maths Surface Areas and Volumes one shot"
+          - "Class 9 Maths Math of Space Ganita Manjari"
+      # Legacy NCERT chapters retained (ncert_chapter_no: null) so historical competitor/paper data stays matched
       - slug: euclids_geometry
         title: Introduction to Euclid's Geometry
-        ncert_chapter_no: 5
+        ncert_chapter_no: null
+        legacy_ncert_chapter_no: 5
         match_patterns: ["euclid", "axioms?\\s*and\\s*postulates?"]
         queries:
           - "Class 9 Maths Euclid Geometry one shot"
       - slug: lines_and_angles
         title: Lines and Angles
-        ncert_chapter_no: 6
+        ncert_chapter_no: null
+        legacy_ncert_chapter_no: 6
         match_patterns: ["lines\\s*and\\s*angles", "parallel\\s*lines", "transversal"]
         queries:
           - "Class 9 Maths Lines and Angles one shot"
       - slug: triangles
         title: Triangles
-        ncert_chapter_no: 7
+        ncert_chapter_no: null
+        legacy_ncert_chapter_no: 7
         match_patterns: ["\\btriangles?\\b", "congruen(ce|t)"]
         queries:
           - "Class 9 Maths Triangles one shot"
           - "Class 9 Maths Triangles important questions"
-      - slug: quadrilaterals
-        title: Quadrilaterals
-        ncert_chapter_no: 8
-        match_patterns: ["quadrilateral", "parallelogram", "mid[- ]?point\\s*theorem"]
-        queries:
-          - "Class 9 Maths Quadrilaterals one shot"
-      - slug: circles
-        title: Circles
-        ncert_chapter_no: 9
-        match_patterns: ["\\bcircles?\\b", "\\bchords?\\b", "cyclic\\s*quadrilateral"]
-        queries:
-          - "Class 9 Maths Circles one shot"
-          - "Class 9 Maths Circles important questions"
       - slug: herons_formula
         title: Heron's Formula
-        ncert_chapter_no: 10
+        ncert_chapter_no: null
+        legacy_ncert_chapter_no: 10
         match_patterns: ["heron'?s?\\s*formula"]
         queries:
           - "Class 9 Maths Heron Formula one shot"
-      - slug: surface_areas_volumes
-        title: Surface Areas and Volumes
-        ncert_chapter_no: 11
-        match_patterns: ["surface\\s*areas?", "\\bvolumes?\\b", "\\bcones?\\b", "\\bspheres?\\b"]
-        queries:
-          - "Class 9 Maths Surface Areas and Volumes one shot"
-      - slug: statistics
-        title: Statistics
-        ncert_chapter_no: 12
-        match_patterns: ["\\bstatistics?\\b", "histogram", "frequency\\s*polygon", "bar\\s*graph"]
-        queries:
-          - "Class 9 Maths Statistics one shot"
 
   class_10_maths:
     chapters:

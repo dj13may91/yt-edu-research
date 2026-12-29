@@ -366,6 +366,34 @@ tracks:
             self.assertEqual(circles["exam_weightage"]["marks_share_pct"], 14.5)
             self.assertGreaterEqual(circles["priority_score"], 55)
 
+    def test_class_9_maths_ganita_manjari_taxonomy_and_handle(self) -> None:
+        from src.seo_brief import parse_args
+
+        self.assertEqual(parse_args([]).channel_handle, "@framesutrastudy")
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            exports = root / "exports"
+            (exports / "class_9_maths").mkdir(parents=True)
+            brief = build_seo_brief(
+                "class_9_maths",
+                exports_root=exports,
+                chapters_path=Path("config/chapters.yaml"),
+                patterns_path=root / "missing_patterns.json",
+                playlists_path=root / "missing_playlists.json",
+                write_file=False,
+            )
+            by_no = brief["chapters_by_no"]
+            self.assertEqual(len(by_no), 14)
+            self.assertEqual(by_no["1"], "coordinate_geometry")
+            self.assertEqual(by_no["2"], "polynomials")
+            self.assertEqual(by_no["3"], "number_systems")
+            self.assertEqual(by_no["11"], "world_of_algorithms")
+            self.assertEqual(by_no["14"], "surface_areas_volumes")
+            self.assertEqual(brief["chapters"]["number_systems"]["legacy_ncert_chapter_no"], 1)
+            self.assertIsNone(brief["chapters"]["triangles"]["ncert_chapter_no"])
+            self.assertEqual(brief["channel_snapshot"]["channel_handle"], "@framesutrastudy")
+
 
 if __name__ == "__main__":
     unittest.main()
