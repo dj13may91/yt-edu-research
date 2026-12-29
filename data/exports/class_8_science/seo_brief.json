@@ -1,0 +1,1018 @@
+{
+  "schema_version": 1,
+  "track_id": "class_8_science",
+  "generated_at": "2026-12-29T09:25:26+00:00",
+  "channel_snapshot": {
+    "channel_handle": "@motionpadhai",
+    "channel_title": "Frame Sutra",
+    "synced_at": "2026-12-29T09:25:25+00:00",
+    "matched_playlist_count": 0,
+    "matched_video_count": 0,
+    "playlists": []
+  },
+  "summary": {
+    "total_chapters": 16,
+    "covered_chapters": 0,
+    "partial_chapters": 0,
+    "missing_chapters": 16,
+    "total_recommended_additions": 32,
+    "top_priority_gaps": [
+      {
+        "slug": "crop_production_and_management",
+        "title": "Crop Production and Management",
+        "ncert_chapter_no": 1,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Crop Production and Management)"
+      },
+      {
+        "slug": "microorganisms_friend_and_foe",
+        "title": "Microorganisms Friend and Foe",
+        "ncert_chapter_no": 2,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Microorganisms Friend and Foe)"
+      },
+      {
+        "slug": "coal_and_petroleum",
+        "title": "Coal and Petroleum",
+        "ncert_chapter_no": 3,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Coal and Petroleum)"
+      },
+      {
+        "slug": "combustion_and_flame",
+        "title": "Combustion and Flame",
+        "ncert_chapter_no": 4,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Combustion and Flame)"
+      },
+      {
+        "slug": "conservation_of_plants_and_animals",
+        "title": "Conservation of Plants and Animals",
+        "ncert_chapter_no": 5,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Conservation of Plants and Animals)"
+      },
+      {
+        "slug": "reproduction_in_animals",
+        "title": "Reproduction in Animals",
+        "ncert_chapter_no": 6,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Reproduction in Animals)"
+      },
+      {
+        "slug": "reaching_the_age_of_adolescence",
+        "title": "Reaching the Age of Adolescence",
+        "ncert_chapter_no": 7,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Reaching the Age of Adolescence)"
+      },
+      {
+        "slug": "force_and_pressure",
+        "title": "Force and Pressure",
+        "ncert_chapter_no": 8,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Force and Pressure)"
+      }
+    ]
+  },
+  "chapters_by_no": {
+    "1": "crop_production_and_management",
+    "2": "microorganisms_friend_and_foe",
+    "3": "coal_and_petroleum",
+    "4": "combustion_and_flame",
+    "5": "conservation_of_plants_and_animals",
+    "6": "reproduction_in_animals",
+    "7": "reaching_the_age_of_adolescence",
+    "8": "force_and_pressure",
+    "9": "friction",
+    "10": "sound",
+    "11": "chemical_effects_electric_current",
+    "12": "some_natural_phenomena",
+    "13": "light",
+    "14": "nature_of_matter",
+    "15": "health_ultimate_treasure",
+    "16": "electricity_magnetic_heating_effects"
+  },
+  "chapters": {
+    "crop_production_and_management": {
+      "slug": "crop_production_and_management",
+      "title": "Crop Production and Management",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Crop Production and Management)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Crop Production and Management"
+        ],
+        "tag_seeds": [
+          "class 8 science crop production and management",
+          "class 8 science ch 1",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 95,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "microorganisms_friend_and_foe": {
+      "slug": "microorganisms_friend_and_foe",
+      "title": "Microorganisms Friend and Foe",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Microorganisms Friend and Foe)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Microorganisms Friend and Foe"
+        ],
+        "tag_seeds": [
+          "class 8 science microorganisms friend and foe",
+          "class 8 science ch 2",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 94,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "coal_and_petroleum": {
+      "slug": "coal_and_petroleum",
+      "title": "Coal and Petroleum",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Coal and Petroleum)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Coal and Petroleum"
+        ],
+        "tag_seeds": [
+          "class 8 science coal and petroleum",
+          "class 8 science ch 3",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 83,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "combustion_and_flame": {
+      "slug": "combustion_and_flame",
+      "title": "Combustion and Flame",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Combustion and Flame)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Combustion and Flame"
+        ],
+        "tag_seeds": [
+          "class 8 science combustion and flame",
+          "class 8 science ch 4",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 85,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "conservation_of_plants_and_animals": {
+      "slug": "conservation_of_plants_and_animals",
+      "title": "Conservation of Plants and Animals",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Conservation of Plants and Animals)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Conservation of Plants and Animals"
+        ],
+        "tag_seeds": [
+          "class 8 science conservation of plants and animals",
+          "class 8 science ch 5",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 99,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "reproduction_in_animals": {
+      "slug": "reproduction_in_animals",
+      "title": "Reproduction in Animals",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Reproduction in Animals)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Reproduction in Animals"
+        ],
+        "tag_seeds": [
+          "class 8 science reproduction in animals",
+          "class 8 science ch 6",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 88,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "reaching_the_age_of_adolescence": {
+      "slug": "reaching_the_age_of_adolescence",
+      "title": "Reaching the Age of Adolescence",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Reaching the Age of Adolescence)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Reaching the Age of Adolescence"
+        ],
+        "tag_seeds": [
+          "class 8 science reaching the age of adolescence",
+          "class 8 science ch 7",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 96,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "force_and_pressure": {
+      "slug": "force_and_pressure",
+      "title": "Force and Pressure",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Force and Pressure)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Force and Pressure"
+        ],
+        "tag_seeds": [
+          "class 8 science force and pressure",
+          "class 8 science ch 8",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 83,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "friction": {
+      "slug": "friction",
+      "title": "Friction",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Friction)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Friction"
+        ],
+        "tag_seeds": [
+          "class 8 science friction",
+          "class 8 science ch 9",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 73,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "sound": {
+      "slug": "sound",
+      "title": "Sound",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Sound)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Sound"
+        ],
+        "tag_seeds": [
+          "class 8 science sound",
+          "class 8 science ch 10",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 71,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "chemical_effects_electric_current": {
+      "slug": "chemical_effects_electric_current",
+      "title": "Chemical Effects of Electric Current",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Chemical Effects of Electric Current)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Chemical Effects of Electric Current"
+        ],
+        "tag_seeds": [
+          "class 8 science chemical effects of electric current",
+          "class 8 science ch 11",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 102,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "some_natural_phenomena": {
+      "slug": "some_natural_phenomena",
+      "title": "Some Natural Phenomena",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Some Natural Phenomena)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Some Natural Phenomena"
+        ],
+        "tag_seeds": [
+          "class 8 science some natural phenomena",
+          "class 8 science ch 12",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 88,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "light": {
+      "slug": "light",
+      "title": "Light",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Light)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Light"
+        ],
+        "tag_seeds": [
+          "class 8 science light",
+          "class 8 science ch 13",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 71,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "nature_of_matter": {
+      "slug": "nature_of_matter",
+      "title": "Nature of Matter",
+      "ncert_chapter_no": 14,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Nature of Matter)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Nature of Matter"
+        ],
+        "tag_seeds": [
+          "class 8 science nature of matter",
+          "class 8 science ch 14",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 82,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "health_ultimate_treasure": {
+      "slug": "health_ultimate_treasure",
+      "title": "Health: The Ultimate Treasure",
+      "ncert_chapter_no": 15,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Health: The Ultimate Treasure)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Health: The Ultimate Treasure"
+        ],
+        "tag_seeds": [
+          "class 8 science health: the ultimate treasure",
+          "class 8 science ch 15",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 95,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "electricity_magnetic_heating_effects": {
+      "slug": "electricity_magnetic_heating_effects",
+      "title": "Electricity: Magnetic and Heating Effects",
+      "ncert_chapter_no": 16,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Electricity: Magnetic and Heating Effects)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 8 Electricity: Magnetic and Heating Effects"
+        ],
+        "tag_seeds": [
+          "class 8 science electricity: magnetic and heating effects",
+          "class 8 science ch 16",
+          "ncert class 8 science"
+        ],
+        "tag_seeds_safe_len": 107,
+        "quiz_or_short_ideas": []
+      }
+    }
+  }
+}

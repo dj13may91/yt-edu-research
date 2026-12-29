@@ -23,7 +23,7 @@ tracks:
       - slug: number_systems
         title: Number Systems
         ncert_chapter_no: 1
-        match_patterns: ["number\\s*system", "irrational\\s*number", "rationali[sz]ing", "real\\s*numbers?"]
+        match_patterns: ["number\\s*system", "world\\s*of\\s*numbers", "irrational\\s*number", "rationali[sz]ing", "real\\s*numbers?"]
         queries:
           - "Class 9 Maths Number System one shot"
           - "Class 9 Maths Number System important questions"

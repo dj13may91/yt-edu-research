@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "track_id": "class_7_physics",
+  "generated_at": "2026-12-29T09:25:25+00:00",
+  "channel_snapshot": {
+    "channel_handle": "@motionpadhai",
+    "channel_title": "Frame Sutra",
+    "synced_at": "2026-12-29T09:25:25+00:00",
+    "matched_playlist_count": 0,
+    "matched_video_count": 0,
+    "playlists": []
+  },
+  "summary": {
+    "total_chapters": 4,
+    "covered_chapters": 0,
+    "partial_chapters": 0,
+    "missing_chapters": 4,
+    "total_recommended_additions": 8,
+    "top_priority_gaps": [
+      {
+        "slug": "heat",
+        "title": "Heat",
+        "ncert_chapter_no": 3,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Heat)"
+      },
+      {
+        "slug": "motion_and_time",
+        "title": "Motion and Time",
+        "ncert_chapter_no": 9,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Motion and Time)"
+      },
+      {
+        "slug": "electric_current_and_effects",
+        "title": "Electric Current and its Effects",
+        "ncert_chapter_no": 10,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Electric Current and its Effects)"
+      },
+      {
+        "slug": "light",
+        "title": "Light",
+        "ncert_chapter_no": 11,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Light)"
+      }
+    ]
+  },
+  "chapters_by_no": {
+    "3": "heat",
+    "9": "motion_and_time",
+    "10": "electric_current_and_effects",
+    "11": "light"
+  },
+  "chapters": {
+    "heat": {
+      "slug": "heat",
+      "title": "Heat",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Heat)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Heat"
+        ],
+        "tag_seeds": [
+          "class 7 physics heat",
+          "class 7 physics ch 3",
+          "ncert class 7 physics"
+        ],
+        "tag_seeds_safe_len": 69,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "motion_and_time": {
+      "slug": "motion_and_time",
+      "title": "Motion and Time",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Motion and Time)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Motion and Time"
+        ],
+        "tag_seeds": [
+          "class 7 physics motion and time",
+          "class 7 physics ch 9",
+          "ncert class 7 physics"
+        ],
+        "tag_seeds_safe_len": 80,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "electric_current_and_effects": {
+      "slug": "electric_current_and_effects",
+      "title": "Electric Current and its Effects",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Electric Current and its Effects)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Electric Current and its Effects"
+        ],
+        "tag_seeds": [
+          "class 7 physics electric current and its effects",
+          "class 7 physics ch 10",
+          "ncert class 7 physics"
+        ],
+        "tag_seeds_safe_len": 98,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "light": {
+      "slug": "light",
+      "title": "Light",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Light)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Light"
+        ],
+        "tag_seeds": [
+          "class 7 physics light",
+          "class 7 physics ch 11",
+          "ncert class 7 physics"
+        ],
+        "tag_seeds_safe_len": 71,
+        "quiz_or_short_ideas": []
+      }
+    }
+  }
+}

@@ -1,0 +1,984 @@
+{
+  "schema_version": 1,
+  "track_id": "class_10_science",
+  "generated_at": "2026-12-29T09:25:25+00:00",
+  "channel_snapshot": {
+    "channel_handle": "@motionpadhai",
+    "channel_title": "Frame Sutra",
+    "synced_at": "2026-12-29T09:25:25+00:00",
+    "matched_playlist_count": 0,
+    "matched_video_count": 0,
+    "playlists": []
+  },
+  "summary": {
+    "total_chapters": 13,
+    "covered_chapters": 0,
+    "partial_chapters": 0,
+    "missing_chapters": 13,
+    "total_recommended_additions": 32,
+    "top_priority_gaps": [
+      {
+        "slug": "electricity",
+        "title": "Electricity",
+        "ncert_chapter_no": 11,
+        "status": "missing",
+        "priority_score": 60,
+        "top_action": "Create Chapter Playlist (Electricity)"
+      },
+      {
+        "slug": "light_reflection_refraction",
+        "title": "Light - Reflection and Refraction",
+        "ncert_chapter_no": 9,
+        "status": "missing",
+        "priority_score": 53,
+        "top_action": "Create Chapter Playlist (Light - Reflection and Refraction)"
+      },
+      {
+        "slug": "acids_bases_salts",
+        "title": "Acids, Bases and Salts",
+        "ncert_chapter_no": 2,
+        "status": "missing",
+        "priority_score": 48,
+        "top_action": "Create Chapter Playlist (Acids, Bases and Salts)"
+      },
+      {
+        "slug": "how_do_organisms_reproduce",
+        "title": "How do Organisms Reproduce?",
+        "ncert_chapter_no": 7,
+        "status": "missing",
+        "priority_score": 46,
+        "top_action": "Create Chapter Playlist (How do Organisms Reproduce?)"
+      },
+      {
+        "slug": "our_environment",
+        "title": "Our Environment",
+        "ncert_chapter_no": 13,
+        "status": "missing",
+        "priority_score": 46,
+        "top_action": "Create Chapter Playlist (Our Environment)"
+      },
+      {
+        "slug": "carbon_and_compounds",
+        "title": "Carbon and its Compounds",
+        "ncert_chapter_no": 4,
+        "status": "missing",
+        "priority_score": 44,
+        "top_action": "Create Chapter Playlist (Carbon and its Compounds)"
+      },
+      {
+        "slug": "life_processes",
+        "title": "Life Processes",
+        "ncert_chapter_no": 5,
+        "status": "missing",
+        "priority_score": 43,
+        "top_action": "Create Chapter Playlist (Life Processes)"
+      },
+      {
+        "slug": "heredity",
+        "title": "Heredity",
+        "ncert_chapter_no": 8,
+        "status": "missing",
+        "priority_score": 43,
+        "top_action": "Create Chapter Playlist (Heredity)"
+      }
+    ]
+  },
+  "chapters_by_no": {
+    "1": "chemical_reactions_equations",
+    "2": "acids_bases_salts",
+    "3": "metals_and_non_metals",
+    "4": "carbon_and_compounds",
+    "5": "life_processes",
+    "6": "control_and_coordination",
+    "7": "how_do_organisms_reproduce",
+    "8": "heredity",
+    "9": "light_reflection_refraction",
+    "10": "human_eye_colourful_world",
+    "11": "electricity",
+    "12": "magnetic_effects_electric_current",
+    "13": "our_environment"
+  },
+  "chapters": {
+    "chemical_reactions_equations": {
+      "slug": "chemical_reactions_equations",
+      "title": "Chemical Reactions and Equations",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "priority_score": 42,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Chemical Reactions and Equations)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 8,
+        "marks": 10,
+        "marks_share_pct": 3.5,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Chemical Reactions and Equations"
+        ],
+        "tag_seeds": [
+          "class 10 science chemical reactions and equations",
+          "class 10 science ch 1",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 100,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "acids_bases_salts": {
+      "slug": "acids_bases_salts",
+      "title": "Acids, Bases and Salts",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "priority_score": 48,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Acids, Bases and Salts)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (6.3% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 10,
+        "marks": 18,
+        "marks_share_pct": 6.3,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Acids, Bases and Salts"
+        ],
+        "tag_seeds": [
+          "class 10 science acids bases and salts",
+          "class 10 science ch 2",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 89,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "metals_and_non_metals": {
+      "slug": "metals_and_non_metals",
+      "title": "Metals and Non-metals",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "priority_score": 41,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Metals and Non-metals)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 7,
+        "marks": 9,
+        "marks_share_pct": 3.2,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Metals and Non-metals"
+        ],
+        "tag_seeds": [
+          "class 10 science metals and non-metals",
+          "class 10 science ch 3",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 89,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "carbon_and_compounds": {
+      "slug": "carbon_and_compounds",
+      "title": "Carbon and its Compounds",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "priority_score": 44,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Carbon and its Compounds)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (4.6% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 7,
+        "marks": 13,
+        "marks_share_pct": 4.6,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Carbon and its Compounds"
+        ],
+        "tag_seeds": [
+          "class 10 science carbon and its compounds",
+          "class 10 science ch 4",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 92,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "life_processes": {
+      "slug": "life_processes",
+      "title": "Life Processes",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "priority_score": 43,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Life Processes)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 7,
+        "marks": 11,
+        "marks_share_pct": 3.9,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Life Processes"
+        ],
+        "tag_seeds": [
+          "class 10 science life processes",
+          "class 10 science ch 5",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 82,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "control_and_coordination": {
+      "slug": "control_and_coordination",
+      "title": "Control and Coordination",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "priority_score": 36,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Control and Coordination)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 2,
+        "marks": 2,
+        "marks_share_pct": 0.7,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Control and Coordination"
+        ],
+        "tag_seeds": [
+          "class 10 science control and coordination",
+          "class 10 science ch 6",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 92,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "how_do_organisms_reproduce": {
+      "slug": "how_do_organisms_reproduce",
+      "title": "How do Organisms Reproduce?",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "priority_score": 46,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (How do Organisms Reproduce?)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (5.3% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 6,
+        "marks": 15,
+        "marks_share_pct": 5.3,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 How do Organisms Reproduce?"
+        ],
+        "tag_seeds": [
+          "class 10 science how do organisms reproduce?",
+          "class 10 science ch 7",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 95,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "heredity": {
+      "slug": "heredity",
+      "title": "Heredity",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "priority_score": 43,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Heredity)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 8,
+        "marks": 11,
+        "marks_share_pct": 3.9,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Heredity"
+        ],
+        "tag_seeds": [
+          "class 10 science heredity",
+          "class 10 science ch 8",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 76,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "light_reflection_refraction": {
+      "slug": "light_reflection_refraction",
+      "title": "Light - Reflection and Refraction",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "priority_score": 53,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Light - Reflection and Refraction)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (8.8% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 12,
+        "marks": 25,
+        "marks_share_pct": 8.8,
+        "redraw_count": 10,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Light - Reflection and Refraction"
+        ],
+        "tag_seeds": [
+          "class 10 science light - reflection and refraction",
+          "class 10 science ch 9",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 101,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "human_eye_colourful_world": {
+      "slug": "human_eye_colourful_world",
+      "title": "The Human Eye and the Colourful World",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "priority_score": 39,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (The Human Eye and the Colourful World)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 2,
+        "marks": 5,
+        "marks_share_pct": 1.8,
+        "redraw_count": 2,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 The Human Eye and the Colourful World"
+        ],
+        "tag_seeds": [
+          "class 10 science the human eye and the colourful world",
+          "class 10 science ch 10",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 106,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "electricity": {
+      "slug": "electricity",
+      "title": "Electricity",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "priority_score": 60,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Electricity)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (13.7% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 15,
+        "marks": 39,
+        "marks_share_pct": 13.7,
+        "redraw_count": 10,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Electricity"
+        ],
+        "tag_seeds": [
+          "class 10 science electricity",
+          "class 10 science ch 11",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 80,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "magnetic_effects_electric_current": {
+      "slug": "magnetic_effects_electric_current",
+      "title": "Magnetic Effects of Electric Current",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "priority_score": 40,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Magnetic Effects of Electric Current)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 3,
+        "marks": 7,
+        "marks_share_pct": 2.5,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Magnetic Effects of Electric Current"
+        ],
+        "tag_seeds": [
+          "class 10 science magnetic effects of electric current",
+          "class 10 science ch 12",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 105,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "our_environment": {
+      "slug": "our_environment",
+      "title": "Our Environment",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "priority_score": 46,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Our Environment)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps (5.3% exam marks)",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": {
+        "question_count": 13,
+        "marks": 15,
+        "marks_share_pct": 5.3,
+        "redraw_count": 0,
+        "exam_types": [
+          "sqp"
+        ]
+      },
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 10 Our Environment"
+        ],
+        "tag_seeds": [
+          "class 10 science our environment",
+          "class 10 science ch 13",
+          "ncert class 10 science"
+        ],
+        "tag_seeds_safe_len": 84,
+        "quiz_or_short_ideas": []
+      }
+    }
+  }
+}

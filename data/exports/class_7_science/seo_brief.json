@@ -1,0 +1,960 @@
+{
+  "schema_version": 1,
+  "track_id": "class_7_science",
+  "generated_at": "2026-12-29T09:25:25+00:00",
+  "channel_snapshot": {
+    "channel_handle": "@motionpadhai",
+    "channel_title": "Frame Sutra",
+    "synced_at": "2026-12-29T09:25:25+00:00",
+    "matched_playlist_count": 0,
+    "matched_video_count": 0,
+    "playlists": []
+  },
+  "summary": {
+    "total_chapters": 15,
+    "covered_chapters": 0,
+    "partial_chapters": 0,
+    "missing_chapters": 15,
+    "total_recommended_additions": 30,
+    "top_priority_gaps": [
+      {
+        "slug": "nutrition_in_plants",
+        "title": "Nutrition in Plants",
+        "ncert_chapter_no": 1,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Nutrition in Plants)"
+      },
+      {
+        "slug": "nutrition_in_animals",
+        "title": "Nutrition in Animals",
+        "ncert_chapter_no": 2,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Nutrition in Animals)"
+      },
+      {
+        "slug": "heat",
+        "title": "Heat",
+        "ncert_chapter_no": 3,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Heat)"
+      },
+      {
+        "slug": "acids_bases_and_salts",
+        "title": "Acids, Bases and Salts",
+        "ncert_chapter_no": 4,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Acids, Bases and Salts)"
+      },
+      {
+        "slug": "physical_and_chemical_changes",
+        "title": "Physical and Chemical Changes",
+        "ncert_chapter_no": 5,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Physical and Chemical Changes)"
+      },
+      {
+        "slug": "respiration_in_organisms",
+        "title": "Respiration in Organisms",
+        "ncert_chapter_no": 6,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Respiration in Organisms)"
+      },
+      {
+        "slug": "transportation_in_animals_and_plants",
+        "title": "Transportation in Animals and Plants",
+        "ncert_chapter_no": 7,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Transportation in Animals and Plants)"
+      },
+      {
+        "slug": "reproduction_in_plants",
+        "title": "Reproduction in Plants",
+        "ncert_chapter_no": 8,
+        "status": "missing",
+        "priority_score": 35,
+        "top_action": "Create Chapter Playlist (Reproduction in Plants)"
+      }
+    ]
+  },
+  "chapters_by_no": {
+    "1": "nutrition_in_plants",
+    "2": "nutrition_in_animals",
+    "3": "heat",
+    "4": "acids_bases_and_salts",
+    "5": "physical_and_chemical_changes",
+    "6": "respiration_in_organisms",
+    "7": "transportation_in_animals_and_plants",
+    "8": "reproduction_in_plants",
+    "9": "motion_and_time",
+    "10": "electric_current_and_effects",
+    "11": "light",
+    "12": "forests_our_lifeline",
+    "13": "wastewater_story",
+    "14": "metals_and_non_metals",
+    "15": "adolescence_growth_and_change"
+  },
+  "chapters": {
+    "nutrition_in_plants": {
+      "slug": "nutrition_in_plants",
+      "title": "Nutrition in Plants",
+      "ncert_chapter_no": 1,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Nutrition in Plants)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Nutrition in Plants"
+        ],
+        "tag_seeds": [
+          "class 7 science nutrition in plants",
+          "class 7 science ch 1",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 84,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "nutrition_in_animals": {
+      "slug": "nutrition_in_animals",
+      "title": "Nutrition in Animals",
+      "ncert_chapter_no": 2,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Nutrition in Animals)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Nutrition in Animals"
+        ],
+        "tag_seeds": [
+          "class 7 science nutrition in animals",
+          "class 7 science ch 2",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 85,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "heat": {
+      "slug": "heat",
+      "title": "Heat",
+      "ncert_chapter_no": 3,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Heat)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Heat"
+        ],
+        "tag_seeds": [
+          "class 7 science heat",
+          "class 7 science ch 3",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 69,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "acids_bases_and_salts": {
+      "slug": "acids_bases_and_salts",
+      "title": "Acids, Bases and Salts",
+      "ncert_chapter_no": 4,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Acids, Bases and Salts)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Acids, Bases and Salts"
+        ],
+        "tag_seeds": [
+          "class 7 science acids bases and salts",
+          "class 7 science ch 4",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 86,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "physical_and_chemical_changes": {
+      "slug": "physical_and_chemical_changes",
+      "title": "Physical and Chemical Changes",
+      "ncert_chapter_no": 5,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Physical and Chemical Changes)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Physical and Chemical Changes"
+        ],
+        "tag_seeds": [
+          "class 7 science physical and chemical changes",
+          "class 7 science ch 5",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 94,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "respiration_in_organisms": {
+      "slug": "respiration_in_organisms",
+      "title": "Respiration in Organisms",
+      "ncert_chapter_no": 6,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Respiration in Organisms)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Respiration in Organisms"
+        ],
+        "tag_seeds": [
+          "class 7 science respiration in organisms",
+          "class 7 science ch 6",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 89,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "transportation_in_animals_and_plants": {
+      "slug": "transportation_in_animals_and_plants",
+      "title": "Transportation in Animals and Plants",
+      "ncert_chapter_no": 7,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Transportation in Animals and Plants)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Transportation in Animals and Plants"
+        ],
+        "tag_seeds": [
+          "class 7 science transportation in animals and plants",
+          "class 7 science ch 7",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 101,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "reproduction_in_plants": {
+      "slug": "reproduction_in_plants",
+      "title": "Reproduction in Plants",
+      "ncert_chapter_no": 8,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Reproduction in Plants)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Reproduction in Plants"
+        ],
+        "tag_seeds": [
+          "class 7 science reproduction in plants",
+          "class 7 science ch 8",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 87,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "motion_and_time": {
+      "slug": "motion_and_time",
+      "title": "Motion and Time",
+      "ncert_chapter_no": 9,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Motion and Time)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Motion and Time"
+        ],
+        "tag_seeds": [
+          "class 7 science motion and time",
+          "class 7 science ch 9",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 80,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "electric_current_and_effects": {
+      "slug": "electric_current_and_effects",
+      "title": "Electric Current and Its Effects",
+      "ncert_chapter_no": 10,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Electric Current and Its Effects)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Electric Current and Its Effects"
+        ],
+        "tag_seeds": [
+          "class 7 science electric current and its effects",
+          "class 7 science ch 10",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 98,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "light": {
+      "slug": "light",
+      "title": "Light",
+      "ncert_chapter_no": 11,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Light)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Light"
+        ],
+        "tag_seeds": [
+          "class 7 science light",
+          "class 7 science ch 11",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 71,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "forests_our_lifeline": {
+      "slug": "forests_our_lifeline",
+      "title": "Forests Our Lifeline",
+      "ncert_chapter_no": 12,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Forests Our Lifeline)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Forests Our Lifeline"
+        ],
+        "tag_seeds": [
+          "class 7 science forests our lifeline",
+          "class 7 science ch 12",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 86,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "wastewater_story": {
+      "slug": "wastewater_story",
+      "title": "Wastewater Story",
+      "ncert_chapter_no": 13,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Wastewater Story)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Wastewater Story"
+        ],
+        "tag_seeds": [
+          "class 7 science wastewater story",
+          "class 7 science ch 13",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 82,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "metals_and_non_metals": {
+      "slug": "metals_and_non_metals",
+      "title": "The World of Metals and Non-metals",
+      "ncert_chapter_no": 14,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (The World of Metals and Non-metals)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 The World of Metals and Non-metals"
+        ],
+        "tag_seeds": [
+          "class 7 science the world of metals and non-metals",
+          "class 7 science ch 14",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 100,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "adolescence_growth_and_change": {
+      "slug": "adolescence_growth_and_change",
+      "title": "Adolescence: A Stage of Growth and Change",
+      "ncert_chapter_no": 15,
+      "status": "missing",
+      "priority_score": 35,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create Chapter Playlist (Adolescence: A Stage of Growth and Change)",
+          "reason": "No dedicated Frame Sutra long-form playlist exists for this chapter yet."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [],
+      "autocomplete_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 0,
+        "avg_views_per_day": null,
+        "caption_coverage_pct": null
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "Class 7 Adolescence: A Stage of Growth and Change"
+        ],
+        "tag_seeds": [
+          "class 7 science adolescence: a stage of growth and change",
+          "class 7 science ch 15",
+          "ncert class 7 science"
+        ],
+        "tag_seeds_safe_len": 107,
+        "quiz_or_short_ideas": []
+      }
+    }
+  }
+}
