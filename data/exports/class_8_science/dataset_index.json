@@ -1,6 +1,6 @@
 {
   "track_id": "class_8_science",
-  "exported_at": "2026-12-29T07:18:48+00:00",
+  "exported_at": "2026-12-29T07:34:06+00:00",
   "stats": {
     "top_channels": 10,
     "similar_channels": 15,
@@ -21,6 +21,7 @@
     "transcripts_ok": 0,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
+    "transcripts_missing": 50,
     "total_transcript_est_tokens": 0
   },
   "subtag_breakdown": {
@@ -42,8 +43,8 @@
   "chapter_coverage": {
     "track_id": "class_8_science",
     "total_videos": 50,
-    "mapped_videos": 20,
-    "unmapped_videos": 30,
+    "mapped_videos": 31,
+    "unmapped_videos": 19,
     "multi_chapter_videos": 0,
     "chapters": [
       {
@@ -127,6 +128,34 @@
           "syllabus_mismatch": 1
         },
         "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "nature_of_matter",
+        "videos": 9,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 1748000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "electricity_magnetic_heating_effects",
+        "videos": 2,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 947000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "ncert_rationalised",
           "unknown"
         ]
       },
@@ -702,7 +731,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/es6RKnLLY9E/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "electricity_magnetic_heating_effects"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -726,7 +757,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/3VpkC4Y134g/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nature_of_matter"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -778,7 +811,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/GdpQFZsfb8Y/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "electricity_magnetic_heating_effects"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -831,7 +866,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Mq1agP_K5sw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nature_of_matter"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -852,7 +889,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/OkoFbXM5Ytg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nature_of_matter"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -928,7 +967,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/UqiIuP0GPrk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nature_of_matter"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1032,7 +1073,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/fSdsp-e-6WI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nature_of_matter"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1107,7 +1150,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/dYLZNZzIOYE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nature_of_matter"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1155,7 +1200,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/unVv58HaTuU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nature_of_matter"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1247,7 +1294,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/NOGgz3YTnFs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nature_of_matter"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1585,7 +1634,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/53aIXoXHoqw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nature_of_matter"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"

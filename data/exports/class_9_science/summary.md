@@ -1,13 +1,13 @@
 # Track Summary: `class_9_science`
 
-Exported at: 2026-12-29T07:18:47+00:00
+Exported at: 2026-12-29T07:34:05+00:00
 
 ## Overview
 - **Top channels:** 10
 - **Similar channels:** 15
 - **Videos:** 61 (`<30m`: 17, `30m-1h`: 15, `1h-2h`: 17, `>2h`: 12)
 - **Comments stored:** 122 (`missing_or_request`: 49, `liked`: 43, `both`: 13, `other`: 17)
-- **Transcripts:** 0 ok, 0 no captions, 0 errors (~0 est. tokens total across full transcripts)
+- **Transcripts:** 0 ok, 0 no captions, 0 errors, 61 not fetched (~0 est. tokens total across full transcripts)
 
 ## Top Channels
 | Rank | Channel | Handle | Subscribers | Views | Score |

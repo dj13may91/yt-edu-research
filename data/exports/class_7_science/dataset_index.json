@@ -1,6 +1,6 @@
 {
   "track_id": "class_7_science",
-  "exported_at": "2026-12-29T07:18:48+00:00",
+  "exported_at": "2026-12-29T07:34:07+00:00",
   "stats": {
     "top_channels": 10,
     "similar_channels": 14,
@@ -21,6 +21,7 @@
     "transcripts_ok": 0,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
+    "transcripts_missing": 43,
     "total_transcript_est_tokens": 0
   },
   "subtag_breakdown": {
@@ -42,16 +43,16 @@
   "chapter_coverage": {
     "track_id": "class_7_science",
     "total_videos": 43,
-    "mapped_videos": 23,
-    "unmapped_videos": 20,
+    "mapped_videos": 31,
+    "unmapped_videos": 12,
     "multi_chapter_videos": 1,
     "chapters": [
       {
         "chapter_slug": "nutrition_in_plants",
-        "videos": 4,
+        "videos": 5,
         "captions_ok": 0,
         "no_captions": 0,
-        "total_views": 5038866,
+        "total_views": 5180866,
         "avg_views_per_day": null,
         "request_comments": 0,
         "top_subtags": {},
@@ -134,6 +135,58 @@
         ]
       },
       {
+        "chapter_slug": "motion_and_time",
+        "videos": 4,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 874000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "acids_bases_and_salts",
+        "videos": 1,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 629000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "metals_and_non_metals",
+        "videos": 1,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 568000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "adolescence_growth_and_change",
+        "videos": 1,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 262000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
         "chapter_slug": "transportation_in_animals_and_plants",
         "videos": 1,
         "captions_ok": 0,
@@ -147,11 +200,11 @@
         ]
       },
       {
-        "chapter_slug": "motion_and_time",
+        "chapter_slug": "forests_our_lifeline",
         "videos": 1,
         "captions_ok": 0,
         "no_captions": 0,
-        "total_views": 78000,
+        "total_views": 119000,
         "avg_views_per_day": null,
         "request_comments": 0,
         "top_subtags": {},
@@ -576,7 +629,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/g_2DgamRWVs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "acids_bases_and_salts"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -648,7 +703,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/eniKI5bwb5o/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "metals_and_non_metals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -755,7 +812,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/eBvyOi4ypXo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -802,7 +861,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/pB_M5gEAQbM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "adolescence_growth_and_change"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -826,7 +887,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/a-F3vHiU464/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -914,7 +977,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/mRBkudeneUk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "motion_and_time"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1116,7 +1181,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/7lgOaFJTlO4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "nutrition_in_plants"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1163,7 +1230,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/3LpeMAONgA4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "forests_our_lifeline"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"

@@ -1,6 +1,6 @@
 {
   "track_id": "class_10_science",
-  "exported_at": "2026-12-29T07:18:47+00:00",
+  "exported_at": "2026-12-29T07:34:04+00:00",
   "stats": {
     "top_channels": 10,
     "similar_channels": 15,
@@ -21,6 +21,7 @@
     "transcripts_ok": 0,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
+    "transcripts_missing": 78,
     "total_transcript_est_tokens": 0
   },
   "subtag_breakdown": {
@@ -42,8 +43,8 @@
   "chapter_coverage": {
     "track_id": "class_10_science",
     "total_videos": 78,
-    "mapped_videos": 43,
-    "unmapped_videos": 35,
+    "mapped_videos": 44,
+    "unmapped_videos": 34,
     "multi_chapter_videos": 3,
     "chapters": [
       {
@@ -173,12 +174,12 @@
       },
       {
         "chapter_slug": "control_and_coordination",
-        "videos": 2,
+        "videos": 3,
         "captions_ok": 0,
         "no_captions": 0,
-        "total_views": 2514272,
+        "total_views": 2516872,
         "avg_views_per_day": 55.9,
-        "request_comments": 25,
+        "request_comments": 26,
         "top_subtags": {
           "concept_confusion": 10,
           "notes_pdf_request": 7,
@@ -1946,7 +1947,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/nidpnJXmOss/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "control_and_coordination"
+      ],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 1

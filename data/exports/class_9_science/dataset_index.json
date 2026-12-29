@@ -1,6 +1,6 @@
 {
   "track_id": "class_9_science",
-  "exported_at": "2026-12-29T07:18:47+00:00",
+  "exported_at": "2026-12-29T07:34:05+00:00",
   "stats": {
     "top_channels": 10,
     "similar_channels": 15,
@@ -21,6 +21,7 @@
     "transcripts_ok": 0,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
+    "transcripts_missing": 61,
     "total_transcript_est_tokens": 0
   },
   "subtag_breakdown": {
@@ -42,8 +43,8 @@
   "chapter_coverage": {
     "track_id": "class_9_science",
     "total_videos": 61,
-    "mapped_videos": 28,
-    "unmapped_videos": 33,
+    "mapped_videos": 40,
+    "unmapped_videos": 21,
     "multi_chapter_videos": 1,
     "chapters": [
       {
@@ -56,6 +57,20 @@
         "request_comments": 0,
         "top_subtags": {},
         "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "structure_of_the_atom",
+        "videos": 4,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 13421000,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "ncert_rationalised",
           "unknown"
         ]
       },
@@ -123,24 +138,25 @@
         ]
       },
       {
+        "chapter_slug": "is_matter_around_us_pure",
+        "videos": 3,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 4200216,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
         "chapter_slug": "fundamental_unit_of_life",
         "videos": 2,
         "captions_ok": 0,
         "no_captions": 0,
         "total_views": 3529542,
-        "avg_views_per_day": null,
-        "request_comments": 0,
-        "top_subtags": {},
-        "editions": [
-          "unknown"
-        ]
-      },
-      {
-        "chapter_slug": "is_matter_around_us_pure",
-        "videos": 1,
-        "captions_ok": 0,
-        "no_captions": 0,
-        "total_views": 3195316,
         "avg_views_per_day": null,
         "request_comments": 0,
         "top_subtags": {},
@@ -162,6 +178,20 @@
         ]
       },
       {
+        "chapter_slug": "reproduction_how_life_continues",
+        "videos": 3,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 1540300,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
         "chapter_slug": "motion",
         "videos": 5,
         "captions_ok": 0,
@@ -172,6 +202,19 @@
         "top_subtags": {},
         "editions": [
           "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "earth_as_a_system",
+        "videos": 3,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 26500,
+        "avg_views_per_day": null,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
           "unknown"
         ]
       },
@@ -472,7 +515,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/0UqHoagKXts/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "structure_of_the_atom"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -802,7 +847,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/9EqMpY8wOxQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "reproduction_how_life_continues"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -826,7 +873,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ggKG2nB2vEI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "structure_of_the_atom"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -902,7 +951,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/u13piGVICD8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "structure_of_the_atom"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -926,7 +977,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/EIang9pn7AE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "is_matter_around_us_pure"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1136,7 +1189,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/eg3V5c_wtmU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "reproduction_how_life_continues"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1184,7 +1239,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/QwXuca9q_B0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "structure_of_the_atom"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1309,7 +1366,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/FWzbkRGQAg4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "earth_as_a_system"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1333,7 +1392,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/j8pvkCPnqdA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "earth_as_a_system"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1434,7 +1495,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/ImYtJJXm9No/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "earth_as_a_system"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1478,7 +1541,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/xV-655EDIQk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "is_matter_around_us_pure"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1636,7 +1701,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/OYwJrPrZgUw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "reproduction_how_life_continues"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
