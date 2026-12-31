@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "track_id": "class_8_maths",
-  "generated_at": "2026-12-29T11:43:32+00:00",
+  "generated_at": "2026-12-31T17:00:03+00:00",
   "channel_snapshot": {
-    "channel_handle": "@motionpadhai",
+    "channel_handle": "@framesutrastudy",
     "channel_title": "Frame Sutra",
     "visibility_scope": "public_only",
     "synced_at": "2026-12-29T11:43:31+00:00",
@@ -13,14 +13,1358 @@
     "playlists": []
   },
   "summary": {
-    "total_chapters": 0,
+    "total_chapters": 13,
     "covered_chapters": 0,
     "partial_chapters": 0,
-    "missing_chapters": 0,
+    "missing_chapters": 13,
     "unknown_chapters": 0,
-    "total_recommended_additions": 0,
-    "top_priority_gaps": []
+    "total_recommended_additions": 44,
+    "top_priority_gaps": [
+      {
+        "slug": "understanding_quadrilaterals",
+        "title": "Understanding Quadrilaterals",
+        "ncert_chapter_no": 3,
+        "status": "missing",
+        "priority_score": 70,
+        "top_action": "Create or Publish Chapter Playlist (Understanding Quadrilaterals)"
+      },
+      {
+        "slug": "rational_numbers",
+        "title": "Rational Numbers",
+        "ncert_chapter_no": 1,
+        "status": "missing",
+        "priority_score": 68,
+        "top_action": "Create or Publish Chapter Playlist (Rational Numbers)"
+      },
+      {
+        "slug": "exponents_and_powers",
+        "title": "Exponents and Powers",
+        "ncert_chapter_no": 10,
+        "status": "missing",
+        "priority_score": 66,
+        "top_action": "Create or Publish Chapter Playlist (Exponents and Powers)"
+      },
+      {
+        "slug": "squares_and_square_roots",
+        "title": "Squares and Square Roots",
+        "ncert_chapter_no": 5,
+        "status": "missing",
+        "priority_score": 64,
+        "top_action": "Create or Publish Chapter Playlist (Squares and Square Roots)"
+      },
+      {
+        "slug": "algebraic_expressions_identities",
+        "title": "Algebraic Expressions and Identities",
+        "ncert_chapter_no": 8,
+        "status": "missing",
+        "priority_score": 64,
+        "top_action": "Create or Publish Chapter Playlist (Algebraic Expressions and Identities)"
+      },
+      {
+        "slug": "linear_equations_one_variable",
+        "title": "Linear Equations in One Variable",
+        "ncert_chapter_no": 2,
+        "status": "missing",
+        "priority_score": 62,
+        "top_action": "Create or Publish Chapter Playlist (Linear Equations in One Variable)"
+      },
+      {
+        "slug": "comparing_quantities",
+        "title": "Comparing Quantities",
+        "ncert_chapter_no": 7,
+        "status": "missing",
+        "priority_score": 62,
+        "top_action": "Create or Publish Chapter Playlist (Comparing Quantities)"
+      },
+      {
+        "slug": "factorisation",
+        "title": "Factorisation",
+        "ncert_chapter_no": 12,
+        "status": "missing",
+        "priority_score": 58,
+        "top_action": "Create or Publish Chapter Playlist (Factorisation)"
+      }
+    ]
   },
-  "chapters_by_no": {},
-  "chapters": {}
+  "chapters_by_no": {
+    "1": "rational_numbers",
+    "2": "linear_equations_one_variable",
+    "3": "understanding_quadrilaterals",
+    "4": "data_handling",
+    "5": "squares_and_square_roots",
+    "6": "cubes_and_cube_roots",
+    "7": "comparing_quantities",
+    "8": "algebraic_expressions_identities",
+    "9": "mensuration",
+    "10": "exponents_and_powers",
+    "11": "direct_and_inverse_proportions",
+    "12": "factorisation",
+    "13": "introduction_to_graphs"
+  },
+  "chapters": {
+    "rational_numbers": {
+      "slug": "rational_numbers",
+      "title": "Rational Numbers",
+      "ncert_chapter_no": 1,
+      "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 68,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Rational Numbers)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 cbse maths rational numbers important questions",
+        "class 8 maths ch 1 rational numbers one shot",
+        "class 8 maths chapter 1 cbse rational numbers",
+        "class 8 maths chapter 1 rational numbers important questions",
+        "class 8 maths chapter 1 rational numbers one shot"
+      ],
+      "autocomplete_queries": [
+        "class 8 cbse maths rational numbers important questions",
+        "class 8 maths ch 1 rational numbers one shot",
+        "class 8 maths chapter 1 cbse rational numbers",
+        "class 8 maths chapter 1 rational numbers important questions",
+        "class 8 maths chapter 1 rational numbers one shot",
+        "class 8 maths rational numbers important questions",
+        "class 8 maths rational numbers one shot",
+        "class 8 rational numbers full chapter",
+        "class 8 rational numbers one shot"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "next_part",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 29,
+        "avg_views_per_day": 488.5,
+        "caption_coverage_pct": 27.6,
+        "request_comments": 92
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 cbse maths rational numbers important questions",
+          "class 8 maths ch 1 rational numbers one shot",
+          "class 8 maths chapter 1 cbse rational numbers",
+          "class 8 maths chapter 1 rational numbers important questions",
+          "class 8 maths chapter 1 rational numbers one shot"
+        ],
+        "tag_seeds": [
+          "class 8 maths rational numbers",
+          "class 8 maths ch 1",
+          "ncert class 8 maths",
+          "class 8 cbse maths rational numbers important questions",
+          "class 8 maths ch 1 rational numbers one shot",
+          "class 8 maths chapter 1 cbse rational numbers",
+          "class 8 maths chapter 1 rational numbers important questions",
+          "class 8 maths chapter 1 rational numbers one shot",
+          "class 8 maths rational numbers important questions",
+          "class 8 maths rational numbers one shot"
+        ],
+        "tag_seeds_safe_len": 438,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "linear_equations_one_variable": {
+      "slug": "linear_equations_one_variable",
+      "title": "Linear Equations in One Variable",
+      "ncert_chapter_no": 2,
+      "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 62,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Linear Equations in One Variable)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 math chapter linear equations in one variable",
+        "class 8 math linear equations in one variable",
+        "class 8 maths ch linear equations in one variable",
+        "class 8 maths chapter 2 linear equations in one variable one shot",
+        "class 8 maths linear equations in one variable important questions"
+      ],
+      "autocomplete_queries": [
+        "class 8 math chapter linear equations in one variable",
+        "class 8 math linear equations in one variable",
+        "class 8 maths ch linear equations in one variable",
+        "class 8 maths chapter 2 linear equations in one variable one shot",
+        "class 8 maths linear equations in one variable important questions",
+        "class 8 maths linear equations in one variable one shot"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "next_part"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 21,
+        "avg_views_per_day": 298.9,
+        "caption_coverage_pct": 14.3,
+        "request_comments": 45
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 math chapter linear equations in one variable",
+          "class 8 math linear equations in one variable",
+          "class 8 maths ch linear equations in one variable",
+          "class 8 maths chapter 2 linear equations in one variable one shot",
+          "class 8 maths linear equations in one variable important questions"
+        ],
+        "tag_seeds": [
+          "class 8 maths linear equations in one variable",
+          "class 8 maths ch 2",
+          "ncert class 8 maths",
+          "class 8 math chapter linear equations in one variable",
+          "class 8 math linear equations in one variable",
+          "class 8 maths ch linear equations in one variable",
+          "class 8 maths chapter 2 linear equations in one variable one shot",
+          "class 8 maths linear equations in one variable important questions",
+          "class 8 maths linear equations in one variable one shot"
+        ],
+        "tag_seeds_safe_len": 442,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "understanding_quadrilaterals": {
+      "slug": "understanding_quadrilaterals",
+      "title": "Understanding Quadrilaterals",
+      "ncert_chapter_no": 3,
+      "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 70,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Understanding Quadrilaterals)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 cbse maths understanding quadrilaterals",
+        "class 8 chapter maths understanding quadrilaterals",
+        "class 8 math chapter number 3 understanding quadrilaterals",
+        "class 8 maths chapter 3 understanding quadrilaterals important questions",
+        "class 8 maths chapter 3rd understanding quadrilaterals"
+      ],
+      "autocomplete_queries": [
+        "class 8 cbse maths understanding quadrilaterals",
+        "class 8 chapter maths understanding quadrilaterals",
+        "class 8 math chapter number 3 understanding quadrilaterals",
+        "class 8 maths chapter 3 understanding quadrilaterals important questions",
+        "class 8 maths chapter 3rd understanding quadrilaterals",
+        "class 8 maths chapter 4 quadrilaterals explanation one shot",
+        "class 8 maths understanding quadrilaterals important questions",
+        "class 8 maths understanding quadrilaterals one shot",
+        "ncert class 8 maths chapter understanding quadrilaterals",
+        "ncert class 8 maths understanding quadrilaterals"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "mistake_or_error",
+        "next_part"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 23,
+        "avg_views_per_day": 649.4,
+        "caption_coverage_pct": 30.4,
+        "request_comments": 60
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 cbse maths understanding quadrilaterals",
+          "class 8 chapter maths understanding quadrilaterals",
+          "class 8 math chapter number 3 understanding quadrilaterals",
+          "class 8 maths chapter 3 understanding quadrilaterals important questions",
+          "class 8 maths chapter 3rd understanding quadrilaterals"
+        ],
+        "tag_seeds": [
+          "class 8 maths understanding quadrilaterals",
+          "class 8 maths ch 3",
+          "ncert class 8 maths",
+          "class 8 cbse maths understanding quadrilaterals",
+          "class 8 chapter maths understanding quadrilaterals",
+          "class 8 math chapter number 3 understanding quadrilaterals",
+          "class 8 maths chapter 3 understanding quadrilaterals important questions",
+          "class 8 maths chapter 3rd understanding quadrilaterals",
+          "class 8 maths chapter 4 quadrilaterals explanation one shot"
+        ],
+        "tag_seeds_safe_len": 445,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "data_handling": {
+      "slug": "data_handling",
+      "title": "Data Handling",
+      "ncert_chapter_no": 4,
+      "legacy_ncert_chapter_no": 5,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 48,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Data Handling)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 math ch data handling",
+        "class 8 math data handling 4.1",
+        "class 8 maths ch data handling",
+        "class 8 maths data handling chapter",
+        "class 8 maths data handling one shot"
+      ],
+      "autocomplete_queries": [
+        "class 8 math ch data handling",
+        "class 8 math data handling 4.1",
+        "class 8 maths ch data handling",
+        "class 8 maths data handling chapter",
+        "class 8 maths data handling one shot"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 3,
+        "avg_views_per_day": 415.2,
+        "caption_coverage_pct": 66.7,
+        "request_comments": 27
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 math ch data handling",
+          "class 8 math data handling 4.1",
+          "class 8 maths ch data handling",
+          "class 8 maths data handling chapter",
+          "class 8 maths data handling one shot"
+        ],
+        "tag_seeds": [
+          "class 8 maths data handling",
+          "class 8 maths ch 4",
+          "ncert class 8 maths",
+          "class 8 math ch data handling",
+          "class 8 math data handling 4.1",
+          "class 8 maths ch data handling",
+          "class 8 maths data handling chapter",
+          "class 8 maths data handling one shot"
+        ],
+        "tag_seeds_safe_len": 247,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "squares_and_square_roots": {
+      "slug": "squares_and_square_roots",
+      "title": "Squares and Square Roots",
+      "ncert_chapter_no": 5,
+      "legacy_ncert_chapter_no": 6,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 64,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Squares and Square Roots)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 math chapter square and square roots",
+        "class 8 maths square and square roots important questions",
+        "class 8 maths squares and square roots",
+        "class 8 ncert maths squares and square roots",
+        "class 8 square and square roots important questions"
+      ],
+      "autocomplete_queries": [
+        "class 8 math chapter square and square roots",
+        "class 8 maths square and square roots important questions",
+        "class 8 maths squares and square roots",
+        "class 8 ncert maths squares and square roots",
+        "class 8 square and square roots important questions",
+        "class 8 square and square roots maths",
+        "class 8 square and square roots one shot"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "syllabus_mismatch",
+        "missing_example_or_pyq"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 25,
+        "avg_views_per_day": 457.0,
+        "caption_coverage_pct": 48.0,
+        "request_comments": 85
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 math chapter square and square roots",
+          "class 8 maths square and square roots important questions",
+          "class 8 maths squares and square roots",
+          "class 8 ncert maths squares and square roots",
+          "class 8 square and square roots important questions"
+        ],
+        "tag_seeds": [
+          "class 8 maths squares and square roots",
+          "class 8 maths ch 5",
+          "ncert class 8 maths",
+          "class 8 math chapter square and square roots",
+          "class 8 maths square and square roots important questions",
+          "class 8 ncert maths squares and square roots",
+          "class 8 square and square roots important questions",
+          "class 8 square and square roots maths",
+          "class 8 square and square roots one shot"
+        ],
+        "tag_seeds_safe_len": 374,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "cubes_and_cube_roots": {
+      "slug": "cubes_and_cube_roots",
+      "title": "Cubes and Cube Roots",
+      "ncert_chapter_no": 6,
+      "legacy_ncert_chapter_no": 7,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 54,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Cubes and Cube Roots)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "cbse class 8 maths cubes and cube roots",
+        "class 8 math ch cube and cube root",
+        "class 8 maths cubes and cube roots",
+        "class 8 square and cube roots"
+      ],
+      "autocomplete_queries": [
+        "cbse class 8 maths cubes and cube roots",
+        "class 8 math ch cube and cube root",
+        "class 8 maths cubes and cube roots",
+        "class 8 square and cube roots"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "syllabus_mismatch",
+        "notes_pdf_request",
+        "missing_example_or_pyq"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 11,
+        "avg_views_per_day": 284.7,
+        "caption_coverage_pct": 45.5,
+        "request_comments": 57
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "cbse class 8 maths cubes and cube roots",
+          "class 8 math ch cube and cube root",
+          "class 8 maths cubes and cube roots",
+          "class 8 square and cube roots"
+        ],
+        "tag_seeds": [
+          "class 8 maths cubes and cube roots",
+          "class 8 maths ch 6",
+          "ncert class 8 maths",
+          "cbse class 8 maths cubes and cube roots",
+          "class 8 math ch cube and cube root",
+          "class 8 square and cube roots"
+        ],
+        "tag_seeds_safe_len": 190,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "comparing_quantities": {
+      "slug": "comparing_quantities",
+      "title": "Comparing Quantities",
+      "ncert_chapter_no": 7,
+      "legacy_ncert_chapter_no": 8,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 62,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Comparing Quantities)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 comparing quantities one shot",
+        "class 8 math ch comparing quantities",
+        "class 8 maths comparing quantities one shot",
+        "class 8 maths compound interest",
+        "class 8th math chapter comparing quantities"
+      ],
+      "autocomplete_queries": [
+        "class 8 comparing quantities one shot",
+        "class 8 math ch comparing quantities",
+        "class 8 maths comparing quantities one shot",
+        "class 8 maths compound interest",
+        "class 8th math chapter comparing quantities",
+        "compound interest class 8 maths"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 23,
+        "avg_views_per_day": 373.8,
+        "caption_coverage_pct": 30.4,
+        "request_comments": 79
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 comparing quantities one shot",
+          "class 8 math ch comparing quantities",
+          "class 8 maths comparing quantities one shot",
+          "class 8 maths compound interest",
+          "class 8th math chapter comparing quantities"
+        ],
+        "tag_seeds": [
+          "class 8 maths comparing quantities",
+          "class 8 maths ch 7",
+          "ncert class 8 maths",
+          "class 8 comparing quantities one shot",
+          "class 8 math ch comparing quantities",
+          "class 8 maths comparing quantities one shot",
+          "class 8 maths compound interest",
+          "class 8th math chapter comparing quantities",
+          "compound interest class 8 maths"
+        ],
+        "tag_seeds_safe_len": 318,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "algebraic_expressions_identities": {
+      "slug": "algebraic_expressions_identities",
+      "title": "Algebraic Expressions and Identities",
+      "ncert_chapter_no": 8,
+      "legacy_ncert_chapter_no": 9,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 64,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Algebraic Expressions and Identities)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "algebraic expressions class 8 11.5",
+        "class 8 maths algebraic expressions",
+        "class 8 maths algebraic expressions and identities",
+        "class 8 maths algebraic expressions and identities one shot",
+        "class 8 maths chapter 8 algebraic expressions and identities one shot"
+      ],
+      "autocomplete_queries": [
+        "algebraic expressions class 8 11.5",
+        "class 8 maths algebraic expressions",
+        "class 8 maths algebraic expressions and identities",
+        "class 8 maths algebraic expressions and identities one shot",
+        "class 8 maths chapter 8 algebraic expressions and identities one shot",
+        "class 8th chapter algebraic expressions and identities",
+        "class 8th maths algebraic expressions and identities"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "mistake_or_error",
+        "missing_example_or_pyq",
+        "syllabus_mismatch"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 23,
+        "avg_views_per_day": 448.9,
+        "caption_coverage_pct": 39.1,
+        "request_comments": 119
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "algebraic expressions class 8 11.5",
+          "class 8 maths algebraic expressions",
+          "class 8 maths algebraic expressions and identities",
+          "class 8 maths algebraic expressions and identities one shot",
+          "class 8 maths chapter 8 algebraic expressions and identities one shot"
+        ],
+        "tag_seeds": [
+          "class 8 maths algebraic expressions and identities",
+          "class 8 maths ch 8",
+          "ncert class 8 maths",
+          "algebraic expressions class 8 11.5",
+          "class 8 maths algebraic expressions",
+          "class 8 maths algebraic expressions and identities one shot",
+          "class 8 maths chapter 8 algebraic expressions and identities one shot",
+          "class 8th chapter algebraic expressions and identities",
+          "class 8th maths algebraic expressions and identities"
+        ],
+        "tag_seeds_safe_len": 416,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "mensuration": {
+      "slug": "mensuration",
+      "title": "Mensuration",
+      "ncert_chapter_no": 9,
+      "legacy_ncert_chapter_no": 11,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 54,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Mensuration)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 maths mensuration full chapter",
+        "class 8 maths mensuration one shot",
+        "class 8 mensuration important questions",
+        "mensuration class 8 notes"
+      ],
+      "autocomplete_queries": [
+        "class 8 maths mensuration full chapter",
+        "class 8 maths mensuration one shot",
+        "class 8 mensuration important questions",
+        "mensuration class 8 notes"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "next_part"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 11,
+        "avg_views_per_day": 650.0,
+        "caption_coverage_pct": 36.4,
+        "request_comments": 70
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 maths mensuration full chapter",
+          "class 8 maths mensuration one shot",
+          "class 8 mensuration important questions",
+          "mensuration class 8 notes"
+        ],
+        "tag_seeds": [
+          "class 8 maths mensuration",
+          "class 8 maths ch 9",
+          "ncert class 8 maths",
+          "class 8 maths mensuration full chapter",
+          "class 8 maths mensuration one shot",
+          "class 8 mensuration important questions",
+          "mensuration class 8 notes"
+        ],
+        "tag_seeds_safe_len": 218,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "exponents_and_powers": {
+      "slug": "exponents_and_powers",
+      "title": "Exponents and Powers",
+      "ncert_chapter_no": 10,
+      "legacy_ncert_chapter_no": 12,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 66,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Exponents and Powers)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 maths ch exponents and powers",
+        "class 8 maths chapter exponents and powers one shot",
+        "class 8 maths exponents and powers",
+        "class 8 maths exponents and powers full chapter",
+        "class 8 maths exponents and powers one shot"
+      ],
+      "autocomplete_queries": [
+        "class 8 maths ch exponents and powers",
+        "class 8 maths chapter exponents and powers one shot",
+        "class 8 maths exponents and powers",
+        "class 8 maths exponents and powers full chapter",
+        "class 8 maths exponents and powers one shot",
+        "class 8 ncert maths exponents and powers",
+        "exponents and powers class 8 one shot",
+        "introduction to exponents and powers class 8"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "missing_example_or_pyq",
+        "mistake_or_error"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 19,
+        "avg_views_per_day": 331.5,
+        "caption_coverage_pct": 47.4,
+        "request_comments": 50
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 maths ch exponents and powers",
+          "class 8 maths chapter exponents and powers one shot",
+          "class 8 maths exponents and powers",
+          "class 8 maths exponents and powers full chapter",
+          "class 8 maths exponents and powers one shot"
+        ],
+        "tag_seeds": [
+          "class 8 maths exponents and powers",
+          "class 8 maths ch 10",
+          "ncert class 8 maths",
+          "class 8 maths ch exponents and powers",
+          "class 8 maths chapter exponents and powers one shot",
+          "class 8 maths exponents and powers full chapter",
+          "class 8 maths exponents and powers one shot",
+          "class 8 ncert maths exponents and powers",
+          "exponents and powers class 8 one shot",
+          "introduction to exponents and powers class 8"
+        ],
+        "tag_seeds_safe_len": 400,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "direct_and_inverse_proportions": {
+      "slug": "direct_and_inverse_proportions",
+      "title": "Direct and Inverse Proportions",
+      "ncert_chapter_no": 11,
+      "legacy_ncert_chapter_no": 13,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 46,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Direct and Inverse Proportions)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 math ch direct and inverse proportion",
+        "class 8 maths chapter direct and inverse proportion one shot",
+        "class 8 maths direct and inverse proportion",
+        "class 8th maths direct and inverse proportion"
+      ],
+      "autocomplete_queries": [
+        "class 8 math ch direct and inverse proportion",
+        "class 8 maths chapter direct and inverse proportion one shot",
+        "class 8 maths direct and inverse proportion",
+        "class 8th maths direct and inverse proportion"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "quality_issue",
+        "mistake_or_error"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 3,
+        "avg_views_per_day": 553.8,
+        "caption_coverage_pct": 33.3,
+        "request_comments": 20
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 math ch direct and inverse proportion",
+          "class 8 maths chapter direct and inverse proportion one shot",
+          "class 8 maths direct and inverse proportion",
+          "class 8th maths direct and inverse proportion"
+        ],
+        "tag_seeds": [
+          "class 8 maths direct and inverse proportions",
+          "class 8 maths ch 11",
+          "ncert class 8 maths",
+          "class 8 math ch direct and inverse proportion",
+          "class 8 maths chapter direct and inverse proportion one shot",
+          "class 8 maths direct and inverse proportion",
+          "class 8th maths direct and inverse proportion"
+        ],
+        "tag_seeds_safe_len": 295,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "factorisation": {
+      "slug": "factorisation",
+      "title": "Factorisation",
+      "ncert_chapter_no": 12,
+      "legacy_ncert_chapter_no": 14,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 58,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Factorisation)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 math ch factorisation",
+        "class 8 maths chapter factorisation introduction",
+        "class 8 maths factorisation one shot",
+        "class 8 ncert maths chapter factorisation"
+      ],
+      "autocomplete_queries": [
+        "class 8 math ch factorisation",
+        "class 8 maths chapter factorisation introduction",
+        "class 8 maths factorisation one shot",
+        "class 8 ncert maths chapter factorisation"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "syllabus_mismatch"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 26,
+        "avg_views_per_day": 316.4,
+        "caption_coverage_pct": 57.7,
+        "request_comments": 135
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 math ch factorisation",
+          "class 8 maths chapter factorisation introduction",
+          "class 8 maths factorisation one shot",
+          "class 8 ncert maths chapter factorisation"
+        ],
+        "tag_seeds": [
+          "class 8 maths factorisation",
+          "class 8 maths ch 12",
+          "ncert class 8 maths",
+          "class 8 math ch factorisation",
+          "class 8 maths chapter factorisation introduction",
+          "class 8 maths factorisation one shot",
+          "class 8 ncert maths chapter factorisation"
+        ],
+        "tag_seeds_safe_len": 239,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "introduction_to_graphs": {
+      "slug": "introduction_to_graphs",
+      "title": "Introduction to Graphs",
+      "ncert_chapter_no": 13,
+      "legacy_ncert_chapter_no": 15,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 43,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Introduction to Graphs)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 8 maths chapter introduction to graphs",
+        "class 8 maths introduction to graphs",
+        "class 8th maths chapter introduction to graphs"
+      ],
+      "autocomplete_queries": [
+        "class 8 maths chapter introduction to graphs",
+        "class 8 maths introduction to graphs",
+        "class 8th maths chapter introduction to graphs"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "mistake_or_error",
+        "syllabus_mismatch"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 2,
+        "avg_views_per_day": 281.7,
+        "caption_coverage_pct": 100.0,
+        "request_comments": 23
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 8 maths chapter introduction to graphs",
+          "class 8 maths introduction to graphs",
+          "class 8th maths chapter introduction to graphs"
+        ],
+        "tag_seeds": [
+          "class 8 maths introduction to graphs",
+          "class 8 maths ch 13",
+          "ncert class 8 maths",
+          "class 8 maths chapter introduction to graphs",
+          "class 8th maths chapter introduction to graphs"
+        ],
+        "tag_seeds_safe_len": 178,
+        "quiz_or_short_ideas": []
+      }
+    }
+  }
 }

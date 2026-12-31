@@ -456,6 +456,30 @@ tracks:
         self.assertNotIn("circles", match_chapter_slugs("Moving Up and Down the Number Line", compiled))
         self.assertIn("circles", match_chapter_slugs("I'm Up and Down, and Round and Round Class 9", compiled))
 
+    def test_class_7_and_8_maths_taxonomies_and_patterns(self) -> None:
+        import yaml
+        from src.seo_brief import _compile_chapter_patterns, match_chapter_slugs
+
+        raw_cfg = yaml.safe_load(Path("config/chapters.yaml").read_text(encoding="utf-8"))
+        c7 = raw_cfg["tracks"]["class_7_maths"]["chapters"]
+        c8 = raw_cfg["tracks"]["class_8_maths"]["chapters"]
+        self.assertEqual(len(c7), 13)
+        self.assertEqual(len(c8), 13)
+        self.assertEqual([c["ncert_chapter_no"] for c in c7], list(range(1, 14)))
+        self.assertEqual([c["ncert_chapter_no"] for c in c8], list(range(1, 14)))
+
+        comp7 = _compile_chapter_patterns(c7)
+        self.assertIn("integers", match_chapter_slugs("Working with Integers | Class 7 Ganita Prakash", comp7))
+        self.assertIn("fractions_and_decimals", match_chapter_slugs("A Peek Beyond the Point Class 7 Maths", comp7))
+        self.assertIn("simple_equations", match_chapter_slugs("Finding the Unknown Class 7 Ganita Prakash", comp7))
+        self.assertIn("triangle_and_its_properties", match_chapter_slugs("A Tale of Three Intersecting Lines Class 7", comp7))
+
+        comp8 = _compile_chapter_patterns(c8)
+        self.assertIn("rational_numbers", match_chapter_slugs("Fraction In Disguise Class 8 Maths || Ganit Prakash", comp8))
+        self.assertIn("exponents_and_powers", match_chapter_slugs("Power Play Class 8 Maths Ganita Prakash", comp8))
+        self.assertIn("comparing_quantities", match_chapter_slugs("Proportional Reasoning & Compound Interest Class 8", comp8))
+        self.assertIn("factorisation", match_chapter_slugs("Splitting the Middle Term | Class 8 Maths", comp8))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,6 +1,6 @@
 {
   "track_id": "class_8_maths",
-  "exported_at": "2026-12-26T10:49:16+00:00",
+  "exported_at": "2026-12-31T17:00:01+00:00",
   "stats": {
     "top_channels": 15,
     "similar_channels": 10,
@@ -21,6 +21,7 @@
     "transcripts_ok": 73,
     "transcripts_no_captions": 1,
     "transcripts_error": 0,
+    "transcripts_missing": 161,
     "total_transcript_est_tokens": 1108717
   },
   "subtag_breakdown": {
@@ -42,10 +43,261 @@
   "chapter_coverage": {
     "track_id": "class_8_maths",
     "total_videos": 235,
-    "mapped_videos": 0,
-    "unmapped_videos": 235,
-    "multi_chapter_videos": 0,
-    "chapters": []
+    "mapped_videos": 180,
+    "unmapped_videos": 55,
+    "multi_chapter_videos": 31,
+    "chapters": [
+      {
+        "chapter_slug": "rational_numbers",
+        "videos": 29,
+        "captions_ok": 8,
+        "no_captions": 0,
+        "total_views": 13913127,
+        "avg_views_per_day": 488.5,
+        "request_comments": 92,
+        "top_subtags": {
+          "concept_confusion": 24,
+          "missing_example_or_pyq": 14,
+          "next_part": 8,
+          "notes_pdf_request": 7
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "algebraic_expressions_identities",
+        "videos": 23,
+        "captions_ok": 9,
+        "no_captions": 0,
+        "total_views": 12434204,
+        "avg_views_per_day": 448.9,
+        "request_comments": 119,
+        "top_subtags": {
+          "concept_confusion": 39,
+          "mistake_or_error": 14,
+          "missing_example_or_pyq": 13,
+          "syllabus_mismatch": 4
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "understanding_quadrilaterals",
+        "videos": 23,
+        "captions_ok": 7,
+        "no_captions": 0,
+        "total_views": 10088562,
+        "avg_views_per_day": 649.4,
+        "request_comments": 60,
+        "top_subtags": {
+          "concept_confusion": 14,
+          "notes_pdf_request": 7,
+          "mistake_or_error": 4,
+          "next_part": 2
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "factorisation",
+        "videos": 26,
+        "captions_ok": 15,
+        "no_captions": 0,
+        "total_views": 9472909,
+        "avg_views_per_day": 316.4,
+        "request_comments": 135,
+        "top_subtags": {
+          "concept_confusion": 44,
+          "missing_example_or_pyq": 14,
+          "mistake_or_error": 13,
+          "syllabus_mismatch": 7
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "comparing_quantities",
+        "videos": 23,
+        "captions_ok": 7,
+        "no_captions": 1,
+        "total_views": 9407513,
+        "avg_views_per_day": 373.8,
+        "request_comments": 79,
+        "top_subtags": {
+          "concept_confusion": 27,
+          "missing_example_or_pyq": 7,
+          "mistake_or_error": 6,
+          "notes_pdf_request": 6
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "mensuration",
+        "videos": 11,
+        "captions_ok": 4,
+        "no_captions": 0,
+        "total_views": 9048008,
+        "avg_views_per_day": 650.0,
+        "request_comments": 70,
+        "top_subtags": {
+          "concept_confusion": 20,
+          "missing_example_or_pyq": 11,
+          "mistake_or_error": 8,
+          "next_part": 2
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "squares_and_square_roots",
+        "videos": 25,
+        "captions_ok": 12,
+        "no_captions": 0,
+        "total_views": 8523318,
+        "avg_views_per_day": 457.0,
+        "request_comments": 85,
+        "top_subtags": {
+          "concept_confusion": 28,
+          "notes_pdf_request": 11,
+          "syllabus_mismatch": 7,
+          "missing_example_or_pyq": 6
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "linear_equations_one_variable",
+        "videos": 21,
+        "captions_ok": 3,
+        "no_captions": 0,
+        "total_views": 7286934,
+        "avg_views_per_day": 298.9,
+        "request_comments": 45,
+        "top_subtags": {
+          "concept_confusion": 15,
+          "missing_example_or_pyq": 7,
+          "mistake_or_error": 6,
+          "next_part": 1
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "exponents_and_powers",
+        "videos": 19,
+        "captions_ok": 9,
+        "no_captions": 0,
+        "total_views": 5771305,
+        "avg_views_per_day": 331.5,
+        "request_comments": 50,
+        "top_subtags": {
+          "concept_confusion": 21,
+          "notes_pdf_request": 6,
+          "missing_example_or_pyq": 5,
+          "mistake_or_error": 3
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "cubes_and_cube_roots",
+        "videos": 11,
+        "captions_ok": 5,
+        "no_captions": 0,
+        "total_views": 2966421,
+        "avg_views_per_day": 284.7,
+        "request_comments": 57,
+        "top_subtags": {
+          "concept_confusion": 18,
+          "syllabus_mismatch": 7,
+          "notes_pdf_request": 6,
+          "missing_example_or_pyq": 4
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "direct_and_inverse_proportions",
+        "videos": 3,
+        "captions_ok": 1,
+        "no_captions": 0,
+        "total_views": 2575926,
+        "avg_views_per_day": 553.8,
+        "request_comments": 20,
+        "top_subtags": {
+          "concept_confusion": 5,
+          "quality_issue": 2,
+          "mistake_or_error": 1
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "data_handling",
+        "videos": 3,
+        "captions_ok": 2,
+        "no_captions": 0,
+        "total_views": 2078292,
+        "avg_views_per_day": 415.2,
+        "request_comments": 27,
+        "top_subtags": {
+          "concept_confusion": 10,
+          "missing_example_or_pyq": 8,
+          "mistake_or_error": 4,
+          "notes_pdf_request": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "introduction_to_graphs",
+        "videos": 2,
+        "captions_ok": 2,
+        "no_captions": 0,
+        "total_views": 921646,
+        "avg_views_per_day": 281.7,
+        "request_comments": 23,
+        "top_subtags": {
+          "concept_confusion": 6,
+          "mistake_or_error": 1,
+          "syllabus_mismatch": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      }
+    ]
   },
   "top_channels": [
     {
@@ -309,7 +561,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/GJnvCdnrgqQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 37,
@@ -425,7 +679,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/HD3z0c9obrA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities",
+        "factorisation"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 33,
@@ -575,7 +832,9 @@
       "comment_count": 14000,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/GQqQPY2wEQA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 34,
@@ -709,7 +968,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/YpP6XEV0B34/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 30,
@@ -834,7 +1095,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/I3vp_4WIiVo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 9,
         "liked": 31,
@@ -950,7 +1213,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/FdS7KIVfks0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 36,
@@ -1057,7 +1322,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/7iqAutdX2gs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 40,
@@ -1191,7 +1458,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/7I7Z_ddhUhE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 38,
@@ -1334,7 +1603,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/nfC8ihzSG58/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 37,
@@ -1450,7 +1721,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/oCx6f3wNP1w/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "direct_and_inverse_proportions"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 23,
@@ -1565,7 +1838,9 @@
       "comment_count": 4100,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/nU0gr9T3PN4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -1588,7 +1863,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ypYpi2QSpao/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 43,
@@ -1731,7 +2009,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/F2Gd_idGHOs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 12,
         "liked": 33,
@@ -1865,7 +2145,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/3nZvOWZhPjQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 41,
@@ -1963,7 +2245,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/01nxKH9PNIs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "data_handling"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 41,
@@ -2119,7 +2403,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/877YmPOZxhU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "liked": 28,
         "missing_or_request": 10,
@@ -2281,7 +2567,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/zzZfihe0TSg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 38,
@@ -2512,7 +2800,9 @@
       "comment_count": 2100,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/HU29TTJ81vA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 36,
@@ -2546,7 +2836,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Tfkk4GwyGXo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 29,
@@ -2618,7 +2910,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/vSDZAMsIaZI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "introduction_to_graphs"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 36,
@@ -2753,7 +3047,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/s71xsxycp34/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "both": 11,
         "liked": 29,
@@ -2879,7 +3175,10 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/-aV_XNYkAVM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation",
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 36,
@@ -3185,7 +3484,11 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/JrUbN26vgDU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities",
+        "factorisation",
+        "mensuration"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 19,
@@ -3416,7 +3719,9 @@
       "comment_count": 3000,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/aB9uHBGVfSc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 22,
@@ -3542,7 +3847,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/KkUPmbL0F-Q/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers",
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 45,
@@ -3667,7 +3975,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/goU7A8M1xQc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 38,
@@ -3925,7 +4235,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/1CECPkW44rc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3949,7 +4261,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/H9wEht1QmRo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 20,
@@ -4083,7 +4397,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/4iau4z-NUCA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 29,
@@ -4213,7 +4529,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/JOHJnngMZd8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 19,
@@ -4339,7 +4657,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/wWCyY8pK7x4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 28,
@@ -4631,7 +4951,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/V5fJA748QGc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {
         "both": 10,
         "liked": 27,
@@ -4810,7 +5132,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/2CcPzhRT1Ck/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 16,
@@ -4873,7 +5197,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/jsz4Sa_2C_g/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -4950,7 +5276,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/BIjekKoY9qA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5071,7 +5399,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/tX53XTvKheA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities",
+        "factorisation"
+      ],
       "comment_buckets": {
         "liked": 41,
         "missing_or_request": 9
@@ -5159,7 +5490,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ihi_7n1_7Oo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 37,
@@ -5210,7 +5543,11 @@
       "comment_count": 1600,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/_ffqUqyUzmg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots",
+        "factorisation",
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 20,
@@ -5586,7 +5923,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/OMH18UmK-Ak/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5630,7 +5969,9 @@
       "comment_count": 1000,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/lgHy-vZP7vU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5654,7 +5995,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/mPUQjcSMHPY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "data_handling"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 32,
@@ -5922,7 +6265,9 @@
       "comment_count": 276,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/LoZM1L2Mtq4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5945,7 +6290,10 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/o3oa1_iFi1g/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5968,7 +6316,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/3VslfWuNARI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {
         "liked": 18,
         "missing_or_request": 6,
@@ -6048,7 +6398,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/G4CuRDfBMP8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6071,7 +6423,10 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Ql2rFWyoFGg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots",
+        "factorisation"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 36,
@@ -6298,7 +6653,9 @@
       "comment_count": 144,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/N3d3BPXYhUI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6319,7 +6676,9 @@
       "comment_count": 809,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/swe1tHjMwfw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6365,7 +6724,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/HrzlIv3yOPA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6386,7 +6747,9 @@
       "comment_count": 1300,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/GBG9HsPX4Ao/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6455,7 +6818,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Z4jqwTikSBM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {
         "liked": 33,
         "missing_or_request": 9,
@@ -6524,7 +6889,9 @@
       "comment_count": 1200,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/YUT2yqNxGFY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6568,7 +6935,9 @@
       "comment_count": 583,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/bOINwdBt5gw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6589,7 +6958,9 @@
       "comment_count": 1000,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/CcSYcv7hFhA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6635,7 +7006,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/jeoNO6MIorA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6658,7 +7031,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/4GPg2hMJfCw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6723,7 +7098,10 @@
       "comment_count": 2700,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/nalxrV2EpnI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities",
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6746,7 +7124,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/zbHumXCkuNU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6813,7 +7193,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/LEy3tKLq9G0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6836,7 +7218,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/I3wr7B-3LMs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6860,7 +7244,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/P-RBDUg-CGc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 34,
@@ -6976,7 +7362,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/apgDB0z9rI4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7045,7 +7433,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/i3LQImMfrjk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7068,7 +7458,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ZIoTIrZen3Y/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7091,7 +7483,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/BW5yhrz7YWk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7114,7 +7508,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/eGY9i5L9SSM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7137,7 +7533,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/IxRlLsDjAV0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7158,7 +7556,10 @@
       "comment_count": 415,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/s4LZkbQWtHw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation",
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7181,7 +7582,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/HRj1w9m3Wxo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "direct_and_inverse_proportions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7204,7 +7607,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/77JMHdIiQwE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7250,7 +7655,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/kC-zI5CzSUc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7271,7 +7678,9 @@
       "comment_count": 588,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/6xgV6xPHVhI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7294,7 +7703,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/05m94d35j3o/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7317,7 +7728,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/yOQ-LnjU5No/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7340,7 +7753,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/en0MTv62XI0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7363,7 +7778,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/0SlMxNCLHw0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7407,7 +7824,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/MT_EUPkf4HU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7430,7 +7849,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/FjkmN74lZcA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7453,7 +7874,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/tUoZQ1agjtk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7476,7 +7899,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/IBlw3MtLglY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7497,7 +7922,9 @@
       "comment_count": 487,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/FhR6DEUfcQs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7518,7 +7945,9 @@
       "comment_count": 584,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/h_d8rSkwgXg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7541,7 +7970,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/D8hvWrwrvAA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7564,7 +7995,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/G1FBH-xGpaQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7611,7 +8044,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/L3Wzru4PC0c/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7634,7 +8070,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/dIB28ncCIaQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7657,7 +8095,10 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/7UPptOC5oow/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities",
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7680,7 +8121,10 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/wf-BWYmOdTE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots",
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7703,7 +8147,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/u2XSeFeheP0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7726,7 +8172,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/0_vdk8exgwI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7749,7 +8197,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Wp57M0CA9gI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7773,7 +8223,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/aWQ1HeuwJvA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7796,7 +8248,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/9x_nK1MO6Uo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7819,7 +8273,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/iEeiLDgaMQ8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "data_handling"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7864,7 +8320,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/mIGBi-lmYQg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7887,7 +8345,11 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/wOgn74jXk_Q/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable",
+        "rational_numbers",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7908,7 +8370,9 @@
       "comment_count": 516,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/WjhKpMEAHC0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7950,7 +8414,9 @@
       "comment_count": 551,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/hlBPEUWqrcw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7973,7 +8439,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/liw56D5czTs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8044,7 +8512,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/C_pVYSHv0mk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8067,7 +8537,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/m55P2_FRwbc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8114,7 +8586,10 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/0nc5M0YC7Ls/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots",
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8135,7 +8610,9 @@
       "comment_count": 79,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/trZYbgqH_ro/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8156,7 +8633,9 @@
       "comment_count": 74,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/zTXeIkwbtzs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8177,7 +8656,9 @@
       "comment_count": 33,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/dT4pCTXH5Y8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8198,7 +8679,9 @@
       "comment_count": 81,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/uulPNGoKYWA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8221,7 +8704,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/PTJKBb1qs_E/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8242,7 +8727,9 @@
       "comment_count": 94,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/SFD9ih6clh8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8263,7 +8750,10 @@
       "comment_count": 72,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/Oenj1OyYX_8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "mensuration",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8286,7 +8776,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/oaoLl6tltiw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8307,7 +8799,9 @@
       "comment_count": 48,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/USFD1pJeMdg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8349,7 +8843,9 @@
       "comment_count": 67,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/SGVVOmDYFSY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8393,7 +8889,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/xKVr-k1C_RE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8414,7 +8912,9 @@
       "comment_count": 221,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/7cDoqvqzoJg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8528,7 +9028,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ch9gxoyNPdI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8575,7 +9077,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/AAQgVKK_Dgg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8598,7 +9102,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/zeaQ3Cag1w4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots",
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8621,7 +9128,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/vquyGqd6WRQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "introduction_to_graphs"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 7,
@@ -8666,7 +9175,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/OgPzxSWEQSg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8687,7 +9198,11 @@
       "comment_count": 99,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/30_5SqKvK8w/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots",
+        "exponents_and_powers",
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 3,
@@ -8773,7 +9288,9 @@
       "comment_count": 34,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/_P1VXd-uaYs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8820,7 +9337,10 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ivfEy9kl2YM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 1,
@@ -8873,7 +9393,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/K4DCWtcVmGs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots",
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8897,7 +9420,10 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/bwEQOu2WX7s/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities",
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8921,7 +9447,10 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/GTZbIl5I-7Y/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 1,
@@ -8983,7 +9512,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/IQcVtdI9qyI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9006,7 +9537,11 @@
         "important_questions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/sIR9wu6Wg4s/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers",
+        "rational_numbers",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9027,7 +9562,9 @@
       "comment_count": 14,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/HPxuK-nsCUk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {
         "liked": 3,
         "missing_or_request": 3,
@@ -9107,7 +9644,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/U0LxPLBwEVg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 3,
@@ -9173,7 +9712,10 @@
       "comment_count": 9,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/3WwYhaI6cmQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities",
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "missing_or_request": 2,
         "other": 4
@@ -9225,7 +9767,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/s_wKTDuam18/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9246,7 +9790,11 @@
       "comment_count": 6,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/u9PubA9D9ho/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "cubes_and_cube_roots",
+        "exponents_and_powers",
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 5
@@ -9289,7 +9837,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/CdFl82z1KiY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {
         "liked": 4,
         "other": 5
@@ -9339,7 +9889,9 @@
       "comment_count": 8,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/gWMT5BrVcfo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 1,
@@ -9390,7 +9942,9 @@
       "comment_count": 27,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/kCSMvACI4Ug/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 2,
@@ -9485,7 +10039,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/p2WUxxg20KQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {
         "liked": 3,
         "missing_or_request": 3,
@@ -9538,7 +10094,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ZnX5KfagpHo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "liked": 1,
         "other": 6
@@ -9581,7 +10139,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/1eQw5xjMEg0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9604,7 +10164,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/U8bM4zMySzM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 1,
@@ -9657,7 +10219,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/GGfBn6HpKQo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 2,
@@ -9711,7 +10275,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/NeOALb-C-yU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9732,7 +10298,9 @@
       "comment_count": 10,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/sG9KEGcoXKQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 1,
@@ -9801,7 +10369,11 @@
       "comment_count": 4,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/PVAhDN8wb70/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers",
+        "rational_numbers",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 2
@@ -9867,7 +10439,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/F-l-XL8I1YI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 2,
@@ -9920,7 +10494,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/42LADqcYiJg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {
         "missing_or_request": 3,
         "other": 8
@@ -9963,7 +10539,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/aXVK-D7yOGE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 1,
@@ -10016,7 +10594,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/iNVFyCQQNTI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 9,
@@ -10087,7 +10667,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/LdWrcw2cmJw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 1,
@@ -10138,7 +10720,9 @@
       "comment_count": 6,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/IFPxVkg936A/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "liked": 1,
         "other": 5
@@ -10199,7 +10783,10 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/SpcgPiiMxKA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 2
@@ -10293,7 +10880,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/5ZgFbwQMm14/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10316,7 +10905,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/kHnbELhbDgY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "direct_and_inverse_proportions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10380,7 +10971,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/rsUgHpdzNJc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10401,7 +10994,9 @@
       "comment_count": 10,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/XtGfCMKnoQ8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 9
@@ -10451,7 +11046,9 @@
       "comment_count": 6,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/b2f1kKI4lZ0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "squares_and_square_roots"
+      ],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 5
@@ -10494,7 +11091,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/D2ooA97Se8Y/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10517,7 +11116,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/iqyW8gJoTFc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10540,7 +11141,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/T9l9zAWBLyM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10561,7 +11164,9 @@
       "comment_count": 2,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/XruSDp6uPT8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10607,7 +11212,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/9ZYpix2IeV8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10628,7 +11235,11 @@
       "comment_count": 7,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/bnprrdFCtqE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers",
+        "squares_and_square_roots",
+        "understanding_quadrilaterals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10651,7 +11262,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/PUDK_Ixz0Cg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10672,7 +11285,10 @@
       "comment_count": 1,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/5jiJqOv6WGg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities",
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10695,7 +11311,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/gSz0ojMO3rc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10718,7 +11336,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/_oop7KIDw0w/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10741,7 +11361,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/gC7PXtpluCI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10762,7 +11384,9 @@
       "comment_count": 8,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/K6jGFFlBwTM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10785,7 +11409,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/oQOscbqVCaU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10808,7 +11434,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/YusgYZpd1Nk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10852,7 +11480,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/q_BGFa1kX-g/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10896,7 +11526,10 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/vFEHzgLijbs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities",
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10940,7 +11573,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/a-qEYKks5N4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10963,7 +11598,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/UG8f7ftcvuw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10986,7 +11623,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/giY1NsmuQgE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11009,7 +11648,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/CddPNTNfHfY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "linear_equations_one_variable"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11053,7 +11694,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/1_6nj2y7JGE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11076,7 +11719,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/_67h_AnXkmw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11099,7 +11744,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/kt3-ak_Fv6c/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions_identities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11122,7 +11769,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Qr89OBWxqPQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "factorisation"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11145,7 +11794,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/3OB-JrLvObA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
