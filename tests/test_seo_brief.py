@@ -457,6 +457,9 @@ tracks:
         self.assertIn("circles", match_chapter_slugs("I'm Up and Down, and Round and Round Class 9", compiled))
 
     def test_class_7_and_8_maths_taxonomies_and_patterns(self) -> None:
+        import yaml
+        from src.seo_brief import _compile_chapter_patterns, match_chapter_slugs
+
         raw_cfg = yaml.safe_load(Path("config/chapters.yaml").read_text(encoding="utf-8"))
         c7 = raw_cfg["tracks"]["class_7_maths"]["chapters"]
         c8 = raw_cfg["tracks"]["class_8_maths"]["chapters"]
