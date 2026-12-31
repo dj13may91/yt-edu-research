@@ -83,6 +83,7 @@ app.get('/api/tracks/:trackId', (req, res) => {
   const autocomplete = readJsonSafe(path.join(trackDir, 'autocomplete.json'));
   const questionResearch = readJsonSafe(path.join(trackDir, 'question_research.json'));
   const seoBrief = readJsonSafe(path.join(trackDir, 'seo_brief.json'));
+  const studioFeedback = readJsonSafe(path.join(trackDir, 'studio_feedback.json'));
   const questionReportMd = readTextSafe(path.join(trackDir, 'question_analysis_report.md'));
   const reportMd = readTextSafe(path.join(trackDir, 'analysis_report.md'));
   const summaryMd = readTextSafe(path.join(trackDir, 'summary.md'));
@@ -107,6 +108,7 @@ app.get('/api/tracks/:trackId', (req, res) => {
     autocomplete: autocomplete || null,
     questionResearch: questionResearch || null,
     seoBrief: seoBrief || null,
+    studioFeedback: studioFeedback || null,
     questionReportMd,
     reportMd,
     summaryMd,

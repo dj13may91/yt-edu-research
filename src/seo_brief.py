@@ -435,6 +435,7 @@ def build_seo_brief(
     chapters_path: str | Path = "config/chapters.yaml",
     patterns_path: str | Path = "data/papers/patterns.json",
     playlists_path: str | Path = "data/channel_playlists.json",
+    private_catalog_path: Optional[str | Path] = "data/private/channel_catalog.local.json",
     write_file: bool = True,
 ) -> Dict[str, Any]:
     """Compile a compact, chapter-indexed SEO & Playlist Gap brief for a single track."""
@@ -442,6 +443,7 @@ def build_seo_brief(
     dataset_index = _read_json(exports_dir / "dataset_index.json") or {}
     autocomplete = _read_json(exports_dir / "autocomplete.json") or {}
     question_research = _read_json(exports_dir / "question_research.json") or {}
+    studio_feedback_data = _read_json(exports_dir / "studio_feedback.json") or {}
     patterns_data = _read_json(Path(patterns_path))
     playlists_data = _read_json(Path(playlists_path)) or {}
 
@@ -466,11 +468,31 @@ def build_seo_brief(
     # Autocomplete chapters dict: slug -> list[str].
     ac_by_slug: Dict[str, List[str]] = autocomplete.get("chapters") or {}
 
+    # Studio feedback chapters dict: slug -> metrics/flags.
+    studio_by_slug: Dict[str, Dict[str, Any]] = studio_feedback_data.get("chapters") or {}
+
     # Exam patterns heatmap by slug.
     exam_by_slug = _index_exam_patterns(patterns_data, track_id)
 
+    # Optional privacy-safe reconciliation with local gitignored private/unlisted catalog.
+    from src.channel_private import summarize_private_coverage
+
+    private_summary = summarize_private_coverage(
+        private_catalog_path,
+        track_id,
+        compiled_patterns,
+        FORMAT_PATTERNS,
+        playlist_matches_track,
+        match_chapter_slugs,
+    )
+    private_by_slug: Dict[str, Dict[str, Any]] = (private_summary or {}).get("by_slug") or {}
+
     # Filter Frame Sutra playlists to those belonging to this track.
-    visibility_scope = playlists_data.get("visibility_scope") or "public_only"
+    visibility_scope = (
+        "public_plus_private_counts"
+        if private_summary is not None
+        else (playlists_data.get("visibility_scope") or "public_only")
+    )
     track_playlists: List[Dict[str, Any]] = []
     playlists_by_slug: Dict[str, List[Dict[str, Any]]] = {}
     videos_by_slug: Dict[str, List[Dict[str, Any]]] = {}
@@ -608,18 +630,38 @@ def build_seo_brief(
             [p["title"] for p in fs_pls] + [str(v.get("title") or "") for v in dedup_vids]
         )
 
-        has_main_playlist = any(not p.get("is_shorts_playlist") for p in fs_pls)
-        has_shorts = any(p.get("is_shorts_playlist") for p in fs_pls) or any(v.get("is_short") for v in dedup_vids)
-        has_one_shot = bool(FORMAT_PATTERNS["one_shot"].search(all_fs_titles_blob))
-        has_important_qs = bool(FORMAT_PATTERNS["important_questions"].search(all_fs_titles_blob))
-        has_ncert_sol = bool(FORMAT_PATTERNS["ncert_solutions"].search(all_fs_titles_blob))
-        has_proof_hard = bool(FORMAT_PATTERNS["proof_or_hard"].search(all_fs_titles_blob))
+        priv = private_by_slug.get(slug) or {}
+        priv_fmts = priv.get("formats_present") or {}
+        unlisted_vid_count = int(priv.get("unlisted_video_count") or 0)
+        private_vid_count = int(priv.get("private_video_count") or 0)
+        unlisted_pl_count = int(priv.get("unlisted_playlist_count") or 0)
+        private_pl_count = int(priv.get("private_playlist_count") or 0)
+        non_public_vids = unlisted_vid_count + private_vid_count
+        non_public_pls = unlisted_pl_count + private_pl_count
 
-        if fetch_incomplete and not dedup_vids:
+        has_main_playlist = any(not p.get("is_shorts_playlist") for p in fs_pls) or bool(priv_fmts.get("main_playlist"))
+        has_shorts = (
+            any(p.get("is_shorts_playlist") for p in fs_pls)
+            or any(v.get("is_short") for v in dedup_vids)
+            or bool(priv_fmts.get("shorts"))
+        )
+        has_one_shot = bool(FORMAT_PATTERNS["one_shot"].search(all_fs_titles_blob)) or bool(priv_fmts.get("one_shot"))
+        has_important_qs = bool(FORMAT_PATTERNS["important_questions"].search(all_fs_titles_blob)) or bool(
+            priv_fmts.get("important_questions")
+        )
+        has_ncert_sol = bool(FORMAT_PATTERNS["ncert_solutions"].search(all_fs_titles_blob)) or bool(
+            priv_fmts.get("ncert_solutions")
+        )
+        has_proof_hard = bool(FORMAT_PATTERNS["proof_or_hard"].search(all_fs_titles_blob)) or bool(
+            priv_fmts.get("proof_or_hard")
+        )
+
+        total_reconciled_vids = len(dedup_vids) + non_public_vids
+        if fetch_incomplete and not dedup_vids and non_public_vids == 0:
             status = "unknown"
-        elif not fs_pls and not dedup_vids:
+        elif not fs_pls and not dedup_vids and non_public_pls == 0 and non_public_vids == 0:
             status = "missing"
-        elif has_main_playlist and len(dedup_vids) >= 3 and (has_one_shot or has_important_qs or has_shorts):
+        elif has_main_playlist and total_reconciled_vids >= 3 and (has_one_shot or has_important_qs or has_shorts):
             status = "covered"
         else:
             status = "partial"
@@ -629,6 +671,7 @@ def build_seo_brief(
         # Build prioritized actionable recommendations (what is NOT added yet & can/should be added).
         recommended: List[Dict[str, str]] = []
         cls_num, _ = parse_track_id(track_id)
+        ch_studio = studio_by_slug.get(slug)
         if legacy_only:
             pass
         elif fetch_incomplete:
@@ -641,6 +684,26 @@ def build_seo_brief(
                 }
             )
         else:
+            if ch_studio and ch_studio.get("needs_refresh"):
+                st_flags = ch_studio.get("flags") or {}
+                if st_flags.get("high_impressions_low_ctr") or st_flags.get("low_ctr"):
+                    recommended.append(
+                        {
+                            "priority": "high",
+                            "kind": "refresh_title_thumbnail",
+                            "label": f"Refresh Title/Thumbnail (Studio CTR {ch_studio.get('avg_ctr_pct')}%)",
+                            "reason": "YouTube Studio flagged low CTR on existing video(s) in this chapter.",
+                        }
+                    )
+                if st_flags.get("low_avd"):
+                    recommended.append(
+                        {
+                            "priority": "high",
+                            "kind": "improve_hook_retention",
+                            "label": f"Tighten Hook / Pacing (Studio AVD {ch_studio.get('avg_pct_viewed')}%)",
+                            "reason": "YouTube Studio flagged low average percentage viewed on video(s) in this chapter.",
+                        }
+                    )
             if not has_main_playlist:
                 pub_label = (
                     f"Create or Publish Chapter Playlist ({title})"
@@ -761,6 +824,37 @@ def build_seo_brief(
             else "researched"
         )
 
+        fs_cov_entry: Dict[str, Any] = {
+            "playlist_count": len(fs_pls) + non_public_pls,
+            "video_count": None if (fetch_incomplete and not dedup_vids and non_public_vids == 0) else total_reconciled_vids,
+            "public_video_count": None if (fetch_incomplete and not dedup_vids) else len(dedup_vids),
+            "unlisted_video_count": unlisted_vid_count,
+            "private_video_count": private_vid_count,
+            "fetch_incomplete": fetch_incomplete,
+            "playlists": [
+                {
+                    "playlist_id": p["playlist_id"],
+                    "title": p["title"],
+                    "url": p["url"],
+                    "is_shorts_playlist": p["is_shorts_playlist"],
+                    "fetch_status": p.get("fetch_status", "ok"),
+                    "video_count": p["video_count"],
+                }
+                for p in fs_pls
+            ],
+            "sample_videos": [
+                {"video_id": v["video_id"], "title": v["title"]}
+                for v in dedup_vids[:5]
+            ],
+            "formats_present": {
+                "main_playlist": has_main_playlist,
+                "shorts": has_shorts,
+                "one_shot": has_one_shot,
+                "important_questions": has_important_qs,
+                "ncert_solutions": has_ncert_sol,
+            },
+        }
+
         chapters_out[slug] = {
             "slug": slug,
             "title": title,
@@ -770,33 +864,7 @@ def build_seo_brief(
             "research_status": research_status,
             "status": status,
             "priority_score": 0 if legacy_only else priority_score,
-            "fs_coverage": {
-                "playlist_count": len(fs_pls),
-                "video_count": None if (fetch_incomplete and not dedup_vids) else len(dedup_vids),
-                "fetch_incomplete": fetch_incomplete,
-                "playlists": [
-                    {
-                        "playlist_id": p["playlist_id"],
-                        "title": p["title"],
-                        "url": p["url"],
-                        "is_shorts_playlist": p["is_shorts_playlist"],
-                        "fetch_status": p.get("fetch_status", "ok"),
-                        "video_count": p["video_count"],
-                    }
-                    for p in fs_pls
-                ],
-                "sample_videos": [
-                    {"video_id": v["video_id"], "title": v["title"]}
-                    for v in dedup_vids[:5]
-                ],
-                "formats_present": {
-                    "main_playlist": has_main_playlist,
-                    "shorts": has_shorts,
-                    "one_shot": has_one_shot,
-                    "important_questions": has_important_qs,
-                    "ncert_solutions": has_ncert_sol,
-                },
-            },
+            "fs_coverage": fs_cov_entry,
             "recommended_additions": recommended,
             "uncovered_queries": uncovered_queries,
             "autocomplete_queries": active_queries,
@@ -808,6 +876,7 @@ def build_seo_brief(
             "top_books": [{"book": b, "count": books_dict[b]} for b in top_books],
             "student_request_subtags": subtags_list,
             "exam_weightage": exam,
+            "studio_feedback": ch_studio,
             "competitor_metrics": {
                 "video_count": comp_video_count,
                 "avg_views_per_day": cov.get("avg_views_per_day"),
@@ -850,8 +919,10 @@ def build_seo_brief(
             "channel_title": playlists_data.get("channel_title") or "Frame Sutra",
             "visibility_scope": visibility_scope,
             "synced_at": playlists_data.get("synced_at"),
+            "private_reconciled_at": (private_summary or {}).get("synced_at"),
             "matched_playlist_count": len(track_playlists),
             "matched_video_count": sum(int(p["video_count"] or 0) for p in track_playlists),
+            "matched_non_public_videos": (private_summary or {}).get("matched_non_public_videos", 0),
             "failed_playlist_fetches": sum(1 for p in track_playlists if p.get("fetch_status", "ok") != "ok"),
             "playlists": track_playlists,
         },
@@ -862,6 +933,7 @@ def build_seo_brief(
             "missing_chapters": status_counts["missing"],
             "unknown_chapters": status_counts["unknown"],
             "total_recommended_additions": sum(len(c["recommended_additions"]) for c in active_chapters),
+            "studio_feedback_summary": studio_feedback_data.get("summary") if studio_feedback_data else None,
             "top_priority_gaps": top_gaps,
         },
         "chapters_by_no": chapters_by_no,
@@ -882,10 +954,20 @@ def parse_args(argv: Optional[List[str]] = None) -> argparse.Namespace:
     parser.add_argument("--track", default=None, help="Single track ID (e.g. class_9_maths)")
     parser.add_argument("--all-tracks", action="store_true", help="Build seo_brief.json for all configured tracks")
     parser.add_argument("--sync-playlists", action="store_true", help="Sync live @framesutrastudy playlists via yt-dlp first")
+    parser.add_argument(
+        "--sync-private",
+        action="store_true",
+        help="Sync authenticated private/unlisted catalog to gitignored data/private/channel_catalog.local.json",
+    )
     parser.add_argument("--channel-handle", default="@framesutrastudy", help="YouTube channel handle to sync")
     parser.add_argument("--config", default="config/tracks.yaml", help="Path to tracks.yaml")
     parser.add_argument("--exports-root", default="data/exports", help="Exports root directory")
     parser.add_argument("--playlists-path", default="data/channel_playlists.json", help="Playlist snapshot JSON path")
+    parser.add_argument(
+        "--private-catalog-path",
+        default="data/private/channel_catalog.local.json",
+        help="Optional local gitignored private/unlisted catalog path",
+    )
     return parser.parse_args(argv)
 
 
@@ -898,8 +980,17 @@ def main(argv: Optional[List[str]] = None) -> int:
     if not playlists_path.is_absolute():
         playlists_path = repo_root / playlists_path
 
+    private_catalog_path = Path(args.private_catalog_path)
+    if not private_catalog_path.is_absolute():
+        private_catalog_path = repo_root / private_catalog_path
+
     if args.sync_playlists:
         sync_channel_playlists(channel_handle=args.channel_handle, output_path=playlists_path)
+
+    if args.sync_private:
+        from src.channel_private import sync_private_channel_catalog
+
+        sync_private_channel_catalog(output_path=private_catalog_path)
 
     exports_root = Path(args.exports_root)
     if not exports_root.is_absolute():
@@ -915,8 +1006,8 @@ def main(argv: Optional[List[str]] = None) -> int:
         raw = yaml.safe_load(cfg_path.read_text(encoding="utf-8")) or {}
         tracks = sorted((raw.get("tracks") or {}).keys())
     else:
-        if not args.sync_playlists:
-            raise SystemExit("Specify --track <id>, --all-tracks, or --sync-playlists.")
+        if not args.sync_playlists and not args.sync_private:
+            raise SystemExit("Specify --track <id>, --all-tracks, --sync-playlists, or --sync-private.")
 
     results = {}
     for tid in tracks:
@@ -926,6 +1017,7 @@ def main(argv: Optional[List[str]] = None) -> int:
             chapters_path=repo_root / "config" / "chapters.yaml",
             patterns_path=repo_root / "data" / "papers" / "patterns.json",
             playlists_path=playlists_path,
+            private_catalog_path=private_catalog_path,
             write_file=True,
         )
         results[tid] = brief["summary"]

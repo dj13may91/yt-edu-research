@@ -12,4 +12,5 @@ tmp/
 .pytest_cache/
 public/app.js
 data/papers/raw/
+data/private/
 
