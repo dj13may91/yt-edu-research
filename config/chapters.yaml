@@ -19,6 +19,202 @@ edition_patterns:
     - "cbse\\s*202[4567]"
 
 tracks:
+  class_7_maths:
+    # Rationalised NCERT Class 7 Maths (13 chapters) with Ganita Prakash aliases.
+    chapters:
+      - slug: integers
+        title: Integers
+        ncert_chapter_no: 1
+        match_patterns: ["\\bintegers?\\b", "working\\s*with\\s*integers", "large\\s*numbers\\s*around\\s*us", "arithmetic\\s*expressions?"]
+        queries:
+          - "Class 7 Maths Integers one shot"
+          - "Class 7 Maths Integers NCERT solutions"
+      - slug: fractions_and_decimals
+        title: Fractions and Decimals
+        ncert_chapter_no: 2
+        match_patterns: ["fractions?\\s*and\\s*decimals?", "working\\s*with\\s*fractions?", "peek\\s*beyond\\s*the\\s*point", "\\bfractions?\\b", "\\bdecimals?\\b"]
+        queries:
+          - "Class 7 Maths Fractions and Decimals one shot"
+          - "Class 7 Maths Fractions and Decimals important questions"
+      - slug: data_handling
+        title: Data Handling
+        ncert_chapter_no: 3
+        match_patterns: ["data\\s*handling", "double\\s*bar\\s*graph", "mean\\s*median\\s*mode"]
+        queries:
+          - "Class 7 Maths Data Handling one shot"
+      - slug: simple_equations
+        title: Simple Equations
+        ncert_chapter_no: 4
+        match_patterns: ["simple\\s*equations?", "finding\\s*the\\s*unknown", "expressions?\\s*using\\s*letter[- ]?numbers?"]
+        queries:
+          - "Class 7 Maths Simple Equations one shot"
+          - "Class 7 Maths Simple Equations word problems"
+      - slug: lines_and_angles
+        title: Lines and Angles
+        ncert_chapter_no: 5
+        match_patterns: ["lines\\s*and\\s*angles", "parallel\\s*and\\s*intersecting\\s*lines", "transversal", "complementary\\s*and\\s*supplementary"]
+        queries:
+          - "Class 7 Maths Lines and Angles one shot"
+          - "Class 7 Maths Lines and Angles important questions"
+      - slug: triangle_and_its_properties
+        title: The Triangle and its Properties
+        ncert_chapter_no: 6
+        match_patterns: ["triangles?\\s*and\\s*(?:its|their)\\s*propert", "tale\\s*of\\s*three\\s*intersecting\\s*lines", "\\btriangles?\\b", "pythagoras\\s*property", "exterior\\s*angle"]
+        queries:
+          - "Class 7 Maths Triangle and its Properties one shot"
+          - "Class 7 Maths Triangle and its Properties important questions"
+      - slug: comparing_quantities
+        title: Comparing Quantities
+        ncert_chapter_no: 7
+        legacy_ncert_chapter_no: 8
+        match_patterns: ["comparing\\s*quantit", "simple\\s*interest", "profit\\s*and\\s*loss", "\\bpercentage\\b"]
+        queries:
+          - "Class 7 Maths Comparing Quantities one shot"
+          - "Class 7 Maths Comparing Quantities important questions"
+      - slug: rational_numbers
+        title: Rational Numbers
+        ncert_chapter_no: 8
+        legacy_ncert_chapter_no: 9
+        match_patterns: ["rational\\s*numbers?"]
+        queries:
+          - "Class 7 Maths Rational Numbers one shot"
+      - slug: perimeter_and_area
+        title: Perimeter and Area
+        ncert_chapter_no: 9
+        legacy_ncert_chapter_no: 11
+        match_patterns: ["perimeter\\s*and\\s*area", "area\\s*of\\s*(?:parallelogram|triangle|circle)", "circumference"]
+        queries:
+          - "Class 7 Maths Perimeter and Area one shot"
+          - "Class 7 Maths Perimeter and Area important questions"
+      - slug: algebraic_expressions
+        title: Algebraic Expressions
+        ncert_chapter_no: 10
+        legacy_ncert_chapter_no: 12
+        match_patterns: ["algebraic\\s*expressions?", "\\bmonomial\\b", "\\bbinomial\\b", "like\\s*and\\s*unlike\\s*terms"]
+        queries:
+          - "Class 7 Maths Algebraic Expressions one shot"
+      - slug: exponents_and_powers
+        title: Exponents and Powers
+        ncert_chapter_no: 11
+        legacy_ncert_chapter_no: 13
+        match_patterns: ["exponents?\\s*and\\s*powers?", "laws?\\s*of\\s*exponents?", "standard\\s*form"]
+        queries:
+          - "Class 7 Maths Exponents and Powers one shot"
+      - slug: symmetry
+        title: Symmetry
+        ncert_chapter_no: 12
+        legacy_ncert_chapter_no: 14
+        match_patterns: ["\\bsymmetry\\b", "rotational\\s*symmetry", "line\\s*of\\s*symmetry"]
+        queries:
+          - "Class 7 Maths Symmetry one shot"
+      - slug: visualising_solid_shapes
+        title: Visualising Solid Shapes
+        ncert_chapter_no: 13
+        legacy_ncert_chapter_no: 15
+        match_patterns: ["visuali[sz]ing\\s*solid\\s*shapes?", "solid\\s*shapes?", "isometric\\s*sketch", "nets?\\s*for\\s*building\\s*3d"]
+        queries:
+          - "Class 7 Maths Visualising Solid Shapes one shot"
+
+  class_8_maths:
+    # Rationalised NCERT Class 8 Maths (13 chapters) with Ganita Prakash aliases.
+    chapters:
+      - slug: rational_numbers
+        title: Rational Numbers
+        ncert_chapter_no: 1
+        match_patterns: ["rational\\s*numbers?", "fractions?\\s*in\\s*disguise"]
+        queries:
+          - "Class 8 Maths Rational Numbers one shot"
+          - "Class 8 Maths Rational Numbers important questions"
+      - slug: linear_equations_one_variable
+        title: Linear Equations in One Variable
+        ncert_chapter_no: 2
+        match_patterns: ["linear\\s*equations?", "one\\s*variable", "we\\s*distribute.*things\\s*multiply"]
+        queries:
+          - "Class 8 Maths Linear Equations in One Variable one shot"
+          - "Class 8 Maths Linear Equations important questions"
+      - slug: understanding_quadrilaterals
+        title: Understanding Quadrilaterals
+        ncert_chapter_no: 3
+        match_patterns: ["understanding\\s*quadrilaterals?", "\\bquadrilaterals?\\b", "\\bpolygons?\\b", "parallelogram", "rhombus", "trapezium"]
+        queries:
+          - "Class 8 Maths Understanding Quadrilaterals one shot"
+          - "Class 8 Maths Understanding Quadrilaterals important questions"
+      - slug: data_handling
+        title: Data Handling
+        ncert_chapter_no: 4
+        legacy_ncert_chapter_no: 5
+        match_patterns: ["data\\s*handling", "pie\\s*chart", "circle\\s*graph", "\\bhistogram\\b", "\\bprobability\\b"]
+        queries:
+          - "Class 8 Maths Data Handling one shot"
+      - slug: squares_and_square_roots
+        title: Squares and Square Roots
+        ncert_chapter_no: 5
+        legacy_ncert_chapter_no: 6
+        match_patterns: ["squares?\\s*and\\s*square\\s*roots?", "square\\s*roots?", "square\\s*and\\s*a\\s*cube", "pythagorean\\s*triplet"]
+        queries:
+          - "Class 8 Maths Squares and Square Roots one shot"
+          - "Class 8 Maths Squares and Square Roots important questions"
+      - slug: cubes_and_cube_roots
+        title: Cubes and Cube Roots
+        ncert_chapter_no: 6
+        legacy_ncert_chapter_no: 7
+        match_patterns: ["cubes?\\s*and\\s*cube\\s*roots?", "cube\\s*roots?", "hardy[- ]?ramanujan"]
+        queries:
+          - "Class 8 Maths Cubes and Cube Roots one shot"
+      - slug: comparing_quantities
+        title: Comparing Quantities
+        ncert_chapter_no: 7
+        legacy_ncert_chapter_no: 8
+        match_patterns: ["comparing\\s*quantit", "compound\\s*interest", "proportional\\s*reasoning", "\\bdiscount\\b", "\\bgst\\b"]
+        queries:
+          - "Class 8 Maths Comparing Quantities one shot"
+          - "Class 8 Maths Compound Interest important questions"
+      - slug: algebraic_expressions_identities
+        title: Algebraic Expressions and Identities
+        ncert_chapter_no: 8
+        legacy_ncert_chapter_no: 9
+        match_patterns: ["algebraic\\s*expressions?", "algebraic\\s*identit", "algebra\\s*play"]
+        queries:
+          - "Class 8 Maths Algebraic Expressions and Identities one shot"
+          - "Class 8 Maths Algebraic Expressions important questions"
+      - slug: mensuration
+        title: Mensuration
+        ncert_chapter_no: 9
+        legacy_ncert_chapter_no: 11
+        match_patterns: ["\\bmensuration\\b", "surface\\s*area", "area\\s*of\\s*trapezium", "volume\\s*of\\s*(?:cuboid|cube|cylinder)"]
+        queries:
+          - "Class 8 Maths Mensuration one shot"
+          - "Class 8 Maths Mensuration important questions"
+      - slug: exponents_and_powers
+        title: Exponents and Powers
+        ncert_chapter_no: 10
+        legacy_ncert_chapter_no: 12
+        match_patterns: ["exponents?\\s*and\\s*powers?", "power\\s*play", "negative\\s*exponents?", "standard\\s*form"]
+        queries:
+          - "Class 8 Maths Exponents and Powers one shot"
+      - slug: direct_and_inverse_proportions
+        title: Direct and Inverse Proportions
+        ncert_chapter_no: 11
+        legacy_ncert_chapter_no: 13
+        match_patterns: ["direct\\s*and\\s*inverse\\s*proportions?", "inverse\\s*proportion", "direct\\s*proportion"]
+        queries:
+          - "Class 8 Maths Direct and Inverse Proportions one shot"
+      - slug: factorisation
+        title: Factorisation
+        ncert_chapter_no: 12
+        legacy_ncert_chapter_no: 14
+        match_patterns: ["factori[sz]ation", "splitting\\s*the\\s*middle\\s*term"]
+        queries:
+          - "Class 8 Maths Factorisation one shot"
+          - "Class 8 Maths Factorisation important questions"
+      - slug: introduction_to_graphs
+        title: Introduction to Graphs
+        ncert_chapter_no: 13
+        legacy_ncert_chapter_no: 15
+        match_patterns: ["introduction\\s*to\\s*graphs?", "line\\s*graphs?", "linear\\s*graphs?"]
+        queries:
+          - "Class 8 Maths Introduction to Graphs one shot"
+
   class_9_maths:
     # 2026-27 New NCERT (Ganita Manjari) Chapters 1-14, preserving canonical slugs
     # and legacy_ncert_chapter_no for historical datasets.

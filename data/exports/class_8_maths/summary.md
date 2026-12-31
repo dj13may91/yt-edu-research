@@ -1,46 +1,46 @@
 # Track Summary: `class_8_maths`
 
-Exported at: 2026-12-26T10:49:16+00:00
+Exported at: 2026-12-31T17:00:01+00:00
 
 ## Overview
 - **Top channels:** 15
 - **Similar channels:** 10
 - **Videos:** 235 (`<30m`: 110, `30m-1h`: 56, `1h-2h`: 55, `>2h`: 14)
 - **Comments stored:** 2595 (`missing_or_request`: 586, `liked`: 1454, `both`: 204, `other`: 351)
-- **Transcripts:** 73 ok, 1 no captions, 0 errors (~1,108,717 est. tokens total across full transcripts)
+- **Transcripts:** 73 ok, 1 no captions, 0 errors, 161 not fetched (~1,108,717 est. tokens total across full transcripts)
 
 ## Top Channels
 | Rank | Channel | Handle | Subscribers | Views | Score |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | PW Class 8  | @class_8_pw | 0 | 14,206,442 | 316.5 |
-| 2 | Magnet Brains | @MagnetBrainsEducation | 0 | 7,864,389 | 314.0 |
-| 3 | Xylem class 8 CBSE | @xylemclass8cbse | 0 | 667,281 | 242.2 |
-| 4 | Physics Wallah Foundation | @PW-Foundation | 0 | 28,411,855 | 241.5 |
-| 5 | Mathematics Class 8 | @MathematicsClass8 | 0 | 34,219,464 | 229.3 |
-| 6 | Next Toppers Juniors | @NextToppers.Juniors | 0 | 1,667,126 | 167.2 |
-| 7 | BYJU'S - Class 6, 7 & 8 | @byjus-class-678 | 0 | 769,285 | 144.9 |
-| 8 | Ranveer Maths Juniors | @RanveerMathsJuniors | 0 | 380,819 | 129.8 |
-| 9 | PW ICSE Class 6, 7 & 8 | @pwicse_class6-7-8 | 0 | 96,713 | 123.9 |
-| 10 | Learning Notebook | @LearningNotebook | 0 | 113,749 | 118.6 |
-| 11 | Learn With Mansi Juniors  | @Class8LearnWithMansi | 0 | 866,955 | 102.4 |
-| 12 | Math Mantra | @mathmantra1 | 0 | 465,589 | 87.7 |
-| 13 | Crack the Concept  | @CrackTheConcepts | 0 | 403,144 | 87.1 |
-| 14 | JR Tutorials | @JRTutorials | 0 | 342,530 | 86.3 |
-| 15 | PW Little Champs 6th, 7th & 8th | @PWLittleChamps | 0 | 259,451 | 85.1 |
+| 1 | PW Class 8  | @class_8_pw | — | 14,206,442 | 316.5 |
+| 2 | Magnet Brains | @MagnetBrainsEducation | — | 7,864,389 | 314.0 |
+| 3 | Xylem class 8 CBSE | @xylemclass8cbse | — | 667,281 | 242.2 |
+| 4 | Physics Wallah Foundation | @PW-Foundation | — | 28,411,855 | 241.5 |
+| 5 | Mathematics Class 8 | @MathematicsClass8 | — | 34,219,464 | 229.3 |
+| 6 | Next Toppers Juniors | @NextToppers.Juniors | — | 1,667,126 | 167.2 |
+| 7 | BYJU'S - Class 6, 7 & 8 | @byjus-class-678 | — | 769,285 | 144.9 |
+| 8 | Ranveer Maths Juniors | @RanveerMathsJuniors | — | 380,819 | 129.8 |
+| 9 | PW ICSE Class 6, 7 & 8 | @pwicse_class6-7-8 | — | 96,713 | 123.9 |
+| 10 | Learning Notebook | @LearningNotebook | — | 113,749 | 118.6 |
+| 11 | Learn With Mansi Juniors  | @Class8LearnWithMansi | — | 866,955 | 102.4 |
+| 12 | Math Mantra | @mathmantra1 | — | 465,589 | 87.7 |
+| 13 | Crack the Concept  | @CrackTheConcepts | — | 403,144 | 87.1 |
+| 14 | JR Tutorials | @JRTutorials | — | 342,530 | 86.3 |
+| 15 | PW Little Champs 6th, 7th & 8th | @PWLittleChamps | — | 259,451 | 85.1 |
 
 ## Similar / Competitor Channels
 | Rank | Channel | Handle | Subscribers | Score |
 | ---: | --- | --- | ---: | ---: |
-| 16 | Nexa Classes-Deepak Antil | @nexaclasses | 0 | 83.2 |
-| 17 | Maths With Ashish Sir | @mathswithashishsir-b7u | 0 | 81.7 |
-| 18 | Param TV | @ParamTV | 0 | 80.3 |
-| 19 | Sanyam Badola - Class 8th | @SanyamBadola-Class8th | 0 | 79.7 |
-| 20 | Teachyousmart  | @Teachyousmart | 0 | 79.2 |
-| 21 | Extraminds | @extraminds7392 | 0 | 78.9 |
-| 22 | DS Digital School | @DSDigitalSchool | 0 | 78.9 |
-| 23 | eSaral Class 8, 9 & 10 | @eSaralFoundation | 0 | 78.2 |
-| 24 | MCQ NCERT | @mcqncert | 0 | 78.0 |
-| 25 | Pebbles CBSE Board Syllabus | @PebblesCBSEBoardSyllabus | 0 | 76.0 |
+| 16 | Nexa Classes-Deepak Antil | @nexaclasses | — | 83.2 |
+| 17 | Maths With Ashish Sir | @mathswithashishsir-b7u | — | 81.7 |
+| 18 | Param TV | @ParamTV | — | 80.3 |
+| 19 | Sanyam Badola - Class 8th | @SanyamBadola-Class8th | — | 79.7 |
+| 20 | Teachyousmart  | @Teachyousmart | — | 79.2 |
+| 21 | Extraminds | @extraminds7392 | — | 78.9 |
+| 22 | DS Digital School | @DSDigitalSchool | — | 78.9 |
+| 23 | eSaral Class 8, 9 & 10 | @eSaralFoundation | — | 78.2 |
+| 24 | MCQ NCERT | @mcqncert | — | 78.0 |
+| 25 | Pebbles CBSE Board Syllabus | @PebblesCBSEBoardSyllabus | — | 76.0 |
 
 ## Top 15 Videos by Views
 | Video ID | Channel | Title | Duration | Views | Transcript | Chapters |

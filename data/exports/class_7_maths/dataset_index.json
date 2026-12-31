@@ -1,6 +1,6 @@
 {
   "track_id": "class_7_maths",
-  "exported_at": "2026-12-26T10:54:12+00:00",
+  "exported_at": "2026-12-31T16:59:59+00:00",
   "stats": {
     "top_channels": 15,
     "similar_channels": 10,
@@ -21,6 +21,7 @@
     "transcripts_ok": 75,
     "transcripts_no_captions": 0,
     "transcripts_error": 0,
+    "transcripts_missing": 188,
     "total_transcript_est_tokens": 820536
   },
   "subtag_breakdown": {
@@ -42,10 +43,247 @@
   "chapter_coverage": {
     "track_id": "class_7_maths",
     "total_videos": 263,
-    "mapped_videos": 0,
-    "unmapped_videos": 263,
-    "multi_chapter_videos": 0,
-    "chapters": []
+    "mapped_videos": 166,
+    "unmapped_videos": 97,
+    "multi_chapter_videos": 18,
+    "chapters": [
+      {
+        "chapter_slug": "integers",
+        "videos": 39,
+        "captions_ok": 12,
+        "no_captions": 0,
+        "total_views": 12021106,
+        "avg_views_per_day": 861.2,
+        "request_comments": 124,
+        "top_subtags": {
+          "concept_confusion": 41,
+          "missing_example_or_pyq": 12,
+          "mistake_or_error": 10,
+          "next_part": 6
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "lines_and_angles",
+        "videos": 21,
+        "captions_ok": 9,
+        "no_captions": 0,
+        "total_views": 7374833,
+        "avg_views_per_day": 609.2,
+        "request_comments": 111,
+        "top_subtags": {
+          "concept_confusion": 52,
+          "missing_example_or_pyq": 14,
+          "notes_pdf_request": 7,
+          "mistake_or_error": 6
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "algebraic_expressions",
+        "videos": 16,
+        "captions_ok": 6,
+        "no_captions": 0,
+        "total_views": 6378725,
+        "avg_views_per_day": 418.1,
+        "request_comments": 86,
+        "top_subtags": {
+          "concept_confusion": 21,
+          "mistake_or_error": 8,
+          "notes_pdf_request": 5,
+          "next_part": 4
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "exponents_and_powers",
+        "videos": 11,
+        "captions_ok": 4,
+        "no_captions": 0,
+        "total_views": 3519377,
+        "avg_views_per_day": 210.0,
+        "request_comments": 35,
+        "top_subtags": {
+          "concept_confusion": 5,
+          "syllabus_mismatch": 4,
+          "mistake_or_error": 3,
+          "notes_pdf_request": 2
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "comparing_quantities",
+        "videos": 10,
+        "captions_ok": 6,
+        "no_captions": 0,
+        "total_views": 3239005,
+        "avg_views_per_day": 274.5,
+        "request_comments": 106,
+        "top_subtags": {
+          "concept_confusion": 43,
+          "missing_example_or_pyq": 14,
+          "mistake_or_error": 8,
+          "notes_pdf_request": 8
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "triangle_and_its_properties",
+        "videos": 19,
+        "captions_ok": 6,
+        "no_captions": 0,
+        "total_views": 3117239,
+        "avg_views_per_day": 1108.0,
+        "request_comments": 89,
+        "top_subtags": {
+          "concept_confusion": 27,
+          "next_part": 9,
+          "mistake_or_error": 4,
+          "notes_pdf_request": 4
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "perimeter_and_area",
+        "videos": 19,
+        "captions_ok": 9,
+        "no_captions": 0,
+        "total_views": 2989086,
+        "avg_views_per_day": 107.4,
+        "request_comments": 50,
+        "top_subtags": {
+          "concept_confusion": 18,
+          "missing_example_or_pyq": 3,
+          "mistake_or_error": 3,
+          "notes_pdf_request": 2
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "fractions_and_decimals",
+        "videos": 24,
+        "captions_ok": 7,
+        "no_captions": 0,
+        "total_views": 2539908,
+        "avg_views_per_day": 431.9,
+        "request_comments": 70,
+        "top_subtags": {
+          "concept_confusion": 12,
+          "next_part": 8,
+          "missing_example_or_pyq": 4,
+          "notes_pdf_request": 3
+        },
+        "editions": [
+          "ganita_prakash",
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "rational_numbers",
+        "videos": 15,
+        "captions_ok": 4,
+        "no_captions": 0,
+        "total_views": 2512159,
+        "avg_views_per_day": 139.9,
+        "request_comments": 21,
+        "top_subtags": {
+          "concept_confusion": 12,
+          "notes_pdf_request": 2,
+          "missing_example_or_pyq": 1,
+          "mistake_or_error": 1
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "simple_equations",
+        "videos": 12,
+        "captions_ok": 4,
+        "no_captions": 0,
+        "total_views": 1840033,
+        "avg_views_per_day": 564.7,
+        "request_comments": 68,
+        "top_subtags": {
+          "concept_confusion": 13,
+          "next_part": 7,
+          "mistake_or_error": 6,
+          "notes_pdf_request": 4
+        },
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "visualising_solid_shapes",
+        "videos": 5,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 676878,
+        "avg_views_per_day": 60.9,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "ncert_rationalised",
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "data_handling",
+        "videos": 2,
+        "captions_ok": 1,
+        "no_captions": 0,
+        "total_views": 615163,
+        "avg_views_per_day": 327.9,
+        "request_comments": 12,
+        "top_subtags": {
+          "mistake_or_error": 5,
+          "concept_confusion": 1
+        },
+        "editions": [
+          "unknown"
+        ]
+      },
+      {
+        "chapter_slug": "symmetry",
+        "videos": 2,
+        "captions_ok": 0,
+        "no_captions": 0,
+        "total_views": 227126,
+        "avg_views_per_day": 48.4,
+        "request_comments": 0,
+        "top_subtags": {},
+        "editions": [
+          "ncert_rationalised"
+        ]
+      }
+    ]
   },
   "top_channels": [
     {
@@ -310,7 +548,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/7MC7vnGs7T0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 33,
@@ -409,7 +649,9 @@
       "comment_count": 3700,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/YKBsYF2RtnQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 37,
@@ -534,7 +776,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/iUKNyQiSzAQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 33,
@@ -596,7 +840,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/7QjhVrz60So/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 43,
@@ -694,7 +940,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/iMfHrB7pSbc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 33,
@@ -775,7 +1023,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/pNYUzZRJJgU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 31,
@@ -925,7 +1175,9 @@
       "comment_count": 3500,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/wZV1FFYb9k8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 38,
@@ -1041,7 +1293,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/tLS6vLIYOso/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 32,
@@ -1104,7 +1358,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/PjgaO6e065A/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {
         "both": 12,
         "liked": 34,
@@ -1175,7 +1431,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ZMzs7BNN0YA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 36,
@@ -1319,7 +1577,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ReFvzq8GUqU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {
         "liked": 22,
         "missing_or_request": 8,
@@ -1444,7 +1704,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/76YiKcI7IVs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "both": 10,
         "liked": 35,
@@ -1506,7 +1768,10 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/uu6NtmP4zEo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers",
+        "lines_and_angles"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "ok",
@@ -1726,7 +1991,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/iLSzMsXcvlQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "ok",
@@ -1784,7 +2051,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/HBPceiu5POY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions",
+        "integers"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 39,
@@ -1901,7 +2171,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/8H5xsT9Q6P8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {
         "both": 8,
         "liked": 39,
@@ -2006,7 +2278,10 @@
       "comment_count": 3800,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/d2JbM1ySxnA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions",
+        "exponents_and_powers"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 28,
@@ -2060,7 +2335,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/PiXQA_5hmT4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -2083,7 +2360,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/I3OxyGWbI44/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 29,
@@ -2181,7 +2460,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/pbt8Rz5_YQ8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 42,
@@ -2279,7 +2560,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Er9hvYcriNI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 37,
@@ -2332,7 +2615,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/9Zst3TGb4xQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions",
+        "simple_equations"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 30,
@@ -2448,7 +2734,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/e-Nqno00_Bo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 44,
@@ -2555,7 +2843,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/VIo-8mKkYTI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 36,
@@ -2642,7 +2932,9 @@
       "comment_count": 1500,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/1IMynH1SagY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 35,
@@ -2740,7 +3032,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/gbYrmz1ccSY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 36,
@@ -2856,7 +3150,10 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/L0FqcY88ers/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals",
+        "integers"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 25,
@@ -2982,7 +3279,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/9OjUFRf_HjE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3005,7 +3304,12 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/T6j94-iG3z8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions",
+        "data_handling",
+        "integers",
+        "simple_equations"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 38,
@@ -3122,7 +3426,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/lu0d1MxCTlI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {
         "both": 7,
         "liked": 29,
@@ -3238,7 +3544,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Ux8kRHkev1o/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3259,7 +3567,9 @@
       "comment_count": 1200,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/X1Rid83aBhY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 41,
@@ -3428,7 +3738,10 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Wa3ZBo-_XH0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles",
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {
         "both": 3,
         "liked": 40,
@@ -3517,7 +3830,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/xknRPaetoFk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {
         "liked": 44,
         "missing_or_request": 6
@@ -3614,7 +3929,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/qltBLt8BveQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3637,7 +3954,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/WGB8lGOSBFA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3660,7 +3979,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/j8PUADwL65I/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3683,7 +4004,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/2-WNEymbt0w/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3704,7 +4027,9 @@
       "comment_count": 1300,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/n9WrDAys-7c/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 12,
         "liked": 34,
@@ -3766,7 +4091,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/C3UJsZ4kJhg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3789,7 +4116,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Q5uF1zmBF3k/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "visualising_solid_shapes"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3812,7 +4141,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/A_6t7zJHOc0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3833,7 +4164,9 @@
       "comment_count": 674,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/N0x9BypQgM0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 6,
         "liked": 26,
@@ -3893,7 +4226,9 @@
       "comment_count": 1200,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/vDkU0wjQzqA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -3917,7 +4252,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/2kagrr9V3GM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 37,
@@ -4195,7 +4532,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/vrnaKa1zNAI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -4219,7 +4558,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/k-YkOBzmwCo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 42,
@@ -4272,7 +4613,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/7Eq84cHP26o/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -4295,7 +4638,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/zEtnSPf2qA8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -4318,7 +4663,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/YxemHNbSg-4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -4339,7 +4686,9 @@
       "comment_count": 646,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/YaJr-xSk3n4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {
         "both": 5,
         "liked": 24,
@@ -4417,7 +4766,9 @@
       "comment_count": 527,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/6kQQBrqeUiI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -4582,7 +4933,9 @@
       "comment_count": 445,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/mxYoUDEgOXA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -4605,7 +4958,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/x5tYF8cGwJE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -4629,7 +4984,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/viiwj7JEkLQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {
         "both": 4,
         "liked": 37,
@@ -4737,7 +5094,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/S4llqB6uGhw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {
         "liked": 23,
         "missing_or_request": 12,
@@ -4989,7 +5348,12 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/3ZRpXPmt6ok/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals",
+        "integers",
+        "simple_equations",
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 37,
@@ -5112,7 +5476,9 @@
       "comment_count": 502,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/TOdGUIDezFE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5133,7 +5499,10 @@
       "comment_count": 587,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/psWBTcEmJaY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers",
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5233,7 +5602,10 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/hJicG5EXNQE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions",
+        "simple_equations"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 27,
@@ -5286,7 +5658,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/SbRPJdyexJE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {
         "liked": 33,
         "missing_or_request": 10,
@@ -5391,7 +5765,10 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/82PYTmwa5sg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area",
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5414,7 +5791,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/yX1egBxRoVM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5435,7 +5814,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/Ob25bVs3Tbs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5456,7 +5837,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/jBnX27jz2-Q/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5589,7 +5972,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/7UDnkcE1-KA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5612,7 +5997,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/WRfBgT92WGs/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5635,7 +6022,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/_6KqwSPyaN8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5656,7 +6045,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/lF0uAmd1_d0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "simple_equations"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5702,7 +6093,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/kk_7aqAp-Ko/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "symmetry"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5725,7 +6118,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/YIzhI_hjKmM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "visualising_solid_shapes"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5746,7 +6141,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/dSADENg_nBg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5836,7 +6233,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/2BO_NiUtgQU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "symmetry"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -5999,7 +6398,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/5dUH1H83iPg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6020,7 +6421,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/QSNiTrpj_vc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "data_handling"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6147,7 +6550,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/RXSd587jrA8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "visualising_solid_shapes"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6170,7 +6575,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/scUKOb4NgQk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "simple_equations"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6370,7 +6777,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ZOeEoDhuLYc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "visualising_solid_shapes"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6393,7 +6802,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ICi82we0yWE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6416,7 +6827,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/pKoq22uHCY4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6440,7 +6853,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/rTLPC-MrbAg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6463,7 +6878,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/YUSUg6moXPQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6591,7 +7008,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/gy2mp2LijK4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -6714,7 +7133,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/1VDVYVYqbMo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {
         "both": 2,
         "liked": 13,
@@ -6911,7 +7332,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/V4RoSBZheMM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7015,7 +7438,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/TXKGK4ZTgC0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7039,7 +7464,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/5hOAKFmcbZg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7205,7 +7632,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/PQd1CNolQoA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7228,7 +7657,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/CPEoXUfmT7g/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7249,7 +7680,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/_WXLbj0txDw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7272,7 +7705,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/dyph9C7w2zQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7521,7 +7956,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Z43RKq0QN4o/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "simple_equations"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7567,7 +8004,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/jv-qFdaW5v4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7590,7 +8029,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/mppdsUg3kew/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7613,7 +8054,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/pBrWt6yQhgw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7740,7 +8183,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/3I9j59yxenQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7853,7 +8298,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/ECa6HoVQjWE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7876,7 +8323,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/FeEvyQ1e-p4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -7984,7 +8433,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/8xe0mpASlwI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8030,7 +8481,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/eUfAjoNqgck/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8053,7 +8506,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/lXPWMThl4gc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8076,7 +8531,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/__tWvXZ-AnQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8122,7 +8579,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/vwcfxLMOuIc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8190,7 +8649,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/Ug4xNKLlqrY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8236,7 +8697,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/raY5B9KaF4g/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8329,7 +8792,9 @@
         "revision"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/pvBgo7z_dD4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8511,7 +8976,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/zzpEi3pCa2s/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "comparing_quantities"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8555,7 +9022,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/paTLQde3PbA/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {
         "liked": 9,
         "missing_or_request": 1,
@@ -8597,7 +9066,12 @@
       "comment_count": 29,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/2oL1JoKaNZg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers",
+        "lines_and_angles",
+        "rational_numbers",
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8706,7 +9180,11 @@
       "comment_count": 17,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/t1ydHc96V6U/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals",
+        "integers",
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8727,7 +9205,13 @@
       "comment_count": 50,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/saAaRopSBi8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals",
+        "integers",
+        "lines_and_angles",
+        "simple_equations",
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8799,7 +9283,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/C7pIOBr7DZQ/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8820,7 +9306,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/TPvsA1Fxe9o/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "algebraic_expressions"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8843,7 +9331,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/4TviKWiNWiY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {
         "liked": 4,
         "missing_or_request": 7,
@@ -8885,7 +9375,11 @@
       "comment_count": 21,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/laqVpoZilc0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals",
+        "integers",
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8932,7 +9426,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/C9m_n1vJy5Q/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -8955,7 +9451,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/6Yu1ns9WpP4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {
         "missing_or_request": 2,
         "other": 8
@@ -8998,7 +9496,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/OjZHGwCCIRw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {
         "liked": 7,
         "other": 11
@@ -9041,7 +9541,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/R7LkEAixTEo/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {
         "liked": 3,
         "missing_or_request": 7,
@@ -9085,7 +9587,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/A78t_loRqN4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 14,
@@ -9127,7 +9631,9 @@
       "comment_count": 23,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/9AS7LMmN4wY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9148,7 +9654,9 @@
       "comment_count": 22,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/ckypN90Aq6g/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {
         "liked": 9,
         "missing_or_request": 1,
@@ -9217,7 +9725,9 @@
       "comment_count": 19,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/RCfFMOkAy8o/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 2,
@@ -9297,7 +9807,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/DpM3txESpAw/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "visualising_solid_shapes"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9320,7 +9832,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/0POSNZPhL6U/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9343,7 +9857,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/joenyfYP4YE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {
         "liked": 5,
         "missing_or_request": 1,
@@ -9387,7 +9903,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/fzyppXsMjlY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {
         "liked": 1,
         "missing_or_request": 6,
@@ -9431,7 +9949,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/RNWCssPx5Q8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {
         "missing_or_request": 1,
         "other": 3
@@ -9532,7 +10052,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/T3ru75_s0ng/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9553,7 +10075,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/ly2dYmUJwis/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9576,7 +10100,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/VgKgH0_b3Fg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {
         "both": 1,
         "liked": 4,
@@ -9630,7 +10156,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/8V6EGsPSm1Y/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {
         "liked": 2,
         "missing_or_request": 3,
@@ -9746,7 +10274,9 @@
       "comment_count": 9,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/B_xoLU7mzhU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9767,7 +10297,10 @@
       "comment_count": 1,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/KGBAZR25GHg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles",
+        "simple_equations"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9813,7 +10346,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/wmqeAVi7wLE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "exponents_and_powers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9836,7 +10371,9 @@
         "full_chapter"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/d-SRwlOHV9w/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9859,7 +10396,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/mDU3cA1w8PU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9880,7 +10419,9 @@
       "comment_count": 9,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/CVisLZAVJ_w/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -9903,7 +10444,9 @@
         "ncert_solutions"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/vPq699Yad8s/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10010,7 +10553,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/QvLL8sFV2AM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10033,7 +10578,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/aL7RHmHU02A/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10141,7 +10688,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/x2_F_5IIZVU/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "fractions_and_decimals"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10273,7 +10822,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/CLucuClczE4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10341,7 +10892,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/X1B1rSQyV_g/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10388,7 +10941,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/fAbJU_focYg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10433,7 +10988,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/jkAXGDz3rB8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10454,7 +11011,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/TjKrba6VjzY/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10475,7 +11034,9 @@
       "comment_count": 4,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/LMwevRJNYzg/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10498,7 +11059,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/vSN01IRej0I/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "simple_equations"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10521,7 +11084,9 @@
         "one_shot"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/gGJxlD4CJsk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10542,7 +11107,10 @@
       "comment_count": 2,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/qAQpvytMsz8/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles",
+        "simple_equations"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10563,7 +11131,9 @@
       "comment_count": 3,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/RL-2kSeeI2U/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10584,7 +11154,9 @@
       "comment_count": 4,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/GabiCObR_TM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10647,7 +11219,9 @@
       "comment_count": 3,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/mspd8286fHk/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "rational_numbers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10668,7 +11242,9 @@
       "comment_count": 5,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/tawj0Ody7I4/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10689,7 +11265,10 @@
       "comment_count": 2,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/segXKge8ung/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area",
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10710,7 +11289,9 @@
       "comment_count": 5,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/oMDfN8cqgHc/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "simple_equations"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10754,7 +11335,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/wUQXvzE6tDM/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10775,7 +11358,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/_ghtabxIdh0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10796,7 +11381,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/lkMSdSlNEl0/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "triangle_and_its_properties"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10887,7 +11474,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/fIPqrOxmzkE/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -10910,7 +11499,9 @@
         "ganita_prakash"
       ],
       "thumbnail_url": "https://i.ytimg.com/vi/65PuVkEkc4s/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "integers"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11042,7 +11633,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/OkBZYW-_-tI/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11063,7 +11656,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/RcWpTFf4F7Q/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11084,7 +11679,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/qTke3WDVD6U/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "perimeter_and_area"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"
@@ -11105,7 +11702,9 @@
       "comment_count": 0,
       "title_patterns": [],
       "thumbnail_url": "https://i.ytimg.com/vi/aBbi3Hy7B1Y/hqdefault.jpg",
-      "chapter_slugs": [],
+      "chapter_slugs": [
+        "lines_and_angles"
+      ],
       "comment_buckets": {},
       "transcript": {
         "status": "missing"

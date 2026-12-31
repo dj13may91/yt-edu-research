@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "track_id": "class_7_maths",
-  "generated_at": "2026-12-29T11:43:31+00:00",
+  "generated_at": "2026-12-31T17:00:02+00:00",
   "channel_snapshot": {
-    "channel_handle": "@motionpadhai",
+    "channel_handle": "@framesutrastudy",
     "channel_title": "Frame Sutra",
     "visibility_scope": "public_only",
     "synced_at": "2026-12-29T11:43:31+00:00",
@@ -13,14 +13,1328 @@
     "playlists": []
   },
   "summary": {
-    "total_chapters": 0,
+    "total_chapters": 13,
     "covered_chapters": 0,
     "partial_chapters": 0,
-    "missing_chapters": 0,
+    "missing_chapters": 13,
     "unknown_chapters": 0,
-    "total_recommended_additions": 0,
-    "top_priority_gaps": []
+    "total_recommended_additions": 44,
+    "top_priority_gaps": [
+      {
+        "slug": "integers",
+        "title": "Integers",
+        "ncert_chapter_no": 1,
+        "status": "missing",
+        "priority_score": 70,
+        "top_action": "Create or Publish Chapter Playlist (Integers)"
+      },
+      {
+        "slug": "lines_and_angles",
+        "title": "Lines and Angles",
+        "ncert_chapter_no": 5,
+        "status": "missing",
+        "priority_score": 68,
+        "top_action": "Create or Publish Chapter Playlist (Lines and Angles)"
+      },
+      {
+        "slug": "fractions_and_decimals",
+        "title": "Fractions and Decimals",
+        "ncert_chapter_no": 2,
+        "status": "missing",
+        "priority_score": 66,
+        "top_action": "Create or Publish Chapter Playlist (Fractions and Decimals)"
+      },
+      {
+        "slug": "simple_equations",
+        "title": "Simple Equations",
+        "ncert_chapter_no": 4,
+        "status": "missing",
+        "priority_score": 65,
+        "top_action": "Create or Publish Chapter Playlist (Simple Equations)"
+      },
+      {
+        "slug": "algebraic_expressions",
+        "title": "Algebraic Expressions",
+        "ncert_chapter_no": 10,
+        "status": "missing",
+        "priority_score": 62,
+        "top_action": "Create or Publish Chapter Playlist (Algebraic Expressions)"
+      },
+      {
+        "slug": "triangle_and_its_properties",
+        "title": "The Triangle and its Properties",
+        "ncert_chapter_no": 6,
+        "status": "missing",
+        "priority_score": 60,
+        "top_action": "Create or Publish Chapter Playlist (The Triangle and its Properties)"
+      },
+      {
+        "slug": "perimeter_and_area",
+        "title": "Perimeter and Area",
+        "ncert_chapter_no": 9,
+        "status": "missing",
+        "priority_score": 58,
+        "top_action": "Create or Publish Chapter Playlist (Perimeter and Area)"
+      },
+      {
+        "slug": "exponents_and_powers",
+        "title": "Exponents and Powers",
+        "ncert_chapter_no": 11,
+        "status": "missing",
+        "priority_score": 56,
+        "top_action": "Create or Publish Chapter Playlist (Exponents and Powers)"
+      }
+    ]
   },
-  "chapters_by_no": {},
-  "chapters": {}
+  "chapters_by_no": {
+    "1": "integers",
+    "2": "fractions_and_decimals",
+    "3": "data_handling",
+    "4": "simple_equations",
+    "5": "lines_and_angles",
+    "6": "triangle_and_its_properties",
+    "7": "comparing_quantities",
+    "8": "rational_numbers",
+    "9": "perimeter_and_area",
+    "10": "algebraic_expressions",
+    "11": "exponents_and_powers",
+    "12": "symmetry",
+    "13": "visualising_solid_shapes"
+  },
+  "chapters": {
+    "integers": {
+      "slug": "integers",
+      "title": "Integers",
+      "ncert_chapter_no": 1,
+      "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 70,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Integers)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 integers one shot",
+        "class 7 math integers exercise 1.1",
+        "class 7 maths chapter 1 integers one shot",
+        "class 7 maths chapter 2 operations with integers one shot",
+        "class 7 maths integers chapter 1"
+      ],
+      "autocomplete_queries": [
+        "class 7 integers one shot",
+        "class 7 math integers exercise 1.1",
+        "class 7 maths chapter 1 integers one shot",
+        "class 7 maths chapter 2 operations with integers one shot",
+        "class 7 maths integers chapter 1",
+        "class 7 maths integers important questions",
+        "class 7 maths integers one shot",
+        "class 7 maths integers questions and answers",
+        "class 7 maths rational numbers one shot",
+        "integers for class 7 mcq questions",
+        "integers for class 7 questions",
+        "integers important questions for class 7"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "next_part"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 39,
+        "avg_views_per_day": 861.2,
+        "caption_coverage_pct": 30.8,
+        "request_comments": 124
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 integers one shot",
+          "class 7 math integers exercise 1.1",
+          "class 7 maths chapter 1 integers one shot",
+          "class 7 maths chapter 2 operations with integers one shot",
+          "class 7 maths integers chapter 1"
+        ],
+        "tag_seeds": [
+          "class 7 maths integers",
+          "class 7 maths ch 1",
+          "ncert class 7 maths",
+          "class 7 integers one shot",
+          "class 7 math integers exercise 1.1",
+          "class 7 maths chapter 1 integers one shot",
+          "class 7 maths chapter 2 operations with integers one shot",
+          "class 7 maths integers chapter 1",
+          "class 7 maths integers important questions",
+          "class 7 maths integers one shot",
+          "class 7 maths integers questions and answers"
+        ],
+        "tag_seeds_safe_len": 397,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "fractions_and_decimals": {
+      "slug": "fractions_and_decimals",
+      "title": "Fractions and Decimals",
+      "ncert_chapter_no": 2,
+      "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 66,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Fractions and Decimals)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 cbse maths fractions and decimals",
+        "class 7 math chapter fraction and decimal",
+        "class 7 maths chapter 1 fractions and decimals",
+        "class 7 maths fractions and decimals",
+        "class 7 maths fractions and decimals one shot"
+      ],
+      "autocomplete_queries": [
+        "class 7 cbse maths fractions and decimals",
+        "class 7 math chapter fraction and decimal",
+        "class 7 maths chapter 1 fractions and decimals",
+        "class 7 maths fractions and decimals",
+        "class 7 maths fractions and decimals one shot",
+        "class 7th maths fractions and decimals",
+        "fraction and decimals class 7 mcq questions",
+        "ncert class 7 maths fractions and decimals"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "missing_example_or_pyq",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 24,
+        "avg_views_per_day": 431.9,
+        "caption_coverage_pct": 29.2,
+        "request_comments": 70
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 cbse maths fractions and decimals",
+          "class 7 math chapter fraction and decimal",
+          "class 7 maths chapter 1 fractions and decimals",
+          "class 7 maths fractions and decimals",
+          "class 7 maths fractions and decimals one shot"
+        ],
+        "tag_seeds": [
+          "class 7 maths fractions and decimals",
+          "class 7 maths ch 2",
+          "ncert class 7 maths",
+          "class 7 cbse maths fractions and decimals",
+          "class 7 math chapter fraction and decimal",
+          "class 7 maths chapter 1 fractions and decimals",
+          "class 7 maths fractions and decimals one shot",
+          "class 7th maths fractions and decimals",
+          "fraction and decimals class 7 mcq questions",
+          "ncert class 7 maths fractions and decimals"
+        ],
+        "tag_seeds_safe_len": 398,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "data_handling": {
+      "slug": "data_handling",
+      "title": "Data Handling",
+      "ncert_chapter_no": 3,
+      "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 43,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Data Handling)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 math data handling",
+        "class 7 maths data handling",
+        "class 7 maths data handling one shot"
+      ],
+      "autocomplete_queries": [
+        "class 7 math data handling",
+        "class 7 maths data handling",
+        "class 7 maths data handling one shot"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "mistake_or_error",
+        "concept_confusion"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 2,
+        "avg_views_per_day": 327.9,
+        "caption_coverage_pct": 50.0,
+        "request_comments": 12
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 math data handling",
+          "class 7 maths data handling",
+          "class 7 maths data handling one shot"
+        ],
+        "tag_seeds": [
+          "class 7 maths data handling",
+          "class 7 maths ch 3",
+          "ncert class 7 maths",
+          "class 7 math data handling",
+          "class 7 maths data handling one shot"
+        ],
+        "tag_seeds_safe_len": 140,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "simple_equations": {
+      "slug": "simple_equations",
+      "title": "Simple Equations",
+      "ncert_chapter_no": 4,
+      "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 65,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Simple Equations)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 cbse maths simple equations",
+        "class 7 math ch simple equations",
+        "class 7 math chapter simple equation",
+        "class 7 maths chapter simple equations",
+        "class 7 maths simple equations"
+      ],
+      "autocomplete_queries": [
+        "class 7 cbse maths simple equations",
+        "class 7 math ch simple equations",
+        "class 7 math chapter simple equation",
+        "class 7 maths chapter simple equations",
+        "class 7 maths simple equations",
+        "class 7 maths simple equations one shot",
+        "linear equation word problems class 7",
+        "simple equations class 7 one shot",
+        "simple equations class 7 word problems"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 12,
+        "avg_views_per_day": 564.7,
+        "caption_coverage_pct": 33.3,
+        "request_comments": 68
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 cbse maths simple equations",
+          "class 7 math ch simple equations",
+          "class 7 math chapter simple equation",
+          "class 7 maths chapter simple equations",
+          "class 7 maths simple equations"
+        ],
+        "tag_seeds": [
+          "class 7 maths simple equations",
+          "class 7 maths ch 4",
+          "ncert class 7 maths",
+          "class 7 cbse maths simple equations",
+          "class 7 math ch simple equations",
+          "class 7 math chapter simple equation",
+          "class 7 maths chapter simple equations",
+          "class 7 maths simple equations one shot",
+          "linear equation word problems class 7",
+          "simple equations class 7 one shot"
+        ],
+        "tag_seeds_safe_len": 346,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "lines_and_angles": {
+      "slug": "lines_and_angles",
+      "title": "Lines and Angles",
+      "ncert_chapter_no": 5,
+      "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 68,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Lines and Angles)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 math ch lines and angles",
+        "class 7 maths chapter 5 lines and angles extra questions",
+        "class 7 maths chapter 5 lines and angles one shot",
+        "class 7 maths lines and angles important questions",
+        "class 7 maths lines and angles one shot"
+      ],
+      "autocomplete_queries": [
+        "class 7 math ch lines and angles",
+        "class 7 maths chapter 5 lines and angles extra questions",
+        "class 7 maths chapter 5 lines and angles one shot",
+        "class 7 maths lines and angles important questions",
+        "class 7 maths lines and angles one shot",
+        "important questions of lines and angles class 7",
+        "lines and angles class 7 important questions",
+        "lines and angles class 7 mcq",
+        "ncert class 7 maths lines and angles"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "notes_pdf_request",
+        "mistake_or_error"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 21,
+        "avg_views_per_day": 609.2,
+        "caption_coverage_pct": 42.9,
+        "request_comments": 111
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 math ch lines and angles",
+          "class 7 maths chapter 5 lines and angles extra questions",
+          "class 7 maths chapter 5 lines and angles one shot",
+          "class 7 maths lines and angles important questions",
+          "class 7 maths lines and angles one shot"
+        ],
+        "tag_seeds": [
+          "class 7 maths lines and angles",
+          "class 7 maths ch 5",
+          "ncert class 7 maths",
+          "class 7 math ch lines and angles",
+          "class 7 maths chapter 5 lines and angles extra questions",
+          "class 7 maths chapter 5 lines and angles one shot",
+          "class 7 maths lines and angles important questions",
+          "class 7 maths lines and angles one shot",
+          "important questions of lines and angles class 7",
+          "lines and angles class 7 important questions",
+          "lines and angles class 7 mcq"
+        ],
+        "tag_seeds_safe_len": 444,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "triangle_and_its_properties": {
+      "slug": "triangle_and_its_properties",
+      "title": "The Triangle and its Properties",
+      "ncert_chapter_no": 6,
+      "legacy_ncert_chapter_no": null,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 60,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (The Triangle and its Properties)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 math ch triangle and its properties",
+        "class 7 maths triangle and its properties",
+        "class 7 maths triangle and its properties one shot",
+        "class 7 maths triangle and its property",
+        "ncert class 7 maths triangle and its properties"
+      ],
+      "autocomplete_queries": [
+        "class 7 math ch triangle and its properties",
+        "class 7 maths triangle and its properties",
+        "class 7 maths triangle and its properties one shot",
+        "class 7 maths triangle and its property",
+        "ncert class 7 maths triangle and its properties"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 19,
+        "avg_views_per_day": 1108.0,
+        "caption_coverage_pct": 31.6,
+        "request_comments": 89
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 math ch triangle and its properties",
+          "class 7 maths triangle and its properties",
+          "class 7 maths triangle and its properties one shot",
+          "class 7 maths triangle and its property",
+          "ncert class 7 maths triangle and its properties"
+        ],
+        "tag_seeds": [
+          "class 7 maths the triangle and its properties",
+          "class 7 maths ch 6",
+          "ncert class 7 maths",
+          "class 7 math ch triangle and its properties",
+          "class 7 maths triangle and its properties",
+          "class 7 maths triangle and its properties one shot",
+          "class 7 maths triangle and its property",
+          "ncert class 7 maths triangle and its properties"
+        ],
+        "tag_seeds_safe_len": 325,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "comparing_quantities": {
+      "slug": "comparing_quantities",
+      "title": "Comparing Quantities",
+      "ncert_chapter_no": 7,
+      "legacy_ncert_chapter_no": 8,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 55,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Comparing Quantities)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 comparing quantities one shot",
+        "class 7 math chapter comparing quantities",
+        "class 7 maths comparing quantities",
+        "class 7 ncert maths comparing quantities",
+        "class 8 maths chapter 7 comparing quantities most important questions"
+      ],
+      "autocomplete_queries": [
+        "class 7 comparing quantities one shot",
+        "class 7 math chapter comparing quantities",
+        "class 7 maths comparing quantities",
+        "class 7 ncert maths comparing quantities",
+        "class 8 maths chapter 7 comparing quantities most important questions"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 10,
+        "avg_views_per_day": 274.5,
+        "caption_coverage_pct": 60.0,
+        "request_comments": 106
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 comparing quantities one shot",
+          "class 7 math chapter comparing quantities",
+          "class 7 maths comparing quantities",
+          "class 7 ncert maths comparing quantities",
+          "class 8 maths chapter 7 comparing quantities most important questions"
+        ],
+        "tag_seeds": [
+          "class 7 maths comparing quantities",
+          "class 7 maths ch 7",
+          "ncert class 7 maths",
+          "class 7 comparing quantities one shot",
+          "class 7 math chapter comparing quantities",
+          "class 7 ncert maths comparing quantities",
+          "class 8 maths chapter 7 comparing quantities most important questions"
+        ],
+        "tag_seeds_safe_len": 278,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "rational_numbers": {
+      "slug": "rational_numbers",
+      "title": "Rational Numbers",
+      "ncert_chapter_no": 8,
+      "legacy_ncert_chapter_no": 9,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 54,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Rational Numbers)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 cbse maths rational numbers",
+        "class 7 maths rational numbers one shot"
+      ],
+      "autocomplete_queries": [
+        "class 7 cbse maths rational numbers",
+        "class 7 maths rational numbers one shot"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "notes_pdf_request",
+        "missing_example_or_pyq",
+        "mistake_or_error"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 15,
+        "avg_views_per_day": 139.9,
+        "caption_coverage_pct": 26.7,
+        "request_comments": 21
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 cbse maths rational numbers",
+          "class 7 maths rational numbers one shot"
+        ],
+        "tag_seeds": [
+          "class 7 maths rational numbers",
+          "class 7 maths ch 8",
+          "ncert class 7 maths",
+          "class 7 cbse maths rational numbers",
+          "class 7 maths rational numbers one shot"
+        ],
+        "tag_seeds_safe_len": 155,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "perimeter_and_area": {
+      "slug": "perimeter_and_area",
+      "title": "Perimeter and Area",
+      "ncert_chapter_no": 9,
+      "legacy_ncert_chapter_no": 11,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 58,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Perimeter and Area)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "high",
+          "kind": "important_questions",
+          "label": "Add Important Qs / PYQ / Exam Traps",
+          "reason": "Strong student demand for exam-focused & repeated questions."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 maths perimeter and area",
+        "perimeter and area class 7 important questions",
+        "perimeter and area class 7 one shot",
+        "perimeter and area class 7 one shot revision"
+      ],
+      "autocomplete_queries": [
+        "class 7 maths perimeter and area",
+        "perimeter and area class 7 important questions",
+        "perimeter and area class 7 one shot",
+        "perimeter and area class 7 one shot revision"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 19,
+        "avg_views_per_day": 107.4,
+        "caption_coverage_pct": 47.4,
+        "request_comments": 50
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 maths perimeter and area",
+          "perimeter and area class 7 important questions",
+          "perimeter and area class 7 one shot",
+          "perimeter and area class 7 one shot revision"
+        ],
+        "tag_seeds": [
+          "class 7 maths perimeter and area",
+          "class 7 maths ch 9",
+          "ncert class 7 maths",
+          "perimeter and area class 7 important questions",
+          "perimeter and area class 7 one shot",
+          "perimeter and area class 7 one shot revision"
+        ],
+        "tag_seeds_safe_len": 211,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "algebraic_expressions": {
+      "slug": "algebraic_expressions",
+      "title": "Algebraic Expressions",
+      "ncert_chapter_no": 10,
+      "legacy_ncert_chapter_no": 12,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 62,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Algebraic Expressions)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "algebraic expression chapter class 7",
+        "class 7 math ch algebraic expressions",
+        "class 7 maths algebraic expressions one shot",
+        "class 7 maths chapter algebraic expressions",
+        "class 7 maths chapter algebraic expressions explanation"
+      ],
+      "autocomplete_queries": [
+        "algebraic expression chapter class 7",
+        "class 7 math ch algebraic expressions",
+        "class 7 maths algebraic expressions one shot",
+        "class 7 maths chapter algebraic expressions",
+        "class 7 maths chapter algebraic expressions explanation",
+        "class 7 maths simple equations one shot"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "mistake_or_error",
+        "notes_pdf_request",
+        "next_part"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 16,
+        "avg_views_per_day": 418.1,
+        "caption_coverage_pct": 37.5,
+        "request_comments": 86
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "algebraic expression chapter class 7",
+          "class 7 math ch algebraic expressions",
+          "class 7 maths algebraic expressions one shot",
+          "class 7 maths chapter algebraic expressions",
+          "class 7 maths chapter algebraic expressions explanation"
+        ],
+        "tag_seeds": [
+          "class 7 maths algebraic expressions",
+          "class 7 maths ch 10",
+          "ncert class 7 maths",
+          "algebraic expression chapter class 7",
+          "class 7 math ch algebraic expressions",
+          "class 7 maths algebraic expressions one shot",
+          "class 7 maths chapter algebraic expressions",
+          "class 7 maths chapter algebraic expressions explanation",
+          "class 7 maths simple equations one shot"
+        ],
+        "tag_seeds_safe_len": 353,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "exponents_and_powers": {
+      "slug": "exponents_and_powers",
+      "title": "Exponents and Powers",
+      "ncert_chapter_no": 11,
+      "legacy_ncert_chapter_no": 13,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 56,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Exponents and Powers)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 maths exponents and power",
+        "class 7 maths exponents and powers",
+        "class 7 maths exponents and powers one shot",
+        "exponents and powers class 7 ncert",
+        "exponents and powers class 7 one shot"
+      ],
+      "autocomplete_queries": [
+        "class 7 maths exponents and power",
+        "class 7 maths exponents and powers",
+        "class 7 maths exponents and powers one shot",
+        "exponents and powers class 7 ncert",
+        "exponents and powers class 7 one shot"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "syllabus_mismatch",
+        "mistake_or_error",
+        "notes_pdf_request"
+      ],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 11,
+        "avg_views_per_day": 210.0,
+        "caption_coverage_pct": 36.4,
+        "request_comments": 35
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 maths exponents and power",
+          "class 7 maths exponents and powers",
+          "class 7 maths exponents and powers one shot",
+          "exponents and powers class 7 ncert",
+          "exponents and powers class 7 one shot"
+        ],
+        "tag_seeds": [
+          "class 7 maths exponents and powers",
+          "class 7 maths ch 11",
+          "ncert class 7 maths",
+          "class 7 maths exponents and power",
+          "class 7 maths exponents and powers one shot",
+          "exponents and powers class 7 ncert",
+          "exponents and powers class 7 one shot"
+        ],
+        "tag_seeds_safe_len": 239,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "symmetry": {
+      "slug": "symmetry",
+      "title": "Symmetry",
+      "ncert_chapter_no": 12,
+      "legacy_ncert_chapter_no": 14,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 41,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Symmetry)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 math notes",
+        "class 7 maths chapter symmetry"
+      ],
+      "autocomplete_queries": [
+        "class 7 math notes",
+        "class 7 maths chapter symmetry"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 2,
+        "avg_views_per_day": 48.4,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 math notes",
+          "class 7 maths chapter symmetry"
+        ],
+        "tag_seeds": [
+          "class 7 maths symmetry",
+          "class 7 maths ch 12",
+          "ncert class 7 maths",
+          "class 7 math notes",
+          "class 7 maths chapter symmetry"
+        ],
+        "tag_seeds_safe_len": 122,
+        "quiz_or_short_ideas": []
+      }
+    },
+    "visualising_solid_shapes": {
+      "slug": "visualising_solid_shapes",
+      "title": "Visualising Solid Shapes",
+      "ncert_chapter_no": 13,
+      "legacy_ncert_chapter_no": 15,
+      "legacy_only": false,
+      "research_status": "researched",
+      "status": "missing",
+      "priority_score": 46,
+      "fs_coverage": {
+        "playlist_count": 0,
+        "video_count": 0,
+        "fetch_incomplete": false,
+        "playlists": [],
+        "sample_videos": [],
+        "formats_present": {
+          "main_playlist": false,
+          "shorts": false,
+          "one_shot": false,
+          "important_questions": false,
+          "ncert_solutions": false
+        }
+      },
+      "recommended_additions": [
+        {
+          "priority": "high",
+          "kind": "playlist",
+          "label": "Create or Publish Chapter Playlist (Visualising Solid Shapes)",
+          "reason": "No public Frame Sutra long-form playlist found for this chapter (unlisted/draft playlists are excluded)."
+        },
+        {
+          "priority": "high",
+          "kind": "one_shot",
+          "label": "Add One-Shot / Revision Lesson",
+          "reason": "High autocomplete & competitor search demand for One-Shot revision."
+        },
+        {
+          "priority": "medium",
+          "kind": "shorts_funnel",
+          "label": "Add Shorts Funnel (1-min visual hook / trap)",
+          "reason": "No Shorts linked to this chapter yet to drive discovery into long-form."
+        }
+      ],
+      "uncovered_queries": [
+        "class 7 maths chapter visualising solid shapes",
+        "class 7 maths visualising solid shapes",
+        "class 7th maths visualising solid shapes"
+      ],
+      "autocomplete_queries": [
+        "class 7 maths chapter visualising solid shapes",
+        "class 7 maths visualising solid shapes",
+        "class 7th maths visualising solid shapes"
+      ],
+      "legacy_queries": [],
+      "top_question_types": [],
+      "top_books": [],
+      "student_request_subtags": [],
+      "exam_weightage": null,
+      "competitor_metrics": {
+        "video_count": 5,
+        "avg_views_per_day": 60.9,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 0
+      },
+      "seo_packaging_hints": {
+        "primary_keywords": [
+          "class 7 maths chapter visualising solid shapes",
+          "class 7 maths visualising solid shapes",
+          "class 7th maths visualising solid shapes"
+        ],
+        "tag_seeds": [
+          "class 7 maths visualising solid shapes",
+          "class 7 maths ch 13",
+          "ncert class 7 maths",
+          "class 7 maths chapter visualising solid shapes",
+          "class 7th maths visualising solid shapes"
+        ],
+        "tag_seeds_safe_len": 176,
+        "quiz_or_short_ideas": []
+      }
+    }
+  }
 }

@@ -1,46 +1,46 @@
 # Track Summary: `class_7_maths`
 
-Exported at: 2026-12-26T10:54:12+00:00
+Exported at: 2026-12-31T16:59:59+00:00
 
 ## Overview
 - **Top channels:** 15
 - **Similar channels:** 10
 - **Videos:** 263 (`<30m`: 132, `30m-1h`: 72, `1h-2h`: 48, `>2h`: 11)
 - **Comments stored:** 3126 (`missing_or_request`: 852, `liked`: 1758, `both`: 212, `other`: 304)
-- **Transcripts:** 75 ok, 0 no captions, 0 errors (~820,536 est. tokens total across full transcripts)
+- **Transcripts:** 75 ok, 0 no captions, 0 errors, 188 not fetched (~820,536 est. tokens total across full transcripts)
 
 ## Top Channels
 | Rank | Channel | Handle | Subscribers | Views | Score |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | Magnet Brains | @MagnetBrainsEducation | 0 | 25,900,133 | 319.1 |
-| 2 | PW Class 7 | @class_7_pw | 0 | 7,525,230 | 288.8 |
-| 3 | PW Little Champs 6th, 7th & 8th | @PWLittleChamps | 0 | 6,620,440 | 234.2 |
-| 4 | Mathematics Class VII | @MathematicsClassVII | 0 | 22,540,779 | 196.5 |
-| 5 | Next Toppers Juniors | @NextToppers.Juniors | 0 | 448,713 | 185.5 |
-| 6 | Xylem CBSE Class 7 | @XylemCBSEClass7-ey3re | 0 | 191,569 | 126.8 |
-| 7 | Ranveer Maths 7 | @RanveerMaths7 | 0 | 654,266 | 126.2 |
-| 8 | Learning Notebook | @LearningNotebook | 0 | 631,105 | 126.0 |
-| 9 | PW ICSE Class 6, 7 & 8 | @pwicse_class6-7-8 | 0 | 573,667 | 118.6 |
-| 10 | CBSE Worldz | @cbseworldz | 0 | 79,830 | 111.0 |
-| 11 | Vedantu CBSE Foundation | @Vedantu_CBSE_Foundation | 0 | 3,198 | 90.0 |
-| 12 | CARB ACADEMY | @carbacademy | 0 | 598,512 | 88.8 |
-| 13 | @ Kaliyaan Tv | @KaliyaanTv | 0 | 12,348 | 83.9 |
-| 14 | knkg learn easy | @knkglearneasy4440 | 0 | 99,843 | 81.0 |
-| 15 | The Teachers Guild | @TeachersGuild | 0 | 84,623 | 80.3 |
+| 1 | Magnet Brains | @MagnetBrainsEducation | — | 25,900,133 | 319.1 |
+| 2 | PW Class 7 | @class_7_pw | — | 7,525,230 | 288.8 |
+| 3 | PW Little Champs 6th, 7th & 8th | @PWLittleChamps | — | 6,620,440 | 234.2 |
+| 4 | Mathematics Class VII | @MathematicsClassVII | — | 22,540,779 | 196.5 |
+| 5 | Next Toppers Juniors | @NextToppers.Juniors | — | 448,713 | 185.5 |
+| 6 | Xylem CBSE Class 7 | @XylemCBSEClass7-ey3re | — | 191,569 | 126.8 |
+| 7 | Ranveer Maths 7 | @RanveerMaths7 | — | 654,266 | 126.2 |
+| 8 | Learning Notebook | @LearningNotebook | — | 631,105 | 126.0 |
+| 9 | PW ICSE Class 6, 7 & 8 | @pwicse_class6-7-8 | — | 573,667 | 118.6 |
+| 10 | CBSE Worldz | @cbseworldz | — | 79,830 | 111.0 |
+| 11 | Vedantu CBSE Foundation | @Vedantu_CBSE_Foundation | — | 3,198 | 90.0 |
+| 12 | CARB ACADEMY | @carbacademy | — | 598,512 | 88.8 |
+| 13 | @ Kaliyaan Tv | @KaliyaanTv | — | 12,348 | 83.9 |
+| 14 | knkg learn easy | @knkglearneasy4440 | — | 99,843 | 81.0 |
+| 15 | The Teachers Guild | @TeachersGuild | — | 84,623 | 80.3 |
 
 ## Similar / Competitor Channels
 | Rank | Channel | Handle | Subscribers | Score |
 | ---: | --- | --- | ---: | ---: |
-| 16 | CuriousJr (Powered by PW) | @pwcuriousjr | 0 | 79.6 |
-| 17 | LearnFatafat | @Learnfatafat | 0 | 77.5 |
-| 18 | BYJU'S - Class 6, 7 & 8 | @byjus-class-678 | 0 | 77.5 |
-| 19 | Krisp Class | @KrispClass | 0 | 77.5 |
-| 20 | NKS CLASSES | @nksclasses | 0 | 75.2 |
-| 21 | MCQ NCERT | @mcqncert | 0 | 74.8 |
-| 22 | Maths Solutions by Khushi | @mathsbykhushi | 0 | 73.1 |
-| 23 | GlobalShiksha | @GlobalShikshaIndia | 0 | 71.8 |
-| 24 | Ekaksha English Medium | @ekakshaenglishmedium | 0 | 67.0 |
-| 25 | CBSE Class 7 | @cbseclass7995 | 0 | 62.2 |
+| 16 | CuriousJr (Powered by PW) | @pwcuriousjr | — | 79.6 |
+| 17 | LearnFatafat | @Learnfatafat | — | 77.5 |
+| 18 | BYJU'S - Class 6, 7 & 8 | @byjus-class-678 | — | 77.5 |
+| 19 | Krisp Class | @KrispClass | — | 77.5 |
+| 20 | NKS CLASSES | @nksclasses | — | 75.2 |
+| 21 | MCQ NCERT | @mcqncert | — | 74.8 |
+| 22 | Maths Solutions by Khushi | @mathsbykhushi | — | 73.1 |
+| 23 | GlobalShiksha | @GlobalShikshaIndia | — | 71.8 |
+| 24 | Ekaksha English Medium | @ekakshaenglishmedium | — | 67.0 |
+| 25 | CBSE Class 7 | @cbseclass7995 | — | 62.2 |
 
 ## Top 15 Videos by Views
 | Video ID | Channel | Title | Duration | Views | Transcript | Chapters |
