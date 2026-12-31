@@ -1,46 +1,56 @@
 # Track Summary: `class_9_maths`
 
-Exported at: 2026-12-26T09:35:16+00:00
+Exported at: 2026-12-31T17:13:19+00:00
 
 ## Overview
 - **Top channels:** 15
-- **Similar channels:** 10
-- **Videos:** 254 (`<30m`: 85, `30m-1h`: 67, `1h-2h`: 55, `>2h`: 47)
+- **Similar channels:** 20
+- **Videos:** 514 (`<30m`: 248, `30m-1h`: 111, `1h-2h`: 88, `>2h`: 67)
 - **Comments stored:** 6386 (`missing_or_request`: 2112, `liked`: 3434, `both`: 435, `other`: 405)
-- **Transcripts:** 96 ok, 32 no captions, 0 errors (~2,137,981 est. tokens total across full transcripts)
+- **Transcripts:** 96 ok, 32 no captions, 0 errors, 386 not fetched (~2,137,981 est. tokens total across full transcripts)
 
 ## Top Channels
 | Rank | Channel | Handle | Subscribers | Views | Score |
 | ---: | --- | --- | ---: | ---: | ---: |
-| 1 | Shobhit Nirwan - 9th | @shobhitnirwan-9th | 1,880,000 | 134,644,455 | 284.6 |
-| 2 | Magnet Brains | @magnetbrainseducation | 14,600,000 | 4,039,854,568 | 271.1 |
-| 3 | MKR Class 9th | @mkrclasses | 3,060,000 | 604,843,357 | 253.2 |
-| 4 | Ritik Mishra - 9th & 10th | @ritikmishraclass9-10 | 1,210,000 | 273,562,148 | 249.0 |
-| 5 | PW Class 9 - NEEV | @class9-neev | 1,040,000 | 255,287,734 | 243.4 |
-| 6 | Class 9 Learn With Mansi | @class9mathsscience | 1,340,000 | 347,522,123 | 234.6 |
-| 7 | MD Sir Class 9 | @mdsirclass9 | 365,000 | 84,182,221 | 223.3 |
-| 8 | Next Toppers | @nexttoppers23 | 5,160,000 | 570,195,990 | 215.0 |
-| 9 | Magnet Brains Hindi Medium | @magnetbrainshindimedium | 1,370,000 | 289,333,331 | 199.5 |
-| 10 | Pankaj study centre | @pankajstudycentre | 3,200,000 | 426,090,743 | 192.9 |
-| 11 | Mathematics Analysis | @mathematicsanalysis | 2,670,000 | 441,036,911 | 192.3 |
-| 12 | Vedantu CBSE 9th | @vedantucbseclass | 244,000 | 87,611,838 | 191.9 |
-| 13 | eSaral Class 8, 9 & 10 | @esaralfoundation | 694,000 | 267,892,430 | 177.0 |
-| 14 | Physics Wallah Foundation | @pw-foundation | 6,800,000 | 2,470,932,442 | 172.8 |
-| 15 | PW UP BOARD 9&10th | @pwhindifoundation | 820,000 | 139,038,297 | 146.7 |
+| 1 | Class 9 Learn With Mansi | @Class9MathsScience | — | 0 | 1080.0 |
+| 2 | Vedantu CBSE 9th | @vedantucbseclass | — | 0 | 1055.0 |
+| 3 | MD Sir Class 9 | @mdsirclass9 | — | 0 | 1030.0 |
+| 4 | Next Toppers | @NextToppers23 | — | 0 | 1030.0 |
+| 5 | Ritik Mishra - 9th & 10th | @RitikMishraClass9-10 | — | 984,424 | 121.9 |
+| 6 | 9th Knights by Unacademy | @9thKnightsbyUnacademy-l3f | — | 30,244 | 112.8 |
+| 7 | PW Class 9 - NEEV | @Class9-NEEV | — | 85,374 | 111.3 |
+| 8 | Study With Fun | @StudyWithFun143 | — | 28,468 | 106.5 |
+| 9 | EduRev Class 6 - 10 | @edurevclass6-10 | — | 14,358 | 103.6 |
+| 10 | Manocha Academy | @ManochaAcademy | — | 11,228 | 102.5 |
+| 11 | Maths With Ashish Sir | @mathswithashishsir-b7u | — | 3,264 | 97.1 |
+| 12 | Vedantu CBSE 9 & 10 Telugu | @VedantuCBSE910Telugu | — | 2,558 | 96.1 |
+| 13 | Kalvi kan | @Kalvikan | — | 430 | 92.0 |
+| 14 | Maths Future - Mohit Srivastava | @MathsFuture | — | 261,699 | 91.2 |
+| 15 | Study To Rank - 9th | @StudyToRank-9th | — | 157,383 | 89.0 |
 
 ## Similar / Competitor Channels
 | Rank | Channel | Handle | Subscribers | Score |
 | ---: | --- | --- | ---: | ---: |
-| 16 | Science and Fun Education  | @scienceandfuneducation | 2,000,000 | 136.3 |
-| 17 | Padhle | @padhleakshay | 1,250,000 | 134.0 |
-| 18 | Ranveer Maths 9 | @ranveermaths09 | 666,000 | 131.3 |
-| 19 | CARB ACADEMY | @carbacademy | 760,000 | 131.2 |
-| 20 | Unacademy Avengerz for Class 6th to 10th | @unacademyavengerzforclass6to10 | 203,000 | 131.1 |
-| 21 | BYJU'S -  Class 9 & 10 | @byjusclass910 | 501,000 | 129.8 |
-| 22 | Home School | @nalinihomeschool | 432,000 | 128.7 |
-| 23 | TARGET BOARD - 9th Class | @targetboard-9thclass | 370,000 | 126.8 |
-| 24 | PW Foundation English | @pwfoundationenglish | 71,500 | 125.7 |
-| 25 | Golu Bhaiya Maths | @golubhaiyamaths | 89,500 | 122.9 |
+| 16 | Jain Tutor | @jaintutor | — | 86.0 |
+| 17 | Ganit Yogi Classes | @GanitYogiClasses | — | 84.6 |
+| 18 | Gaurav Suthar Class 9 | @GauravSutharClass9 | — | 77.5 |
+| 19 | Ranveer Maths 9 | @RanveerMaths09 | — | 77.4 |
+| 20 | Extramarks Foundation 9th and 10th | @ExtramarksFoundation | — | 76.1 |
+| 21 | PW Foundation English | @pwfoundationenglish | — | 75.4 |
+| 22 | Kunal Gupta | @ikunalvidyasparsh | — | 71.2 |
+| 23 | Sanyam Bhayana - 9th & 10th | @SanyamBhayana-9th10th | — | 71.1 |
+| 24 | Mathademics CBSE  | @mathademics. | — | 67.3 |
+| 25 | Next toppers batch  | @Nexttoppersbatch-o8l | — | 65.0 |
+| 26 | Sherieff Math Tutoring | @sherieffmathtutoring581 | — | 63.4 |
+| 27 | My Style Math | @ephraimjebakumar | — | 63.0 |
+| 28 | Study Fusion | @StudyFusion-710 | — | 62.2 |
+| 29 | MOS Classes Maths (Shine Luthra) | @mosclasses1752 | — | 61.0 |
+| 30 | Ganita Manjari Academy  | @GanitManjariAcademy | — | 61.0 |
+| 31 | STR2E AKTU  | @Some_thing_related_2electrical | — | 61.0 |
+| 32 | Vedantu CBSE Point | @CBSE_Class_Foundation | — | 61.0 |
+| 33 | Anna Mathew ( Cuddle Counts ) | @MathsbyAnnaKerala | — | 61.0 |
+| 34 | Mind Mantra | @Mindmantra27 | — | 61.0 |
+| 35 | Padhai World | @Padhai_World_5712 | — | 61.0 |
 
 ## Top 15 Videos by Views
 | Video ID | Channel | Title | Duration | Views | Transcript | Chapters |
