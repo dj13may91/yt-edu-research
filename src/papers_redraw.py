@@ -14,9 +14,9 @@ import json
 import logging
 import re
 import sys
+from html import escape
 from pathlib import Path
 from typing import Any, Dict, List, Optional
-from xml.sax.saxutils import escape
 
 from src.db import utc_now
 
@@ -38,8 +38,8 @@ def _validate_spec(spec: Dict[str, Any]) -> str:
 
 
 def _svg_shell(title: str, subtitle: str, body: str, width: int = 480, height: int = 300) -> str:
-    safe_title = escape(title)
-    safe_sub = escape(subtitle)
+    safe_title = escape(title, quote=True)
+    safe_sub = escape(subtitle, quote=True)
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" '
         f'width="{width}" height="{height}" role="img" aria-label="{safe_title}">\n'

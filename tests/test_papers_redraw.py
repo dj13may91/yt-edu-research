@@ -60,6 +60,7 @@ class TestPapersRedraw(unittest.TestCase):
         ]
         for sid, dtype, chapter in cases:
             spec = _sample_spec(sid, dtype, chapter)
+            spec["subject"] = 'Advanced "Core" Mathematics'
             svg = render_svg_from_spec(spec)
             root = ET.fromstring(svg)
             self.assertTrue(root.tag.endswith("svg"))
