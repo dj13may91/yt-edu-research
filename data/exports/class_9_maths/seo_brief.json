@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "track_id": "class_9_maths",
-  "generated_at": "2026-12-29T20:03:03+00:00",
+  "generated_at": "2026-12-31T17:13:20+00:00",
   "channel_snapshot": {
     "channel_handle": "@framesutrastudy",
     "channel_title": "Frame Sutra",
@@ -110,24 +110,24 @@
         "title": "How Quantities Combine: Understanding Data",
         "ncert_chapter_no": 10,
         "status": "missing",
-        "priority_score": 69,
+        "priority_score": 73,
         "top_action": "Create or Publish Chapter Playlist (How Quantities Combine: Understanding Data)"
       },
       {
-        "slug": "coordinate_geometry",
-        "title": "Orienting Yourself: The Use of Coordinates",
-        "ncert_chapter_no": 1,
-        "status": "covered",
-        "priority_score": 55,
-        "top_action": "Add Important Qs / PYQ / Exam Traps"
+        "slug": "perimeter_and_area",
+        "title": "Measuring Space: Perimeter and Area",
+        "ncert_chapter_no": 6,
+        "status": "missing",
+        "priority_score": 70,
+        "top_action": "Create or Publish Chapter Playlist (Measuring Space: Perimeter and Area)"
       },
       {
-        "slug": "polynomials",
-        "title": "Introduction to Linear Polynomials",
-        "ncert_chapter_no": 2,
-        "status": "covered",
-        "priority_score": 55,
-        "top_action": "Add Important Qs / PYQ / Exam Traps"
+        "slug": "algebraic_identities",
+        "title": "Exploring Algebraic Identities",
+        "ncert_chapter_no": 4,
+        "status": "missing",
+        "priority_score": 61,
+        "top_action": "Create or Publish Chapter Playlist (Exploring Algebraic Identities)"
       }
     ]
   },
@@ -281,9 +281,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 31,
-        "avg_views_per_day": 2342.0,
-        "caption_coverage_pct": 45.2,
+        "video_count": 39,
+        "avg_views_per_day": 2459.9,
+        "caption_coverage_pct": 35.9,
         "request_comments": 445
       },
       "seo_packaging_hints": {
@@ -445,9 +445,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 33,
-        "avg_views_per_day": 2512.1,
-        "caption_coverage_pct": 54.5,
+        "video_count": 47,
+        "avg_views_per_day": 2610.4,
+        "caption_coverage_pct": 38.3,
         "request_comments": 376
       },
       "seo_packaging_hints": {
@@ -623,9 +623,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 35,
-        "avg_views_per_day": 4008.1,
-        "caption_coverage_pct": 42.9,
+        "video_count": 41,
+        "avg_views_per_day": 4006.4,
+        "caption_coverage_pct": 36.6,
         "request_comments": 337
       },
       "seo_packaging_hints": {
@@ -664,7 +664,7 @@
       "legacy_only": false,
       "research_status": "researched",
       "status": "missing",
-      "priority_score": 55,
+      "priority_score": 61,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -726,9 +726,9 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null,
+        "video_count": 6,
+        "avg_views_per_day": 3560.7,
+        "caption_coverage_pct": 0.0,
         "request_comments": 0
       },
       "seo_packaging_hints": {
@@ -881,10 +881,10 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 21,
-        "avg_views_per_day": 1648.3,
-        "caption_coverage_pct": 42.9,
-        "request_comments": 223
+        "video_count": 39,
+        "avg_views_per_day": 3184.6,
+        "caption_coverage_pct": 25.6,
+        "request_comments": 236
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -921,7 +921,7 @@
       "legacy_only": false,
       "research_status": "researched",
       "status": "missing",
-      "priority_score": 55,
+      "priority_score": 70,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -980,13 +980,18 @@
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "next_part",
+        "mistake_or_error"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null,
-        "request_comments": 0
+        "video_count": 15,
+        "avg_views_per_day": 2932.7,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 30
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1021,7 +1026,7 @@
       "legacy_only": false,
       "research_status": "researched",
       "status": "missing",
-      "priority_score": 55,
+      "priority_score": 61,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1086,13 +1091,18 @@
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "next_part",
+        "notes_pdf_request",
+        "syllabus_mismatch"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null,
-        "request_comments": 0
+        "video_count": 6,
+        "avg_views_per_day": 937.0,
+        "caption_coverage_pct": 0.0,
+        "request_comments": 27
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1125,7 +1135,7 @@
       "legacy_only": false,
       "research_status": "researched",
       "status": "missing",
-      "priority_score": 53,
+      "priority_score": 57,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1181,13 +1191,18 @@
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "concept_confusion",
+        "missing_example_or_pyq",
+        "mistake_or_error",
+        "next_part"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null,
-        "request_comments": 0
+        "video_count": 4,
+        "avg_views_per_day": 24564.1,
+        "caption_coverage_pct": 25.0,
+        "request_comments": 19
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1217,7 +1232,7 @@
       "legacy_only": false,
       "research_status": "researched",
       "status": "missing",
-      "priority_score": 43,
+      "priority_score": 53,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1267,13 +1282,18 @@
       "legacy_queries": [],
       "top_question_types": [],
       "top_books": [],
-      "student_request_subtags": [],
+      "student_request_subtags": [
+        "next_part",
+        "concept_confusion",
+        "notes_pdf_request",
+        "missing_example_or_pyq"
+      ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
-        "avg_views_per_day": null,
-        "caption_coverage_pct": null,
-        "request_comments": 0
+        "video_count": 10,
+        "avg_views_per_day": 12266.4,
+        "caption_coverage_pct": 30.0,
+        "request_comments": 109
       },
       "seo_packaging_hints": {
         "primary_keywords": [
@@ -1303,7 +1323,7 @@
       "legacy_only": false,
       "research_status": "researched",
       "status": "missing",
-      "priority_score": 69,
+      "priority_score": 73,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1414,9 +1434,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 11,
-        "avg_views_per_day": 1966.6,
-        "caption_coverage_pct": 36.4,
+        "video_count": 20,
+        "avg_views_per_day": 2494.8,
+        "caption_coverage_pct": 20.0,
         "request_comments": 187
       },
       "seo_packaging_hints": {
@@ -1454,7 +1474,7 @@
       "legacy_only": false,
       "research_status": "researched",
       "status": "missing",
-      "priority_score": 47,
+      "priority_score": 50,
       "fs_coverage": {
         "playlist_count": 0,
         "video_count": 0,
@@ -1510,9 +1530,9 @@
       "student_request_subtags": [],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 0,
+        "video_count": 3,
         "avg_views_per_day": null,
-        "caption_coverage_pct": null,
+        "caption_coverage_pct": 0.0,
         "request_comments": 0
       },
       "seo_packaging_hints": {
@@ -1671,9 +1691,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 26,
-        "avg_views_per_day": 2522.7,
-        "caption_coverage_pct": 46.2,
+        "video_count": 39,
+        "avg_views_per_day": 2636.3,
+        "caption_coverage_pct": 30.8,
         "request_comments": 342
       },
       "seo_packaging_hints": {
@@ -1819,9 +1839,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 22,
-        "avg_views_per_day": 1163.1,
-        "caption_coverage_pct": 50.0,
+        "video_count": 39,
+        "avg_views_per_day": 1167.0,
+        "caption_coverage_pct": 28.2,
         "request_comments": 243
       },
       "seo_packaging_hints": {
@@ -1975,9 +1995,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 20,
-        "avg_views_per_day": 1238.0,
-        "caption_coverage_pct": 50.0,
+        "video_count": 27,
+        "avg_views_per_day": 1164.2,
+        "caption_coverage_pct": 37.0,
         "request_comments": 300
       },
       "seo_packaging_hints": {
@@ -2069,9 +2089,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 21,
+        "video_count": 22,
         "avg_views_per_day": 1339.6,
-        "caption_coverage_pct": 38.1,
+        "caption_coverage_pct": 36.4,
         "request_comments": 193
       },
       "seo_packaging_hints": {
@@ -2183,9 +2203,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 25,
-        "avg_views_per_day": 1390.2,
-        "caption_coverage_pct": 52.0,
+        "video_count": 26,
+        "avg_views_per_day": 1461.9,
+        "caption_coverage_pct": 50.0,
         "request_comments": 279
       },
       "seo_packaging_hints": {
@@ -2311,9 +2331,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 32,
-        "avg_views_per_day": 1892.9,
-        "caption_coverage_pct": 56.2,
+        "video_count": 36,
+        "avg_views_per_day": 1833.5,
+        "caption_coverage_pct": 50.0,
         "request_comments": 438
       },
       "seo_packaging_hints": {
@@ -2426,9 +2446,9 @@
       ],
       "exam_weightage": null,
       "competitor_metrics": {
-        "video_count": 16,
+        "video_count": 17,
         "avg_views_per_day": 1241.4,
-        "caption_coverage_pct": 50.0,
+        "caption_coverage_pct": 47.1,
         "request_comments": 202
       },
       "seo_packaging_hints": {
