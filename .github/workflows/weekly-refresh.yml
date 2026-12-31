@@ -1,0 +1,89 @@
+name: Weekly Research Refresh
+
+on:
+  schedule:
+    # Every Sunday at 02:00 UTC (07:30 IST)
+    - cron: "0 2 * * 0"
+  workflow_dispatch:
+    inputs:
+      tracks:
+        description: "Space-separated track IDs to refresh autocomplete for"
+        required: false
+        default: "class_7_maths class_8_maths class_9_maths class_10_maths"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh-research-exports:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Sync @framesutrastudy public playlists (0 quota)
+        run: |
+          python -m src.seo_brief --sync-playlists --channel-handle @framesutrastudy
+
+      - name: Refresh YouTube autocomplete (0 quota)
+        env:
+          REFRESH_TRACKS: ${{ github.event.inputs.tracks || 'class_7_maths class_8_maths class_9_maths class_10_maths' }}
+        run: |
+          for track in $REFRESH_TRACKS; do
+            echo "Refreshing autocomplete for $track..."
+            python -m src.autocomplete --track "$track" --sleep-sec 0.35
+          done
+
+      - name: Rebuild seo_brief.json across all tracks
+        run: |
+          python -m src.seo_brief --all-tracks
+
+      - name: Run unit tests
+        run: |
+          python -m unittest discover -s tests -v
+
+      - name: Open or update Pull Request if exports changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain -- data/channel_playlists.json data/exports)" ]; then
+            echo "No research export changes detected."
+            exit 0
+          fi
+
+          BRANCH="chore/weekly-research-refresh"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -B "$BRANCH"
+          git add data/channel_playlists.json data/exports/*/autocomplete.json data/exports/*/seo_brief.json
+          if git diff --cached --quiet; then
+            echo "No staged research export changes."
+            exit 0
+          fi
+
+          DATE_STR=$(date -u +%Y-%m-%d)
+          git commit -m "chore(refresh): weekly 0-quota playlist, autocomplete & seo_brief refresh ($DATE_STR)"
+          git push --force-with-lease origin "$BRANCH"
+
+          EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING_PR" ]; then
+            echo "Updated existing PR #$EXISTING_PR"
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore(refresh): weekly 0-quota research & SEO brief refresh ($DATE_STR)" \
+              --body "Automated 0-quota weekly refresh of \`@framesutrastudy\` public playlists, YouTube autocomplete suggestions, and track \`seo_brief.json\` exports. All unit tests passed."
+          fi
