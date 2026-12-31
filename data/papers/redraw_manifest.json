@@ -1,0 +1,842 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-31T17:21:58+00:00",
+  "ai_tokens_used": 0,
+  "policy": {
+    "allow_cropped_images": false,
+    "diagram_mode": "redraw_spec_only"
+  },
+  "total_rendered": 51,
+  "counts_by_primary_type": {
+    "geometry_figure": 20,
+    "circuit": 10,
+    "ray_diagram": 17,
+    "table": 3,
+    "graph": 1
+  },
+  "items": [
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_3ff65f0dc257_q9",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "q_num": 9,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_3ff65f0dc257_q9.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_3ff65f0dc257_q22",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "q_num": 22,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_3ff65f0dc257_q22.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_3ff65f0dc257_q23",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "q_num": 23,
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_3ff65f0dc257_q23.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q9",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "q_num": 9,
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_ead5f6194257_q9.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q22",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "q_num": 22,
+      "chapter_slug": "triangles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_ead5f6194257_q22.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q29",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "q_num": 29,
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_ead5f6194257_q29.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q33",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "q_num": 33,
+      "chapter_slug": "triangles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_ead5f6194257_q33.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_ead5f6194257_q37",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2022-23",
+      "q_num": 37,
+      "chapter_slug": "coordinate_geometry",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_ead5f6194257_q37.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q13",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "q_num": 13,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_b4c1537e3958_q13.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q25",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "q_num": 25,
+      "chapter_slug": "human_eye_colourful_world",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_b4c1537e3958_q25.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q30",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "q_num": 30,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_b4c1537e3958_q30.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q31",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "q_num": 31,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_b4c1537e3958_q31.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2022_23_b4c1537e3958_q36",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2022-23",
+      "q_num": 36,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2022_23_b4c1537e3958_q36.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_42deb58fc4cd_q22",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "q_num": 22,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_42deb58fc4cd_q22.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_42deb58fc4cd_q35",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "q_num": 35,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "table"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_42deb58fc4cd_q35.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_928296c5c1e4_q31",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "q_num": 31,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "table"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_928296c5c1e4_q31.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_928296c5c1e4_q33",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "q_num": 33,
+      "chapter_slug": "coordinate_geometry",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_928296c5c1e4_q33.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_928296c5c1e4_q37",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2023-24",
+      "q_num": 37,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "graph"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_928296c5c1e4_q37.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q13",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "q_num": 13,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_73151374fae6_q13.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q14",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "q_num": 14,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_73151374fae6_q14.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q25",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "q_num": 25,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_73151374fae6_q25.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q31",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "q_num": 31,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram",
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_73151374fae6_q31.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q32",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "q_num": 32,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_73151374fae6_q32.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q33",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "q_num": 33,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_73151374fae6_q33.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q36",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "q_num": 36,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram",
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_73151374fae6_q36.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2023_24_73151374fae6_q39",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2023-24",
+      "q_num": 39,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2023_24_73151374fae6_q39.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q5",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "q_num": 5,
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_02a00dd134fe_q5.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q8",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "q_num": 8,
+      "chapter_slug": "triangles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_02a00dd134fe_q8.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q11",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "q_num": 11,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_02a00dd134fe_q11.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q20",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "q_num": 20,
+      "chapter_slug": "real_numbers",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_02a00dd134fe_q20.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_02a00dd134fe_q30",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "q_num": 30,
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_02a00dd134fe_q30.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_3151fc5822a3_q7",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2024-25",
+      "q_num": 7,
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_3151fc5822a3_q7.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q3",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "q_num": 3,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_975255211c85_q3.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q13",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "q_num": 13,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_975255211c85_q13.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q19",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "q_num": 19,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_975255211c85_q19.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q24",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "q_num": 24,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram",
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_975255211c85_q24.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q25",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "q_num": 25,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit",
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_975255211c85_q25.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q31",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "q_num": 31,
+      "chapter_slug": "human_eye_colourful_world",
+      "diagram_types": [
+        "ray_diagram",
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_975255211c85_q31.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2024_25_975255211c85_q39",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2024-25",
+      "q_num": 39,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2024_25_975255211c85_q39.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_8a9535d6d424_q11",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2025-26",
+      "q_num": 11,
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_8a9535d6d424_q11.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_8a9535d6d424_q16",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2025-26",
+      "q_num": 16,
+      "chapter_slug": "circles",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_8a9535d6d424_q16.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_8a9535d6d424_q27",
+      "class": 10,
+      "subject": "mathematics",
+      "academic_year": "2025-26",
+      "q_num": 27,
+      "chapter_slug": "statistics",
+      "diagram_types": [
+        "table"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_8a9535d6d424_q27.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q27",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "q_num": 27,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_92f90daf441d_q27.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q30",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "q_num": 30,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_92f90daf441d_q30.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q32",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "q_num": 32,
+      "chapter_slug": "light_reflection_refraction",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_92f90daf441d_q32.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q33",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "q_num": 33,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_92f90daf441d_q33.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q34",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "q_num": 34,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit",
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_92f90daf441d_q34.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q35",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "q_num": 35,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_92f90daf441d_q35.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q36",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "q_num": 36,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_92f90daf441d_q36.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q38",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "q_num": 38,
+      "chapter_slug": "unmapped",
+      "diagram_types": [
+        "ray_diagram"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_92f90daf441d_q38.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    },
+    {
+      "spec_id": "cbse_academic_sqp_2025_26_92f90daf441d_q39",
+      "class": 10,
+      "subject": "science",
+      "academic_year": "2025-26",
+      "q_num": 39,
+      "chapter_slug": "electricity",
+      "diagram_types": [
+        "circuit",
+        "geometry_figure"
+      ],
+      "svg_path": "data/papers/redrawn_svgs/cbse_academic_sqp_2025_26_92f90daf441d_q39.svg",
+      "manim_stub_path": null,
+      "diagram_mode": "redraw_spec_only",
+      "allow_cropped_images": false,
+      "status": "original_svg_rendered"
+    }
+  ]
+}
