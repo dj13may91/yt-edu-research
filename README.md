@@ -1,6 +1,6 @@
 # yt-edu-research
 
-Config-driven, **0-AI-token-first** educational research pipeline, exam-paper analyzer, and web UI for NCERT/CBSE Classes 7–10 (Maths, Science, Physics) — built to power **Frame Sutra (`@motionpadhai`)** content planning and YouTube SEO.
+Config-driven, **0-AI-token-first** educational research pipeline, exam-paper analyzer, and web UI for NCERT/CBSE Classes 7–10 (Maths, Science, Physics) — built to power **Frame Sutra (`@framesutrastudy`)** content planning and YouTube SEO.
 
 ---
 
@@ -12,7 +12,7 @@ Config-driven, **0-AI-token-first** educational research pipeline, exam-paper an
 - **English + Hinglish comment intelligence** (`src/comments.py`, `src/comment_rules.py`, `src/reclassify.py`): Classifies comments into `missing_or_request`, `liked`, `both`, `other` plus granular sub-tags (`concept_confusion`, `missing_example_or_pyq`, `pacing_too_fast`, `syllabus_mismatch`, etc.).
 - **Token-minimal transcripts** (`src/transcripts.py`): Caption-only cascade (InnerTube → `youtube-transcript-api` → `yt-dlp --skip-download`), sliced into chapter/10-min chunks.
 - **Zero-quota autocomplete & question mining** (`src/autocomplete.py`, `src/question_miner.py`): Captures real YouTube search-bar queries (`autocomplete.json`) and mines book/question-type demand (`question_research.json`).
-- **Canonical chapter taxonomy** (`config/chapters.yaml`, `src/chapter_tagger.py`): Concept-based slugs across old NCERT, rationalised NCERT, and *Ganita Manjari* 2026-27.
+- **Canonical chapter taxonomy** (`config/chapters.yaml`, `src/chapter_tagger.py`): Concept-based slugs across old NCERT, rationalised NCERT, and full 14-chapter *Ganita Manjari* 2026-27 (Part I & II, Ch 1–14) for Class 9 Maths.
 
 ### 2. Exam Papers & Blueprints Pipeline (`src/papers_*.py`, `data/papers/`)
 - **Strict No-Cropped-Images Policy (`redraw_spec_only`):** Never extracts or saves images from exam PDFs; emits structured redraw specs (`data/papers/redraw_specs.json`).
@@ -20,7 +20,7 @@ Config-driven, **0-AI-token-first** educational research pipeline, exam-paper an
 - **Targeted AI fallback:** `src/papers_verify_ai.py` runs SHA-256 cached `gemini-flash-lite-latest` only on `needs_review` snippets. Raw PDFs stay in Google Drive (`yt-edu-research-papers`), never in Git.
 
 ### 3. SEO Brief & Frame Sutra Playlist Gap Bridge (`src/seo_brief.py`)
-- **Zero-quota public playlist sync:** Fetches `@motionpadhai` public playlists and video titles via `yt-dlp` (`data/channel_playlists.json`, bounded concurrency, explicit `fetch_status` & `visibility_scope: "public_only"`).
+- **Zero-quota public playlist sync:** Fetches `@framesutrastudy` public playlists and video titles via `yt-dlp` (`data/channel_playlists.json`, bounded concurrency, explicit `fetch_status` & `visibility_scope: "public_only"`).
 - **Chapter-indexed `seo_brief.json`:** Auto-generated per track during `export` (`data/exports/<track_id>/seo_brief.json`). Maps covered / partial / missing chapters, prioritized missing formats (`One-Shot`, `Important Qs / PYQ`, `Hard Q / Visual Proof`, `NCERT Solutions`, `Shorts Funnel`), uncovered search queries, competitor supply metrics, exam weightage, and competitor-free tag seeds.
 - **Direct `youtube-seo-optimizer` integration:** Pulled automatically via `gh api` (or raw GitHub URL / local checkout) to enrich titles, descriptions, tags, and launch quiz comments.
 
@@ -41,7 +41,7 @@ python3 -m venv .venv
 # Run research pipeline for a track (0-quota fallback auto-activates if API quota is exhausted)
 .venv/bin/python run_pipeline.py --track class_9_maths --git-sync
 
-# Sync @motionpadhai public playlists & rebuild all track seo_brief.json exports
+# Sync @framesutrastudy public playlists & rebuild all track seo_brief.json exports
 .venv/bin/python -m src.seo_brief --sync-playlists --all-tracks
 
 # Low-token SQLite queries
@@ -61,7 +61,6 @@ npm install && npm run build && npm start
 
 - **Unified Private + Public Channel Coverage:** Reconcile public-only `seo_brief.json` with authenticated/unlisted catalog coverage (without committing unlisted video data to Git).
 - **Complete Class 7 & 8 Maths Taxonomy & Runs:** Add canonical chapter taxonomies in `config/chapters.yaml` and run full collection + SEO briefs for Class 7 & 8 Maths.
-- **Class 9 *Ganita Manjari* Part II (Ch 9–14) Expansion:** Add new 2026-27 Part II chapters (*Propositions & Converses*, *Algorithms*, *Sequences*, etc.) for first-mover gap tracking.
 - **Scheduled Automated Refresh:** Weekly GitHub Actions workflow to refresh autocomplete, public playlists, and `seo_brief.json` via PR.
 - **Clean Diagram Redraw Pipeline:** Render original SVG/Manim diagrams directly from `data/papers/redraw_specs.json`.
 - **Closed-Loop YouTube Studio Feedback:** Import CTR, AVD, and Search Terms exports into `SEO & Gaps` to auto-flag underperforming titles/thumbnails for refresh.
